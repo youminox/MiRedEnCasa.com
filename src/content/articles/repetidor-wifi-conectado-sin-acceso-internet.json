@@ -1,0 +1,150 @@
+{
+  "id": 139,
+  "slug": "repetidor-wifi-conectado-sin-acceso-internet",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "Repetidor WiFi conectado pero 'Sin acceso a internet': solución",
+  "metaDescription": "Resuelve en 5 pasos el fallo típico de conflicto DHCP, cambio de contraseña en el router principal o distancia excesiva en repetidores TP-Link y Xiaomi.",
+  "primaryKeyword": "repetidor wifi sin acceso a internet solucion",
+  "secondaryKeywords": [
+    "repetidor wifi sin acceso a internet solucion amazon",
+    "repetidor wifi sin acceso a internet solucion espana latinoamerica",
+    "tp-link re505x",
+    "tp-link re700x"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver repetidor wifi sin acceso a internet solucion paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link RE505X",
+    "TP-Link RE700X"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 5 / WiFi 6 Extender",
+    "coverageArea": "Diagnóstico DHCP, DNS y enlace",
+    "portsSpec": "Modo Repetidor vs Punto de Acceso",
+    "keyAlert": "Que el móvil tenga señal llena hacia el repetidor no significa que el repetidor alcance al router principal."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1135,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mensaje «Conectado, sin acceso a internet» aparece cuando tu móvil se enlaza correctamente al repetidor WiFi, pero el repetidor ha perdido su puente hacia el router principal o el router se niega a asignarle una dirección IP válida. En la mayoría de los casos se soluciona comprobando la distancia intermedia, revisando si cambiaste la contraseña o el canal WiFi del router principal, o desactivando el servidor DHCP duplicado del repetidor.",
+  "sections": [
+    {
+      "id": "por-que-marca-conectado-sin-internet",
+      "heading": "Por qué el móvil muestra las rayas llenas pero no carga nada",
+      "level": 2,
+      "paragraphs": [
+        "Este error despista porque el icono del teléfono indica cobertura perfecta. El motivo es sencillo: la conexión tiene dos tramos independientes. El primer tramo va de tu móvil al repetidor (y suele estar al 100 % porque estás cerca de él); el segundo tramo va del repetidor al router principal de tu operadora.",
+        "Cuando ese segundo enlace cae —o cuando el repetidor entrega una dirección IP errónea tipo 192.168.0.x mientras tu router usa 192.168.1.x— el teléfono permanece unido a la red local del repetidor sin salida hacia internet. Por suerte, casi siempre puedes diagnosticar el origen en dos minutos mirando los LED del propio aparato."
+      ]
+    },
+    {
+      "id": "tabla-diagnostico-rapido-fallos-repetidor",
+      "heading": "Tabla de diagnóstico rápido según síntoma y luces del repetidor",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pulsar el botón de reinicio de fábrica sin pensar, comprueba qué luz muestra tu repetidor TP-Link, Xiaomi, Fritz o D-Link y qué dirección IP recibe tu dispositivo:"
+      ],
+      "table": {
+        "caption": "Causas más frecuentes de «Conectado sin internet» en repetidores domésticos",
+        "headers": [
+          "Síntoma / LED",
+          "Causa técnica real",
+          "Solución directa"
+        ],
+        "rows": [
+          [
+            "LED de señal rojo, naranja o apagado",
+            "Enlace caído con el router (distancia excesiva o cambio de clave/canal)",
+            "Acerca el repetidor a mitad de camino o vuelve a vincular con la nueva clave"
+          ],
+          [
+            "El móvil recibe IP 169.254.x.x",
+            "Fallo de concesión DHCP desde el router principal",
+            "Reinicia router primero y repetidor después; revisa límite de IPs DHCP"
+          ],
+          [
+            "Funciona por ratos y se corta solo",
+            "Router en canal DFS (52–140) o band steering agresivo",
+            "Fija canal 36–48 en 5 GHz dentro del router principal"
+          ],
+          [
+            "Conecta solo un equipo o da conflicto IP",
+            "Servidor DHCP activado a la vez en router y repetidor",
+            "Entra en el panel del repetidor y deja DHCP en «Auto» o «Desactivado»"
+          ],
+          [
+            "Webs bloqueadas pero WhatsApp entra lento",
+            "Fallo de DNS o bloqueo por control parental/MAC del router",
+            "Fija DNS 1.1.1.1 / 8.8.8.8 o autoriza la MAC del repetidor en el router"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cinco-pasos-para-reparar-el-repetidor",
+      "heading": "Los 5 pasos definitivos para devolver internet al repetidor",
+      "level": 2,
+      "paragraphs": [
+        "Sigue este orden lógico para resolver el problema sin perder tiempo reconfigurando todo desde cero:"
+      ],
+      "bullets": [
+        "1. Reinicio en secuencia correcta: desenchufa el repetidor, reinicia el router principal de fibra y espera 3 minutos a que recupere conexión; solo entonces vuelve a enchufar el repetidor.",
+        "2. Comprueba si cambió algo en el router: si cambiaste la contraseña WiFi, el nombre de red (SSID) o cambiaste de operadora recientemente, el repetidor sigue intentando entrar con los datos antiguos. Restaura el repetidor pulsando el botón Reset 10 segundos y configúralo de nuevo.",
+        "3. Mueve el repetidor a mitad de camino: nunca lo enchufes dentro de la habitación sin cobertura. Colócalo en un punto intermedio del pasillo donde tu móvil marque al menos 2 o 3 rayas buenas del router principal (idealmente mejor de -68 dBm).",
+        "4. Desactiva el servidor DHCP del repetidor: accede a su panel web (como tplinkrepeater.net o su IP fija) y asegúrate de que el DHCP esté en «Off» o «Auto» para que las IP las reparta únicamente el router principal.",
+        "5. Revisa el filtrado MAC o pausa de dispositivos: muchos routers de operadora tienen funciones de «Control de acceso» o seguridad que bloquean dispositivos nuevos o repetidores tras una actualización."
+      ]
+    },
+    {
+      "id": "fallos-tipicos-en-routers-de-operadora",
+      "heading": "Trampas ocultas en routers de operadora: canales DFS y band steering",
+      "level": 2,
+      "paragraphs": [
+        "Un motivo muy habitual en repetidores WiFi 5 y WiFi 6 instalados con routers de operadora en España y Latinoamérica es el salto automático a canales DFS en 5 GHz. Si el router principal está en automático y salta al canal 100 o 120, muchos repetidores económicos pierden el enlace troncal durante minutos o directamente no soportan esa banda y quedan en estado «conectado sin internet».",
+        "Entrar en la configuración del router principal y fijar manualmente el canal de 5 GHz entre el 36 y el 48 (y el de 2.4 GHz en el 1, 6 u 11) estabiliza el puente inalámbrico de inmediato. Si tu repetidor se desconecta cada noche tras un corte eléctrico breve, asigna además una reserva de IP fija para la MAC del repetidor dentro del router."
+      ],
+      "callout": {
+        "label": "Truco infalible si tienes toma de red cerca",
+        "text": "Si puedes llevar un cable Ethernet desde el router hasta la zona donde está el repetidor, cámbialo de «Modo Repetidor» a «Modo Punto de Acceso (AP)». El fallo de enlace desaparece para siempre y duplicas la velocidad."
+      }
+    },
+    {
+      "id": "cuando-el-repetidor-es-el-cuello-de-botella",
+      "heading": "Cuándo conviene cambiar a un repetidor WiFi 6 o a un sistema Mesh",
+      "level": 2,
+      "paragraphs": [
+        "Los repetidores antiguos de una sola banda de 2.4 GHz (o los modelos enchufables muy básicos) comparten la misma radio para hablar con el router y con tus dispositivos, saturándose en cuanto hay tráfico en casa. Si tras aplicar los cinco pasos las caídas regresan cada pocos días, el cuello de botella está en el propio hardware.",
+        "Equipos WiFi 6 modernos con puerto Gigabit y modo Punto de Acceso integrado como el TP-Link RE505X o el más potente TP-Link RE700X (AX3000) mantienen enlaces mucho más estables en 5 GHz y soportan EasyMesh para trabajar coordinados con routers compatibles sin cambiar de nombre de red al moverte por casa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi repetidor Xiaomi o TP-Link dice conectado sin internet justo después de un apagón?",
+      "answer": "Al volver la luz, el repetidor arranca en 20 segundos mientras el router de fibra tarda 2 o 3 minutos en sincronizar. Si el repetidor activa su propio DHCP de emergencia antes de ver al router, los móviles reciben una IP aislada. Desenchufar y volver a enchufar el repetidor cuando el router ya tiene internet lo resuelve al instante."
+    },
+    {
+      "question": "¿Sirve poner el mismo nombre de WiFi en el repetidor que en el router?",
+      "answer": "Con repetidores tradicionales que no forman parte de un sistema Mesh o EasyMesh, usar el mismo nombre puede hacer que el móvil se quede pegado al repetidor débil o al revés. Si los cortes persisten, prueba usar un nombre diferenciado para confirmar dónde está el fallo o actualiza a un sistema Mesh real."
+    },
+    {
+      "question": "¿Es mejor resetear el repetidor con el botón o desde la app?",
+      "answer": "Si ya no te deja entrar a su página de configuración ni responde la app, pulsa el botón físico Reset con un clip durante 8–10 segundos hasta que parpadeen todos los LED. Así borras cualquier conflicto de IP, clave antigua o modo mal configurado y empiezas limpio en tres minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

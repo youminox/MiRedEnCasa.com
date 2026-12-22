@@ -1,0 +1,154 @@
+{
+  "id": 107,
+  "slug": "donde-enchufar-repetidor-wifi-ubicacion-ideal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "Dónde enchufar un repetidor WiFi para máxima cobertura real",
+  "metaDescription": "Método exacto en dBm para encontrar el enchufe intermedio óptimo entre tu router y la zona muerta sin amplificar ruido ni crear interferencia cocanal.",
+  "primaryKeyword": "donde enchufar repetidor wifi",
+  "secondaryKeywords": [
+    "donde enchufar repetidor wifi amazon",
+    "donde enchufar repetidor wifi espana latinoamerica",
+    "tp-link re700x",
+    "fritz!repeater 1200 ax"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver donde enchufar repetidor wifi paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link RE700X",
+    "FRITZ!Repeater 1200 AX"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 Doble Banda · Mesh/AP",
+    "coverageArea": "Punto medio (-55 a -65 dBm)",
+    "portsSpec": "Regla 50 % + puerto Ethernet",
+    "keyAlert": "Enchufarlo dentro de la zona muerta no crea cobertura nueva; solo repite ruido."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1203,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un repetidor WiFi debe enchufarse siempre a mitad de camino entre el router y la habitación sin señal, en un punto donde el router aún llegue con buena fuerza (-55 a -65 dBm en 5 GHz). Si lo conectas dentro de la propia zona muerta, el repetidor mostrará cobertura al máximo en tu móvil pero retransmitirá una señal débil, lenta y llena de cortes.",
+  "sections": [
+    {
+      "id": "por-que-enchufarlo-en-la-zona-muerta-arruina-la-red",
+      "heading": "El error más común: enchufar el repetidor donde ya no hay WiFi",
+      "level": 2,
+      "paragraphs": [
+        "Casi todo el mundo que busca donde enchufar repetidor wifi comete el mismo fallo inicial: llevar el dispositivo directamente al dormitorio del fondo o al despacho donde el móvil pierde la señal y buscar ahí el enchufe más cercano.",
+        "El problema es puramente físico. Un repetidor no fabrica ancho de banda de la nada; únicamente recoge los paquetes de radio que le llegan del router principal y los vuelve a emitir. Si al enchufe elegido solo llegan 15 Mbps inestables y con pérdida de paquetes, tu portátil conectado al repetidor verá cuatro rayas de señal falsa al máximo, pero navegará peor y con más latencia que antes."
+      ],
+      "callout": {
+        "label": "Regla del punto intermedio",
+        "text": "Piensa en el repetidor como un puente entre dos orillas: su antena tiene que «escuchar» con claridad al router principal en la banda de 5 GHz para poder entregar velocidad real al resto del pasillo o planta."
+      }
+    },
+    {
+      "id": "metodo-exacto-en-dbm-para-elegir-enchufe",
+      "heading": "Método exacto en dBm para encontrar el enchufe ideal en 5 minutos",
+      "level": 2,
+      "paragraphs": [
+        "En lugar de fiarte de las tres o cuatro rayas del icono WiFi —que varían según cada fabricante—, mide la potencia real en decibelios milivatio (dBm) con una app gratuita como WiFi Analyzer (Android), WiFiman o Diagnóstico Inalámbrico en macOS.",
+        "Ponte en los enchufes del pasillo o la zona intermedia entre el router y la habitación problemática, con el repetidor aún desconectado, y anota el valor en dBm de tu red de 5 GHz."
+      ],
+      "table": {
+        "caption": "Guía de señal recibida del router principal (5 GHz) para decidir dónde enchufar el repetidor",
+        "headers": [
+          "Señal del router en el enchufe",
+          "Calidad real del enlace",
+          "¿Sirve para colocar el repetidor?",
+          "Resultado esperado en destino"
+        ],
+        "rows": [
+          [
+            "-40 a -54 dBm",
+            "Demasiado cerca del router",
+            "No (desperdicias alcance)",
+            "Cubre poco terreno adicional y aumenta interferencia cocanal"
+          ],
+          [
+            "-55 a -65 dBm",
+            "Óptima (punto dulce)",
+            "Sí, ubicación ideal",
+            "Mantiene enlace de 5 GHz sólido y entrega buena velocidad"
+          ],
+          [
+            "-66 a -72 dBm",
+            "Justa / Límite usable",
+            "Solo si no hay otro enchufe",
+            "Velocidad reducida y posible caída a 2.4 GHz tras otro muro"
+          ],
+          [
+            "-75 dBm o peor",
+            "Muy débil / Zona muerta",
+            "Nunca",
+            "Microcortes continuos, lag alto y navegación frustrante"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "altura-orientacion-y-obstaculos-fisicos",
+      "heading": "Altura del enchufe, muebles y errores que bloquean la señal",
+      "level": 2,
+      "paragraphs": [
+        "Una vez localizado el tramo con -55 a -65 dBm, importa mucho qué enchufe concreto utilizas en esa pared. Los repetidores de pared suelen colocarse en tomas bajas a 30 centímetros del suelo, justo detrás de un sofá, un radiador metálico o el cabecero de la cama.",
+        "El agua del cuerpo humano, las tuberías de calefacción, los espejos con respaldo metálico y los electrodomésticos de cocina atenúan la banda de 5 GHz entre 8 y 15 dB de golpe. En modelos con antenas internas o abatibles como el TP-Link RE700X o el FRITZ!Repeater 1200 AX, un enchufe despejado a media altura —por ejemplo junto a una encimera o en el pasillo sin puertas delante— puede duplicar el caudal frente a un enchufe pegado al rodapié."
+      ],
+      "bullets": [
+        "Evita regletas tras el televisor o detrás de muebles macizos: eleva el repetidor si el enchufe está tapado usando un pequeño alargador o elige la toma de pared más abierta hacia la puerta del pasillo.",
+        "Si cubres otra planta por escalera, coloca el repetidor en el descansillo o en una habitación justo encima o debajo del router, evitando el forjado con viguetas metálicas donde haya baño o cocina con azulejos.",
+        "Nunca encadenes dos repetidores inalámbricos en serie (router → repetidor 1 → repetidor 2): cada salto sin cable parte la velocidad disponible y dispara la latencia."
+      ]
+    },
+    {
+      "id": "luz-led-de-senal-y-banda-de-enlace",
+      "heading": "Cómo interpretar el LED de señal en modelos TP-Link y AVM FRITZ!",
+      "level": 2,
+      "paragraphs": [
+        "Equipos bien resueltos como el TP-Link RE700X y el FRITZ!Repeater 1200 AX incluyen un indicador luminoso integrado precisamente para evitar mediciones a ciegas, aunque conviene saber cómo leerlo sin engaños.",
+        "En el TP-Link RE700X, el LED de señal debe lucir en azul fijo (señal buena) dentro de la zona intermedia; si se enciende en rojo indica que el repetidor está demasiado lejos del router. Aún más útil es entrar en la app Tether o en la interfaz fritz.box para comprobar a qué velocidad real enlaza el repetidor con el router en 5 GHz y 2.4 GHz por separado: un buen enlace debería superar los 400–600 Mbps teóricos en 5 GHz para entregar más de 150–250 Mbps reales al usuario final."
+      ],
+      "callout": {
+        "label": "Diferencia entre 2.4 y 5 GHz en el enlace",
+        "text": "Muchos repetidores parecen tener buena cobertura porque el LED marca conexión en 2.4 GHz mientras la banda de 5 GHz está casi muerta. Verifica siempre en la app que el enlace troncal activo con el router sea en 5 GHz."
+      }
+    },
+    {
+      "id": "cuando-usar-el-puerto-ethernet-como-punto-de-acceso",
+      "heading": "El as bajo la manga: usar el puerto Ethernet en modo Punto de Acceso",
+      "level": 2,
+      "paragraphs": [
+        "Si en la habitación sin cobertura dispones de una roseta de red cableada o puedes pasar un cable Ethernet desde el router (o usar una pareja de PLC hasta esa estancia), olvida la regla del punto medio inalámbrico.",
+        "Tanto el TP-Link RE700X como el FRITZ!Repeater 1200 AX integran un puerto Gigabit Ethernet que permite cambiar el equipo a Modo Punto de Acceso (Access Point). Al recibir internet por cable en lugar de por el aire, puedes enchufar el dispositivo directamente dentro de la propia zona muerta: entregará el 100 % de la velocidad de tu fibra sin pérdida por salto inalámbrico y sin generar interferencia cocanal con el router principal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué distancia en metros del router debo enchufar un repetidor WiFi?",
+      "answer": "No existe una cifra fija en metros porque todo depende del material de las paredes: dos tabiques de ladrillo o una pared maestra atenúan tanto como 15 metros en espacio abierto. Como referencia práctica en pisos europeos de ladrillo, el punto óptimo suele quedar entre 5 y 9 metros del router, atravesando como máximo una o dos paredes ligeras antes de la zona muerta."
+    },
+    {
+      "question": "¿Es mejor ponerle al repetidor el mismo nombre WiFi que al router o uno distinto?",
+      "answer": "Si el repetidor es compatible con el estándar Mesh de tu router (por ejemplo, TP-Link EasyMesh/OneMesh o AVM Mesh), usar el mismo nombre permite un cambio más suave. En repetidores genéricos de otra marca, usar el mismo SSID suele dejar el móvil pegado al router débil; en ese caso, usar un nombre distinto (o ajustar el roaming) te asegura saber a qué equipo estás conectado."
+    },
+    {
+      "question": "¿Puedo conectar una Smart TV o un PC al puerto Ethernet del repetidor si no llega cable desde el router?",
+      "answer": "Sí, esa función se llama modo Puente Cliente (Media Bridge). Aunque el repetidor siga recibiendo internet por WiFi desde el router, conectar tu televisor o consola al puerto RJ45 del repetidor suele dar una conexión más estable que usar la tarjeta WiFi interna de una Smart TV económica."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

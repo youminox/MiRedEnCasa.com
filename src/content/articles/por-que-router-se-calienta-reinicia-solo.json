@@ -1,0 +1,149 @@
+{
+  "id": 217,
+  "slug": "por-que-router-se-calienta-reinicia-solo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "routers-wifi",
+  "title": "Por qué el router se calienta y se reinicia solo: soluciones",
+  "metaDescription": "Causas reales de los reinicios aleatorios (fuente 12V agotada, ventilación obstruida, saturación de memoria NAT) y cómo diagnosticar si el router está muriendo.",
+  "primaryKeyword": "router se calienta y reinicia solo",
+  "secondaryKeywords": [
+    "router se calienta y reinicia solo amazon",
+    "router se calienta y reinicia solo espana latinoamerica",
+    "tp-link archer ax73",
+    "asus rt-ax86u pro"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver router se calienta y reinicia solo paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer AX73",
+    "ASUS RT-AX86U Pro"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Diagnóstico térmico, eléctrico y NAT",
+    "coverageArea": "Routers de operadora y modelos WiFi 6/7",
+    "portsSpec": "Fuente 12V DC / Disipación pasiva",
+    "keyAlert": "Una fuente de 12V degradada causa reinicios bajo carga WiFi aunque el LED siga encendiendo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1200,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un router se calienta en exceso y se reinicia solo, las tres causas principales son el estrangulamiento térmico por falta de ventilación (especialmente dentro de cuadros PAU o muebles cerrados), una fuente de alimentación de 12V con condensadores agotados que colapsa cuando sube el tráfico WiFi, o el desbordamiento de la memoria RAM y tabla NAT por descargas P2P o decenas de dispositivos domóticos. Diagnosticar cuál falla evita comprar un router nuevo sin necesidad.",
+  "sections": [
+    {
+      "id": "por-que-la-temperatura-dispara-reinicios-en-routers",
+      "heading": "Estrangulamiento térmico: qué pasa dentro del router cuando arde",
+      "level": 2,
+      "paragraphs": [
+        "Los routers domésticos modernos integran procesadores multinúcleo ARM, radios WiFi de alta potencia y conmutadores Gigabit en carcasas compactas sin ventilador. Para mantenerse estables dependen por completo de la convección natural: el aire frío entra por las ranuras inferiores y sale caliente por arriba.",
+        "Cuando colocas el router dentro del cuadro de comunicaciones empotrado (PAU), tumbado sobre un amplificador, cubierto de polvo o tras un televisor que irradia calor, los chips de radio y el SoC superan fácilmente los 85–95 °C. Al alcanzar su umbral de seguridad, el firmware fuerza un reinicio de emergencia o desconecta las radios de 5 GHz para proteger el silicio."
+      ],
+      "callout": {
+        "label": "Prueba rápida de ubicación",
+        "text": "Si el router se reinicia sobre todo por las tardes de verano o durante partidas y descargas largas, sácalo de cualquier mueble cerrado y elévalo 1 cm usando tapones o patas de goma para despegar la base de la mesa."
+      }
+    },
+    {
+      "id": "diagnostico-segun-sintoma-temperatura-o-carga",
+      "heading": "Tabla de diagnóstico: diferenciar fallo térmico, eléctrico o de software",
+      "level": 2,
+      "paragraphs": [
+        "No todos los reinicios espontáneos tienen origen térmico; a veces el router está simplemente tibio pero colapsa cuando conectas varios equipos a la vez. Observar el momento exacto en que se apagan los LEDs permite aislar la avería en pocos minutos."
+      ],
+      "table": {
+        "caption": "Relación entre síntomas del router, causa probable y prueba de verificación",
+        "headers": [
+          "Síntoma observable",
+          "Causa técnica probable",
+          "Cómo confirmarlo",
+          "Solución directa"
+        ],
+        "rows": [
+          [
+            "Carcasa muy caliente y caída primero del WiFi 5 GHz",
+            "Sobrecalentamiento del amplificador de radio / disipador",
+            "Tocar la base o zona trasera y revisar temperatura en el panel admin",
+            "Sacar del armario, limpiar rejillas y mejorar flujo vertical"
+          ],
+          [
+            "Reinicio inmediato al lanzar un test de velocidad o descarga",
+            "Fuente de alimentación 12V agotada (condensadores secos)",
+            "Probar otro adaptador 12V de igual o mayor amperaje y misma polaridad",
+            "Sustituir el transformador 12V (no reciclar uno de menor amperaje)"
+          ],
+          [
+            "Bloqueo gradual tras varios días hasta perder internet sin apagarse",
+            "Fuga de memoria RAM o saturación de tabla NAT (P2P / IoT)",
+            "Entrar al panel web y comprobar uso de RAM/CPU cerca del 95–100 %",
+            "Actualizar firmware, limitar conexiones P2P o cambiar a router más potente"
+          ],
+          [
+            "Todos los LEDs parpadean en bucle infinito cada 30 segundos",
+            "Memoria flash corrupta o condensadores internos hinchados",
+            "Persiste incluso con fuente nueva y sin cables de red conectados",
+            "Reset de fábrica 30s; si sigue igual, sustituir el router"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-fallo-oculto-de-la-fuente-12v-y-saturacion-nat",
+      "heading": "El fallo silencioso del transformador de 12V y la saturación NAT",
+      "level": 2,
+      "paragraphs": [
+        "Una causa que pasa desapercibida en miles de hogares es el envejecimiento del adaptador de corriente externo. Tras dos o tres años enchufado las 24 horas, sus condensadores electrolíticos se secan: en reposo sigue entregando 12 voltios, pero en cuanto el procesador y los amplificadores WiFi demandan picos de 1,5 A o 2 A al iniciar una videollamada o descarga, el voltaje cae por debajo de 10 V y el router se reinicia al instante.",
+        "El segundo culpable clásico es la saturación de memoria. Los routers básicos de operadora suelen incluir poca RAM (128 o 256 MB) y tablas de seguimiento de conexiones (NAT) reducidas. Si mantienes un cliente torrent con cientos de pares abiertos o más de 40 enchufes y bombillas WiFi enviando pings continuos, la memoria se agota y el watchdog del sistema reinicia el equipo para despejarla."
+      ],
+      "bullets": [
+        "Comprueba la etiqueta del adaptador original (ejemplo: 12V 2.0A positivo al centro) antes de probar uno de repuesto.",
+        "Nunca conectes una fuente de 1A en un router que exige 2A o 2.5A: provocará reinicios bajo carga WiFi.",
+        "En clientes P2P, limita el máximo de conexiones globales a 150–200 si usas un router básico de compañía."
+      ]
+    },
+    {
+      "id": "soluciones-practicas-para-bajar-temperatura-y-estabilizar",
+      "heading": "Medidas inmediatas para bajar la temperatura y frenar los cortes",
+      "level": 2,
+      "paragraphs": [
+        "Antes de invertir en hardware nuevo, aplica una rutina de limpieza y ventilación pasiva. Usa aire comprimido o un cepillo suave por las rejillas para eliminar pelusas acumuladas en el disipador interno. Coloca el router siempre en su posición diseñada (vertical si trae peana, o con separación inferior libre si es horizontal) y aléjalo de ventanas con sol directo, radiadores o encima de la propia ONT de fibra.",
+        "Si vives en una zona muy calurosa o el router debe permanecer obligatoriamente en un altillo poco ventilado, una base refrigeradora USB silenciosa de 5V colocada debajo reduce entre 12 °C y 18 °C la temperatura del chasis. También conviene entrar en la interfaz del router y actualizar el firmware oficial para corregir posibles fugas de memoria."
+      ]
+    },
+    {
+      "id": "cuando-reemplazar-el-router-por-hardware-mejor-disipado",
+      "heading": "Cuándo asumir que el router está muriendo y qué modelo elegir",
+      "level": 2,
+      "paragraphs": [
+        "Si tras probar una fuente de 12V en buen estado, limpiar el polvo y restablecer los ajustes de fábrica el router continúa reiniciándose solo o pierde la banda de 5 GHz a los pocos minutos de encenderse, las soldaduras BGA o los amplificadores de radio han sufrido fatiga térmica irreversible. En ese escenario, insistir solo alarga los cortes de red.",
+        "Para sustituirlo con garantías, busca equipos con chasis ventilado y procesadores holgados. Modelos como el TP-Link Archer AX73 destacan precisamente por su enorme superficie perforada superior que disipa muy bien el calor con 512 MB de RAM, mientras que en entornos muy exigentes con decenas de clientes y VPN activa, el ASUS RT-AX86U Pro ofrece un procesador de cuatro núcleos y un disipador interno masivo diseñado para funcionar estable todo el año."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que el router esté caliente al tacto todo el tiempo?",
+      "answer": "Sí, es normal que un router esté tibio o moderadamente caliente (entre 40 °C y 55 °C en el exterior de la carcasa) porque sus procesadores y chips WiFi operan de forma continua sin ventiladores. Lo que resulta anormal es que queme al tacto hasta el punto de no poder dejar la mano encima o que esa temperatura coincida con bajadas de velocidad y reinicios automáticos."
+    },
+    {
+      "question": "¿Sirve programar un reinicio automático nocturno si el router ya se reinicia solo?",
+      "answer": "Un reinicio programado a las 4 de la madrugada ayuda únicamente cuando la causa es una fuga lenta de memoria RAM o saturación progresiva de la tabla NAT en routers con software antiguo. No solucionará absolutamente nada si el problema real es sobrecalentamiento físico en verano o una fuente de alimentación de 12V defectuosa, ya que seguirá cayéndose en cuanto haya tráfico."
+    },
+    {
+      "question": "¿Puedo abrir el router de mi operadora para cambiarle la pasta térmica?",
+      "answer": "No es aconsejable abrir un router cedido en alquiler por la operadora porque romperás el precinto de garantía y la mayoría no utilizan pasta térmica convencional sino almohadillas de silicona (thermal pads) pegadas a placas metálicas. Si el router es propiedad de tu compañía telefónica y se reinicia con frecuencia, solicita su sustitución gratuita en soporte técnico antes de comprar uno propio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": 272,
+  "slug": "control-parental-bloqueo-anuncios-adguard-dns",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "Control parental y bloqueo de anuncios para toda la casa vía DNS",
+  "metaDescription": "Configura NextDNS, Cloudflare for Families o AdGuard Home en tu router para filtrar contenido adulto y rastreadores en móviles, Smart TV y consolas.",
+  "primaryKeyword": "bloqueo anuncios control parental dns router",
+  "secondaryKeywords": [
+    "bloqueo anuncios control parental dns router amazon",
+    "bloqueo anuncios control parental dns router espana latinoamerica",
+    "gl.inet gl-mt6000 flint 2",
+    "asus rt-ax58u v2"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver bloqueo anuncios control parental dns router paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "GL.iNet GL-MT6000 Flint 2",
+    "ASUS RT-AX58U V2"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "DoT / DoH / AdGuard Home en router",
+    "coverageArea": "Toda la red doméstica (TV, consolas, móviles)",
+    "portsSpec": "Configuración en DHCP/WAN del router",
+    "keyAlert": "Desactiva el DNS privado del navegador o las IPs DNS del router serán ignoradas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1153,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Configurar un filtrado DNS en el router bloquea anuncios, rastreadores, malware y contenido adulto en todos los dispositivos del hogar —incluidas Smart TV, consolas y tabletas— sin instalar aplicaciones en cada equipo. Puedes elegir una solución sin mantenimiento cambiando las DNS a Cloudflare for Families o NextDNS mediante DoT/DoH, o ejecutar AdGuard Home directamente en routers avanzados como el GL.iNet GL-MT6000 Flint 2.",
+  "sections": [
+    {
+      "id": "como-funciona-el-filtrado-dns-en-el-router",
+      "heading": "Por qué filtrar por DNS en el router protege también Smart TV y consolas",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que una aplicación, un televisor o una consola intenta cargar un banner publicitario, enviar telemetría o abrir una web restringida, primero pregunta al servidor DNS qué dirección IP corresponde a ese dominio. Si ese servidor DNS está configurado para responder con un bloqueo nulo (0.0.0.0 o NXDOMAIN) ante dominios incluidos en listas negras, la conexión ni siquiera llega a iniciarse.",
+        "Hacer este filtrado en la puerta de enlace principal de tu casa tiene una ventaja enorme frente a las extensiones de navegador: cubre televisores LG o Samsung, consolas Nintendo Switch o PlayStation, altavoces inteligentes y móviles invitados automáticamente al conectarse por WiFi o cable."
+      ],
+      "callout": {
+        "label": "Qué bloquea y qué no bloquea el DNS",
+        "text": "El filtrado DNS elimina telemetría de apps, banners web, malware y sitios adultos, pero no puede bloquear anuncios servidos desde el mismo dominio que el vídeo principal (como los anuncios dentro de YouTube o Twitch)."
+      }
+    },
+    {
+      "id": "comparativa-cloudflare-adguard-nextdns",
+      "heading": "Cloudflare for Families vs AdGuard DNS vs NextDNS vs AdGuard Home",
+      "level": 2,
+      "paragraphs": [
+        "No existe una única herramienta ideal para todos los hogares: depende de si quieres introducir dos IPs en dos minutos o controlar por horarios qué plataformas pueden abrir tus hijos desde el salón."
+      ],
+      "table": {
+        "caption": "Opciones de filtrado DNS para configurar en tu router doméstico",
+        "headers": [
+          "Servicio / Sistema",
+          "Bloqueo principal",
+          "Personalización y horarios",
+          "Hardware / Requisito"
+        ],
+        "rows": [
+          [
+            "Cloudflare for Families (1.1.1.3)",
+            "Malware + contenido adulto",
+            "Ninguna (listas fijas)",
+            "Cualquier router con ajuste DNS manual"
+          ],
+          [
+            "AdGuard DNS público (94.140.14.15)",
+            "Anuncios, rastreadores y opción Familiar",
+            "Solo en versión cuenta privada",
+            "Cualquier router (o DoT/DoH en ASUS/GL.iNet)"
+          ],
+          [
+            "NextDNS",
+            "Anuncios, malware, adultos y apps (TikTok, Roblox)",
+            "Muy alta: perfiles, horarios y registros",
+            "Ideal con router compatible con DoT/DoH o IP vinculada"
+          ],
+          [
+            "AdGuard Home local",
+            "Listas personalizadas en red local",
+            "Total por dispositivo, latencia 0–1 ms",
+            "Router potente (ej. GL.iNet Flint 2) o Raspberry Pi"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-para-configurar-el-router",
+      "heading": "Cómo configurarlo paso a paso sin romper la red familiar",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de routers propios —como el ASUS RT-AX58U V2 o modelos con OpenWrt— puedes aplicar la configuración tanto en el apartado WAN (para que toda la salida pase por ese DNS) como en el servidor DHCP de la red LAN (para que cada dispositivo reciba las IPs filtradas directamente al obtener dirección IP).",
+        "Si el router de tu operadora bloquea el cambio de DNS, la vía más limpia es ponerlo en modo bridge/monopuesto o desactivar su WiFi y delegar el enrutamiento en un equipo neutro compatible con DNS cifrado (DNS-over-TLS o DNS-over-HTTPS), evitando así que el proveedor siga espiando o interceptando las consultas en el puerto 53."
+      ],
+      "bullets": [
+        "Para filtro rápido anti-adultos y malware sin anuncios: configura 1.1.1.3 y 1.0.0.3 (Cloudflare for Families) como DNS primario y secundario en el DHCP del router.",
+        "Para bloquear anuncios además de contenido adulto de forma gratuita: usa los DNS Familiares de AdGuard (94.140.14.15 y 94.140.15.16).",
+        "Para bloquear servicios concretos por franjas horarias (por ejemplo, pausar YouTube o juegos entre semana), crea una cuenta en NextDNS y configura su enlace DoT en un ASUS RT-AX58U V2 o activa AdGuard Home integrado en el GL.iNet GL-MT6000 Flint 2.",
+        "Renueva la concesión WiFi en los teléfonos o reinicia el router para que todos los clientes adopten el nuevo servidor DNS."
+      ]
+    },
+    {
+      "id": "por-que-los-moviles-se-saltan-el-dns-del-router",
+      "heading": "Cómo evitar que los navegadores y móviles ignoren el bloqueo del router",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual configurar todo correctamente en el router y descubrir que un iPhone o un portátil con Chrome sigue mostrando publicidad o saltándose el control parental. Esto ocurre porque los sistemas modernos implementan su propio DNS cifrado por encima de la red local.",
+        "Chrome y Edge activan por defecto «Usar DNS seguro» hacia servidores de Google o Cloudflare sin filtro; Android incluye «DNS privado» y Apple dispone de Private Relay en iCloud. Si el dispositivo envía la consulta DNS cifrada por el puerto 443 (DoH) o 853 (DoT), el router ve tráfico HTTPS normal y no puede aplicarte sus reglas."
+      ],
+      "bullets": [
+        "En dispositivos de menores, desactiva «DNS privado» en Android y deshabilita el «DNS seguro» en los ajustes de privacidad de Chrome/Edge.",
+        "En routers avanzados como el GL.iNet Flint 2 o ASUS con Merlin/control parental, bloquea las listas de dominios «canary» (como mask.icloud.com y use-application-dns.net) y cierra el puerto saliente TCP 853 para forzar el uso del DNS local.",
+        "Si además usas IPv6 en tu fibra, rellena también los campos DNSv6 con los equivalentes del servicio elegido (o desactiva IPv6 en LAN si tu proveedor no permite cambiar sus DNSv6)."
+      ]
+    },
+    {
+      "id": "routers-recomendados-para-adguard-y-dot",
+      "heading": "Routers recomendados si buscas filtrado DNS nativo y sin latencia",
+      "level": 2,
+      "paragraphs": [
+        "Los routers básicos de operadora suelen tener procesadores justos y menús capados que impiden usar listas locales o DNS cifrado. Si quieres una gestión sólida para toda la casa, el GL.iNet GL-MT6000 Flint 2 destaca por traer AdGuard Home preinstalado de fábrica sobre una CPU ARM de cuatro núcleos y 1 GB de RAM, capaz de filtrar miles de peticiones por segundo con latencia inferior a 1 ms y dos puertos 2.5G.",
+        "Como alternativa muy equilibrada en interfaces convencionales, el ASUS RT-AX58U V2 integra soporte nativo de DNS-over-TLS (DoT) para NextDNS o AdGuard DNS y además incluye el suite AiProtection de Trend Micro sin suscripciones mensuales, perfecto si prefieres configurar perfiles por dispositivo desde una app sencilla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El filtrado DNS ralentiza la velocidad de descarga o sube el ping en juegos?",
+      "answer": "No afecta a la velocidad de descarga ni al ancho de banda de tus partidas, ya que el DNS solo interviene un instante al resolver el nombre del dominio antes de iniciar la conexión. Con AdGuard Home en local o NextDNS/Cloudflare desde España y Latinoamérica, la resolución tarda entre 1 y 15 ms y queda cacheada en memoria."
+    },
+    {
+      "question": "¿Qué hago si el router de mi operador no me deja cambiar los servidores DNS?",
+      "answer": "Tienes dos opciones: activar un servidor DHCP propio en una Raspberry Pi o router neutro desactivando el DHCP del router de la operadora, o mucho más limpio, poner el router del operador en modo bridge y conectar un router como el GL.iNet Flint 2 o el ASUS RT-AX58U V2 para gestionar toda la red."
+    },
+    {
+      "question": "¿Qué pasa si una web legítima o app bancaria deja de cargar tras activar el bloqueo?",
+      "answer": "Es un falso positivo puntual de alguna lista negra agresiva. En NextDNS o AdGuard Home puedes abrir el registro de consultas en tiempo real, localizar el dominio bloqueado en rojo para ese dispositivo y añadirlo a la lista blanca (allowlist) con un solo clic."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

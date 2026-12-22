@@ -1,0 +1,166 @@
+{
+  "id": 191,
+  "slug": "interpretar-luces-tester-cable-rj45-fallos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "Cómo leer las 8 luces de un tester RJ45: hilo abierto o cruzado",
+  "metaDescription": "Guía visual de diagnóstico para identificar en segundos si falla el par 4-5, hay un cortocircuito o los pines 1-2 y 3-6 están invertidos.",
+  "primaryKeyword": "interpretar luces tester cable red rj45",
+  "secondaryKeywords": [
+    "interpretar luces tester cable red rj45 amazon",
+    "interpretar luces tester cable red rj45 espana latinoamerica",
+    "noyafa nf-468",
+    "noyafa nf-8209"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver interpretar luces tester cable red rj45 paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Noyafa NF-468",
+    "Noyafa NF-8209"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Diagnóstico Ethernet Cat 5e / 6 / 6A",
+    "coverageArea": "Pines 1–8 y masa (G)",
+    "portsSpec": "T568B directo vs pares fallidos",
+    "keyAlert": "Si fallan pines 4-5 o 7-8, tu red caerá silenciosamente a 100 Mbps."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 979,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para interpretar luces tester cable red rj45 correctamente, compara los módulos Master y Remote: en un cable directo bien crimpado (T568B en ambos lados), las luces del 1 al 8 deben iluminarse a la par en orden correlativo. Si falta algún LED hay hilo abierto; si se encienden dos a la vez existe cortocircuito; y si saltan el 1 con el 3 y el 2 con el 6 tienes pares cruzados.",
+  "sections": [
+    {
+      "id": "como-funciona-tester-continuidad-8-leds",
+      "heading": "Cómo funciona un comprobador de 8 LEDs y qué mide realmente",
+      "level": 2,
+      "paragraphs": [
+        "Un tester básico como el Noyafa NF-468 consta de transmisor principal (Master) y receptor remoto (Remote). El módulo principal envía un pulso eléctrico secuencial del pin 1 al 8 —y un pulso adicional por G en cables apantallados— cerrando el circuito en el remoto.",
+        "Usa siempre el selector lento («S» de Slow) para detectar si un LED brilla débil o salta fuera de secuencia. Recuerda que estos testers comprueban continuidad eléctrica pin a pin, no la calidad física del trenzado."
+      ],
+      "table": {
+        "caption": "Patrón de luces en un tester RJ45 y diagnóstico inmediato",
+        "headers": [
+          "Secuencia Master → Remote",
+          "Diagnóstico eléctrico",
+          "Causa habitual",
+          "Impacto en red Gigabit / 2.5G"
+        ],
+        "rows": [
+          [
+            "1→1 hasta 8→8 en orden",
+            "Cable directo correcto",
+            "Norma T568B igual en ambos extremos",
+            "Enlace Gigabit o 2.5G estable"
+          ],
+          [
+            "Falta 4, 5, 7 u 8",
+            "Hilo abierto en pares altos",
+            "Crimpado flojo o cable mordido",
+            "Cae automáticamente a 100 Mbps"
+          ],
+          [
+            "Falta 1, 2, 3 o 6",
+            "Hilo abierto en pares críticos",
+            "Cuchilla mal clavada o corte",
+            "Sin conexión («Cable desconectado»)"
+          ],
+          [
+            "1→3, 2→6, 3→1, 6→2",
+            "Cable cruzado (T568A/B)",
+            "Un lado T568A y el otro T568B",
+            "Auto-MDIX lo corrige, conviene recrimpar"
+          ],
+          [
+            "Dos LEDs brillan tenues juntos",
+            "Cortocircuito entre hilos",
+            "Cobre pelado o pin doblado",
+            "Cortes continuos o peligro en PoE"
+          ],
+          [
+            "G encendido en ambos lados",
+            "Continuidad de pantalla",
+            "Cable FTP/STP con conector metálico",
+            "Blindaje activo contra ruido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-fallar-pares-4-5-o-7-8-limita-a-100-mbps",
+      "heading": "El fallo silencioso: por qué perder los pines 4-5 o 7-8 te deja en 100 Mbps",
+      "level": 2,
+      "paragraphs": [
+        "Es la avería más común: tienes internet en el PC, pero la velocidad se clava en 94 Mbps aunque pagues fibra de 600 Mbps o 1 Gbps. Al pasar el tester, los LEDs 1, 2, 3 y 6 lucen bien, pero falta el 4, 5, 7 u 8.",
+        "Fast Ethernet (100 Mbps) solo utiliza los pines 1, 2, 3 y 6 (pares naranja y verde). En cambio, Gigabit Ethernet (1000BASE-T) y 2.5GBASE-T exigen los ocho hilos operativos simultáneamente. Si falla un solo hilo del par azul (4-5) o marrón (7-8) por una cuchilla mal asentada o un doblez en el tubo corrugado, la tarjeta negocia a 100 Mbps para mantener el enlace vivo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Antes de desmontar una roseta empotrada, prueba por separado los dos latiguillos cortos que conectan la pared con el tester. Muchos fallos están en un latiguillo doblado."
+      }
+    },
+    {
+      "id": "diferenciar-hilo-cruzado-cortocircuito-y-cable-inverso",
+      "heading": "Pares cruzados, pines invertidos y cortocircuitos en conectores RJ45",
+      "level": 2,
+      "paragraphs": [
+        "Si el orden completo sale invertido (Master 1 enciende Remote 8), insertaste una clavija girada 180 grados. Si únicamente cambian 1-2 por 3-6, mezclaste T568A con T568B en los extremos.",
+        "Revisa también estos síntomas críticos en las luces del receptor:"
+      ],
+      "bullets": [
+        "Cortocircuito en PoE: dos LEDs tenues a la vez indican contacto directo entre conductores; nunca conectes ese cable a cámaras o APs PoE.",
+        "Luz G apagada en cable UTP: totalmente normal, pues el UTP carece de malla metálica.",
+        "LED parpadeante débil: síntoma típico de cable CCA quebradizo o pin mal crimpado."
+      ]
+    },
+    {
+      "id": "trampa-del-par-dividido-split-pair-tester-basico",
+      "heading": "La trampa del par dividido (Split Pair) que los testers baratos no ven",
+      "level": 2,
+      "paragraphs": [
+        "A veces un tester básico marca del 1 al 8 perfecto pero la red sufre microcortes o cae de Gigabit a 100 Mbps en tiradas de más de diez metros. Se trata de un par dividido (split pair): ambos extremos usan un código de colores inventado idéntico que rompe el trenzado diferencial de los pines 3 y 6, disparando la diafonía electromagnética (NEXT).",
+        "Para detectar pares divididos, medir a qué metro exacto está un corte dentro de la pared o verificar voltaje PoE activo sin dañar el comprobador, necesitas un comprobador TDR con pantalla digital como el Noyafa NF-8209, capaz de mostrar la longitud individual de cada uno de los cuatro pares."
+      ]
+    },
+    {
+      "id": "checklist-rapido-antes-de-cortar-y-recrimpar",
+      "heading": "Protocolo rápido tras localizar un fallo en el tester",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las averías ocurren en los últimos tres centímetros de cada punta. Antes de sustituir el cable entero por el tubo, abre las rosetas de pared y vuelve a asentar los hilos con herramienta de impacto bajo norma T568B.",
+        "En latiguillos móviles, comprueba visualmente por el frontal del conector RJ45 transparente que los ocho hilos tocan el tope de cobre antes de crimpar una clavija nueva; si usas cable de aluminio bañado en cobre (CCA) muy fino, recuerda que tiende a partirse justo detrás de la presilla al doblarlo."
+      ],
+      "callout": {
+        "label": "Buenas Prácticas",
+        "text": "Termina siempre el cable rígido de pared en rosetas keystone hembra en lugar de crimpar machos directos; evitarás falsos contactos al mover los muebles."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en mi tester RJ45 no se enciende la luz G?",
+      "answer": "La luz G verifica la continuidad de la malla metálica (Ground) y solo se enciende usando cable apantallado FTP/STP con conectores RJ45 metálicos. En cables UTP estándar sin blindaje es normal que quede apagada."
+    },
+    {
+      "question": "Si solo falla el pin 7 u 8, ¿puedo usar el cable igualmente?",
+      "answer": "Funcionará únicamente a 100 Mbps (Fast Ethernet), ya que 100 Mbps usa solo los pines 1, 2, 3 y 6. Para Gigabit (1000 Mbps) o 2.5 Gbps necesitas los ocho hilos operativos, por lo que conviene recrimpar."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Noyafa NF-468 y el Noyafa NF-8209?",
+      "answer": "El Noyafa NF-468 es un tester LED básico de continuidad pin a pin. El Noyafa NF-8209 añade pantalla digital, medición TDR de longitud hasta el corte, detección de voltaje PoE y localizador de cables por tono."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

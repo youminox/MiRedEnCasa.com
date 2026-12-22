@@ -1,0 +1,165 @@
+{
+  "id": 302,
+  "slug": "ajustes-avanzados-tarjeta-red-rss-eee-ping",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "adaptadores-tarjetas-red",
+  "title": "Ajustes avanzados de tarjeta de red: EEE, RSS e Interrupt Moderation",
+  "metaDescription": "Qué parámetros del adaptador de red conviene tocar (desactivar Energy Efficient Ethernet para evitar microcortes) y qué mitos de internet empeoran la CPU.",
+  "primaryKeyword": "ajustes tarjeta red windows bajar ping",
+  "secondaryKeywords": [
+    "ajustes tarjeta red windows bajar ping amazon",
+    "ajustes tarjeta red windows bajar ping espana latinoamerica",
+    "tp-link tx201",
+    "tp-link archer txe75e"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver ajustes tarjeta red windows bajar ping paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TX201",
+    "TP-Link Archer TXE75E"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Tuning Realtek / Intel Ethernet & WiFi",
+    "coverageArea": "PC Gaming, Streaming y Estaciones 2.5G",
+    "portsSpec": "PCIe 2.5GbE / Tri-banda WiFi 6E",
+    "keyAlert": "Desactivar Flow Control o Checksum Offload suele empeorar el rendimiento."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1220,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los ajustes avanzados del adaptador de red en Windows no reducen mágicamente la distancia física hasta el servidor de un juego, pero sí eliminan microcortes de latencia (jitter) provocados por modos de ahorro energético agresivos. El cambio más efectivo es desactivar Energy Efficient Ethernet (EEE) y Green Ethernet para evitar caídas de enlace breves, mantener activado Receive Side Scaling (RSS) para repartir carga entre núcleos y ajustar Interrupt Moderation según tu prioridad entre ping mínimo o velocidad sostenida.",
+  "sections": [
+    {
+      "id": "como-acceder-y-que-hace-realmente-el-driver-de-red",
+      "heading": "Qué controlan las opciones avanzadas del adaptador y sus límites reales",
+      "level": 2,
+      "paragraphs": [
+        "En Windows, al entrar en el Administrador de dispositivos y abrir Propiedades > Opciones avanzadas de tu tarjeta Ethernet (como la PCIe 2.5G TP-Link TX201) o WiFi (como la TP-Link Archer TXE75E), aparecen decenas de parámetros heredados de servidor.",
+        "Ninguno rebajará 15 ms el ping hacia otro país si tu fibra tarda eso en viajar. Su función real es estabilizar el tiempo de respuesta en tu PC, evitar reposos durante pausas de tráfico y repartir interrupciones entre núcleos de CPU."
+      ],
+      "callout": {
+        "label": "Regla antes de tocar nada",
+        "text": "Actualiza primero el controlador oficial desde Intel, Realtek o el fabricante de tu tarjeta PCIe antes de modificar parámetros. Muchos microcortes en chipsets Realtek 2.5GbE antiguos se corrigen solo con el driver reciente."
+      }
+    },
+    {
+      "id": "tabla-parametros-clave-eee-rss-interrupt-moderation",
+      "heading": "Guía práctica de parámetros: qué cambiar y qué dejar de fábrica",
+      "level": 2,
+      "paragraphs": [
+        "No todas las tarjetas muestran exactamente los mismos nombres porque dependen del fabricante del chip (Realtek, Intel o MediaTek) y del idioma del driver. Aun así, los parámetros críticos comparten la misma lógica técnica en prácticamente cualquier PC moderno de escritorio o portátil.",
+        "La siguiente tabla resume los ajustes con impacto real frente a las opciones que conviene dejar intactas para no sobrecargar la CPU ni romper la transferencia de archivos."
+      ],
+      "table": {
+        "caption": "Configuración recomendada en Opciones avanzadas del adaptador de red en Windows",
+        "headers": [
+          "Parámetro (ES / EN)",
+          "Ajuste recomendado",
+          "Impacto real en ping y estabilidad",
+          "Advertencia"
+        ],
+        "rows": [
+          [
+            "Energy-Efficient Ethernet (EEE) / Green Ethernet",
+            "Desactivado (Disabled)",
+            "Elimina microcortes de 50–300 ms al despertar el enlace desde estado de bajo consumo",
+            "Aumenta el consumo eléctrico en menos de 0,5 W"
+          ],
+          [
+            "Receive Side Scaling (RSS)",
+            "Activado (Enabled)",
+            "Reparte el procesamiento de paquetes entrantes entre varios núcleos de la CPU",
+            "Desactivarlo satura el Core 0 en conexiones de 1 Gbps o 2,5 Gbps"
+          ],
+          [
+            "Interrupt Moderation",
+            "Desactivado o Bajo para gaming; Adaptativo para uso mixto",
+            "Desactivado procesa cada paquete al instante reduciendo micro-latencia",
+            "En descargas a 2,5 Gbps sin moderación sube notablemente el uso de CPU"
+          ],
+          [
+            "Flow Control (Control de flujo)",
+            "Rx & Tx Activado (o estándar)",
+            "Evita descartes de paquetes cuando un enlace de 2,5G habla con otro de 1G",
+            "Algunos tutoriales piden apagarlo, lo que provoca pérdidas en ráfagas"
+          ],
+          [
+            "Checksum Offload (IPv4/IPv6/TCP/UDP)",
+            "Activado (Enabled)",
+            "Delega el cálculo de sumas de verificación al chip de red liberando la CPU",
+            "Apagarlo obliga al procesador a calcular cada paquete manualmente"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-desactivar-eee-y-ahorro-energia-pcie",
+      "heading": "Energy Efficient Ethernet y ahorro de energía: los culpables silenciosos de los picos de lag",
+      "level": 2,
+      "paragraphs": [
+        "El estándar IEEE 802.3az (Energy Efficient Ethernet o EEE) apaga parcialmente los transmisores del cable cuando detecta milisegundos sin tráfico y los reactiva al llegar nuevos datos. En teoría la transición dura microsegundos, pero la combinación entre ciertas tarjetas de red, routers de operadora y switches económicos genera renegociaciones lentas o pérdidas de enlace momentáneas.",
+        "Junto con EEE, conviene desactivar opciones similares dentro de la misma pestaña como «Gigabit Lite», «Power Saving Mode» y, en la pestaña Administración de energía, desmarcar «Permitir que el equipo apague este dispositivo para ahorrar energía». En tarjetas WiFi PCIe como la TP-Link Archer TXE75E, desactivar también la gestión de ahorro MIMO evita saltos de ping al jugar de forma inalámbrica."
+      ],
+      "bullets": [
+        "En adaptadores Realtek 2.5GbE como la TP-Link TX201, busca y desactiva «Energy-Efficient Ethernet», «Green Ethernet» y «Power Saving Mode».",
+        "En portátiles conectados con cable USB-C Ethernet, desactiva la «Suspensión selectiva de USB» dentro del plan de energía de Windows si notas desconexiones breves.",
+        "Si además usas WiFi, desactiva «Roaming Aggressiveness» o bájalo al mínimo en PC de escritorio fijo para que no escanee otros puntos de acceso en medio de una partida."
+      ]
+    },
+    {
+      "id": "mitos-de-internet-que-empeoran-el-rendimiento-de-red",
+      "heading": "Mitos de optimización en Windows que sobrecargan tu CPU sin bajar el ping",
+      "level": 2,
+      "paragraphs": [
+        "Abundan las guías y scripts automáticos que prometen bajar el ping a cero desactivando todas las descargas de tareas por hardware (Offloads) y modificando el registro de Windows a ciegas. En un ordenador moderno, apagar TCP/UDP Checksum Offload o Large Send Offload v2 (LSO) obliga al procesador a ejecutar trabajo que el silicio dedicado de la tarjeta realiza gratis en nanosegundos.",
+        "Otro error habitual es tocar el tamaño máximo de paquete (Jumbo Packet / Jumbo Frames) subiéndolo a 9014 bytes para internet. Los paquetes hacia servidores externos siempre se fragmentan o descartan por encima de 1500 bytes (MTU estándar); activar Jumbo Frames sin configurar toda tu red interna en consonancia solo introduce fragmentación, errores y lentitud."
+      ],
+      "bullets": [
+        "Mantén MTU / Jumbo Packet en su valor por defecto (1500 bytes / Disabled) salvo que tengas un NAS y switch configurados extremo a extremo para transferencias locales.",
+        "No desactives Large Send Offload ni Checksum Offload salvo que estés depurando un bug documentado de un controlador concreto.",
+        "Si quieres bajar de verdad el ping bajo carga (descargas de fondo mientras juegas), actúa sobre el Bufferbloat con SQM/QoS en el router, no rompiendo los offloads de Windows."
+      ]
+    },
+    {
+      "id": "cuando-el-problema-es-el-hardware-y-conviene-cambiar-tarjeta",
+      "heading": "Cuándo el problema está en la tarjeta integrada y conviene actualizar",
+      "level": 2,
+      "paragraphs": [
+        "Por muy bien ajustado que esté el driver, una tarjeta integrada dañada o antigua seguirá limitándote frente a un router moderno, y un USB WiFi diminuto sufrirá más latencia por el bus USB y la falta de antenas externas.",
+        "Pasar a una tarjeta PCIe como la TP-Link TX201 para cableado de 2,5 Gbps, o a una WiFi 6E con base magnética como la TP-Link Archer TXE75E cuando no hay cable, aporta colas hardware estables y menor temperatura bajo carga."
+      ],
+      "callout": {
+        "label": "Verifica el enlace real tras los cambios",
+        "text": "Después de aplicar tus ajustes y reiniciar, ejecuta una prueba de latencia bajo carga (como Waveform Bufferbloat Test) para confirmar que el jitter ha bajado y la velocidad máxima sigue intacta."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo desactivar Interrupt Moderation si juego competitivo?",
+      "answer": "Puedes probar a desactivarlo o fijarlo en «Low / Minimal» si priorizas la latencia más baja posible en juegos online con conexiones de hasta 1 Gbps. Sin embargo, si descargas juegos a más de 1 Gbps o mueves archivos por una red 2,5GbE como con la TP-Link TX201, mantenerlo en «Adaptive» o «Moderate» evita que la CPU se dispare gestionando miles de interrupciones por segundo."
+    },
+    {
+      "question": "¿Aumenta mucho el consumo eléctrico al desactivar Energy Efficient Ethernet?",
+      "answer": "No, el incremento es prácticamente inapreciable en un ordenador de sobremesa: suele suponer menos de 0,3 a 0,5 W en el puerto Ethernet. A cambio, eliminas el riesgo de que el enlace entre en reposo durante pausas cortas de tráfico o pierda sincronía con ciertos switches y routers domésticos."
+    },
+    {
+      "question": "¿Sirven estos ajustes también en tarjetas WiFi como la TP-Link Archer TXE75E?",
+      "answer": "Sí, especialmente lo referente al ahorro de energía del adaptador, la desactivación de MIMO Power Save Mode y el ajuste conservador de Roaming Aggressiveness. Otros parámetros como Energy Efficient Ethernet o la velocidad dúplex son exclusivos de las tarjetas cableadas Ethernet y no aparecerán en el controlador inalámbrico."
+    }
+  ],
+  "relatedSlugs": [
+    "tarjeta-wifi-pcie-vs-adaptador-wifi-usb",
+    "por-que-pc-wifi-va-mas-lento-que-movil",
+    "saber-si-tarjeta-red-pc-es-gigabit-o-25g",
+    "mejores-cables-ethernet-rj45-cobre-puro"
+  ]
+}

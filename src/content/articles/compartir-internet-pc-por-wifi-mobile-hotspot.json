@@ -1,0 +1,154 @@
+{
+  "id": 286,
+  "slug": "compartir-internet-pc-por-wifi-mobile-hotspot",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "adaptadores-tarjetas-red",
+  "title": "Cómo convertir tu PC con cable Ethernet en punto WiFi Hotspot",
+  "metaDescription": "Activa la Zona con cobertura inalámbrica móvil en Windows 11 o macOS para dar internet a tu móvil desde un ordenador conectado por cable en oficinas.",
+  "primaryKeyword": "compartir internet pc por wifi hotspot",
+  "secondaryKeywords": [
+    "compartir internet pc por wifi hotspot amazon",
+    "compartir internet pc por wifi hotspot espana latinoamerica",
+    "tp-link archer tx20u plus",
+    "ugreen usb-c a ethernet 2.5g"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver compartir internet pc por wifi hotspot paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer TX20U Plus",
+    "UGREEN USB-C a Ethernet 2.5G"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi Direct / SoftAP 2.4 y 5 GHz",
+    "coverageArea": "Habitación u oficina (hasta 8 equipos)",
+    "portsSpec": "Ethernet de entrada + radio WiFi de salida",
+    "keyAlert": "Evita usar Hotspot bajo VPN corporativa sin Split Tunneling"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 961,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Windows 11 y macOS permiten convertir cualquier ordenador conectado por cable Ethernet en un punto de acceso WiFi sin instalar software externo. En Windows 11 abre Configuración > Red e internet > Zona con cobertura inalámbrica móvil, elige Ethernet como origen y selecciona la banda de 5 GHz en Propiedades. En macOS accede a Ajustes del Sistema > General > Compartir > Compartir Internet para emitir señal segura WPA2/WPA3 hacia tu móvil o tablet.",
+  "sections": [
+    {
+      "id": "requisitos-hardware-para-crear-hotspot",
+      "heading": "Qué hardware necesita tu ordenador para emitir WiFi estable",
+      "level": 2,
+      "paragraphs": [
+        "Para crear un punto de acceso hacen falta dos interfaces activas e independientes: una entrada Ethernet cableada con acceso a internet y una tarjeta WiFi compatible con modo SoftAP o Wi-Fi Direct.",
+        "Si tu portátil ultrabook carece de conector RJ45, un adaptador compacto como el UGREEN USB-C a Ethernet 2.5G proporciona la entrada de cable estable sin ocupar la tarjeta inalámbrica. Si trabajas en un sobremesa sin WiFi en placa base, necesitarás añadir un receptor USB de doble banda con antenas externas como el TP-Link Archer TX20U Plus para emitir con buen alcance."
+      ],
+      "bullets": [
+        "Entrada cableada: puerto RJ45 integrado o adaptador UGREEN USB-C a Ethernet 2.5G.",
+        "Salida inalámbrica: tarjeta PCIe/M.2 o adaptador USB compatible con Hosted Network / Wi-Fi Direct.",
+        "Banda recomendada: 5 GHz para evitar interferencias Bluetooth y superar 250 Mbps reales."
+      ]
+    },
+    {
+      "id": "activar-zona-cobertura-movil-windows-11",
+      "heading": "Cómo activar el punto WiFi Hotspot en Windows 11 paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Abre Configuración (Win + I), entra en 'Red e internet' y haz clic en 'Zona con cobertura inalámbrica móvil'. En 'Compartir mi conexión a Internet desde', elige 'Ethernet' (o tu adaptador USB-C Ethernet) y marca 'Wi-Fi' en 'Compartir a través de'.",
+        "Antes de activar el interruptor principal, pulsa 'Editar' en Propiedades: asigna un nombre de red (SSID), una contraseña segura y cambia la 'Banda de red' a '5 GHz' si tus dispositivos son recientes. Desactiva el 'Ahorro de energía' inferior para que Windows no apague la red cuando el teléfono entre en reposo."
+      ],
+      "callout": {
+        "label": "Solución de Errores en Windows",
+        "text": "Si el Hotspot se apaga solo, abre el Administrador de dispositivos, entra en Propiedades de tu adaptador WiFi > Administración de energía y desmarca 'Permitir que el equipo apague este dispositivo para ahorrar energía'."
+      }
+    },
+    {
+      "id": "configurar-compartir-internet-en-macos",
+      "heading": "Cómo compartir Ethernet por WiFi en un Mac con macOS",
+      "level": 2,
+      "paragraphs": [
+        "En Mac abre Ajustes del Sistema > General > Compartir. No actives todavía 'Compartir Internet'; pulsa primero el icono 'i' situado a su derecha. En 'Compartir conexión desde', selecciona tu adaptador cableado (por ejemplo 'USB 10/100/1000 LAN' si utilizas un UGREEN USB-C a Ethernet 2.5G) y marca 'Wi-Fi' en 'Con los ordenadores que usan'.",
+        "Haz clic en 'Opciones de Wi-Fi', escribe el nombre de red, elige un canal limpio de 5 GHz si aparece disponible y configura seguridad 'WPA2/WPA3 Personal' con una clave robusta de al menos doce caracteres. Guarda los cambios y entonces activa el interruptor principal de 'Compartir Internet'; si la radio WiFi del Mac estaba apagada, el sistema te pedirá encenderla para empezar a emitir y asignar direcciones IP mediante su servidor DHCP interno."
+      ]
+    },
+    {
+      "id": "comparativa-windows-macos-y-hardware",
+      "heading": "Límites técnicos entre Windows 11 y macOS al compartir red",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos sistemas integran NAT y servidor DHCP ligero, existen diferencias clave al compartir la conexión en oficinas, hoteles o residencias:"
+      ],
+      "table": {
+        "caption": "Comparativa del modo Hotspot nativo en Windows 11 y macOS",
+        "headers": [
+          "Parámetro",
+          "Windows 11",
+          "macOS",
+          "Impacto real"
+        ],
+        "rows": [
+          [
+            "Clientes máximos",
+            "Hasta 8 simultáneos",
+            "Sin tope fijo (5–8 fluidos)",
+            "Cubre móvil, tablet y consola"
+          ],
+          [
+            "Banda 5 GHz",
+            "Selección explícita",
+            "Automática / canal manual",
+            "Evita cortes con Bluetooth"
+          ],
+          [
+            "Seguridad",
+            "WPA2 / WPA3 según driver",
+            "WPA2 / WPA3 Personal",
+            "Cifrado seguro obligatorio"
+          ],
+          [
+            "Con VPN activa",
+            "Puede bloquear DNS local",
+            "Requiere ajuste de rutas NAT",
+            "Desactiva VPN si falla internet"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "problemas-comunes-hotspot-y-soluciones",
+      "heading": "Por qué conecta sin internet o se corta el Hotspot y cómo arreglarlo",
+      "level": 2,
+      "paragraphs": [
+        "El fallo típico donde el móvil se conecta pero indica 'Sin internet' suele deberse a una VPN corporativa activa en el ordenador que bloquea el tráfico reenviado por NAT, o a que el servicio 'Conexión compartida a Internet (ICS)' de Windows ha quedado bloqueado tras una suspensión.",
+        "También es habitual sufrir caídas de velocidad si tu portátil usa un chip combinado económico que comparte antena entre Bluetooth y 2.4 GHz. Forzar el hotspot en 5 GHz o emplear un adaptador externo dedicado como el TP-Link Archer TX20U Plus elimina el cuello de botella. Por último, recuerda ajustar el plan de energía para que el equipo no entre en suspensión mientras compartes la red."
+      ],
+      "bullets": [
+        "Si conecta sin acceso web: pausa la VPN del PC o reinicia el servicio ICS en `services.msc`.",
+        "Si va lento o se desconecta: pasa el hotspot a 5 GHz y desconecta auriculares Bluetooth.",
+        "En redes empresariales con 802.1X, verifica si IT restringe puertos Ethernet con tráfico NAT múltiple."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo compartir internet por WiFi si el PC recibe internet también por WiFi?",
+      "answer": "En Windows 11 muchas tarjetas modernas permiten modo dual (recibir y emitir por la misma antena), pero la velocidad cae cerca de un 50 % y sube la latencia al alternar tiempos de radio. Siempre que dispongas de toma de pared, usa cable Ethernet para la entrada."
+    },
+    {
+      "question": "¿El Hotspot consume mucha batería o calienta el portátil?",
+      "answer": "Sí. Mantener la radio WiFi emitiendo de forma continua junto con el enrutamiento NAT por CPU aumenta el consumo y el calor. Conviene dejar el portátil conectado al cargador y desactivar la suspensión automática mientras esté en uso."
+    },
+    {
+      "question": "¿Es seguro crear un punto WiFi desde el ordenador en un hotel u oficina?",
+      "answer": "A nivel de cifrado inalámbrico es totalmente seguro usando WPA2 o WPA3 con contraseña larga. No obstante, en oficinas con switches gestionados conviene confirmar si el reglamento de red permite conectar dispositivos adicionales detrás de la toma Ethernet."
+    }
+  ],
+  "relatedSlugs": [
+    "tarjeta-wifi-pcie-vs-adaptador-wifi-usb",
+    "por-que-pc-wifi-va-mas-lento-que-movil",
+    "saber-si-tarjeta-red-pc-es-gigabit-o-25g",
+    "mejores-cables-ethernet-rj45-cobre-puro"
+  ]
+}

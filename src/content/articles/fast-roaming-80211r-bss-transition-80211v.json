@@ -1,0 +1,147 @@
+{
+  "id": 268,
+  "slug": "fast-roaming-80211r-bss-transition-80211v",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Fast Roaming (802.11r) y 802.11v: cuándo activarlos y cuándo fallan",
+  "metaDescription": "Por qué activar 802.11r acelera el salto entre puntos de acceso en móviles modernos pero desconecta ciertos electrodomésticos antiguos si no usas SSID IoT.",
+  "primaryKeyword": "fast roaming 802.11r 802.11v wifi",
+  "secondaryKeywords": [
+    "fast roaming 802.11r 802.11v wifi amazon",
+    "fast roaming 802.11r 802.11v wifi espana latinoamerica",
+    "ubiquiti unifi u6 pro",
+    "tp-link omada eap650"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver fast roaming 802.11r 802.11v wifi paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Ubiquiti UniFi U6 Pro",
+    "TP-Link Omada EAP650"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "IEEE 802.11r / 802.11v / 802.11k",
+    "coverageArea": "Redes multi-AP (UniFi / Omada / Mesh)",
+    "portsSpec": "Controlador Omada / UniFi Network",
+    "keyAlert": "Activar 802.11r en un SSID único suele desconectar cámaras IP, robots aspiradores y enchufes WiFi viejos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1047,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Activa 802.11v (BSS Transition) y 802.11k en casi cualquier red con varios puntos de acceso: ayudan al móvil a descubrir y saltar al nodo más cercano con máxima compatibilidad. En cambio, activa 802.11r (Fast Roaming) únicamente en redes donde hagas llamadas VoIP/videollamadas caminando por la casa y separes los dispositivos inteligentes antiguos en otro SSID de 2,4 GHz sin 802.11r.",
+  "sections": [
+    {
+      "id": "por-que-el-movil-se-queda-pegado-sin-roaming-asistido",
+      "heading": "Por qué tu móvil se queda pegado al punto de acceso lejano",
+      "level": 2,
+      "paragraphs": [
+        "Al instalar dos o más puntos de acceso cableados con el mismo nombre de red (SSID) y contraseña, mucha gente descubre con frustración que su teléfono sigue agarrado al punto de acceso del salón con una raya de cobertura cuando ya está sentado en el dormitorio justo debajo de otro punto de acceso.",
+        "La decisión de cambiar de antena (roaming) siempre la toma el dispositivo cliente (móvil o portátil), nunca el router. Si la red no ofrece pistas ni agiliza la autenticación, el teléfono prefiere aguantar una señal pobre hasta que casi se corta antes de pasar por el proceso completo de desconexión, escaneo de canales y nuevo apretón de manos WPA2/WPA3."
+      ],
+      "callout": {
+        "label": "El roaming empieza ajustando la potencia, no activando casillas",
+        "text": "Si dos puntos de acceso emiten al 100 % de potencia solapándose por completo, el móvil verá -62 dBm en el AP lejano y nunca sentirá la necesidad de saltar, aunque actives 802.11r/v/k. Ajusta primero la potencia TX a Media o Baja en 2,4 GHz."
+      }
+    },
+    {
+      "id": "diferencias-80211r-80211v-80211k",
+      "heading": "Qué hace cada estándar: 802.11k, 802.11v y 802.11r frente a frente",
+      "level": 2,
+      "paragraphs": [
+        "En los paneles de control de sistemas profesionales domésticos como Ubiquiti UniFi o TP-Link Omada aparecen juntas estas tres letras, aunque cumplen misiones distintas dentro del salto entre puntos de acceso.",
+        "Entender qué aporta cada protocolo evita activar opciones agresivas que rompen la compatibilidad con aparatos económicos del hogar."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre los estándares de roaming WiFi asistido",
+        "headers": [
+          "Estándar",
+          "Función técnica",
+          "Beneficio real en casa",
+          "Riesgo de incompatibilidad"
+        ],
+        "rows": [
+          [
+            "802.11k (Neighbor Report)",
+            "Envía al móvil una lista de canales y APs vecinos disponibles",
+            "Reduce el tiempo de escaneo y ahorra batería",
+            "Muy bajo (compatible casi al 100 %)"
+          ],
+          [
+            "802.11v (BSS Transition)",
+            "El AP sugiere amablemente al cliente saltar a otro AP con mejor señal",
+            "Evita el fenómeno «sticky client» al moverte entre plantas",
+            "Muy bajo en móviles; seguro en el 98 % de equipos"
+          ],
+          [
+            "802.11r (Fast BSS Transition)",
+            "Pre-autentica las claves WPA2/WPA3 entre APs antes del salto",
+            "Baja el corte de ~300 ms a menos de 20–50 ms (ideal VoIP)",
+            "Alto en chips ESP8266, impresoras WiFi y domótica antigua"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-activarlos-en-unifi-y-omada",
+      "heading": "Cuándo activar 802.11r y 802.11v en UniFi U6 Pro u Omada EAP650",
+      "level": 2,
+      "paragraphs": [
+        "Si despliegas puntos de acceso PoE dedicados como el Ubiquiti UniFi U6 Pro o el TP-Link Omada EAP650, ambos protocolos requieren estar gestionados por un controlador activo (UniFi Network Server o Omada Controller hardware/software) para coordinar las claves de transición entre nodos.",
+        "En un hogar donde usas teléfonos modernos (iOS/Android), portátiles recientes y realizas videollamadas por Teams, Zoom o llamadas WiFi mientras subes y bajas escaleras, activar 802.11v + 802.11k + 802.11r elimina ese segundo de silencio molesto al cambiar de planta. Si tu uso habitual es navegar, ver streaming o trabajar sentado en un escritorio fijo, activar solo 802.11k y 802.11v (dejando 802.11r apagado) ya proporciona transiciones suaves sin riesgos."
+      ],
+      "bullets": [
+        "En Ubiquiti UniFi Network: entra en Settings > WiFi > tu red, activa «BSS Transition» (802.11v) y deja «Fast Roaming» (802.11r) solo en el SSID principal si tienes clientes modernos.",
+        "En TP-Link Omada Controller: ve a Site Settings > Wireless Networks > Advanced Features y habilita «Fast Roaming (802.11r)» junto con «AI Roaming / 802.11k/v»."
+      ]
+    },
+    {
+      "id": "por-que-fallan-enchufes-impresoras-y-domotica",
+      "heading": "Por qué fallan enchufes inteligentes, cámaras y electrodomésticos con 802.11r",
+      "level": 2,
+      "paragraphs": [
+        "El estándar 802.11r modifica las tramas de gestión (Information Elements) que el punto de acceso anuncia en sus balizas (beacons) para indicar que soporta autenticación rápida FT-PSK o FT-SAE.",
+        "Muchos dispositivos IoT de bajo coste (bombillas inteligentes, enchufes Tuya, robots aspiradores de generaciones anteriores, termostatos o impresoras WiFi viejas) utilizan pilas de red minimalistas programadas hace años que no reconocen ese campo en la trama beacon. Al verlo, rechazan el paquete de asociación directamente: el aparato aparece como «contraseña incorrecta» o se conecta y se desconecta cada 30 segundos sin motivo aparente."
+      ],
+      "callout": {
+        "label": "Ojo con WPA3 y Fast Roaming juntos",
+        "text": "Combinar WPA2/WPA3 en modo mixto junto con 802.11r activado agrava los errores de conexión en portátiles con tarjetas WiFi antiguas o televisores Smart TV. Usa WPA2-PSK puro si priorizas compatibilidad máxima en un SSID compartido."
+      }
+    },
+    {
+      "id": "como-crear-ssid-iot-para-roaming-sin-cortes",
+      "heading": "La arquitectura ideal: SSID principal rápido y SSID IoT estable",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja de trabajar con puntos de acceso como el UniFi U6 Pro o el Omada EAP650 es poder emitir múltiples SSID independientes desde el mismo hardware sin perder rendimiento.",
+        "Crea un SSID principal en 5 GHz (y 2,4 GHz opcional) con 802.11r, 802.11v y 802.11k activados exclusivamente para tus móviles, tablets y ordenadores. A continuación, crea un segundo SSID llamado por ejemplo «Casa-IoT» solo en 2,4 GHz, con seguridad WPA2-PSK estándar y con Fast Roaming (802.11r) desactivado. Así disfrutas de saltos instantáneos en tu teléfono sin volver loco ningún electrodoméstico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito un controlador encendido 24/7 para que funcione 802.11r y 802.11v?",
+      "answer": "En la mayoría de implementaciones modernas de TP-Link Omada y Ubiquiti UniFi, el intercambio de claves de 802.11r y los informes 802.11k/v se ejecutan entre los propios puntos de acceso una vez aprovisionados, aunque tener el controlador activo mejora el equilibrio inteligente de carga y las estadísticas de transición."
+    },
+    {
+      "question": "¿Funciona Fast Roaming 802.11r si mezclo mi router de fibra con un punto de acceso de otra marca?",
+      "answer": "No. Para que 802.11r y 802.11v coordinen claves y listas de vecinos entre nodos, todos los puntos de acceso deben pertenecer al mismo ecosistema gestionado (por ejemplo, todos UniFi, todos Omada o todos del mismo sistema Mesh). Mezclar marcas distintas provoca desconexiones bruscas al saltar."
+    },
+    {
+      "question": "¿Cuánta diferencia real hay entre 802.11v solo y 802.11v + 802.11r?",
+      "answer": "Con 802.11v solo, el salto entre dos puntos de acceso tarda unos 200 a 400 milisegundos, imperceptible cargando webs o viendo YouTube pero audible como un microcorte en llamadas de WhatsApp o partidas online. Añadir 802.11r reduce ese corte a menos de 40 ms en móviles compatibles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

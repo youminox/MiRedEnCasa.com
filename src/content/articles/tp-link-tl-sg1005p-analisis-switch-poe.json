@@ -1,0 +1,257 @@
+{
+  "id": 213,
+  "slug": "tp-link-tl-sg1005p-analisis-switch-poe",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "switches-red-local",
+  "title": "TP-Link TL-SG1005P: análisis del switch Gigabit PoE+ 65W",
+  "metaDescription": "Revisamos el TL-SG1005P (4 puertos PoE+ hasta 65W totales y 1 uplink): silencio absoluto, recuperación automática de cámaras y para cuántos APs alcanza.",
+  "primaryKeyword": "tp-link tl-sg1005p analisis",
+  "secondaryKeywords": [
+    "tp-link tl-sg1005p analisis amazon",
+    "tp-link tl-sg1005p analisis espana latinoamerica",
+    "tp-link tl-sg1005p",
+    "tp-link tl-sg108pe"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para tp-link tl-sg1005p analisis con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG1005P",
+    "TP-Link TL-SG108PE",
+    "Netgear GS305P",
+    "Ubiquiti Lite 8 PoE"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Switch Gigabit 5 puertos (4 PoE+)",
+    "coverageArea": "65 W totales PoE+ (30 W/puerto)",
+    "portsSpec": "4× GbE PoE+ + 1× Uplink GbE",
+    "keyAlert": "Sin gestión VLAN y transformador externo de tamaño considerable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1289,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TP-Link TL-SG1005P es la opción más económica, silenciosa y fiable para alimentar hasta cuatro cámaras IP o puntos de acceso PoE+ por cable de red sin configuraciones previas. Su carcasa metálica sin ventiladores entrega 65 W reales e incorpora recuperación automática de cámaras colgadas y modo extensión de 250 metros. Solo conviene descartarlo si necesitas crear VLANs o sumar más puertos libres.",
+  "comparisonTable": {
+    "caption": "TP-Link TL-SG1005P frente a otros switches PoE+ domésticos en Amazon",
+    "headers": [
+      "Modelo",
+      "Puertos",
+      "Presupuesto PoE",
+      "Gestión",
+      "Ruido",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "TP-Link TL-SG1005P",
+        "5 GbE (4 PoE+)",
+        "65 W totales",
+        "No gestionable",
+        "0 dB (sin ventilador)",
+        "35–48 € / $40–$55"
+      ],
+      [
+        "TP-Link TL-SG108PE",
+        "8 GbE (4 PoE+)",
+        "64 W totales",
+        "Easy Smart (VLANs)",
+        "0 dB (sin ventilador)",
+        "55–75 € / $60–$80"
+      ],
+      [
+        "Netgear GS305P",
+        "5 GbE (4 PoE+)",
+        "63 W totales",
+        "No gestionable",
+        "0 dB (sin ventilador)",
+        "45–60 € / $45–$65"
+      ],
+      [
+        "Ubiquiti Lite 8 PoE",
+        "8 GbE (4 PoE+)",
+        "52 W totales",
+        "UniFi (VLANs)",
+        "0 dB (sin ventilador)",
+        "105–125 € / $109–$129"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link TL-SG1005P",
+      "badge": "🏆 Modelo Analizado",
+      "bestFor": "Alimentar 2 a 4 cámaras IP o APs WiFi en modo Plug & Play",
+      "wifiStandard": "Switch Gigabit 10/100/1000 Mbps",
+      "coverageArea": "Hasta 65 W PoE+ acumulados",
+      "portsSpec": "4× PoE+ (802.3af/at) + 1× Uplink Gigabit",
+      "priceRange": "35–48 € / $40–$55",
+      "keySpecs": [
+        "Soporta PoE 802.3af (15.4 W) y PoE+ 802.3at (30 W)",
+        "Interruptores de Extensión 250 m, Prioridad y Auto Recovery",
+        "Chasis metálico pasivo con IGMP Snooping y QoS 802.1p",
+        "Detección segura para no dañar equipos sin PoE"
+      ],
+      "pros": [
+        "Presupuesto generoso de 65 W a precio muy ajustado",
+        "Silencio total al carecer de ventilador interno",
+        "Reinicio automático de cámaras colgadas con Auto Recovery"
+      ],
+      "cons": [
+        "Sin interfaz web ni soporte para segmentación VLAN",
+        "Solo queda un puerto no-PoE para router o NVR"
+      ],
+      "analysis": "El TP-Link TL-SG1005P domina su categoría porque entrega justo lo necesario en una casa sin encarecer el coste. Sus cuatro primeros puertos suministran hasta 30 W individuales PoE+ dentro de un techo total de 65 W, dejando el quinto puerto como enlace hacia el router. Su carcasa metálica cabe en cualquier cuadro de comunicaciones y disipa el calor en silencio absoluto. Las versiones actuales añaden interruptores traseros para priorizar puertos, estirar tiradas a 250 metros y reiniciar automáticamente cámaras IP que dejen de responder.",
+      "queryES": "TP-Link TL-SG1005P switch PoE",
+      "queryUS": "TP-Link TL-SG1005P 5 port Gigabit PoE+"
+    },
+    {
+      "name": "TP-Link TL-SG108PE",
+      "badge": "🛠️ 8 Puertos y VLANs",
+      "bestFor": "Quienes aíslan cámaras mediante VLANs o necesitan puertos libres",
+      "wifiStandard": "Switch Easy Smart Gigabit",
+      "coverageArea": "Hasta 64 W PoE+ acumulados",
+      "portsSpec": "4× PoE+ + 4× Gigabit estándar",
+      "priceRange": "55–75 € / $60–$80",
+      "keySpecs": [
+        "Cuatro tomas PoE+ más cuatro Gigabit normales",
+        "Gestión web Easy Smart con VLAN 802.1Q y QoS",
+        "Reinicio remoto de puertos PoE desde navegador",
+        "Chasis metálico sin ventiladores"
+      ],
+      "pros": [
+        "Aísla cámaras de seguridad en VLANs separadas",
+        "Cuatro tomas extra para router, NVR, PC y NAS",
+        "Mismo silencio absoluto que el modelo de 5 puertos"
+      ],
+      "cons": [
+        "Cuesta 20–25 € más que el TL-SG1005P",
+        "Interfaz web de diseño algo espartano"
+      ],
+      "analysis": "El TP-Link TL-SG108PE mantiene la potencia PoE+ (64 W) pero añade cuatro puertos Gigabit extra y gestión web Easy Smart. Esos puertos adicionales resuelven la falta de espacio al conectar router, grabador NVR y NAS a la vez, además de permitir aislar cámaras en su propia VLAN y reiniciar equipos bloqueados a distancia.",
+      "queryES": "TP-Link TL-SG108PE switch PoE",
+      "queryUS": "TP-Link TL-SG108PE 8-Port Gigabit PoE+"
+    },
+    {
+      "name": "Netgear GS305P",
+      "badge": "🔩 Alternativa Plug & Play",
+      "bestFor": "Quienes buscan simplicidad metálica de Netgear",
+      "wifiStandard": "Switch Gigabit 10/100/1000 Mbps",
+      "coverageArea": "Hasta 63 W PoE+ acumulados",
+      "portsSpec": "4× PoE+ + 1× Gigabit estándar",
+      "priceRange": "45–60 € / $45–$65",
+      "keySpecs": [
+        "Presupuesto de 63 W en revisiones actuales",
+        "Caja metálica robusta con anclaje de pared",
+        "Funcionamiento automático sin software",
+        "Refrigeración pasiva silenciosa"
+      ],
+      "pros": [
+        "Acabados en acero muy sólidos",
+        "Cero configuración y alta compatibilidad",
+        "Fácil fijación en pared o armario"
+      ],
+      "cons": [
+        "Sin modo Extensión 250 m ni Auto Recovery",
+        "Suele costar 10–15 € más que el TP-Link"
+      ],
+      "analysis": "El Netgear GS305P (versiones actuales de 63 W) ofrece exactamente la misma configuración de cinco puertos metálicos sin ventiladores que el TL-SG1005P. Aunque es muy fiable, el modelo de TP-Link ofrece mejor relación precio-funciones al sumar Auto Recovery y modo extensión por menos dinero.",
+      "queryES": "Netgear GS305P switch PoE",
+      "queryUS": "Netgear GS305P 5-Port Gigabit PoE+"
+    },
+    {
+      "name": "Ubiquiti Lite 8 PoE",
+      "badge": "☁️ Para Ecosistema UniFi",
+      "bestFor": "Instalaciones con puntos de acceso UniFi",
+      "wifiStandard": "Switch Layer 2 Gigabit gestionable",
+      "coverageArea": "Hasta 52 W PoE+ acumulados",
+      "portsSpec": "4× PoE+ + 4× Gigabit estándar",
+      "priceRange": "105–125 € / $109–$129",
+      "keySpecs": [
+        "Control nativo desde consola UniFi Network",
+        "Cuatro puertos PoE+ y cuatro Gigabit",
+        "Soporte completo de VLANs y estadísticas",
+        "Soporte de pared incluido"
+      ],
+      "pros": [
+        "Muestra consumo en tiempo real y reinicia APs desde la app",
+        "Configuración de VLANs mucho más intuitiva",
+        "Compacto y silencioso"
+      ],
+      "cons": [
+        "Más del doble de precio con menos vatios (52 W vs 65 W)",
+        "Sin puertos 2.5G para APs WiFi 7"
+      ],
+      "analysis": "El Ubiquiti Lite 8 PoE aporta gestión centralizada impecable dentro del ecosistema UniFi, permitiendo ver consumos y crear VLANs en segundos. Sin embargo, para alimentar dos o tres APs básicos sin usar VLANs, el TL-SG1005P cumple igual por menos de la mitad de precio y con 65 W totales.",
+      "queryES": "Ubiquiti UniFi Lite 8 PoE",
+      "queryUS": "Ubiquiti UniFi Lite 8 PoE Switch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuantos-aps-y-camaras-aguanta-65w",
+      "heading": "Para cuántos puntos de acceso y cámaras alcanzan sus 65 W",
+      "level": 2,
+      "paragraphs": [
+        "Cada puerto PoE+ soporta hasta 30 W individuales, pero los cuatro puertos juntos no pueden superar los 65 W acumulados. Una cámara IP con infrarrojos nocturnos consume entre 5 y 9 W, así que cuatro cámaras funcionan holgadamente usando apenas la mitad del límite.",
+        "Para puntos de acceso WiFi, soporta sin apuros tres unidades de consumo medio como UniFi U6+ o TP-Link EAP610 (10–13 W cada uno), o dos APs exigentes de unos 20 W, recordando que su velocidad cableada es Gigabit."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "El TL-SG1005P usa una fuente externa de 53.5 V CC tipo cargador de portátil bastante voluminosa. Comprueba que cabe dentro de tu caja PAU antes de cerrar la puerta."
+      }
+    },
+    {
+      "id": "funciones-extend-priority-y-auto-recovery",
+      "heading": "Para qué sirven Extend, Priority y PoE Auto Recovery",
+      "level": 2,
+      "paragraphs": [
+        "En las revisiones modernas (v4 en adelante) destacan tres interruptores físicos traseros. PoE Auto Recovery detecta si una cámara IP deja de responder por red y corta su corriente brevemente para reiniciarla sola.",
+        "Priority protege la energía de los puertos 1 y 2 si excedes los 65 W globales, mientras Extend permite tiradas de hasta 250 metros bajando a 10 Mbps para cámaras muy lejanas; déjalo apagado en distancias normales menores de 100 metros."
+      ]
+    },
+    {
+      "id": "seguridad-poe-activo-y-cuando-saltar-al-sg108pe",
+      "heading": "¿Es seguro enchufar un PC a un puerto PoE+ y cuándo elegir 8 puertos?",
+      "level": 2,
+      "paragraphs": [
+        "Al usar estándar activo IEEE 802.3af/at, el switch negocia primero si el dispositivo conectado admite energía. Si enchufas un ordenador, televisor o consola normal en los puertos PoE+, solo enviará datos Gigabit de forma totalmente segura.",
+        "El único motivo claro para elegir el TL-SG108PE de 8 puertos es necesitar VLANs para aislar cámaras de seguridad o quedarte sin tomas libres al conectar router, grabador NVR y NAS a la vez."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra rápida antes de pedir el TP-Link TL-SG1005P",
+    "paragraphs": [
+      "Comprueba antes el voltaje de tus equipos: el TL-SG1005P entrega PoE activo de 48V (802.3af/at). Si tienes antenas exteriores antiguas con «PoE pasivo 24V», no las encenderá sin adaptador conversor.",
+      "Utiliza siempre cable Ethernet Cat 5e o Cat 6 de cobre puro 100 % y evita cables baratos CCA (aluminio bañado en cobre), ya que aumentan la resistencia eléctrica, calientan el cable y provocan caídas nocturnas en cámaras.",
+      "Cuenta tus puertos necesarios dejando uno de margen. Para dos APs o tres cámaras enviadas al router principal es perfecto; si sumas NVR local o VLANs, sube al TL-SG108PE."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El TP-Link TL-SG1005P hace ruido o tiene ventilador?",
+      "answer": "No hace ningún ruido. Tiene diseño metálico sin ventiladores de refrigeración pasiva (0 dB), por lo que puede instalarse en dormitorios, despachos o salones sin molestias."
+    },
+    {
+      "question": "¿Puedo conectar un ordenador o Smart TV normal a un puerto PoE+?",
+      "answer": "Sí, sin riesgo alguno. El protocolo activo 802.3af/at comprueba en milisegundos si el aparato conectado pide corriente; si es un PC o televisor estándar, únicamente transmite datos Gigabit."
+    },
+    {
+      "question": "¿Sirve para cámaras exteriores con visión nocturna infrarroja?",
+      "answer": "Sí. Cada puerto entrega hasta 30 W, sobrado frente a los 6–12 W que consume una cámara IP exterior con infrarrojos activos por la noche, además de incluir Auto Recovery por si se bloquea."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": 202,
+  "slug": "topologia-estrella-vs-cadena-mesh-switch",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-mesh",
+  "title": "Topología en estrella vs cadena (daisy-chain) en redes Mesh",
+  "metaDescription": "Cómo cablear correctamente 3 nodos Mesh con un switch central sin provocar bloqueos en el protocolo de enlace Ethernet de Deco, eero o ZenWiFi.",
+  "primaryKeyword": "topologia estrella vs cadena mesh",
+  "secondaryKeywords": [
+    "topologia estrella vs cadena mesh amazon",
+    "topologia estrella vs cadena mesh espana latinoamerica",
+    "tp-link deco x50",
+    "tp-link tl-sg108"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver topologia estrella vs cadena mesh paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Deco X50",
+    "TP-Link TL-SG108"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Backhaul Ethernet IEEE 1905.1",
+    "coverageArea": "3+ nodos en casas multipiso",
+    "portsSpec": "ONT → Nodo Principal → Switch GbE → Satélites",
+    "keyAlert": "Nunca conectes el switch delante del nodo principal si este trabaja en modo Router"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1193,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En una red Mesh cableada, la topología en estrella mediante un switch central conectado detrás del nodo principal es superior a la conexión en cadena (daisy-chain) en latencia, ancho de banda agregado y tolerancia a fallos. Si un nodo intermedio se apaga o se reinicia en una cadena, todos los nodos posteriores pierden su enlace Ethernet; además, colocar el switch antes del nodo principal en modo Router suele romper el protocolo de descubrimiento del backhaul.",
+  "sections": [
+    {
+      "id": "diferencia-estrella-vs-cadena-daisy-chain",
+      "heading": "Qué diferencia la topología en estrella de la conexión en cadena",
+      "level": 2,
+      "paragraphs": [
+        "Cuando cableas un sistema de tres nodos como un TP-Link Deco X50, un Amazon eero o un ASUS ZenWiFi, puedes unirlos físicamente de dos formas. En topología en cadena (daisy-chain), el Nodo 1 recibe internet y envía un cable al Nodo 2, y desde el segundo puerto Ethernet del Nodo 2 parte otro cable hacia el Nodo 3.",
+        "En topología en estrella, el Nodo 1 principal se conecta mediante un cable Ethernet a un switch Gigabit central (como el TP-Link TL-SG108), y desde ese switch salen cables independientes hacia el Nodo 2, el Nodo 3 y el resto de tomas de la casa. Cada satélite disfruta así de su propio enlace directo al concentrador sin depender del estado de otro satélite."
+      ]
+    },
+    {
+      "id": "error-fatal-switch-antes-del-nodo-principal",
+      "heading": "El error clásico: poner el switch delante del nodo principal",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de bloqueos al cablear una red Mesh ocurre cuando el usuario tiene las rosetas de pared centralizadas en el cuadro eléctrico junto al router de la operadora y enchufa ahí directamente el switch. Si dejas los nodos Mesh en su modo predeterminado (Modo Router) y conectas todos al switch que cuelga del router de fibra, los satélites quedan en la subred externa de la operadora en lugar de quedar detrás del nodo principal.",
+        "Esa disposición rompe la comunicación de backhaul Ethernet o crea tormentas de direcciones IP donde los satélites no ven al controlador maestro. Existen solo dos esquemas válidos: o colocas el Nodo 1 principal antes del switch (ONT/Router en puente → Nodo 1 → Switch → Nodos 2 y 3), o cambias todo el sistema Mesh a Modo Punto de Acceso (AP) para que el router de la operadora gestione la red y el switch pueda repartir señal a todos los nodos por igual."
+      ],
+      "callout": {
+        "label": "Regla de oro del cableado Mesh",
+        "text": "En Modo Router, el único dispositivo que debe conectarse al puerto de salida del Nodo 1 es el switch principal o el primer satélite; nunca al revés."
+      }
+    },
+    {
+      "id": "comparativa-rendimiento-latencia-fallos",
+      "heading": "Comparativa técnica: estrella con switch vs cadena (daisy-chain)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque un enlace Gigabit en cadena pueda parecer idéntico sobre el papel, al mover tráfico intenso entre un PC en la tercera planta y un NAS conectado cerca del nodo principal se notan diferencias claras. En cadena, todo el tráfico del Nodo 3 atraviesa la interfaz de red y la tabla de conmutación interna del Nodo 2, compartiendo el mismo cable de subida hacia el Nodo 1.",
+        "Con un switch dedicado en estrella, cada satélite mantiene su enlace fulldúplex independiente de 1 Gbps (o 2,5 Gbps) y el switch hardware conmuta los paquetes con latencia inferior al microsegundo."
+      ],
+      "table": {
+        "caption": "Comparativa de topologías Ethernet para sistemas WiFi Mesh de 3 o más nodos",
+        "headers": [
+          "Criterio técnico",
+          "Topología en estrella (con switch)",
+          "Topología en cadena (daisy-chain)",
+          "Backhaul inalámbrico (sin cables)"
+        ],
+        "rows": [
+          [
+            "Ancho de banda por satélite",
+            "1 Gbps dedicado hasta el switch",
+            "Compartido en el tramo Nodo 1 ↔ Nodo 2",
+            "Variable (150–600 Mbps según muros)"
+          ],
+          [
+            "Tolerancia a fallos",
+            "Alta: apagar el Nodo 2 no afecta al Nodo 3",
+            "Baja: si cae el Nodo 2, el Nodo 3 pierde cable",
+            "Media: los nodos reencaminan por WiFi"
+          ],
+          [
+            "Puertos libres por habitación",
+            "Deja libre el segundo puerto de cada satélite",
+            "Ocupa ambos puertos del nodo intermedio",
+            "Deja todos los puertos libres para PC/TV"
+          ],
+          [
+            "Latencia y jitter en gaming",
+            "Mínima y constante (~0,2 ms internos)",
+            "Ligeramente mayor bajo carga en el tramo 1–2",
+            "Sensible a interferencias y saltos WiFi"
+          ],
+          [
+            "Complejidad de cableado",
+            "Requiere tiradas desde punto central",
+            "Útil si solo hay un tubo de planta a planta",
+            "Cero cables Ethernet entre habitaciones"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "problemas-protocolo-ieee-1905-switches",
+      "heading": "Por qué ciertos switches bloquean el enlace Ethernet de Deco o eero",
+      "level": 2,
+      "paragraphs": [
+        "Muchos sistemas Mesh modernos —especialmente la gama TP-Link Deco— utilizan paquetes de control del protocolo IEEE 1905.1 y algoritmos de prevención de bucles (similares a STP) para decidir en milisegundos si envían los datos por cable o por radio WiFi. Algunos switches baratos antiguos o switches gestionables con configuración agresiva de Energy Efficient Ethernet (IEEE 802.3az) o filtrado multicast bloquean o retrasan esas tramas.",
+        "Cuando esto sucede, el nodo satélite aparece conectado brevemente por cable y al minuto salta otra vez a enlace WiFi o provoca microcortes en toda la red local. Utilizar un switch no gestionable fiable y de conmutación transparente como el TP-Link TL-SG108 evita estos filtros ocultos y garantiza que las tramas de descubrimiento pasen limpias."
+      ]
+    },
+    {
+      "id": "pasos-para-cablear-tres-nodos-sin-bucles",
+      "heading": "Secuencia correcta para conectar 3 nodos Mesh con un switch sin errores",
+      "level": 2,
+      "paragraphs": [
+        "Seguir un orden estricto al montar la red evita que los nodos creen bucles de red o queden en bucle intentando negociar el rol de controlador:",
+        "Tras completar esta secuencia, comprueba en la aplicación móvil del fabricante que los satélites muestran el icono de conexión Ethernet activa."
+      ],
+      "bullets": [
+        "Paso 1: Configura el Nodo 1 principal y empareja el Nodo 2 y el Nodo 3 primero de forma inalámbrica en la misma habitación.",
+        "Paso 2: Si usas el Mesh como router principal, conecta el puerto LAN libre del Nodo 1 al puerto 1 del switch Gigabit (ej. TL-SG108).",
+        "Paso 3: Lleva cada satélite a su estancia definitiva y conéctalo a un puerto del switch; espera 2 minutos a que cambien de backhaul WiFi a Ethernet.",
+        "Paso 4: Si mantienes el router de tu operadora haciendo de router y conectas los nodos al switch del router, cambia previamente el sistema Mesh a Modo Punto de Acceso (AP) en la app."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar estrella y cadena en una misma red Mesh de 4 nodos?",
+      "answer": "Sí, las redes Mesh admiten topologías mixtas siempre que todos los nodos cuelguen aguas abajo del nodo principal (o estén todos en Modo AP). Por ejemplo, puedes llevar cable desde un switch central a los nodos 2 y 3 en estrella, y encadenar un cuarto nodo en el jardín desde el segundo puerto del nodo 3."
+    },
+    {
+      "question": "¿Necesito un switch gestionable o no gestionable para una red Mesh?",
+      "answer": "En el 95% de hogares conviene un switch no gestionable estándar como el TP-Link TL-SG108. Los switches no gestionables dejan pasar sin filtrar las tramas IEEE 1905.1 y multicast que usan Deco, eero o ZenWiFi para coordinar el backhaul cableado y el roaming, evitando configuraciones complejas de IGMP o STP."
+    },
+    {
+      "question": "¿Por qué mi red se cuelga cuando conecto el segundo cable de un nodo Mesh al switch?",
+      "answer": "Si conectas ambos puertos de un mismo satélite al mismo switch o cierras un anillo físico entre dos nodos que ya están conectados al switch, creas un bucle de capa 2 (broadcast storm) que satura el switch en segundos. Cada satélite debe tener un único cable de subida hacia el switch o hacia el nodo anterior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-wifi-mesh-casa-dos-tres-plantas",
+    "amazon-eero-6-plus-vs-tp-link-deco-x50",
+    "tp-link-deco-x50-analisis-opiniones",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

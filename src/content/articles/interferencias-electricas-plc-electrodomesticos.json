@@ -1,0 +1,161 @@
+{
+  "id": 91,
+  "slug": "interferencias-electricas-plc-electrodomesticos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "Electrodomésticos que arruinan la velocidad del PLC y soluciones",
+  "metaDescription": "Cargadores baratos, lavadoras inverter, placas de inducción y aires acondicionados inyectan ruido en la red eléctrica: cómo aislarlos con filtro pass-through.",
+  "primaryKeyword": "interferencias electricas plc electrodomesticos",
+  "secondaryKeywords": [
+    "interferencias electricas plc electrodomesticos amazon",
+    "interferencias electricas plc electrodomesticos espana latinoamerica",
+    "tp-link tl-pa7017p",
+    "tp-link tl-wpa8631p"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver interferencias electricas plc electrodomesticos paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-PA7017P",
+    "TP-Link TL-WPA8631P"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "HomePlug AV2 (2–86 MHz)",
+    "coverageArea": "Red eléctrica doméstica (230V / 120V)",
+    "portsSpec": "Enchufe frontal Passthrough con filtro EMI",
+    "keyAlert": "Un cargador sin filtro EMI enchufado al lado del PLC puede bajar la velocidad de 300 Mbps a 25 Mbps."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1113,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los electrodomésticos con motores inverter, fuentes conmutadas económicas y reguladores de potencia inyectan ruido eléctrico de alta frecuencia entre 2 y 86 MHz, exactamente el espectro donde operan los adaptadores PLC. Ese ruido obliga al PLC a reducir su modulación o perder paquetes. La solución efectiva consiste en enchufar el PLC directo a la pared y aislar las regletas o cargadores problemáticos conectándolos en la toma frontal filtrada de un PLC Passthrough.",
+  "sections": [
+    {
+      "id": "por-que-motores-y-cargadores-ruinan-senal-plc",
+      "heading": "Por qué un electrodoméstico puede hundir tu PLC en cuestión de segundos",
+      "level": 2,
+      "paragraphs": [
+        "Un kit Powerline no envía datos usando la corriente de 50 Hz (España) o 60 Hz (Latinoamérica), sino superponiendo señales de radiofrecuencia moduladas entre 2 MHz y 86 MHz sobre el cobre de tu vivienda. Para lograr velocidades de 200 a 500 Mbps reales, los chips HomePlug AV2 necesitan una línea limpia con buena relación señal-ruido (SNR).",
+        "Cuando enciendes una lavadora inverter, un microondas o un cargador de portátil de baja calidad, su electrónica conmuta miles de veces por segundo y devuelve armónicos de alta frecuencia hacia el cableado general. Ese suelo de ruido ahoga las subportadoras OFDM del PLC: el enlace pasa de modular en 4096-QAM a QPSK básico, o sufre microcortes intermitentes cada vez que arranca el compresor."
+      ],
+      "callout": {
+        "label": "Síntoma inequívoco de interferencia",
+        "text": "Si tu PLC rinde a 240 Mbps por la noche pero cae a 20 Mbps o se desconecta al mediodía, el problema no es tu cuadro eléctrico: es un aparato encendido en casa o en el circuito contiguo."
+      }
+    },
+    {
+      "id": "ranking-electrodomesticos-que-generan-mas-ruido-plc",
+      "heading": "Los electrodomésticos y fuentes que más ruido inyectan en la línea",
+      "level": 2,
+      "paragraphs": [
+        "No todos los aparatos afectan igual. Un calefactor resistivo clásico o una bombilla incandescente apenas alteran la señal porque son cargas puramente lineales. El problema aparece con cualquier dispositivo que rectifique corriente alterna o regule velocidad mediante variadores de frecuencia (PWM).",
+        "En pruebas domésticas reales sobre instalaciones monofásicas, los peores enemigos de la red Powerline coinciden en estos seis perfiles de carga."
+      ],
+      "table": {
+        "caption": "Nivel de interferencia eléctrica por tipo de equipo conectado",
+        "headers": [
+          "Electrodoméstico o accesorio",
+          "Origen del ruido",
+          "Impacto típico en PLC",
+          "Cómo mitigarlo"
+        ],
+        "rows": [
+          [
+            "Cargadores USB-C/móvil genéricos",
+            "Fuente conmutada sin choque EMI",
+            "Alto (-40 % a -80 % velocidad)",
+            "Pasar a toma Passthrough o cambiar cargador"
+          ],
+          [
+            "Placas de inducción y microondas",
+            "Osciladores de potencia kHz/MHz",
+            "Muy alto durante el cocinado",
+            "Mantener circuito PIA de cocina separado"
+          ],
+          [
+            "Lavadoras y secadoras inverter",
+            "Variador PWM del tambor",
+            "Medio-alto en centrifugado",
+            "Enchufar PLC en otro magnetotérmico"
+          ],
+          [
+            "Aire acondicionado inverter",
+            "Compresor de frecuencia variable",
+            "Medio-alto en pico de arranque",
+            "Usar PLC MIMO (TP-Link TL-WPA8631P)"
+          ],
+          [
+            "Reguladores LED (dimmers) y halógenos",
+            "Corte de fase por triac",
+            "Muy alto con luz atenuada",
+            "Sustituir dimmer o filtrar luminaria"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-aislar-ruido-con-filtro-passthrough",
+      "heading": "Cómo funciona el filtro Passthrough integrado para salvar el enlace",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran adaptadores compactos sin enchufe frontal y, al quedarse sin tomas libres junto al router o al ordenador, conectan una regleta al lado en un ladrón doble. Esa regleta repleta de transformadores de router, monitor, altavoces y cargadores vierte ruido directamente en el mismo punto donde inyecta datos el PLC.",
+        "Modelos con enchufe integrado como el TP-Link TL-PA7017P (versión Gigabit compacta) o el TP-Link TL-WPA8631P (kit MIMO con WiFi integrado) incorporan un filtro paso-bajo interno entre la pared y su toma hembra frontal. La corriente eléctrica de 50/60 Hz atraviesa ese filtro sin problemas para alimentar tu regleta de escritorio, pero el ruido de 2–86 MHz generado por el PC y sus cargadores queda bloqueado antes de volver a la pared."
+      ],
+      "bullets": [
+        "Conecta siempre el PLC primero en el enchufe de la pared.",
+        "Enchufa la regleta con el ordenador, televisor o cargadores en el frontal del PLC Passthrough.",
+        "Nunca conectes el PLC encima de la regleta: sus filtros antipicos destruirán la señal de datos."
+      ]
+    },
+    {
+      "id": "ventaja-mimo-frente-interferencias-tp-link",
+      "heading": "SISO vs MIMO: por qué la toma de tierra ayuda frente al ruido",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un aparato cercano ensucia el par fase-neutro, un PLC básico SISO como el TP-Link TL-PA7017P no tiene vía alternativa: debe bajar su tasa de transferencia hasta estabilizar la línea. Es una gran opción económica si tus enchufes están limpios y buscas llevar cable a una consola o decodificador.",
+        "En cambio, si convives con aire acondicionado inverter o varios ordenadores en casa, un kit MIMO 2×2 como el TP-Link TL-WPA8631P añade el conductor de tierra como segunda ruta de transmisión. Si una portadora sufre ruido en fase-neutro, la electrónica conmuta carga útil por el par fase-tierra, manteniendo una velocidad estable y un margen de cobertura superior."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-localizar-aparato-culpable",
+      "heading": "Método rápido de diagnóstico para cazar al culpable en 5 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de devolver el kit PLC o cambiar de tecnología, ejecuta una prueba de aislamiento. Abre la aplicación del fabricante (por ejemplo, tpPLC en escritorio) para ver en tiempo real la velocidad PHY entre el emisor y el receptor.",
+        "Desenchufa primero todas las regletas y cargadores de la misma habitación donde están los dos PLC; si la cifra salta de golpe en más de 80 Mbps, acabas de encontrar la fuente conmutada ruidosa. Si la caída persiste, baja uno a uno los magnetotérmicos de cocina, climatización o iluminación en el cuadro eléctrico durante diez segundos para identificar qué circuito contamina el embarrado."
+      ],
+      "bullets": [
+        "Anota la tasa PHY base con los electrodomésticos pesados apagados.",
+        "Desconecta cargadores genéricos de mesillas y escritorios antes de tocar el cuadro.",
+        "Si el ruido viene del circuito de cocina, cambia el PLC a una toma del circuito de dormitorios o salón."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un cargador de móvil enchufado en otra habitación puede afectar a mi PLC?",
+      "answer": "Sí, si ambos enchufes comparten el mismo interruptor magnetotérmico (PIA) o están físicamente cerca en la tirada de cable. Los cargadores sin marca y algunas luces LED económicas carecen de condensadores de filtrado EMI, por lo que su ruido viaja decenas de metros por el cobre y degrada la recepción del PLC más cercano."
+    },
+    {
+      "question": "¿Sirve poner un filtro de ferrita en el cable del PLC para quitar interferencias?",
+      "answer": "No, colocar un núcleo de ferrita o una regleta filtrada en el camino de un PLC hace exactamente lo contrario: atenúa la propia señal de datos de alta frecuencia que necesita el adaptador. Los filtros EMI o ferritas deben colocarse únicamente en el cable de alimentación del electrodoméstico ruidoso (o usar el enchufe Passthrough del PLC), jamás delante del PLC."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el TP-Link TL-PA7017P y el TL-WPA8631P si hay ruido eléctrico?",
+      "answer": "Ambos incluyen toma Passthrough filtrada para aislar regletas, pero el TL-PA7017P es un adaptador SISO por cable Ethernet pensado para entornos sin grandes interferencias, mientras que el TL-WPA8631P utiliza tecnología MIMO 2×2 sobre fase, neutro y tierra además de emitir WiFi AC1350, resistiendo mucho mejor los picos de ruido de motores inverter."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": 299,
+  "slug": "enchufes-sin-toma-de-tierra-afectan-plc-mimo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "Cómo afectan los enchufes sin toma de tierra a un PLC MIMO",
+  "metaDescription": "Los PLC AV1000/AV1300 usan el tercer hilo de tierra para MIMO 2x2: descubre cuánto rinden en viviendas antiguas de dos cables y qué alternativa elegir.",
+  "primaryKeyword": "enchufes sin toma tierra plc mimo",
+  "secondaryKeywords": [
+    "enchufes sin toma tierra plc mimo amazon",
+    "enchufes sin toma tierra plc mimo espana latinoamerica",
+    "tp-link tl-pa7017p",
+    "tp-link tl-wpa8631p"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver enchufes sin toma tierra plc mimo paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-PA7017P",
+    "TP-Link TL-WPA8631P"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "HomePlug AV2 MIMO 2x2 vs SISO 1x1",
+    "coverageArea": "Viviendas antiguas de 2 hilos (Fase + Neutro)",
+    "portsSpec": "Enchufes sin pin PE pierden el segundo canal MIMO",
+    "keyAlert": "Sin cable de tierra físico, un PLC AV1300/AV2000 MIMO cae a velocidad SISO (~40–55 % menos rendimiento)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1066,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí funcionan, pero pierden gran parte de su ventaja técnica: un adaptador PLC HomePlug AV2 MIMO 2x2 (como los modelos AV1300 o AV2000, incluido el TP-Link TL-WPA8631P) necesita el tercer cable de toma de tierra para transmitir dos flujos simultáneos. En enchufes antiguos de solo dos cables (fase y neutro), el PLC cae automáticamente a modo SISO 1x1, recortando la velocidad real entre un 40 % y un 55 % y volviendo inútil pagar de más frente a un AV1000 sencillo como el TL-PA7017P.",
+  "sections": [
+    {
+      "id": "por-que-los-plc-mimo-necesitan-el-cable-de-tierra",
+      "heading": "Por qué los PLC HomePlug AV2 MIMO dependen de la toma de tierra",
+      "level": 2,
+      "paragraphs": [
+        "Los adaptadores PLC antiguos (HomePlug AV / AV500) y los modelos básicos SISO actuales (como muchos AV1000 de entrada) solo envían la señal de datos modulada entre los dos hilos eléctricos principales: la fase (L) y el neutro (N). Como solo utilizan un par eléctrico, funcionan exactamente igual en una casa moderna que en un piso de los años setenta sin toma de tierra.",
+        "El estándar HomePlug AV2 MIMO 2x2 —presente en equipos AV1300 y AV2000 como el TP-Link TL-WPA8631P o los kits devolo Magic 2— duplica el ancho de banda teórico usando el tercer hilo de tierra (PE) presente en las tomas Schuko europeas o NEMA americanas de tres patillas. De ese modo transmite a la vez por dos pares (por ejemplo Fase–Neutro y Fase–Tierra o Neutro–Tierra) aplicando formación de haces para esquivar el ruido eléctrico."
+      ],
+      "callout": {
+        "label": "Enchufe Schuko no siempre significa tierra conectada",
+        "text": "En muchas reformas antiguas de España y edificios de Latinoamérica se sustituyeron los enchufes antiguos por bases Schuko con lengüetas metálicas de tierra, pero dentro de la pared siguen llegando únicamente dos cables (fase y neutro)."
+      }
+    },
+    {
+      "id": "impacto-en-velocidad-y-estabilidad-sin-tierra",
+      "heading": "Cuánto rendimiento real pierdes sin toma de tierra (tabla comparativa)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un PLC MIMO no detecta continuidad capacitiva ni física en el contacto de tierra en uno o ambos extremos, no falla ni se apaga: negocia de inmediato el repliegue a modo SISO sobre Fase–Neutro. La diferencia en la práctica depende de la clase del PLC y del estado del cableado."
+      ],
+      "table": {
+        "caption": "Rendimiento real esperado según instalación eléctrica (tramo medio 15–25 m entre habitaciones)",
+        "headers": [
+          "Tipo de PLC",
+          "Modelo de ejemplo",
+          "Con 3 hilos (con tierra)",
+          "Con 2 hilos (sin tierra)",
+          "Impacto práctico"
+        ],
+        "rows": [
+          [
+            "HomePlug AV2 SISO (AV1000)",
+            "TP-Link TL-PA7017P",
+            "110–190 Mbps reales",
+            "110–190 Mbps reales",
+            "Ninguno: nunca usó el hilo de tierra"
+          ],
+          [
+            "HomePlug AV2 MIMO (AV1300)",
+            "TP-Link TL-WPA8631P",
+            "240–380 Mbps reales",
+            "120–195 Mbps reales",
+            "Cae un 45–50 % al replegarse a SISO"
+          ],
+          [
+            "HomePlug AV2 MIMO (AV2000)",
+            "Adaptadores AV2000 gama alta",
+            "280–450 Mbps reales",
+            "135–210 Mbps reales",
+            "Pérdida de ~50 %; mismo tope que un AV1000"
+          ],
+          [
+            "G.hn MIMO (Wave 2)",
+            "Sistemas G.hn 1500/2400",
+            "300–550 Mbps reales",
+            "160–260 Mbps reales",
+            "Mejor gestión de ruido, pero también pierde MIMO"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-saber-si-tus-enchufes-tienen-tierra-real",
+      "heading": "Cómo comprobar si tu vivienda tiene tierra real antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de gastar más dinero en un kit PLC MIMO avanzado, merece la pena verificar en cinco minutos si la instalación entre el salón y tu despacho dispone realmente de conductor de protección (cable amarillo y verde en España/Europa, o verde/desnudo en América)."
+      ],
+      "bullets": [
+        "Prueba visual rápida (sin abrir nada): si tus bases de pared son planas estrechas de dos agujeros sin pestañas metálicas laterales ni tercer pin redondo, no tienes toma de tierra.",
+        "Comprobador de enchufes con LEDs (unos 8–12 € en Amazon): se enchufa como un cargador e indica al instante con tres luces si la tierra está conectada o abierta.",
+        "Aplicación del fabricante (tpPLC en TP-Link): cuando emparejas un PLC MIMO, si un nodo muestra enlace inferior a 300 Mbps de PHY incluso estando cerca en el mismo circuito, suele indicar ausencia de tierra o conexión a una regleta con filtro."
+      ]
+    },
+    {
+      "id": "que-plc-elegir-si-no-tienes-toma-de-tierra",
+      "heading": "Qué PLC comprar en casas sin tierra: TP-Link TL-PA7017P frente a TL-WPA8631P",
+      "level": 2,
+      "paragraphs": [
+        "Si confirmas que los enchufes de las habitaciones no tienen toma de tierra, comprar un kit puro sin WiFi de gama alta AV2000 MIMO es tirar el dinero porque rendirá casi igual que un modelo sencillo. En ese caso, un kit económico SISO con enchufe integrado (passthrough) como el TP-Link TL-PA7017P te dará entre 110 y 190 Mbps estables por la mitad de precio.",
+        "La única razón para seguir eligiendo el TP-Link TL-WPA8631P en un piso antiguo de dos hilos no es su velocidad MIMO por línea eléctrica, sino sus extras en el receptor: integra punto de acceso WiFi AC1350 de doble banda y tres puertos Gigabit RJ45 para enchufar consola, TV y PC a la vez, mientras que el TL-PA7017P solo ofrece un puerto Ethernet por cable."
+      ]
+    },
+    {
+      "id": "alternativas-superiores-a-plc-en-instalaciones-antiguas",
+      "heading": "Alternativas mejores si tu cableado eléctrico es muy antiguo",
+      "level": 2,
+      "paragraphs": [
+        "Las casas sin toma de tierra suelen arrastrar también empalmes viejos en cajas de registro, secciones de cable de 1,5 mm² para fuerza o circuitos mezclados que meten mucho ruido en los adaptadores PLC. Si tras probar un PLC obtienes menos de 60 Mbps o microcortes cuando enciendes electrodomésticos, no insistas cambiando de marca PLC.",
+        "En esa situación te dará mucha más velocidad un sistema WiFi Mesh dual-band o tribanda bien colocado a mitad de camino, o un par de adaptadores MoCA 2.5 si la vivienda tiene tomas coaxiales de antena de TV en las habitaciones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede romper un PLC MIMO si lo enchufo en una casa sin toma de tierra?",
+      "answer": "No se estropea ni supone un riesgo añadido para el adaptador. La electrónica interna detecta la falta del tercer conductor y desactiva automáticamente el segundo canal MIMO para trabajar en modo SISO sobre fase y neutro, perdiendo velocidad máxima pero manteniendo la conexión operativa."
+    },
+    {
+      "question": "¿Un adaptador con enchufe frontal integrado (passthrough) necesita también toma de tierra?",
+      "answer": "Si el PLC es SISO (como el TP-Link TL-PA7017P), funciona al 100 % de su capacidad sin toma de tierra. El enchufe integrado simplemente incluye un filtro antiparasitario interno para que el cargador o regleta que conectes encima no meta ruido en la señal de datos, aunque en enchufes sin tierra el aparato conectado tampoco tendrá protección de derivación."
+    },
+    {
+      "question": "¿Qué pasa si el router tiene enchufe con tierra pero la habitación remota no?",
+      "answer": "Para que funcione la modulación MIMO 2x2 es imprescindible que ambos adaptadores (emisor y receptor) estén conectados al mismo circuito de tierra continuo. Si uno de los dos extremos carece de cable de tierra, todo el enlace entre ambos se degrada automáticamente a modo SISO 1x1."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

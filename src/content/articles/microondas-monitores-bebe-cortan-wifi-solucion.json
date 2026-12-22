@@ -1,0 +1,148 @@
+{
+  "id": 288,
+  "slug": "microondas-monitores-bebe-cortan-wifi-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "Por qué el microondas o monitores de bebé tumban tu señal WiFi",
+  "metaDescription": "La física de las interferencias electromagnéticas a 2.45 GHz y cómo migrar tus dispositivos críticos a 5 GHz o 6 GHz para no perder conexión al cocinar.",
+  "primaryKeyword": "microondas corta wifi 2.4 ghz solucion",
+  "secondaryKeywords": [
+    "microondas corta wifi 2.4 ghz solucion amazon",
+    "microondas corta wifi 2.4 ghz solucion espana latinoamerica",
+    "tp-link archer be550",
+    "tp-link deco xe75"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver microondas corta wifi 2.4 ghz solucion paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer BE550",
+    "TP-Link Deco XE75"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "2.4 GHz (ISM) vs 5 GHz / 6 GHz",
+    "coverageArea": "Evita interferencias RF en todo el hogar",
+    "portsSpec": "WiFi 6E / WiFi 7 Tribanda",
+    "keyAlert": "Un magnetrón emite a 2,45 GHz y ahoga los canales centrales del WiFi"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 950,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los hornos microondas y la mayoría de los monitores de bebés analógicos o digitales antiguos operan en la banda libre de 2.4 GHz (alrededor de 2.45 GHz), el mismo espectro que el WiFi tradicional. Al encender el microondas, su magnetrón de 800 W deja escapar una fuga mínima de ruido electromagnético miles de veces más potente que la señal de tu router, colapsando los canales centrales de 2.4 GHz. La solución definitiva es separar redes y migrar tus dispositivos críticos a 5 GHz o 6 GHz.",
+  "sections": [
+    {
+      "id": "fisica-de-los-245-ghz-y-el-magnetron",
+      "heading": "La física del problema: por qué el microondas compite en 2.45 GHz",
+      "level": 2,
+      "paragraphs": [
+        "La banda de 2.4 GHz pertenece al espectro ISM sin licencia, donde conviven las redes WiFi (2.400 a 2.4835 GHz), Bluetooth, teléfonos inalámbricos antiguos y el magnetrón de tu cocina. Para calentar comida, el horno emite ondas exactamente a 2.450 MHz (2.45 GHz), justo sobre los canales WiFi 6 al 11.",
+        "Aunque la carcasa metálica retiene más del 99 % de la energía, una fuga residual totalmente inocua de apenas medio vatio supera por completo los 0,1 vatios (100 mW) máximos de un router doméstico. Como el microondas transmite ruido continuo sin respetar los turnos de escucha del WiFi (CSMA/CA), la conexión en 2.4 GHz se congela hasta que el horno se detiene."
+      ],
+      "bullets": [
+        "Potencia de emisión WiFi en 2.4 GHz: máximo 0,1 W (20 dBm).",
+        "Potencia del magnetrón: 700–1.000 W (una fuga mínima basta para saturar receptores cercanos).",
+        "Monitores de bebé propietarios: saltan por toda la banda 2.4 GHz enviando vídeo continuo y disparan el ping."
+      ]
+    },
+    {
+      "id": "otros-culpables-ocultos-en-casa",
+      "heading": "Monitores de bebé y USB 3.0: otros saboteadores de la banda baja",
+      "level": 2,
+      "paragraphs": [
+        "Los vigilabebés con cámara que no usan tu router sino enlace de radio directo suelen emitir vídeo sin compresión eficiente sobre 2.4 GHz mediante salto de frecuencia propietario, barriendo los canales 1 al 13 en toda la planta y disparando el jitter de tus partidas online.",
+        "Asimismo, los discos duros y cables USB 3.0 mal apantallados enchufados al router o a un ordenador cercano generan ruido electromagnético continuo en la banda de 2.4 a 2.5 GHz, ensordeciendo las antenas WiFi que están a pocos centímetros y reduciendo el alcance efectivo incluso cuando no estás cocinando."
+      ]
+    },
+    {
+      "id": "comparativa-bandas-frecuencia-interferencias",
+      "heading": "Cómo responde cada banda WiFi frente a electrodomésticos",
+      "level": 2,
+      "paragraphs": [
+        "La forma más limpia de blindar videollamadas y partidas online es trasladar los equipos importantes fuera de los 2.4 GHz:"
+      ],
+      "table": {
+        "caption": "Sensibilidad a interferencias domésticas según la banda WiFi",
+        "headers": [
+          "Banda",
+          "Canales sin solapamiento",
+          "Sensibilidad al microondas",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "2.4 GHz",
+            "Solo 3 canales (1, 6, 11)",
+            "Muy alta (choca con 2.45 GHz)",
+            "Domótica simple e impresoras"
+          ],
+          [
+            "5 GHz",
+            "Amplia (canales 80/160 MHz)",
+            "Prácticamente nula",
+            "Móviles, PCs, consolas y TV"
+          ],
+          [
+            "6 GHz (WiFi 6E/7)",
+            "Espectro limpio hasta 320 MHz",
+            "Nula por completo",
+            "Gaming, 4K y backhaul Mesh"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soluciones-practicas-paso-a-paso",
+      "heading": "Cómo evitar los cortes WiFi al usar el microondas paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Entra en la configuración de tu router y desactiva el 'Band Steering' o 'WiFi Inteligente' para separar los nombres de red (por ejemplo `Casa_2G` y `Casa_5G`). Así impides que tu móvil o consola salten por error a 2.4 GHz cuando te alejas un poco del salón.",
+        "Para los dispositivos antiguos que solo aceptan 2.4 GHz, fija manualmente el canal 1 (el más alejado de los 2.45 GHz centrales) con un ancho estricto de 20 MHz y aleja el router de la línea directa con la cocina o discos USB 3.0 sin apantallar."
+      ],
+      "callout": {
+        "label": "Ajuste Inmediato",
+        "text": "Evita usar ancho de canal de 40 MHz en 2.4 GHz: ocupa dos tercios de la banda y agrava las colisiones cuando se enciende el microondas o el vigilabebés."
+      }
+    },
+    {
+      "id": "cuando-actualizar-a-wifi-6e-o-wifi-7",
+      "heading": "Migrar a 5 GHz o 6 GHz con routers WiFi 6E / WiFi 7 o Mesh",
+      "level": 2,
+      "paragraphs": [
+        "Como la banda de 5 GHz atraviesa peor los muros de hormigón o ladrillo que la de 2.4 GHz, muchas veces tus equipos caen a 2.4 GHz por falta de cobertura real. En viviendas grandes o con paredes gruesas, un sistema Mesh tribanda como el TP-Link Deco XE75 distribuye señal de 5 GHz y 6 GHz por toda la casa utilizando los 6 GHz como enlace inalámbrico dedicado entre nodos.",
+        "Si prefieres un único router central potente para pisos medianos o grandes, un modelo WiFi 7 tribanda como el TP-Link Archer BE550 incorpora la banda limpia de 6 GHz, modulación 4K-QAM y puertos de 2.5 Gbps para olvidarte para siempre de las interferencias de cocina y electrodomésticos."
+      ],
+      "bullets": [
+        "Separa los SSID de 2.4 GHz y 5/6 GHz para controlar dónde se conecta cada equipo.",
+        "Sustituye los monitores de bebé por cámaras IP compatibles con 5 GHz.",
+        "Cablea con Ethernet los puestos fijos de teletrabajo o gaming."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Que el microondas corte el WiFi indica una fuga peligrosa para la salud?",
+      "answer": "No necesariamente. Los márgenes legales permiten emisiones mínimas totalmente inocuas cerca de la puerta, pero como el magnetrón trabaja a unos 800 W, una fracción diminuta ya supera los 0,1 W del router. Solo revisa el aparato si la junta o puerta están deformadas."
+    },
+    {
+      "question": "¿Por qué también falla mi altavoz o ratón Bluetooth al usar el microondas?",
+      "answer": "Porque Bluetooth opera en la misma banda ISM de 2.4 GHz que el WiFi clásico y el microondas. Aunque salta rápido entre canales para esquivar ruido, estar cerca de la cocina provoca cortes en el audio o tirones en el cursor."
+    },
+    {
+      "question": "¿Un microondas con tecnología Inverter evita los cortes de WiFi?",
+      "answer": "Puede reducirlos al modular la potencia en lugar de pulsar al máximo cada pocos segundos, pero sigue trabajando a 2.45 GHz. La única garantía total contra cortes sigue siendo conectar tus dispositivos en 5 GHz o 6 GHz."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

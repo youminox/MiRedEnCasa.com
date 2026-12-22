@@ -1,0 +1,148 @@
+{
+  "id": 172,
+  "slug": "segmentar-red-domestica-vlans-iot-invitados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Cómo segmentar tu red doméstica con VLANs (Principal, IoT y Visitas)",
+  "metaDescription": "Arquitectura segura paso a paso para aislar bombillas chinas, cámaras y televisores en una subred separada con reglas de firewall limpias.",
+  "primaryKeyword": "segmentar red domestica vlans iot",
+  "secondaryKeywords": [
+    "segmentar red domestica vlans iot amazon",
+    "segmentar red domestica vlans iot espana latinoamerica",
+    "ubiquiti cloud gateway ultra",
+    "tp-link omada er605"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver segmentar red domestica vlans iot paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Ubiquiti Cloud Gateway Ultra",
+    "TP-Link Omada ER605"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "IEEE 802.1Q VLAN Tagging + Firewall L3",
+    "coverageArea": "Redes domésticas avanzadas con router + switch/AP VLAN",
+    "portsSpec": "Puertos Trunk 802.1Q hacia switches y puntos de acceso",
+    "keyAlert": "Los routers básicos de operadora no soportan múltiples VLANs ni firewall inter-VLAN real."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1196,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Segmentar tu red doméstica consiste en crear redes lógicas independientes mediante etiquetas 802.1Q (VLANs) para separar tus ordenadores personales de dispositivos IoT poco fiables e invitados. Necesitas un router compatible como el Ubiquiti Cloud Gateway Ultra o el TP-Link Omada ER605, definir tres subredes distintas (Principal, IoT y Visitas), asignar cada VLAN a un SSID WiFi diferente y aplicar reglas de firewall que bloqueen el tráfico desde IoT hacia tu red principal.",
+  "sections": [
+    {
+      "id": "por-que-aislar-iot-y-visitas-en-vlans",
+      "heading": "Por qué una red plana doméstica es un riesgo para tus ordenadores y NAS",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de hogares todos los dispositivos comparten la misma subred 192.168.1.0/24: tu portátil de trabajo, tu servidor NAS con copias de seguridad, el móvil de un visitante, una bombilla inteligente económica sin actualizaciones de firmware desde 2021 y una cámara IP. Si cualquiera de esos dispositivos IoT sufre una vulnerabilidad o viene comprometido de fábrica, tiene visibilidad directa de capa 2 y capa 3 sobre tus equipos más sensibles.",
+        "La segmentación mediante VLANs (Virtual Local Area Networks, estándar IEEE 802.1Q) divide un único cableado físico y un mismo punto de acceso WiFi en carriles estancos. Aunque una cámara o un televisor estén enchufados al mismo switch que tu PC, no pueden escanear puertos ni descubrir carpetas compartidas SMB si el firewall del router no lo autoriza expresamente."
+      ],
+      "callout": {
+        "label": "Hardware necesario para empezar",
+        "text": "Un router doméstico convencional solo ofrece una 'Red de Invitados' rígida. Para usar VLANs reales necesitas un gateway como el Ubiquiti Cloud Gateway Ultra o el TP-Link Omada ER605 junto a switches gestionables y puntos de acceso compatibles con multi-SSID."
+      }
+    },
+    {
+      "id": "arquitectura-tres-vlans-recomendada",
+      "heading": "Diseño limpio de subredes: VLAN Principal, VLAN IoT y VLAN Invitados",
+      "level": 2,
+      "paragraphs": [
+        "Conviene no complicar la topología doméstica con ocho redes distintas que luego dificultan enviar contenido por AirPlay o Chromecast. Con tres VLANs bien definidas cubres el 99% de los escenarios de seguridad sin perder comodidad diaria.",
+        "Antes de tocar las reglas, documenta el identificador numérico (VLAN ID), el rango IP y las restricciones de cada segmento para evitar solapamientos o errores al asignar puertos de switch."
+      ],
+      "table": {
+        "caption": "Plan de direccionamiento IP y permisos para una red doméstica segmentada",
+        "headers": [
+          "Nombre de red",
+          "VLAN ID",
+          "Subred IPv4",
+          "Dispositivos incluidos",
+          "Acceso permitido"
+        ],
+        "rows": [
+          [
+            "Red Principal (LAN)",
+            "1 (o 10)",
+            "192.168.10.0/24",
+            "PCs, portátiles, móviles propios, NAS",
+            "Internet + iniciar conexión hacia IoT"
+          ],
+          [
+            "Red IoT (Domótica)",
+            "20",
+            "192.168.20.0/24",
+            "Bombillas, enchufes, Smart TV, cámaras, aspirador",
+            "Solo Internet (bloqueada hacia LAN Principal e Invitados)"
+          ],
+          [
+            "Red Invitados (Guest)",
+            "30",
+            "192.168.30.0/24",
+            "Móviles de visitas, dispositivos temporales",
+            "Solo Internet + aislamiento de clientes (Client Isolation)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "configuracion-puertos-trunk-switches-y-aps",
+      "heading": "Cómo llevar las VLANs por cable hasta tus switches y puntos de acceso WiFi",
+      "level": 2,
+      "paragraphs": [
+        "Una vez creadas las tres interfaces y sus servidores DHCP en el Ubiquiti Cloud Gateway Ultra o en el TP-Link Omada ER605, debes transportar esas etiquetas 802.1Q hacia los puntos de acceso WiFi y dispositivos cableados. El puerto del router que baja hacia tu switch gestionable —y el puerto que sube desde el switch hasta cada punto de acceso— debe configurarse como puerto Trunk (o perfil 'All'): la VLAN Principal viaja sin etiqueta (untagged/nativa) y las VLANs 20 y 30 viajan etiquetadas (tagged).",
+        "Para dispositivos IoT que se conectan por cable Ethernet, como un televisor Smart TV, una consola o el puente Philips Hue, configura el puerto concreto del switch en modo Access asignando como PVID y untagged la VLAN 20. El televisor recibirá automáticamente una IP del rango 192.168.20.x sin saber siquiera qué es una VLAN. En el punto de acceso WiFi, crea dos o tres SSID distintos y vincula cada nombre de red con su VLAN ID correspondiente; para IoT suele bastar emitir solo en 2,4 GHz con WPA2."
+      ]
+    },
+    {
+      "id": "reglas-firewall-inter-vlan-y-mdns",
+      "heading": "Reglas de firewall exactas y truco del reflector mDNS para Chromecast y AirPlay",
+      "level": 2,
+      "paragraphs": [
+        "Por defecto, muchos routers como el TP-Link Omada ER605 permiten el tráfico entre todas las VLANs que crean. Si no añades reglas de firewall, la segmentación será puramente estética. Necesitas aplicar reglas de estado (stateful firewall) en la interfaz LAN IN / Gateway ACL con un orden preciso de arriba hacia abajo.",
+        "El problema clásico al aislar una Smart TV en la VLAN 20 aparece al intentar enviar un vídeo desde el móvil (VLAN 10) mediante Chromecast, AirPlay o Spotify Connect, ya que esos protocolos usan paquetes multicast mDNS que no cruzan entre subredes. Para que siga funcionando sin abrir brechas, activa el servicio mDNS Reflector en el router entre la VLAN 10 y la VLAN 20."
+      ],
+      "bullets": [
+        "Regla 1 (Permitir respuestas): Aceptar tráfico con estado Established y Related desde VLAN IoT (20) hacia Principal (10), para que tu móvil pueda controlar los equipos IoT y recibir su respuesta.",
+        "Regla 2 (Aislar IoT): Bloquear (Drop) cualquier conexión nueva iniciada desde VLAN IoT (20) hacia direcciones RFC1918 privadas (192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12), dejando paso únicamente a Internet.",
+        "Regla 3 (Aislar Invitados): Bloquear tráfico desde VLAN 30 hacia el resto de redes locales y activar Client Isolation en el SSID para que los invitados tampoco se vean entre sí."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-implementar-vlans-en-casa",
+      "heading": "Errores típicos que dejan sin internet la red al crear VLANs",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual ocurre al intercalar un switch doméstico no gestionable (como un switch barato de 15 euros) entre el router y un punto de acceso con múltiples VLANs. Aunque algunos switches no gestionables dejan pasar paquetes etiquetados, muchos eliminan la etiqueta 802.1Q o sufren problemas con el tamaño máximo de trama (MTU) y dejan sin DHCP a la red IoT o de invitados.",
+        "Otro tropiezo frecuente es bloquear el acceso a la interfaz web de administración del router (puerto 80/443 y SSH 22) en la propia regla de aislamiento sin dejar una excepción, o colocar la impresora WiFi en la VLAN IoT sin permitir el tráfico desde la VLAN Principal hacia la IP fija de la impresora. Prueba siempre las reglas paso a paso conectando un portátil a cada SSID antes de migrar todos tus enchufes y cámaras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer VLANs reales si solo tengo el router de mi operadora?",
+      "answer": "En la inmensa mayoría de casos no. Los routers de operadora solo ofrecen una red de invitados aislada con opciones fijas, pero no permiten crear múltiples subredes 802.1Q ni configurar reglas personalizadas de firewall entre redes. Deberás poner el router de la operadora en modo bridge y usar un gateway como el Ubiquiti Cloud Gateway Ultra o el TP-Link Omada ER605."
+    },
+    {
+      "question": "¿Si meto las cámaras y bombillas en una VLAN IoT dejarán de funcionar con Alexa o Google Home?",
+      "answer": "No deberían fallar si la VLAN IoT tiene salida normal a Internet, ya que la mayoría de bombillas y altavoces inteligentes se comunican a través de servidores en la nube. Si algún dispositivo requiere control local (como HomeKit, Matter o Chromecast), activa el reflector mDNS entre tu red principal y la VLAN IoT."
+    },
+    {
+      "question": "¿Es obligatorio usar un switch gestionable para segmentar por VLANs?",
+      "answer": "Solo si conectas los puntos de acceso o dispositivos cableados a través de un switch intermedio. Si conectas cada punto de acceso directamente a los puertos LAN configurables de un router multi-puerto como el TP-Link Omada ER605 o el Ubiquiti Cloud Gateway Ultra, puedes gestionar las VLANs directamente desde el router sin switch adicional."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

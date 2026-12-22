@@ -1,0 +1,149 @@
+{
+  "id": 307,
+  "slug": "microcortes-plc-aire-acondicionado-aerotermia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "Microcortes en PLC al encender el aire acondicionado: soluciones",
+  "metaDescription": "Cómo diagnosticar caídas causadas por compresores inverter de climatización y mitigarlas cambiando de circuito o pasando a un enlace coaxial/cableado.",
+  "primaryKeyword": "microcortes plc aire acondicionado",
+  "secondaryKeywords": [
+    "microcortes plc aire acondicionado amazon",
+    "microcortes plc aire acondicionado espana latinoamerica",
+    "tp-link tl-wpa8631p",
+    "tp-link deco px50"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver microcortes plc aire acondicionado paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-WPA8631P",
+    "TP-Link Deco PX50"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "HomePlug AV2 / G.hn + WiFi AC/AX híbrido",
+    "coverageArea": "Instalación eléctrica monofásica o trifásica",
+    "portsSpec": "Enchufe passthrough filtrado + puertos Gigabit RJ45",
+    "keyAlert": "Nunca coloques un filtro EMI o regleta protegida delante del adaptador PLC: bloquearás la propia señal de datos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1188,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los microcortes en adaptadores PLC cuando arranca el aire acondicionado o la aerotermia se producen porque el compresor inverter inyecta ruido eléctrico de alta frecuencia justo en la banda de 2 a 68 MHz que usan los PLC para transmitir datos. Para solucionarlo, cambia el PLC a una toma de otro circuito o fase en el cuadro eléctrico, utiliza modelos con enchufe filtrado passthrough como el TP-Link TL-WPA8631P o migra a un sistema híbrido como el TP-Link Deco PX50, cable Ethernet o MoCA coaxial.",
+  "sections": [
+    {
+      "id": "por-que-inverter-climatizacion-tumba-plc",
+      "heading": "Por qué los compresores inverter y la aerotermia tumban la conexión PLC",
+      "level": 2,
+      "paragraphs": [
+        "Los adaptadores PLC domésticos bajo estándar HomePlug AV2 o G.hn modulan la señal de red sobre el cableado eléctrico de 230 V (o 110/120 V en partes de Latinoamérica) utilizando frecuencias comprendidas entre 2 MHz y 86 MHz. Es un espectro muy sensible a fuentes conmutadas baratas y variadores de frecuencia como los que emplean los equipos modernos de aire acondicionado inverter y bombas de calor de aerotermia.",
+        "Cuando el compresor arranca o modula su velocidad para mantener la temperatura, genera armónicos e impulsos electromagnéticos que viajan por el cableado hasta el cuadro general. Ese ruido eleva el suelo de interferencias por encima de la relación señal-ruido que tolera el módem PLC, obligándolo a renegociar la modulación constantemente y provocando picos de latencia de varios segundos o desconexiones totales del LED de enlace."
+      ],
+      "callout": {
+        "label": "Cómo confirmar al culpable en 5 minutos",
+        "text": "Abre un ping continuo al router (ping 192.168.1.1 -t en Windows) desde un PC conectado al PLC y enciende el aire acondicionado al mínimo de temperatura para forzar el compresor. Si el tiempo de respuesta salta de 3 ms a más de 400 ms o da tiempo de espera agotado justo al arrancar la unidad exterior, la interferencia eléctrica está confirmada."
+      }
+    },
+    {
+      "id": "matriz-interferencias-electricas-soluciones",
+      "heading": "Fuentes de ruido eléctrico habituales y cómo responde cada solución",
+      "level": 2,
+      "paragraphs": [
+        "No todas las interferencias responden igual a los trucos clásicos. Conviene distinguir si el problema viene de compartir la misma línea eléctrica, de usar regletas con supresor de picos o de un cruce entre fases distintas en viviendas con acometida trifásica."
+      ],
+      "table": {
+        "caption": "Impacto de cargas eléctricas en enlaces PLC y soluciones efectivas",
+        "headers": [
+          "Causa del microcorte",
+          "Comportamiento en la red",
+          "Solución aplicable",
+          "Eficacia real"
+        ],
+        "rows": [
+          [
+            "Compresor inverter / Aerotermia en la misma línea",
+            "Cortes continuos o latencia errática mientras trabaja el compresor",
+            "Cambiar el PLC a circuito distinto (alumbrado/otra línea) o instalar filtro en la línea del clima",
+            "Media-alta según aislamiento del cuadro"
+          ],
+          [
+            "PLC enchufado en regleta con filtro EMI/SAI",
+            "Velocidad mínima constante o pérdida total de emparejamiento",
+            "Enchufar el PLC directo a la pared y usar la toma passthrough para la regleta",
+            "Muy alta (elimina atenuación directa)"
+          ],
+          [
+            "Vivienda trifásica (PLC y router en fases L1/L2 distintas)",
+            "Enlace muy débil que cae ante cualquier aparato con motor",
+            "Mover el magnetotérmico a la misma fase o usar acoplador de fases",
+            "Alta si se iguala la fase eléctrica"
+          ],
+          [
+            "Cargadores conmutados o placas de inducción",
+            "Picos breves de pérdida de paquetes al encender el aparato",
+            "Desconectar cargadores defectuosos o pasar a Mesh híbrido PLC+WiFi",
+            "Media-alta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-mitigacion-cuadro-electrico-filtros",
+      "heading": "Ajustes eléctricos y de ubicación para estabilizar tu PLC actual",
+      "level": 2,
+      "paragraphs": [
+        "El primer movimiento gratuito consiste en comprobar el cuadro eléctrico de tu vivienda. Aunque todos los circuitos convergen en el embarrado general, el ruido de un aire acondicionado conectado a su propio magnetotérmico de 20 A o 25 A se atenúa ligeramente si los dos adaptadores PLC operan sobre el mismo circuito de enchufes generales de 16 A, alejados físicamente de la línea dedicada a climatización.",
+        "Si necesitas enchufar otros dispositivos cerca, utiliza adaptadores con toma eléctrica integrada y filtro passthrough como el TP-Link TL-WPA8631P. Ese enchufe frontal incluye un filtro paso bajo que impide que el ruido de una regleta o de un televisor conectado ahí contamine la red eléctrica, mientras deja limpia la entrada principal del PLC. Importante: nunca coloques un filtro supresor entre la pared y el propio PLC, porque borrará tanto el ruido como los datos."
+      ],
+      "bullets": [
+        "Conecta siempre el PLC directamente al enchufe de pared, nunca a un ladrón múltiple ni a un SAI.",
+        "Prueba enchufes distintos de la misma habitación: en instalaciones antiguas, dos paredes opuestas pueden pertenecer a derivaciones eléctricas diferentes.",
+        "Si un electricista instala un filtro supresor de interferencias EMI, debe ir exclusivamente en la alimentación del equipo de climatización, jamás en la línea del PLC."
+      ]
+    },
+    {
+      "id": "cuando-pasar-mesh-hibrido-moca-ethernet",
+      "heading": "Alternativas reales cuando el ruido eléctrico hace inviable el PLC puro",
+      "level": 2,
+      "paragraphs": [
+        "Con equipos de aerotermia de alta potencia o varios splits inverter funcionando simultáneamente en verano e invierno, el cableado eléctrico puede quedar tan saturado de armónicos que ningún ajuste de enchufes consiga estabilidad para videollamadas o gaming. En ese punto, insistir en un PLC convencional solo genera frustración.",
+        "Una vía intermedia interesante es pasar a un sistema Mesh híbrido como el TP-Link Deco PX50, que combina enlace inalámbrico WiFi 6 en 5 GHz con respaldo por línea eléctrica G.hn: si el cableado eléctrico sufre ruido puntual, el tráfico continúa fluyendo por WiFi sin cortar la sesión. Aun así, la solución definitiva ante ruido severo es aprovechar los tubos de antena de TV con adaptadores MoCA sobre cable coaxial o pasar un cable Ethernet Cat 6 hasta el despacho."
+      ]
+    },
+    {
+      "id": "recomendacion-final-segun-instalacion",
+      "heading": "Cómo elegir el camino correcto según tu vivienda",
+      "level": 2,
+      "paragraphs": [
+        "Antes de gastar dinero en hardware nuevo, realiza la prueba del ping continuo encendiendo y apagando cada electrodoméstico sospechoso y probando al menos dos tomas de pared distintas en el salón y el estudio. Si al cambiar de toma el ping se mantiene por debajo de 5 ms sin pérdidas de paquetes mientras el aire acondicionado funciona al máximo, ya has resuelto el problema sin coste.",
+        "Si por el contrario las caídas persisten en toda la vivienda, descarta seguir subiendo de velocidad nominal en PLC (pasar de un AV1000 a un AV2000 no resuelve la interferencia electromagnética en el mismo espectro). Valora si puedes tirar cable Cat 6 aprovechando el tubo corrugado existente, usar MoCA si tienes tomas coaxiales en ambas estancias o desplegar una malla WiFi 6 bien posicionada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un PLC más caro como un AV2000 elimina los cortes del aire acondicionado?",
+      "answer": "No necesariamente. Aunque los modelos AV2000 o G.hn gestionan mejor el espectro y ofrecen mayor margen frente a pérdidas leves gracias a MIMO por toma de tierra, siguen operando sobre el mismo rango de megahercios que ensucia un variador inverter intenso."
+    },
+    {
+      "question": "¿Puedo usar una regleta con protección contra sobretensiones para proteger el PLC?",
+      "answer": "No debes enchufar el PLC a una regleta con filtro o varistores de protección, porque esos componentes interpretan la señal de alta frecuencia del PLC como ruido eléctrico y la atenúan drásticamente. Conecta el PLC directo a la pared y, si es un modelo passthrough como el TP-Link TL-WPA8631P, enchufa la regleta delante."
+    },
+    {
+      "question": "¿Qué diferencia hay entre HomePlug AV2 y G.hn ante interferencias?",
+      "answer": "G.hn (presente en kits modernos como el TP-Link Deco PX50) emplea una corrección de errores más eficiente y canales mejor segmentados que HomePlug AV2, lo que ayuda ante ruido moderado, aunque no es inmune a un compresor inverter muy ruidoso conectado al mismo circuito."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

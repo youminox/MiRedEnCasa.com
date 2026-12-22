@@ -1,0 +1,155 @@
+{
+  "id": 112,
+  "slug": "como-funciona-moca-25-internet-cable-coaxial",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "Cómo funciona MoCA 2.5 para tener 2.5 Gbps por cable coaxial TV",
+  "metaDescription": "Esquema de instalación doméstica paso a paso: compatibilidad con televisión TDT/cable, splitters de 1675 MHz, filtro PoE e incompatibilidad con satélite.",
+  "primaryKeyword": "como funciona moca 2.5 cable coaxial",
+  "secondaryKeywords": [
+    "como funciona moca 2.5 cable coaxial amazon",
+    "como funciona moca 2.5 cable coaxial espana latinoamerica",
+    "screenbeam ecb7250 moca 2.5",
+    "gocoax ma2500d moca 2.5"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver como funciona moca 2.5 cable coaxial paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "ScreenBeam ECB7250 MoCA 2.5",
+    "goCoax MA2500D MoCA 2.5"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "MoCA 2.5 (1125–1675 MHz)",
+    "coverageArea": "Hasta 90 m de cable coaxial RG6/RG59",
+    "portsSpec": "1× o 2× RJ45 2.5GbE + Coaxial F",
+    "keyAlert": "Incompatible con instalaciones activas de TV por satélite (950–2150 MHz) en el mismo cable."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1251,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "MoCA 2.5 aprovecha la infraestructura de cable coaxial de televisión instalada en las paredes de casa para transportar red Ethernet hasta 2,5 Gbps reales con una latencia inferior a 4 milisegundos. Modula los datos en frecuencias altas (1125 a 1675 MHz) que conviven sin interferencias con la TDT o televisión por cable tradicional, superando de forma abrumadora a los PLC eléctricos y a los repetidores WiFi siempre que uses divisores (splitters) compatibles hasta 1675 MHz.",
+  "sections": [
+    {
+      "id": "que-es-moca-25-y-por-que-supera-plc-wifi",
+      "heading": "Qué es MoCA 2.5 y por qué supera en estabilidad a cualquier PLC o repetidor",
+      "level": 2,
+      "paragraphs": [
+        "MoCA (Multimedia over Coax Alliance) es un estándar diseñado específicamente para enviar paquetes Ethernet por el cable coaxial RG6 o RG59 de antena ya empotrado en dormitorios y salones. A diferencia de los adaptadores PLC que usan los cables eléctricos —expuestos a picos de electrodomésticos, regletas y saltos entre fases—, el coaxial incorpora una malla blindada frente a interferencias externas.",
+        "La versión MoCA 2.5 enlaza hasta cinco canales de 100 MHz para alcanzar un caudal agregado de 2,5 Gbps reales en condiciones domésticas, frente a los 200-450 Mbps habituales de un buen PLC. Equipos de referencia como el ScreenBeam ECB7250 o el goCoax MA2500D equipan puertos Ethernet 2.5GbE para que ese ancho de banda pase íntegro hacia tu PC, consola o nodo Mesh sin cuellos de botella."
+      ],
+      "table": {
+        "caption": "Comparativa de tecnologías para llevar red entre habitaciones sin pasar cable Ethernet",
+        "headers": [
+          "Tecnología",
+          "Velocidad real típica",
+          "Latencia añadida",
+          "Sensibilidad al ruido",
+          "Requisito principal"
+        ],
+        "rows": [
+          [
+            "MoCA 2.5 (coaxial)",
+            "1.800 – 2.500 Mbps",
+            "2 – 4 ms",
+            "Muy baja (cable blindado)",
+            "Toma coaxial continua + splitter 1675 MHz"
+          ],
+          [
+            "PLC G.hn / AV2 (eléctrico)",
+            "150 – 450 Mbps",
+            "5 – 18 ms (con jitter)",
+            "Alta (motores, cargadores)",
+            "Misma fase eléctrica sin regletas con filtro"
+          ],
+          [
+            "Mesh WiFi Doble Banda",
+            "220 – 380 Mbps",
+            "4 – 12 ms",
+            "Media-Alta (muros, vecinos)",
+            "Cobertura aceptable entre nodos"
+          ],
+          [
+            "Cable Ethernet Cat 6",
+            "1.000 – 10.000 Mbps",
+            "< 0,5 ms",
+            "Nula",
+            "Obra o tubo libre para pasar el cable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "convivencia-frecuencias-tdt-cable-satelite",
+      "heading": "Frecuencias de trabajo: compatible con TDT y cable, incompatible con satélite",
+      "level": 2,
+      "paragraphs": [
+        "El secreto para que internet y la televisión viajen a la vez por el mismo cable coaxial sin pisarse está en el reparto de frecuencias. La televisión terrestre TDT (DVB-T/T2) ocupa la franja entre 470 y 694 MHz (hasta 862 MHz en instalaciones antiguas), mientras que los operadores de fibra-coaxial HFC (DOCSIS 3.0 y primeros canales 3.1) trabajan por debajo de 1002 MHz.",
+        "MoCA 2.5 (Band D extendida) opera por encima, entre 1125 y 1675 MHz. Gracias a esa separación, un adaptador como el goCoax MA2500D o el ScreenBeam ECB7250 ofrece un puerto coaxial de entrada y otro de paso TV/STB para conectar el televisor sin perder canales. En cambio, la televisión por satélite (LNB de antena parabólica comunitaria o individual) baja por el coaxial entre 950 y 2150 MHz: choca frontalmente con MoCA y anula el servicio si comparten cable."
+      ],
+      "callout": {
+        "label": "Alerta en comunidades con parabólica",
+        "text": "Si tu toma de pared mezcla TDT + satélite en un único cable, no puedes inyectar MoCA 2.5 directamente. Solo funcionará si desconectas la bajada comunitaria en el PAU de tu entrada para aislar tu red coaxial interna o si la instalación de satélite no comparte ese cable."
+      }
+    },
+    {
+      "id": "esquema-instalacion-domestica-paso-a-paso",
+      "heading": "Esquema de instalación doméstica paso a paso (fibra o cable)",
+      "level": 2,
+      "paragraphs": [
+        "Necesitarás como mínimo dos adaptadores MoCA 2.5 (salvo que tu router de operador ya integre MoCA nativo, algo poco común en España y más habitual en algunos operadores norteamericanos). El montaje físico sigue un esquema sencillo en estrella:",
+        "En la habitación del router principal conectas un cable Ethernet desde un puerto LAN libre (idealmente de 2,5 Gbps si tu router lo tiene) al puerto RJ45 del primer adaptador MoCA, y su puerto coaxial a la toma TV de la pared mediante un latiguillo RG6 corto con conectores F roscados. En la habitación lejana conectas la toma TV de la pared al segundo adaptador MoCA y de su puerto RJ45 sacas el cable directo a tu PC, consola o punto de acceso WiFi."
+      ],
+      "bullets": [
+        "1. Localiza el PAU o caja de telecomunicaciones de la entrada de tu casa donde se reparte el coaxial hacia las habitaciones.",
+        "2. Verifica la etiqueta de frecuencias del repartidor (splitter): si pone '5–1000 MHz' o '5–862 MHz', debes sustituirlo por un splitter MoCA 2.5 certificado de 5–1675 MHz o 5–2500 MHz.",
+        "3. Comprueba que las tomas de pared no lleven condensadores bloqueadores antiguos o atenuadores excesivos si tienes tomas en cascada."
+      ]
+    },
+    {
+      "id": "filtro-poe-seguridad-y-topologias-coaxial",
+      "heading": "El papel obligatorio del filtro PoE y el cifrado MPS",
+      "level": 2,
+      "paragraphs": [
+        "Si el cable coaxial de tu vivienda sigue conectado al repartidor comunitario del edificio o a la acometida exterior de un operador de cable HFC, existe un riesgo real: la señal MoCA de alta frecuencia puede salir hacia los pisos vecinos. Eso provoca que otro vecino con MoCA pueda enlazarse a tu red local o que degrades la calidad de la señal del operador.",
+        "La solución cuesta menos de diez euros: instalar un filtro MoCA PoE (Point of Entry) de paso bajo con atenuación de 70 dB justo antes del splitter principal de entrada de tu casa. Este cilindro metálico deja pasar las frecuencias de TDT y cable por debajo de 1000 MHz, pero rebota hacia dentro la banda MoCA de 1125–1675 MHz, mejorando incluso la intensidad de señal en tus propias habitaciones. Además, activa el cifrado de privacidad (botón MPS o interfaz web) en ambos adaptadores."
+      ]
+    },
+    {
+      "id": "eleccion-adaptadores-y-cuando-vale-la-pena",
+      "heading": "Qué adaptador elegir y cuándo merece la pena invertir en MoCA 2.5",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el ScreenBeam ECB7250 como el goCoax MA2500D emplean chipsets MaxLinear MoCA 2.5 con puerto Ethernet 2.5GbE y admiten hasta 16 nodos en la misma red coaxial. La diferencia práctica suele estar en el precio y disponibilidad regional: el goCoax MA2500D destaca por su excelente relación coste-prestaciones y bajo consumo en Amazon, mientras el ScreenBeam ECB7250 suele encontrarse en kits de dos unidades listos para conectar.",
+        "Invertir en una pareja MoCA 2.5 resulta imbatible en pisos con fibra simétrica de 600 Mbps o 1 Gbps donde pasar cable Ethernet por los tubos de luz es imposible, pero hay una toma coaxial de antena en el despacho y en el salón. Con latencia fija de ~3 ms, soporta juego competitivo y backhaul cableado para sistemas WiFi Mesh sin perder velocidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona MoCA 2.5 si uso fibra óptica y no tengo televisión por cable contratada?",
+      "answer": "Sí, funciona perfectamente e incluso es el mejor escenario. El cable coaxial de antena TDT que ya recorre tus paredes no necesita tener internet contratado por cable para que MoCA 2.5 envíe datos de un adaptador a otro; solo requiere continuidad física entre las tomas a través del splitter de casa."
+    },
+    {
+      "question": "¿Cuántos adaptadores MoCA puedo conectar en una misma vivienda?",
+      "answer": "El estándar MoCA 2.5 soporta hasta 16 nodos activos compartiendo el mismo árbol coaxial (un adaptador junto al router y hasta 15 repartidos por dormitorios o plantas). Ten en cuenta que los 2,5 Gbps reales constituyen el ancho de banda total compartido entre todos los nodos simultáneamente."
+    },
+    {
+      "question": "¿Qué ocurre si mi instalación de casa tiene tomas TV-R-SAT antiguas?",
+      "answer": "Muchas tomas empotradas de paso o finales incorporan filtros internos que separan la salida TV (hasta 862 MHz) de la salida SAT (950–2150 MHz). En esas cajas, la banda MoCA (1125–1675 MHz) sale por el conector de satélite o queda atenuada si pasa por múltiples tomas en cascada; conviene probar en la toma directa o sustituir el mecanismo por una toma terminal de banda ancha."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

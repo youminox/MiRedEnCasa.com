@@ -1,0 +1,256 @@
+{
+  "id": 177,
+  "slug": "gl-inet-beryl-ax-vs-slate-ax-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "routers-wifi",
+  "title": "GL.iNet Beryl AX vs Slate AX: mejor router portátil VPN",
+  "metaDescription": "Comparativa directa entre GL.iNet Beryl AX (MT3000) y Slate AX (AXT1800): velocidad WireGuard, puerto 2.5G, tamaño en maleta y autonomía USB-C.",
+  "primaryKeyword": "gl.inet beryl ax vs slate ax",
+  "secondaryKeywords": [
+    "gl.inet beryl ax vs slate ax amazon",
+    "gl.inet beryl ax vs slate ax espana latinoamerica",
+    "gl.inet gl-mt3000 beryl ax",
+    "gl.inet gl-axt1800 slate ax"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) en español para gl.inet beryl ax vs slate ax con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "GL.iNet GL-MT3000 Beryl AX",
+    "GL.iNet GL-AXT1800 Slate AX",
+    "GL.iNet GL-MT6000 Flint 2"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 AX3000 (Beryl) vs AX1800 (Slate)",
+    "coverageArea": "Hoteles, apartamentos y oficinas",
+    "portsSpec": "2.5G WAN + 1G LAN vs 1G WAN + 2× 1G LAN",
+    "keyAlert": "Slate AX alcanza ~550 Mbps en WireGuard pero exige USB-C 5V/4A; Beryl AX llega a ~300 Mbps con 5V/3A."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1426,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El GL.iNet Beryl AX (GL-MT3000) es la compra más equilibrada para viajar: es más compacto, ligero y barato, suma puerto WAN 2.5G con WiFi 6 AX3000 (160 MHz) y funciona con cargadores USB-C de 5V/3A. El GL.iNet Slate AX (GL-AXT1800) solo merece la pena si necesitas exprimir WireGuard hasta ~550 Mbps, requieres dos puertos LAN físicos o usas su ranura microSD.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: GL.iNet Beryl AX vs Slate AX y alternativas OpenWrt",
+    "headers": [
+      "Especificación",
+      "Beryl AX (MT3000)",
+      "Slate AX (AXT1800)",
+      "TP-Link TL-WR1502X",
+      "Flint 2 (MT6000)"
+    ],
+    "rows": [
+      [
+        "WiFi",
+        "AX3000 (160 MHz)",
+        "AX1800 (80 MHz)",
+        "AX1500 (80 MHz)",
+        "AX6000 (160 MHz)"
+      ],
+      [
+        "Procesador",
+        "MediaTek 2× 1.3 GHz",
+        "Qualcomm 4× 1.2 GHz",
+        "Dual-Core 1.0 GHz",
+        "Filogic 4× 2.0 GHz"
+      ],
+      [
+        "Puertos Ethernet",
+        "1× 2.5G + 1× 1G",
+        "1× 1G + 2× 1G LAN",
+        "1× 1G + 1× 1G",
+        "2× 2.5G + 4× 1G"
+      ],
+      [
+        "WireGuard máx.",
+        "~300 Mbps",
+        "~550 Mbps",
+        "~150 Mbps",
+        "~900 Mbps"
+      ],
+      [
+        "microSD / Energía",
+        "No / USB-C 5V/3A",
+        "Sí / USB-C 5V/4A",
+        "No / USB-C 5V/3A",
+        "No / DC 12V/4A"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "GL.iNet GL-MT3000 (Beryl AX)",
+      "badge": "🏆 Mejor Router de Viaje",
+      "bestFor": "Viajeros frecuentes y uso con cargadores o powerbanks USB-C",
+      "wifiStandard": "WiFi 6 AX3000 (2402 + 574 Mbps, 160 MHz)",
+      "coverageArea": "Apartamento hasta 90 m²",
+      "portsSpec": "1× WAN 2.5GbE + 1× LAN 1GbE + USB 3.0",
+      "priceRange": "85–105 € / $85–$109",
+      "keySpecs": [
+        "MediaTek MT7981B Dual-Core 1.3 GHz y 512 MB RAM",
+        "WireGuard hasta 300 Mbps y OpenVPN hasta 150 Mbps",
+        "Interruptor lateral físico para Kill Switch VPN",
+        "Alimentación USB-C 5V/3A compatible con portátiles"
+      ],
+      "pros": [
+        "Más ligero (184 g) y pequeño en la mochila",
+        "Puerto WAN 2.5G y canales de 160 MHz en 5 GHz",
+        "Bajo consumo térmico y tolerante con powerbanks"
+      ],
+      "cons": [
+        "Solo incluye 1 puerto LAN Gigabit",
+        "Sin ranura para tarjetas microSD"
+      ],
+      "analysis": "El GL.iNet GL-MT3000 Beryl AX es el punto dulce actual en routers portátiles con OpenWrt. Su chip MediaTek Filogic 820 consume apenas 5V/3A, lo que permite alimentarlo desde el USB-C de un portátil o una batería externa estándar sin reinicios bajo carga VPN. En red local supera al Slate AX gracias al canal de 160 MHz en 5 GHz (AX3000) y al puerto WAN de 2.5 Gbps, perfecto para apartamentos con fibra rápida. Sus ~300 Mbps en WireGuard cubren sobradamente videollamadas 4K y escritorio remoto desde redes WiFi de hoteles, manteniendo AdGuard Home y botón físico lateral de bloqueo VPN.",
+      "queryES": "GL.iNet GL-MT3000 Beryl AX",
+      "queryUS": "GL.iNet GL-MT3000 Beryl AX"
+    },
+    {
+      "name": "GL.iNet GL-AXT1800 (Slate AX)",
+      "badge": "⚡ Rey en WireGuard y Puertos",
+      "bestFor": "Máxima velocidad WireGuard (550 Mbps) y dos equipos por cable",
+      "wifiStandard": "WiFi 6 AX1800 (1201 + 574 Mbps, 80 MHz)",
+      "coverageArea": "Vivienda o suite hasta 110 m²",
+      "portsSpec": "1× WAN 1GbE + 2× LAN 1GbE + USB 3.0 + microSD",
+      "priceRange": "115–139 € / $119–$139",
+      "keySpecs": [
+        "Qualcomm IPQ6000 Quad-Core 1.2 GHz y 512 MB RAM",
+        "WireGuard sostenido hasta 550 Mbps reales",
+        "Ranura microSD (hasta 512 GB) para archivos SMB/DLNA",
+        "Dos puertos LAN Gigabit independientes"
+      ],
+      "pros": [
+        "Casi duplica la velocidad WireGuard del Beryl AX (~550 Mbps)",
+        "Dos bocas LAN Gigabit para PC y consola o teléfono VoIP",
+        "Lector microSD integrado sin ocupar el puerto USB"
+      ],
+      "cons": [
+        "Exige fuente USB-C de 5V/4A (difícil en powerbanks)",
+        "Más voluminoso (245 g) y ventilador más audible"
+      ],
+      "analysis": "El GL.iNet GL-AXT1800 Slate AX apuesta por un procesador Qualcomm de cuatro núcleos enfocado al cifrado rápido y a la conectividad cableada múltiple. Mientras los routers de bolsillo suelen frenar en 250–300 Mbps bajo túnel VPN, el Slate AX alcanza unos 550 Mbps en WireGuard manteniendo latencia estable con varios equipos simultáneos. Sus dos puertos LAN Gigabit facilitan conectar portátil de trabajo y televisor o teléfono IP por cable, y la ranura microSD sirve como pequeño NAS de viaje. Su peaje es el tamaño mayor y la exigencia de 5V/4A, que obliga casi siempre a usar su cargador de pared.",
+      "queryES": "GL.iNet GL-AXT1800 Slate AX",
+      "queryUS": "GL.iNet GL-AXT1800 Slate AX"
+    },
+    {
+      "name": "TP-Link TL-WR1502X",
+      "badge": "💸 Alternativa Económica",
+      "bestFor": "Presupuestos ajustados sin necesidad de OpenWrt avanzado",
+      "wifiStandard": "WiFi 6 AX1500 (1201 + 300 Mbps)",
+      "coverageArea": "Habitación de hotel hasta 60 m²",
+      "portsSpec": "1× WAN 1GbE + 1× LAN 1GbE + USB 2.0",
+      "priceRange": "55–69 € / $55–$65",
+      "keySpecs": [
+        "Cliente/servidor WireGuard y OpenVPN integrado",
+        "Cuerpo compacto sin antenas externas desplegables",
+        "Modos Router, Hotspot WISP y Punto de Acceso",
+        "Gestión simplificada vía app Tether"
+      ],
+      "pros": [
+        "Cuesta entre 30 y 50 € menos que los GL.iNet",
+        "Muy limpio en la mochila sin antenas que se enganchen"
+      ],
+      "cons": [
+        "Firmware cerrado sin personalización OpenWrt ni AdGuard",
+        "VPN más modesta (~150 Mbps WireGuard) y USB 2.0"
+      ],
+      "analysis": "El TP-Link TL-WR1502X ofrece una solución portátil económica para aislar tus dispositivos en redes públicas y conectar por WireGuard básico. Aunque atraviesa portales cautivos de hoteles y cabe en cualquier bolsillo sin antenas sobresalientes, queda lejos de GL.iNet en potencia VPN, velocidad USB y libertad de software OpenWrt.",
+      "queryES": "TP-Link TL-WR1502X",
+      "queryUS": "TP-Link TL-WR1502X"
+    },
+    {
+      "name": "GL.iNet GL-MT6000 (Flint 2)",
+      "badge": "🏠 Mejor Servidor VPN Base",
+      "bestFor": "Router doméstico que actúa como servidor WireGuard para tu viaje",
+      "wifiStandard": "WiFi 6 AX6000 (4804 + 1148 Mbps)",
+      "coverageArea": "Casa completa hasta 200 m²",
+      "portsSpec": "2× 2.5GbE + 4× 1GbE + USB 3.0",
+      "priceRange": "140–165 € / $145–$169",
+      "keySpecs": [
+        "CPU MediaTek Filogic 830 Quad-Core 2.0 GHz y 1 GB RAM",
+        "WireGuard bidireccional hasta ~900 Mbps",
+        "OpenWrt nativo con 8 GB de almacenamiento eMMC",
+        "Doble puerto 2.5GbE para fibra Multi-Gigabit"
+      ],
+      "pros": [
+        "Pareja ideal en casa para dar salida VPN rápida al Beryl AX o Slate AX",
+        "Cobertura y potencia sobradas como router principal"
+      ],
+      "cons": [
+        "Router de sobremesa grande; no es portátil",
+        "Sin radio de 6 GHz (es WiFi 6)"
+      ],
+      "analysis": "El GL.iNet GL-MT6000 (Flint 2) no va en la maleta, pero es el complemento clave si quieres conectarte desde el hotel a la IP de tu hogar por WireGuard sin cuellos de botella. Al cifrar hasta 900 Mbps en tu casa, garantiza que tu Beryl AX o Slate AX aprovechen toda la subida de tu fibra doméstica.",
+      "queryES": "GL.iNet GL-MT6000 Flint 2",
+      "queryUS": "GL.iNet GL-MT6000 Flint 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-chipset-vpn-wireguard",
+      "heading": "MediaTek vs Qualcomm: rendimiento real en WireGuard y OpenVPN",
+      "level": 2,
+      "paragraphs": [
+        "El Beryl AX utiliza un MediaTek MT7981B de doble núcleo muy eficiente térmicamente, entregando ~300 Mbps en WireGuard y ~150 Mbps en OpenVPN. El Slate AX monta un Qualcomm IPQ6000 de cuatro núcleos que escala hasta ~550 Mbps en WireGuard, aunque en OpenVPN ronda los ~120 Mbps.",
+        "La ventaja del Slate AX es decisiva solo si trabajas con WireGuard en alojamientos con fibra superior a 300 Mbps; en WiFi de hotel típico (50–150 Mbps), ambos rinden igual."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si te conectas desde hoteles con WiFi compartido por debajo de 200 Mbps, la velocidad extra en WireGuard del Slate AX quedará desaprovechada frente a la portabilidad del Beryl AX."
+      }
+    },
+    {
+      "id": "puertos-wifi-y-alimentacion-viaje",
+      "heading": "Puertos Ethernet, WiFi 160 MHz y exigencia eléctrica USB-C",
+      "level": 2,
+      "paragraphs": [
+        "En conexiones físicas, el Beryl AX ofrece 1 WAN 2.5G + 1 LAN 1G y WiFi AX3000 a 160 MHz. El Slate AX se queda en puertos 1G y WiFi AX1800, pero añade un segundo puerto LAN y lector microSD.",
+        "En energía gana el Beryl AX: pide 5V/3A y arranca con cargadores de móvil o powerbanks corrientes, mientras que el Slate AX exige 5V/4A y suele reiniciarse si no usas su transformador de pared."
+      ]
+    },
+    {
+      "id": "firmware-portales-cautivos-y-seguridad",
+      "heading": "Portales cautivos de hoteles, Kill Switch y AdGuard Home",
+      "level": 2,
+      "paragraphs": [
+        "Ambos ejecutan el mismo firmware GL.iNet sobre OpenWrt: permiten clonar direcciones MAC para superar portales cautivos en segundos, compartir datos 4G/5G por USB desde el móvil y filtrar rastreadores con AdGuard Home.",
+        "También integran el botón deslizante lateral configurable como interruptor físico de VPN con bloqueo Kill Switch para impedir fugas de IP real si cae el enlace del hotel."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre GL.iNet Beryl AX y Slate AX según tu viaje",
+    "paragraphs": [
+      "Elige el GL.iNet Beryl AX (GL-MT3000) si buscas el menor peso, precio más contenido y compatibilidad con cualquier cargador o batería externa USB-C. Sus ~300 Mbps en WireGuard bastan para teletrabajo exigente y su WAN 2.5G alarga su vida útil.",
+      "Elige el GL.iNet Slate AX (GL-AXT1800) si teletrabajas desde pisos con fibra rápida y necesitas superar 500 Mbps en WireGuard, si enchufas dos equipos por cable a la vez o si llevas archivos en tarjeta microSD.",
+      "Recuerda que el túnel VPN siempre va al ritmo del enlace más lento: si montas servidor en casa, acompáñalo de una buena subida de fibra o un router base como el Flint 2."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál atraviesa mejor los portales cautivos de hoteles: Beryl AX o Slate AX?",
+      "answer": "Ambos se comportan exactamente igual porque ejecutan el mismo sistema GL.iNet sobre OpenWrt. Puedes conectarlos en modo Repetidor al WiFi del hotel, autenticarte desde el móvil o clonar la MAC de un dispositivo ya conectado."
+    },
+    {
+      "question": "¿Puedo alimentar el Slate AX con una batería externa (powerbank)?",
+      "answer": "Cuesta mucho encontrar una compatible porque pide 5V/4A (20W en carril de 5V), y la mayoría de powerbanks limitan los 5V a 3A. El Beryl AX trabaja a 5V/3A y funciona sin problemas con baterías estándar."
+    },
+    {
+      "question": "¿Incluyen suscripción VPN gratuita o hay que contratar una aparte?",
+      "answer": "No incluyen suscripción comercial de regalo, pero traen clientes WireGuard y OpenVPN listos para Mullvad, ProtonVPN, NordVPN o Surfshark, además de permitir crear tu propio servidor gratuito en casa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

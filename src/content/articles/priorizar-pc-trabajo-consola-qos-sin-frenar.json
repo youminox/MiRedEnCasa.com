@@ -1,0 +1,155 @@
+{
+  "id": 312,
+  "slug": "priorizar-pc-trabajo-consola-qos-sin-frenar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "Cómo configurar QoS para priorizar teletrabajo o gaming sin frenar",
+  "metaDescription": "Errores comunes al activar QoS clásico (que desactiva la aceleración por hardware NAT y limita fibra de 1 Gbps) y cuándo usar QoS Adaptativo.",
+  "primaryKeyword": "configurar qos priorizar gaming teletrabajo",
+  "secondaryKeywords": [
+    "configurar qos priorizar gaming teletrabajo amazon",
+    "configurar qos priorizar gaming teletrabajo espana latinoamerica",
+    "asus rt-ax86u pro",
+    "asus rog rapture gt-ax6000"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver configurar qos priorizar gaming teletrabajo paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "ASUS RT-AX86U Pro",
+    "ASUS ROG Rapture GT-AX6000"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "QoS Adaptativo / SQM CAKE / CTF",
+    "coverageArea": "Fibra 300 Mbps a 2.5 Gbps en casa",
+    "portsSpec": "Aceleración NAT Hardware + Prioridad",
+    "keyAlert": "QoS tradicional suele capar líneas de 1 Gbps a 250–350 Mbps."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1249,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para configurar qos priorizar gaming teletrabajo sin hundir tu velocidad de fibra, evita activar el QoS tradicional basado en límites de ancho de banda si tienes más de 300 Mbps: este modo deshabilita la aceleración NAT por hardware (CTF/Flow Cache) y obliga a la CPU del router a procesar cada paquete, frenando conexiones de 1 Gbps a unos 300 Mbps. Usa QoS Adaptativo o activa SQM solo en enlaces asimétricos o saturados.",
+  "sections": [
+    {
+      "id": "por-que-el-qos-clasico-frena-la-fibra-de-1-gbps",
+      "heading": "Por qué el QoS tradicional hunde la velocidad de tu fibra simétrica",
+      "level": 2,
+      "paragraphs": [
+        "En condiciones normales, un router moderno mueve gigabits por segundo casi sin esfuerzo gracias a la aceleración NAT por hardware (conocida como Cut-Through Forwarding, Flow Acceleration o Hardware Offload). Ese circuito especializado envía los paquetes directamente entre los puertos WAN y LAN saltándose el procesador principal.",
+        "El problema empieza cuando marcas la casilla de QoS clásico (Tradicional o por reglas de usuario). Para inspeccionar puertos, limitar descargas de un móvil o reservar megas por IP, el firmware necesita desactivar la aceleración por hardware y pasar el 100 % del tráfico por la CPU. En routers domésticos de operadora o modelos económicos de doble núcleo, esa carga dispara el uso de CPU al 100 % y recorta una línea de 1.000 Mbps a apenas 250–400 Mbps reales."
+      ],
+      "table": {
+        "caption": "Comportamiento de los distintos modos de QoS en conexiones domésticas",
+        "headers": [
+          "Tipo de QoS",
+          "Impacto en Hardware Offload",
+          "Techo aproximado en router medio",
+          "Cuándo conviene activarlo"
+        ],
+        "rows": [
+          [
+            "Desactivado (Por defecto)",
+            "Aceleración NAT activa al 100 %",
+            "940 Mbps (GbE) / 2.35 Gbps (2.5G)",
+            "Fibra simétrica >=600 Mbps sin saturación continua"
+          ],
+          [
+            "QoS Tradicional (Límites manuales)",
+            "Desactiva aceleración NAT",
+            "200–450 Mbps según CPU",
+            "Solo conexiones ADSL/cable <150 Mbps con subida lenta"
+          ],
+          [
+            "QoS Adaptativo (DPI / Trend Micro / Asus)",
+            "Mantiene gran parte del flujo acelerado",
+            "850–940 Mbps en CPUs Quad-Core 2.0 GHz",
+            "Hogares con descargas masivas + Teams/Zoom o gaming"
+          ],
+          [
+            "SQM (CAKE / fq_codel)",
+            "Gestionado por CPU (sin offload)",
+            "300–900 Mbps según potencia del router",
+            "Conexiones con bufferbloat alto (<500 Mbps)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-necesitas-qos-y-cuando-es-mejor-apagarlo",
+      "heading": "Cuándo necesitas QoS de verdad y cuándo estorba más que ayuda",
+      "level": 2,
+      "paragraphs": [
+        "La prioridad de paquetes solo actúa cuando la tubería está llena al 100 %. Si tienes fibra simétrica de 600 Mbps o 1 Gbps y alguien ve Netflix en 4K (unos 25 Mbps) mientras tú estás en una videollamada de Teams (3 Mbps) o jugando online (menos de 1 Mbps), sobra más del 90 % del caudal. En ese escenario, activar QoS no reduce tu ping ni un solo milisegundo y puede crear cuellos de botella.",
+        "El QoS resulta decisivo en dos situaciones concretas: primero, cuando descargas juegos de 100 GB en Steam, PlayStation o Xbox a máxima velocidad y esa descarga satura la cola de entrada provocando bufferbloat; segundo, en conexiones HFC (cable coaxial), ADSL o 4G/5G donde la velocidad de subida es escasa (entre 10 y 50 Mbps) y una copia en la nube de Google Drive o iCloud ahoga la voz de tus reuniones."
+      ],
+      "callout": {
+        "label": "Alternativa sin penalizar el router",
+        "text": "Si tu único problema ocurre cuando descargas en Steam, Battle.net o Xbox en el PC de casa, limita la descarga directamente dentro del lanzador (por ejemplo a 500 Mbps en una fibra de 1 Gbps). Evitas saturar el router sin sacrificar el NAT por hardware."
+      }
+    },
+    {
+      "id": "como-configurar-qos-adaptativo-sin-perder-velocidad",
+      "heading": "Cómo configurar QoS Adaptativo y prioridad por dispositivo",
+      "level": 2,
+      "paragraphs": [
+        "Los routers con procesadores potentes de cuatro núcleos a 2.0 GHz, como el ASUS RT-AX86U Pro o el ASUS ROG Rapture GT-AX6000, incorporan QoS Adaptativo basado en inspección inteligente de tráfico y perfiles de prioridad. En lugar de capar a ciegas tu ancho de banda global, clasifica en tiempo real los flujos de voz, videollamada y juegos por delante de las descargas P2P o actualizaciones.",
+        "Además, permiten marcar un dispositivo concreto —tu portátil de trabajo o tu consola conectada por cable— con prioridad máxima sin estrangular el caudal total de la vivienda cuando ese equipo no está consumiendo."
+      ],
+      "bullets": [
+        "Entra en el panel del router y localiza la sección «QoS» o «Gestión de tráfico».",
+        "Elige «QoS Adaptativo» (o «Prioridad de dispositivo» en marcas como TP-Link) y descarta el modo «Tradicional» si tienes fibra rápida.",
+        "En ancho de banda manual, introduce el 90-95 % de tu velocidad real medida por cable (por ejemplo, 880 Mbps en fibra de 1 Gbps) para que el algoritmo controle la cola antes de que lo haga la ONT de la operadora.",
+        "Arrastra las categorías «Trabajo desde casa» (Teams, Zoom, Meet) y «Juegos» al primer nivel, dejando «Transferencia de archivos» al final."
+      ]
+    },
+    {
+      "id": "que-es-el-bufferbloat-y-como-medirlo-antes-de-tocar-nada",
+      "heading": "Mide tu bufferbloat antes y después de tocar el QoS",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar opciones de QoS a ciegas sin medir resultados es el motivo por el que mucha gente acaba con la mitad de velocidad. La métrica clave que debes vigilar no es el ping en reposo, sino el ping bajo carga (bufferbloat): cuántos milisegundos sube tu latencia mientras la línea descarga o sube datos al máximo.",
+        "Para comprobarlo, conecta tu ordenador por cable Ethernet Cat 6 al router, cierra descargas y realiza la prueba de Bufferbloat en Waveform desde el navegador. Una red sana sin saturación ni colas inflamadas obtiene nota A o A+, con un aumento inferior a +15 ms bajo carga. Si ves picos de +120 ms al subir archivos, activa el límite de subida al 90 % en tu QoS Adaptativo o SQM y repite el test: verás caer la latencia bajo carga a menos de 10 ms manteniendo la estabilidad de tus llamadas."
+      ]
+    },
+    {
+      "id": "regla-de-oro-cable-antes-que-qos-para-teletrabajo-y-gaming",
+      "heading": "Cable Ethernet primero, QoS después",
+      "level": 2,
+      "paragraphs": [
+        "Ningún algoritmo de priorización en el router puede arreglar una mala conexión WiFi entre tu escritorio y el salón. Si sufres cortes en videollamadas o tirones en consola mientras juegas por WiFi en 2.4 GHz o a través de dos muros en 5 GHz, el retardo ocurre en el aire por retransmisiones de paquetes, no en el reparto de megas de tu fibra."
+      ],
+      "bullets": [
+        "Conecta siempre el PC de teletrabajo y la consola principal por cable Ethernet RJ45 antes de configurar QoS.",
+        "Si es imposible tirar cable, usa un sistema Mesh con puerto Ethernet en el nodo satélite cercano o banda dedicada de 5/6 GHz.",
+        "Tras activar cualquier perfil de QoS, haz un test de velocidad por cable: si tu fibra de 1 Gbps cae por debajo de 650 Mbps, tu router carece de potencia para QoS en esa línea y te conviene desactivarlo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Activar QoS reduce mi ping base en juegos online?",
+      "answer": "No reduce el ping mínimo que marca la ruta de fibra hasta el servidor del juego. Lo que hace un buen QoS es impedir que el ping se dispare de 20 ms a 180 ms cuando otra persona en casa empieza una descarga grande, sube fotos a la nube o reproduce vídeos pesados."
+    },
+    {
+      "question": "¿Por qué al activar QoS en mi router TP-Link o ASUS mi fibra de 1 Gbps baja a 300 Mbps?",
+      "answer": "Porque los modos de QoS clásico o algunos controles parentales profundos desactivan la aceleración NAT por hardware (CTF/Cut-Through Forwarding). Al pasar todos los paquetes por la CPU principal del router, procesadores modestos tocan techo alrededor de 250–400 Mbps."
+    },
+    {
+      "question": "¿Qué porcentaje de velocidad debo poner al configurar SQM o QoS manual?",
+      "answer": "Introduce entre el 85 % y el 95 % de la velocidad real medida por cable sin carga, especialmente en la subida si usas cable coaxial o líneas asimétricas. Así obligas a que la cola inteligente se forme dentro de tu router y no en el equipo saturado de tu operadora."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

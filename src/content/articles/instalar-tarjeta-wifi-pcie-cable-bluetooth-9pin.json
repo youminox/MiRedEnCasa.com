@@ -1,0 +1,145 @@
+{
+  "id": 94,
+  "slug": "instalar-tarjeta-wifi-pcie-cable-bluetooth-9pin",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "adaptadores-tarjetas-red",
+  "title": "Cómo instalar una tarjeta WiFi PCIe y conectar el cable Bluetooth",
+  "metaDescription": "Guía paso a paso: en qué ranura PCIe encajarla, por qué el WiFi funciona sin el cable F_USB pero el Bluetooth no y cómo orientar las antenas.",
+  "primaryKeyword": "instalar tarjeta wifi pcie cable bluetooth",
+  "secondaryKeywords": [
+    "instalar tarjeta wifi pcie cable bluetooth amazon",
+    "instalar tarjeta wifi pcie cable bluetooth espana latinoamerica",
+    "tp-link archer txe75e",
+    "tp-link archer tbe550e"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver instalar tarjeta wifi pcie cable bluetooth paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer TXE75E",
+    "TP-Link Archer TBE550E"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6E / WiFi 7 PCIe x1 + USB 9-pin",
+    "coverageArea": "Sobremesa (antenas externas con base magnética)",
+    "portsSpec": "PCIe x1/x4/x16 + Cabezal placa F_USB 2.0 (9 pines)",
+    "keyAlert": "Sin el cable USB de 9 pines conectado a la placa base, el WiFi funcionará perfecto pero el Bluetooth no aparecerá jamás."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1203,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las tarjetas WiFi PCIe modernas (como la TP-Link Archer TXE75E o la Archer TBE550E) combinan dos controladores independientes en un mismo circuito: el WiFi viaja directamente por el bus PCIe de la ranura, pero el Bluetooth se comunica exclusivamente a través de un bus USB interno. Por eso, si olvidas enchufar el cable plano de 9 pines incluido entre la tarjeta y el cabezal F_USB de tu placa base, tendrás Internet inalámbrico sin fallos pero cero Bluetooth.",
+  "sections": [
+    {
+      "id": "por-que-wifi-va-por-pcie-y-bluetooth-por-usb-9-pin",
+      "heading": "Por qué una tarjeta PCIe necesita un cable USB interno para el Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la tarjeta física se inserta en una ranura PCI Express, los módulos inalámbricos M.2 integrados en su interior (como los chips Intel AX210 o WiFi 7 de nueva generación) separan ambas radios en dos interfaces distintas por estándar de diseño. El tráfico de alta velocidad WiFi 6E o WiFi 7 utiliza las líneas PCIe por su bajo retardo y gran ancho de banda.",
+        "En cambio, la radio Bluetooth opera sobre líneas de datos USB 2.0 (D+ y D-). Como la ranura PCIe estándar de una placa base de escritorio no transporta señales USB, fabricantes como TP-Link añaden un conector blanco de 4 pines en el borde de la tarjeta y un cable adaptador que termina en un conector hembra negro de 9 pines (2×5 con un pin tapado) para pincharlo directamente en la placa base."
+      ],
+      "callout": {
+        "label": "Seguridad eléctrica antes de abrir la caja",
+        "text": "Apaga el PC, pon el interruptor de la fuente en posición '0' y desenchufa el cable de corriente antes de tocar el cabezal F_USB. En estado apagado pero enchufado, la línea 5VSB mantiene tensión activa en los puertos USB de la placa."
+      }
+    },
+    {
+      "id": "elegir-ranura-pcie-correcta-sin-ahogar-grafica",
+      "heading": "En qué ranura PCIe debes instalar la tarjeta paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Abre el panel lateral de la torre y localiza las ranuras PCIe debajo de tu tarjeta gráfica. Una tarjeta como la TP-Link Archer TXE75E o la TP-Link Archer TBE550E trae un conector corto PCIe x1, pero es totalmente compatible tanto con ranuras cortas PCIe x1 como con ranuras largas PCIe x4 o x16 abiertas en la parte inferior de la placa.",
+        "Evita instalarla en una ranura PCIe x1 pegada justo debajo de los ventiladores de la GPU si tienes otra ranura libre más abajo: bloquearías el flujo de aire de la gráfica y el calor expulsado calentaría el disipador de la tarjeta WiFi. Retira la chapa metálica trasera correspondiente, inserta la tarjeta hasta escuchar un clic firme en el zócalo y fija el soporte al chasis con su tornillo."
+      ],
+      "bullets": [
+        "Si tu placa tiene dos ranuras PCIe x16, no uses la primera (exclusiva de la GPU) ni una secundaria que comparta líneas x8 con la gráfica principal; consulta el manual.",
+        "La última ranura inferior conectada al chipset es casi siempre el mejor lugar por espacio térmico.",
+        "Verifica si tu caja exige soporte bajo (low profile): la mayoría de kits TP-Link incluyen ambos soportes metálicos en la caja."
+      ]
+    },
+    {
+      "id": "donde-conectar-cable-f-usb-9-pines-placa-base",
+      "heading": "Dónde enchufar el cable Bluetooth de 9 pines y qué hacer si no quedan puertos",
+      "level": 2,
+      "paragraphs": [
+        "En la parte inferior de la placa base encontrarás uno o dos cabezales rectangulares de 9 pines etiquetados en la serigrafía como `F_USB1`, `F_USB2`, `USB_E1`, `JUSB1` o `USB910`. Fíjate en la esquina donde falta un pin (pin 10): el conector negro del cable de la tarjeta trae ese agujero bloqueado con plástico sólido, así que solo encaja en una posición correcta sin posibilidad de invertirlo.",
+        "Un problema muy común en PC modernos con refrigeración líquida AIO o controladoras RGB de ventiladores es que ambos cabezales USB 2.0 internos ya estén ocupados. En ese caso, jamás fuerces el cable en un cabezal de ventilador (`SYS_FAN`) ni en un puerto RGB de 12V o 5V ARGB (dañarías la tarjeta al instante). Instala un multiplicador interno USB 2.0 de placa base (como el hub interno NZXT o un divisor con alimentación SATA) para ganar puertos extra."
+      ]
+    },
+    {
+      "id": "diagnostico-fallos-comunes-instalacion-wifi-bluetooth",
+      "heading": "Tabla de diagnóstico rápido si algo falla tras arrancar Windows",
+      "level": 2,
+      "paragraphs": [
+        "Tras atornillar los conectores SMA dorados de las antenas traseras y encender el ordenador, es habitual dudar si el fallo viene de la instalación física o de los controladores del sistema operativo.",
+        "Esta tabla resume el origen exacto de cada síntoma en modelos como la Archer TXE75E (WiFi 6E) y la Archer TBE550E (WiFi 7)."
+      ],
+      "table": {
+        "caption": "Guía de resolución de fallos tras instalar tarjeta WiFi PCIe",
+        "headers": [
+          "Síntoma en Windows / Linux",
+          "Causa más probable",
+          "Comprobación y solución directa"
+        ],
+        "rows": [
+          [
+            "WiFi funciona bien, pero no existe Bluetooth",
+            "Cable F_USB desconectado o mal encajado",
+            "Revisar extremos en tarjeta (4 pines) y placa (9 pines)"
+          ],
+          [
+            "No detecta ni WiFi ni Bluetooth",
+            "Tarjeta mal asentada en PCIe o ranura desactivada",
+            "Reinsertar firme o probar otra ranura PCIe del chipset"
+          ],
+          [
+            "Solo aparecen redes 2,4/5 GHz, falta 6 GHz",
+            "Windows 10 o driver antiguo de fábrica",
+            "Actualizar a Windows 11 22H2+ y bajar driver reciente"
+          ],
+          [
+            "Bluetooth con cortes y alcance menor a 1 metro",
+            "Antenas sin conectar o pegadas detrás del chasis",
+            "Enroscar bien ambos SMA y sacar la base magnética"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "colocacion-antenas-y-drivers-wifi-6e-wifi-7",
+      "heading": "Antenas externas, interferencia USB 3.0 y descarga de drivers",
+      "level": 2,
+      "paragraphs": [
+        "Las tarjetas de gama media-alta como la TP-Link Archer TXE75E y la TP-Link Archer TBE550E incluyen una base magnética externa con cable coaxial en lugar de simples antenas rígidas pegadas a la chapa trasera. Aprovéchala siempre: la parte posterior metálica de la torre actúa como jaula de Faraday y los puertos USB 3.0 de la placa irradian ruido en la banda de 2,4 GHz y Bluetooth. Coloca la base magnética encima del escritorio o sobre la parte frontal superior de la caja.",
+        "Por último, no te quedes con los controladores del mini-CD ni con los genéricos antiguos que instala Windows Update. Descarga desde un portátil o por cable Ethernet el último paquete de controladores WiFi y Bluetooth de la web oficial de TP-Link (y recuerda que las funciones de 6 GHz en WiFi 6E y MLO de WiFi 7 en la TBE550E requieren Windows 11 actualizado para habilitarse correctamente)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar la tarjeta WiFi PCIe x1 dentro de una ranura larga PCIe x16?",
+      "answer": "Sí, el estándar PCI Express es totalmente compatible hacia arriba: una tarjeta corta PCIe x1 funciona sin problema en cualquier ranura PCIe x4, x8 o x16. Solo asegúrate de alinearla hacia el extremo izquierdo de la ranura (el lado más cercano al panel trasero) y atornillar bien la pletina metálica."
+    },
+    {
+      "question": "¿El Bluetooth de la tarjeta PCIe funciona aunque tenga el WiFi desactivado en Windows?",
+      "answer": "Sí, funcionan de manera completamente independiente porque utilizan buses separados (PCIe para WiFi y USB interno para Bluetooth). Puedes deshabilitar el adaptador WiFi si conectas el ordenador por cable Ethernet y seguir usando tus auriculares, teclado o mando de consola por Bluetooth sin interferencias."
+    },
+    {
+      "question": "¿Vale la pena la TP-Link Archer TBE550E frente a la Archer TXE75E si tengo Windows 10?",
+      "answer": "Si piensas quedarte en Windows 10 a medio plazo, la Archer TXE75E (o aprovecharla en Windows 11) es más lógica porque Microsoft restringe oficialmente la banda de 6 GHz y las funciones completas de WiFi 7 (como MLO en la TBE550E) a Windows 11. En Windows 10 ambas operarán limitadas a 2,4 GHz y 5 GHz."
+    }
+  ],
+  "relatedSlugs": [
+    "tarjeta-wifi-pcie-vs-adaptador-wifi-usb",
+    "por-que-pc-wifi-va-mas-lento-que-movil",
+    "saber-si-tarjeta-red-pc-es-gigabit-o-25g",
+    "mejores-cables-ethernet-rj45-cobre-puro"
+  ]
+}

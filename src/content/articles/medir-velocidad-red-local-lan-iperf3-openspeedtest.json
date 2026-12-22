@@ -1,0 +1,157 @@
+{
+  "id": 318,
+  "slug": "medir-velocidad-red-local-lan-iperf3-openspeedtest",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "adaptadores-tarjetas-red",
+  "title": "Cómo medir la velocidad real de tu red interna LAN con iPerf3",
+  "metaDescription": "Comprueba el rendimiento real de tu WiFi, cable Ethernet o switch 2.5G entre dos equipos de casa sin que la tarifa de tu operadora limite el resultado.",
+  "primaryKeyword": "medir velocidad red local lan iperf3",
+  "secondaryKeywords": [
+    "medir velocidad red local lan iperf3 amazon",
+    "medir velocidad red local lan iperf3 espana latinoamerica",
+    "tp-link tl-sg105-m2",
+    "tp-link tx201"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver medir velocidad red local lan iperf3 paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG105-M2",
+    "TP-Link TX201"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "iPerf3 · OpenSpeedTest · 1GbE / 2.5GbE",
+    "coverageArea": "Diagnóstico de LAN interna y WiFi local",
+    "portsSpec": "Requiere 1 equipo servidor cableado (1G o 2.5G)",
+    "keyAlert": "Los test de internet como Speedtest miden la fibra exterior, nunca el techo real de tu cableado o tarjeta de red interna."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1207,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir la velocidad real de tu red local sin depender de la tarifa de internet ni de servidores externos debes ejecutar iPerf3 o OpenSpeedTest entre dos dispositivos propios. Conectas un ordenador o NAS por cable Ethernet como servidor (idealmente a un switch 2.5G como el TP-Link TL-SG105-M2) y lanzas la prueba desde tu portátil, móvil o PC con tarjeta como la TP-Link TX201.",
+  "sections": [
+    {
+      "id": "por-que-speedtest-no-mide-tu-red-local",
+      "heading": "Por qué Speedtest o Fast.com no sirven para diagnosticar tu LAN ni tu WiFi",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ejecutas un test de velocidad en navegador, el tráfico atraviesa tu red local, sale por el router hacia la fibra de tu operadora y viaja hasta un servidor externo. Si tienes contratados 300 Mbps pero acabas de instalar un switch multi-gigabit TP-Link TL-SG105-M2 y una tarjeta PCIe de 2.5 Gbps como la TP-Link TX201, un test web jamás pasará de 300 Mbps y ocultará si tu enlace interno funciona a 2.370 Mbps reales o se ha quedado negociando a 100 Mbps por un cable defectuoso.",
+        "Medir la red local de extremo a extremo elimina la conexión de internet de la ecuación. Permite detectar cables Cat 5e/6 mal crimpados, tarjetas WiFi lentas, pérdida de paquetes UDP y cuellos de botella entre tu ordenador de trabajo y un servidor NAS."
+      ],
+      "table": {
+        "caption": "Valores reales esperables en iPerf3 según el enlace físico de tu red local",
+        "headers": [
+          "Tipo de enlace en prueba",
+          "Velocidad teórica",
+          "Resultado real en iPerf3 (TCP)",
+          "Posible fallo si da menos"
+        ],
+        "rows": [
+          [
+            "Fast Ethernet (100BASE-TX)",
+            "100 Mbps",
+            "93 – 95 Mbps",
+            "Cable dañado o solo 2 pares activos"
+          ],
+          [
+            "Gigabit Ethernet (1000BASE-T)",
+            "1.000 Mbps",
+            "935 – 949 Mbps",
+            "Puerto antiguo o ahorro de energía"
+          ],
+          [
+            "Ethernet 2.5GbE (TP-Link TX201)",
+            "2.500 Mbps",
+            "2.320 – 2.370 Mbps",
+            "Switch a 1 Gbps o puerto PCIe limitado"
+          ],
+          [
+            "WiFi 6 (5 GHz, 80 MHz, 2×2)",
+            "1.201 Mbps",
+            "650 – 850 Mbps (cerca)",
+            "Interferencias o banda de 2.4 GHz"
+          ],
+          [
+            "WiFi 6 (5 GHz, 160 MHz, 2×2)",
+            "2.402 Mbps",
+            "1.200 – 1.650 Mbps",
+            "Canal DFS ocupado o cliente 80 MHz"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparar-servidor-y-cliente-sin-cuellos-botella",
+      "heading": "Regla previa obligatoria: elimina el cuello de botella en el equipo servidor",
+      "level": 2,
+      "paragraphs": [
+        "Toda medición local involucra dos extremos: un servidor que escucha peticiones y un cliente que envía o recibe datos. Si ambos dispositivos están conectados por WiFi en la misma habitación, estarán compitiendo por el mismo canal de radio y la medición caerá aproximadamente a la mitad de la velocidad real del punto de acceso.",
+        "Para obtener lecturas fiables de un portátil o móvil WiFi, el equipo que actúa como servidor debe estar siempre conectado por cable Ethernet al router o a un switch capaz de superar el ritmo del cliente. Si quieres probar WiFi 6 de 160 MHz o Ethernet 2.5G, evita usar un servidor con puerto Gigabit de 1 Gbps porque hará tope en 940 Mbps: conecta ese equipo a un switch multi-gigabit como el TP-Link TL-SG105-M2 mediante una tarjeta como la TP-Link TX201."
+      ],
+      "callout": {
+        "label": "Aviso sobre Windows Firewall",
+        "text": "Al lanzar iPerf3 o OpenSpeedTest en modo servidor por primera vez en Windows, el cortafuegos pedirá permiso para redes privadas. Si bloqueas esa ventana, el cliente devolverá 'Connection timed out' o 'Unable to connect to server'."
+      }
+    },
+    {
+      "id": "como-usar-iperf3-comandos-esenciales",
+      "heading": "Cómo usar iPerf3 paso a paso en Windows, macOS, Linux y móvil",
+      "level": 2,
+      "paragraphs": [
+        "iPerf3 es la herramienta de línea de comandos estándar de la industria porque genera flujos puros en memoria RAM, sin leer ni escribir en el disco duro ni verse frenada por protocolos pesados como SMB.",
+        "Descarga el binario oficial en ambos ordenadores (o usa la app Magic iPerf / PingTools en Android e iOS para el cliente) y sigue esta secuencia:"
+      ],
+      "bullets": [
+        "Paso 1 (En el servidor cableado): abre la terminal y ejecuta 'iperf3 -s'. Anota la IP local del equipo (ejemplo: 192.168.1.50).",
+        "Paso 2 (Subida desde cliente): ejecuta 'iperf3 -c 192.168.1.50 -t 20' para medir el envío sostenido durante 20 segundos.",
+        "Paso 3 (Bajada hacia cliente): añade '-R' ('iperf3 -c 192.168.1.50 -t 20 -R') para invertir el flujo y medir la velocidad de descarga real hacia el portátil o móvil.",
+        "Paso 4 (Saturar enlaces 2.5G o WiFi rápido): añade '-P 4' ('iperf3 -c 192.168.1.50 -P 4 -R') para abrir 4 flujos TCP paralelos y evitar que un único núcleo de CPU limite la medición."
+      ]
+    },
+    {
+      "id": "openspeedtest-alternativa-visual-navegador",
+      "heading": "OpenSpeedTest: medir desde cualquier navegador sin instalar nada en clientes",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas comprobar la velocidad en televisores Smart TV, consolas, iPhones o portátiles de visita donde no quieres instalar programas ni usar la terminal, OpenSpeedTest ofrece una solución gráfica idéntica a un medidor web convencional pero ejecutándose íntegramente dentro de tu casa.",
+        "Basta con instalar la aplicación OpenSpeedTest Server en un PC o levantar su contenedor Docker ligero en un NAS Synology o mini PC conectado por cable. Te mostrará una dirección local en pantalla (por ejemplo http://192.168.1.50:3000) que puedes abrir desde Safari, Chrome o el navegador del televisor para ver al instante ping, jitter, descarga y subida en tiempo real."
+      ]
+    },
+    {
+      "id": "interpretar-retransmisiones-jitter-y-cuellos-botella",
+      "heading": "Cómo interpretar el resultado: retransmisiones (Retr), jitter y pérdida de paquetes",
+      "level": 2,
+      "paragraphs": [
+        "No te fijes únicamente en la cifra final en Mbps; la columna 'Retr' (retransmisiones TCP) de iPerf3 revela la salud física de tu red. En una conexión por cable Ethernet sano (1G o 2.5G), el contador de retransmisiones debería ser 0 o muy cercano a cero durante una prueba de veinte segundos. Si ves decenas o cientos de retransmisiones en cable, revisa los conectores RJ45, evita cables CCA de aluminio cobreado y comprueba si algún latiguillo pasa pegado a transformadores eléctricos.",
+        "En pruebas WiFi también conviene lanzar una comprobación UDP corta ('iperf3 -c 192.168.1.50 -u -b 100M') para observar el jitter (variación de latencia en milisegundos) y el porcentaje de paquetes perdidos. Un jitter por debajo de 3 ms con 0 % de pérdida garantiza videollamadas fluidas y juego en la nube estable, mientras que valores superiores a 15 ms o pérdidas por encima del 1 % delatan saturación de canal o señal demasiado débil."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué iPerf3 me marca como máximo 940 Mbps en un cable Gigabit y no 1.000 Mbps exactos?",
+      "answer": "Es completamente normal y significa que tu enlace funciona al 100 % de su capacidad. Los 1.000 Mbps corresponden a la velocidad bruta de capa física, pero las cabeceras Ethernet, IP y TCP consumen alrededor de un 5–6 % de sobrecarga de protocolo, dejando un techo útil real de entre 935 y 949 Mbps."
+    },
+    {
+      "question": "¿Por qué la transferencia de archivos de Windows hacia mi NAS es más lenta que el resultado de iPerf3?",
+      "answer": "iPerf3 mide exclusivamente la red usando memoria RAM. Al copiar archivos por carpeta compartida (SMB) intervienen la velocidad de escritura de los discos duros mecánicos, el cifrado SMB y el rendimiento de la CPU del NAS. Si iPerf3 marca 2.350 Mbps pero copias a 110 MB/s, el límite está en el disco duro del NAS, no en tu red."
+    },
+    {
+      "question": "¿Puedo medir velocidades de 2.5 Gbps sin cambiar el router de mi operadora?",
+      "answer": "Sí, en tu red local. Si conectas tu PC con una tarjeta TP-Link TX201 y tu NAS o segundo equipo a un switch multi-gigabit como el TP-Link TL-SG105-M2, todo el tráfico interno entre ellos circulará a 2.5 Gbps reales sin pasar por los puertos de 1 Gbps del router de la compañía."
+    }
+  ],
+  "relatedSlugs": [
+    "tarjeta-wifi-pcie-vs-adaptador-wifi-usb",
+    "por-que-pc-wifi-va-mas-lento-que-movil",
+    "saber-si-tarjeta-red-pc-es-gigabit-o-25g",
+    "mejores-cables-ethernet-rj45-cobre-puro"
+  ]
+}

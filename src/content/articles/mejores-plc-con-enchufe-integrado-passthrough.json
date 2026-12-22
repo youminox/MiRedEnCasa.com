@@ -1,0 +1,254 @@
+{
+  "id": 30,
+  "slug": "mejores-plc-con-enchufe-integrado-passthrough",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "repetidores-plc",
+  "title": "Mejores PLC con enchufe integrado para no perder la toma",
+  "metaDescription": "Por qué es vital elegir adaptadores PLC Pass-Through con filtro de ruido eléctrico incorporado y cuáles son los mejores modelos disponibles en Amazon.",
+  "primaryKeyword": "mejores plc con enchufe integrado",
+  "secondaryKeywords": [
+    "mejores plc con enchufe integrado amazon",
+    "mejores plc con enchufe integrado espana latinoamerica",
+    "tp-link tl-pa7017p",
+    "tp-link tl-wpa8631p"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) en español para mejores plc con enchufe integrado con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link TL-PA7017P",
+    "TP-Link TL-WPA8631P",
+    "TP-Link PG2400P",
+    "FRITZ!Powerline 1260E"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "AV1000 – G.hn 2400 + WiFi AC opcional",
+    "coverageArea": "Hasta 300 m de cableado eléctrico",
+    "portsSpec": "1× a 3× Gigabit + Toma Pass-Through filtrada",
+    "keyAlert": "Conecta el PLC directo a la pared y enchufa la regleta encima del PLC, nunca al revés"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1487,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor PLC con enchufe integrado para la mayoría de hogares es el TP-Link TL-WPA8631P porque reúne 3 puertos Gigabit, WiFi AC1200 doble banda y filtro de ruido eléctrico incorporado. Si solo buscas enlace cableado de máxima velocidad para fibra de 600–1000 Mbps sin WiFi, elige el TP-Link PG2400P (G.hn 2400); si buscas ahorro por cable, el TP-Link TL-PA7017P; y para ecosistemas FRITZ!Box, el FRITZ!Powerline 1260E.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores adaptadores PLC con enchufe integrado (Pass-Through)",
+    "headers": [
+      "Modelo PLC",
+      "Estándar",
+      "WiFi integrado",
+      "Puertos Gigabit",
+      "Toma Pass-Through"
+    ],
+    "rows": [
+      [
+        "TP-Link TL-WPA8631P",
+        "AV1300 MIMO",
+        "WiFi AC1200 + OneMesh",
+        "3× receptor + 1× emisor",
+        "En ambas unidades (filtrada)"
+      ],
+      [
+        "TP-Link PG2400P",
+        "G.hn 2400 MIMO",
+        "No (solo cable)",
+        "2× en cada adaptador",
+        "En ambas unidades (filtrada)"
+      ],
+      [
+        "FRITZ!Powerline 1260E",
+        "AV1200 MIMO",
+        "WiFi AC866 + N400",
+        "1× en cada adaptador",
+        "Solo en emisor base"
+      ],
+      [
+        "TP-Link TL-PA7017P",
+        "AV1000 SISO",
+        "No (solo cable)",
+        "1× en cada adaptador",
+        "En ambas unidades (filtrada)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link TL-WPA8631P",
+      "badge": "🏆 Mejor PLC WiFi + 3 Puertos",
+      "bestFor": "Cablear escritorio/consola y cubrir un cuarto lejano con WiFi",
+      "wifiStandard": "AV1300 MIMO + WiFi AC1200",
+      "coverageArea": "Hasta 300 m de red eléctrica",
+      "portsSpec": "3× Gigabit receptor + 1× emisor + enchufe",
+      "priceRange": "110–135 € / $120–$145",
+      "keySpecs": [
+        "MIMO 2×2 por fase, neutro y tierra",
+        "3 puertos Gigabit en el satélite",
+        "Clonado WiFi OneMesh con un botón",
+        "Toma filtrada de hasta 16 A / 3680 W"
+      ],
+      "pros": [
+        "Cablea PC, consola y TV sin añadir switch externo",
+        "MIMO sobre toma de tierra da mayor estabilidad",
+        "Filtro integrado aísla el ruido de regletas"
+      ],
+      "cons": [
+        "WiFi AC1200 (WiFi 5), inferior a WiFi 6",
+        "Tamaño generoso en enchufes estrechos"
+      ],
+      "analysis": "El TP-Link TL-WPA8631P es el kit PLC más equilibrado porque resuelve cableado y WiFi sin hacerte perder el enchufe detrás del router ni en la habitación de destino. Su estándar HomePlug AV2 1300 MIMO transmite por dos pares de conductores si la vivienda dispone de toma de tierra, logrando mucha mayor inmunidad frente a electrodomésticos que los modelos AV1000 sencillos. En el satélite dispones de tres puertos Gigabit y punto de acceso AC1200 compatible con OneMesh, entregando entre 180 y 380 Mbps reales en pisos medios sin atravesar muros de carga por aire. Su toma frontal filtrada admite una regleta completa para el router u ordenador manteniendo limpia la señal eléctrica.",
+      "queryES": "TP-Link TL-WPA8631P kit PLC enchufe integrado",
+      "queryUS": "TP-Link TL-WPA8631P AV1300 Powerline WiFi Extender"
+    },
+    {
+      "name": "TP-Link PG2400P",
+      "badge": "🚀 Mayor Velocidad Cableada (G.hn)",
+      "bestFor": "Fibra de 600–1000 Mbps y gaming estable entre plantas por cable",
+      "wifiStandard": "G.hn Wave 2 hasta 2400 Mbps (sin WiFi)",
+      "coverageArea": "Hasta 300 m por cableado eléctrico",
+      "portsSpec": "2× Gigabit por adaptador + enchufe",
+      "priceRange": "95–120 € / $105–$130",
+      "keySpecs": [
+        "Chipset G.hn 2400 Mbps MIMO",
+        "2 puertos Gigabit en cada unidad",
+        "Modo ahorro reduce consumo hasta 85 %",
+        "Filtro antiparasitario en toma Pass-Through"
+      ],
+      "pros": [
+        "Entrega 30–60 % más caudal real que HomePlug AV2",
+        "Latencia casi plana para juego online y videollamadas",
+        "Doble puerto Gigabit en ambas unidades"
+      ],
+      "cons": [
+        "Incompatible con PLC antiguos HomePlug AV2",
+        "No emite WiFi propio"
+      ],
+      "analysis": "Si quieres trasladar el máximo caudal posible de una fibra de 600 Mbps o 1 Gbps entre plantas sin pasar cable Ethernet por la pared, el TP-Link PG2400P juega en otra liga. Sustituye HomePlug AV2 por G.hn Wave 2 con modulación MIMO, aprovechando un espectro de frecuencias más amplio sobre el cobre eléctrico. Donde un kit AV1000 se estanca en 140 Mbps, el PG2400P supera con frecuencia los 350–550 Mbps reales por cable con ping muy estable. Carece de WiFi integrado, así que está pensado para conectar directamente un PC, consola o un nodo Mesh en modo Punto de Acceso en otra planta. Ten en cuenta que G.hn no empareja con kits HomePlug antiguos.",
+      "queryES": "TP-Link PG2400P kit G.hn PLC enchufe",
+      "queryUS": "TP-Link PG2400P G.hn 2400 Powerline Kit"
+    },
+    {
+      "name": "FRITZ!Powerline 1260E",
+      "badge": "🛡️ Mejor con Ecosistema FRITZ!",
+      "bestFor": "Quienes tienen router FRITZ!Box o buscan durabilidad alemana",
+      "wifiStandard": "AV1200 MIMO + WiFi AC866/N400",
+      "coverageArea": "Hasta 300 m eléctricos + WiFi local",
+      "portsSpec": "1× Gigabit por unidad + enchufe en emisor",
+      "priceRange": "125–155 € / $135–$165",
+      "keySpecs": [
+        "Enlace MIMO 2×2 hasta 1200 Mbps brutos",
+        "FRITZ! Mesh automático con actualizaciones",
+        "Cifrado AES de 128 bits preconfigurado",
+        "Diagnóstico gráfico de línea eléctrica"
+      ],
+      "pros": [
+        "Muestra la velocidad real de sincronización eléctrica en Mbps",
+        "Estabilidad continua 24/7 sin bloqueos",
+        "Toma Pass-Through en el adaptador del router"
+      ],
+      "cons": [
+        "El satélite WiFi 1260E no incluye enchufe integrado",
+        "Precio alto con un solo puerto RJ45"
+      ],
+      "analysis": "El kit FRITZ!Powerline 1260E (junto al módulo emisor 1220E) prioriza estabilidad y diagnóstico preciso. El adaptador junto al router incorpora enchufe integrado con filtro para no perder la toma de la ONT, mientras que el satélite 1260E ofrece un puerto Gigabit y WiFi doble banda con soporte Mesh automático si usas un FRITZ!Box. Su interfaz web muestra exactamente a cuántos Mbps sincroniza el cableado eléctrico y ayuda a detectar fuentes de ruido en casa. Eso sí, el satélite receptor no lleva toma eléctrica pasante, por lo que necesita un enchufe libre en la habitación de destino.",
+      "queryES": "FRITZ!Powerline 1260E kit PLC WiFi",
+      "queryUS": "AVM FRITZ Powerline 1260E Set"
+    },
+    {
+      "name": "TP-Link TL-PA7017P",
+      "badge": "💶 Mejor Kit Económico Cableado",
+      "bestFor": "Smart TV, PC de estudio o consola con presupuesto ajustado",
+      "wifiStandard": "AV1000 SISO (sin WiFi)",
+      "coverageArea": "Hasta 300 m en mismo circuito",
+      "portsSpec": "1× Gigabit por unidad + 2× enchufes",
+      "priceRange": "48–62 € / $55–$70",
+      "keySpecs": [
+        "Enchufe Pass-Through filtrado en ambos extremos",
+        "Puerto Gigabit (supera el límite de 100 Mbps)",
+        "Emparejamiento Plug & Play en 10 segundos",
+        "Formato compacto de pared"
+      ],
+      "pros": [
+        "Doble toma Pass-Through por menos de 60 euros",
+        "Elimina microcortes WiFi en teletrabajo por cable",
+        "Consumo eléctrico mínimo y cero configuración"
+      ],
+      "cons": [
+        "Sin MIMO: entrega 120–250 Mbps reales típicos",
+        "Sin WiFi y un único puerto Ethernet"
+      ],
+      "analysis": "El TP-Link TL-PA7017P es la forma más barata y práctica de llevar cable Ethernet estable a un rincón con WiFi inestable sin pagar por radios inalámbricas que no necesitas. Aunque anuncia 1000 Mbps brutos y en un piso estándar entrega entre 120 y 250 Mbps reales al carecer de MIMO, sobra para videollamadas HD, streaming 4K y gaming con ping estable. Frente a los antiguos AV600 baratos aporta dos mejoras decisivas: puerto Gigabit real y enchufe integrado con filtro en ambos adaptadores para no perder tomas detrás de la televisión o el router.",
+      "queryES": "TP-Link TL-PA7017P kit PLC AV1000 enchufe",
+      "queryUS": "TP-Link TL-PA7017P AV1000 Powerline Kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-filtro-ruido-passthrough",
+      "heading": "Por qué el enchufe integrado necesita filtro de ruido",
+      "level": 2,
+      "paragraphs": [
+        "Un PLC modula datos de alta frecuencia sobre los cables de 230 V (o 120 V en partes de Latinoamérica). Los cargadores de portátil baratos y las regletas con supresor de picos generan ruido eléctrico que degrada esa señal. Los modelos Pass-Through integran un filtro paso bajo interno que aísla la toma frontal del circuito Powerline."
+      ],
+      "callout": {
+        "label": "Regla de oro eléctrica",
+        "text": "Enchufa siempre el PLC directo a la pared y conecta tu regleta encima del PLC. Si enchufas el PLC a una regleta con protección, la velocidad puede caer un 70 %."
+      }
+    },
+    {
+      "id": "factores-electricos-velocidad-real",
+      "heading": "Qué esperar del cableado de tu casa antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "En una vivienda real esperarás entre el 15 % y el 35 % de la cifra de la caja. Si ambos enchufes comparten instalación monofásica en buen estado, el enlace será estable; en chalets trifásicos con fases separadas entre plantas, el rendimiento baja."
+      ],
+      "bullets": [
+        "Viviendas modernas con toma de tierra: aprovechan el MIMO de los TP-Link TL-WPA8631P y PG2400P.",
+        "Pisos antiguos sin toma de tierra: un kit SISO como el TL-PA7017P rinde de forma similar por menos dinero.",
+        "Electrodomésticos de alta potencia en el mismo circuito pueden crear caídas puntuales mientras funcionan."
+      ]
+    },
+    {
+      "id": "diferencia-homeplug-av2-vs-ghn",
+      "heading": "HomePlug AV2 frente a G.hn: compatibilidad al ampliar",
+      "level": 2,
+      "paragraphs": [
+        "HomePlug AV2 (TL-PA7017P, TL-WPA8631P, FRITZ!Powerline 1260E) y G.hn (PG2400P) no son compatibles entre sí. Si ya tienes adaptadores HomePlug funcionando, compra otro AV2 para ampliarlos; si partes de cero con fibra de 600–1000 Mbps por cable, G.hn ofrece más velocidad neta y menor latencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo acertar con tu kit PLC Pass-Through",
+    "paragraphs": [
+      "Lo primero es decidir si necesitas WiFi en la habitación de destino o únicamente conexión por cable. Para llevar red estable a un PC de sobremesa, consola o decodificador en la otra punta de casa, un kit solo cableado como el económico TP-Link TL-PA7017P o el veloz TP-Link PG2400P evita pagar por antenas innecesarias y maximiza el rendimiento eléctrico.",
+      "Si en cambio quieres eliminar una zona muerta donde fallan tanto el móvil como el ordenador de estudio, el TP-Link TL-WPA8631P es la opción más redonda: ofrece WiFi AC1200, tres conectores Gigabit traseros y toma frontal filtrada en ambos adaptadores.",
+      "Conserva el embalaje durante los primeros días de prueba. Dado que cada cuadro eléctrico tiene empalmes, diferenciales y electrodomésticos propios, probar el kit directamente en tus enchufes de pared es la única forma segura de comprobar la velocidad real en tu hogar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar una regleta de varios enchufes encima del PLC Pass-Through?",
+      "answer": "Sí, para eso está diseñado. Su toma frontal soporta cargas habituales de hasta 16 amperios (unos 3680 W a 230 V) e incluye un filtro eléctrico que bloquea el ruido generado por los aparatos de la regleta."
+    },
+    {
+      "question": "¿Funcionan los PLC entre planta baja y primer piso?",
+      "answer": "Sí, siempre que ambas plantas dependan del mismo contador y misma fase eléctrica (instalación monofásica estándar). Como pasar entre magnetotérmicos introduce algo de atenuación, en dos plantas conviene elegir kits MIMO o G.hn como el PG2400P o el TL-WPA8631P."
+    },
+    {
+      "question": "¿Cuánto consume un kit PLC encendido las 24 horas?",
+      "answer": "El consumo es muy reducido: entre 2 y 6 vatios por adaptador en uso activo y menos de 1 vatio en modo reposo cuando apagas el ordenador o televisor conectado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plc-powerline-internet-enchufe",
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

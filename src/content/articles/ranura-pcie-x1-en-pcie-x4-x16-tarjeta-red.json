@@ -1,0 +1,155 @@
+{
+  "id": 110,
+  "slug": "ranura-pcie-x1-en-pcie-x4-x16-tarjeta-red",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "adaptadores-tarjetas-red",
+  "title": "¿Puedo poner una tarjeta de red PCIe x1 en una ranura x4 o x16?",
+  "metaDescription": "Sí: explicamos la retrocompatibilidad eléctrica PCIe y cómo evitar bloquear los ventiladores de tu tarjeta gráfica al elegir la ranura correcta.",
+  "primaryKeyword": "tarjeta red pcie x1 en ranura x16",
+  "secondaryKeywords": [
+    "tarjeta red pcie x1 en ranura x16 amazon",
+    "tarjeta red pcie x1 en ranura x16 espana latinoamerica",
+    "tp-link archer txe75e",
+    "tp-link tx201"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver tarjeta red pcie x1 en ranura x16 paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer TXE75E",
+    "TP-Link TX201"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "PCIe 2.0 / 3.0 / 4.0 (x1 en x4/x16)",
+    "coverageArea": "Placas base ATX, Micro-ATX y Mini-ITX",
+    "portsSpec": "WiFi 6E / Ethernet 2.5GbE PCIe x1",
+    "keyAlert": "Nunca pegues la tarjeta de red justo debajo de los ventiladores de la GPU si puedes usar la ranura inferior."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1243,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, puedes instalar cualquier tarjeta de red PCIe x1 dentro de una ranura PCIe x4, x8 o x16 sin adaptadores ni riesgos eléctricos. El estándar PCI Express es compatible física y eléctricamente hacia arriba: el conector corto de la tarjeta encaja en el extremo izquierdo de la ranura larga y negocia automáticamente un solo carril (x1). El único cuidado real es evitar ahogar los ventiladores de la tarjeta gráfica o restar carriles al slot principal.",
+  "sections": [
+    {
+      "id": "compatibilidad-electrica-fisica-pcie",
+      "heading": "Cómo funciona la compatibilidad física y eléctrica de PCIe x1 en x4 y x16",
+      "level": 2,
+      "paragraphs": [
+        "El bus PCI Express (PCIe) divide la comunicación en carriles independientes llamados lanes. Cada carril transporta datos en dúplex completo mediante dos pares diferenciales, mientras que los primeros contactos de la izquierda de cualquier ranura suministran alimentación de 3,3 V y 12 V, el reloj de referencia y la señal de primer carril (x1).",
+        "Por diseño del estándar PCI-SIG, una tarjeta de red cortada en formato x1 (como una TP-Link Archer TXE75E WiFi 6E o una TP-Link TX201 de 2.5 Gbps) encaja directamente en la parte frontal de una ranura x4, x8 o x16. El resto de pines de la ranura larga quedan sin contacto y la placa base negocia de inmediato un enlace x1. No necesitas rellenar los contactos sobrantes ni activar opciones especiales en la BIOS."
+      ],
+      "callout": {
+        "label": "Regla de oro del montaje",
+        "text": "Alinea la muesca del conector x1 con el puente plástico izquierdo de la ranura x16, presiona firme hasta que haga tope y atornilla el soporte metálico al chasis para que el peso de las antenas o del cable Ethernet no mueva la tarjeta."
+      }
+    },
+    {
+      "id": "ancho-banda-pcie-cuello-botella-red",
+      "heading": "Velocidad disponible por generación PCIe: ¿hay cuello de botella en 2.5G o WiFi 6E?",
+      "level": 2,
+      "paragraphs": [
+        "Una duda frecuente al insertar una tarjeta de red rápida en una ranura secundaria es si un único carril bastará para exprimir conexiones modernas. En placas base actuales la respuesta es afirmativa, pero conviene revisar qué versión de PCIe ofrece la ranura del chipset (habitualmente PCIe 3.0 o 4.0 en equipos posteriores a 2016, y PCIe 2.0 en placas antiguas).",
+        "En PCIe 3.0 x1 dispones de unos 985 MB/s por sentido, es decir, alrededor de 7,8 Gbps reales tras descontar sobrecarga de protocolo. Eso sobra ampliamente tanto para una tarjeta Ethernet 2.5GbE (TP-Link TX201) como para una adaptadora WiFi 6E tribanda (TP-Link Archer TXE75E). Solo en placas muy veteranas con ranuras secundarias PCIe 1.x (250 MB/s por carril, cerca de 1,6 Gbps útiles) quedarías justo para un enlace 2.5G a plena carga."
+      ],
+      "table": {
+        "caption": "Ancho de banda real de un solo carril (x1) según la versión PCIe de la ranura",
+        "headers": [
+          "Generación PCIe",
+          "Tasa útil en x1",
+          "Suficiente para Gigabit (1G)",
+          "Suficiente para 2.5GbE / WiFi 6E",
+          "Suficiente para 10GbE"
+        ],
+        "rows": [
+          [
+            "PCIe 1.0 / 1.1 (x1)",
+            "~200 MB/s (~1,6 Gbps)",
+            "Sí, sin pérdidas",
+            "No (limita a ~1,6 Gbps)",
+            "No (requiere x4)"
+          ],
+          [
+            "PCIe 2.0 (x1)",
+            "~400 MB/s (~3,2 Gbps)",
+            "Sí, sin pérdidas",
+            "Sí, con margen justo",
+            "No (requiere x4)"
+          ],
+          [
+            "PCIe 3.0 (x1)",
+            "~985 MB/s (~7,8 Gbps)",
+            "Sí, sin pérdidas",
+            "Sí, sobrado",
+            "No (limita a ~7 Gbps)"
+          ],
+          [
+            "PCIe 4.0 (x1)",
+            "~1.969 MB/s (~15,7 Gbps)",
+            "Sí, sin pérdidas",
+            "Sí, sobrado",
+            "Sí (en tarjetas PCIe 4.0 x1)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "flujo-aire-gpu-y-carriles-compartidos",
+      "heading": "El problema térmico con tu tarjeta gráfica y la división de carriles",
+      "level": 2,
+      "paragraphs": [
+        "En placas base ATX y Micro-ATX, muchas veces la primera ranura PCIe x1 queda justo debajo del primer slot x16 donde va instalada la tarjeta gráfica. Las GPU modernas ocupan entre 2,5 y 3,5 ranuras de grosor: o tapan por completo esa ranura x1 superior o dejan apenas cinco milímetros frente a los ventiladores.",
+        "Colocar la tarjeta de red pegada a la entrada de aire de la GPU provoca dos fallos inmediatos: sube entre 5 y 10 °C la temperatura del núcleo gráfico bajo carga y calienta en exceso el controlador Realtek o Intel de la tarjeta de red, provocando microcortes o estrangulamiento térmico. Por eso resulta mucho mejor usar la ranura x16 inferior conectada al chipset."
+      ],
+      "bullets": [
+        "Evita el segundo slot x16 si tu placa base comparte los 16 carriles de la CPU (modo x8/x8) en lugar de usar carriles del chipset: consulta el manual de la placa en el apartado 'Expansion Slots'.",
+        "Comprueba si la última ranura x4/x16 se desactiva al ocupar el segundo o tercer zócalo M.2 NVMe, una limitación habitual en placas base de gama media.",
+        "En cajas compactas Micro-ATX con GPU gruesa, prioriza una placa con la ranura x1 situada por encima del slot principal de la gráfica."
+      ]
+    },
+    {
+      "id": "conector-usb-interno-bluetooth-y-antenas",
+      "heading": "Detalle clave en tarjetas WiFi PCIe: el cable USB interno para Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Si montas una tarjeta Ethernet cableada como la TP-Link TX201, basta con insertarla en la ranura PCIe x4 o x16 y conectar el cable RJ45. Sin embargo, si instalas una tarjeta inalámbrica combo como la TP-Link Archer TXE75E, el bus PCIe solo transporta los datos WiFi.",
+        "El módulo Bluetooth incluido en estas tarjetas utiliza la interfaz USB. Por ello traen en la caja un cable fino que va desde un conector de 4 pines en el borde de la tarjeta hasta un cabezal interno USB 2.0 de 9 pines en la parte baja de la placa base. Si omites ese cable, el WiFi funcionará a máxima velocidad en cualquier ranura PCIe, pero Windows o Linux no detectarán ningún dispositivo Bluetooth."
+      ]
+    },
+    {
+      "id": "elegir-tarjeta-red-pcie-adecuada",
+      "heading": "Qué tarjeta PCIe x1 elegir según tu conexión de casa",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar, confirma si tu cuello de botella está en la cobertura inalámbrica o en el enlace por cable. Si ya dispones de cableado Cat 5e o Cat 6 hasta el escritorio y un router o switch con puertos multigigabit, una tarjeta PCIe x1 como la TP-Link TX201 (con disipador metálico y soporte para perfil bajo en cajas SFF) te da 2,5 Gbps reales con latencia mínima por menos de lo que cuesta un adaptador USB.",
+        "Cuando no es viable pasar cable hasta la habitación, una tarjeta PCIe x1 WiFi 6E con base magnética de antenas externas como la TP-Link Archer TXE75E supera ampliamente a los pinchos USB: te permite colocar las antenas sobre la mesa, lejos de la chapa metálica de la torre que bloquea la señal de 5 y 6 GHz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La ranura PCIe x16 queda suelta o peligra la tarjeta x1 si la pincho ahí?",
+      "answer": "No queda suelta siempre que atornilles el soporte metálico (bracket) al chasis de la torre. La tarjeta encaja firmemente en el tercio izquierdo de la ranura y las pestañas de contacto ejercen presión lateral suficiente. Eso sí, no tires con fuerza del cable Ethernet o de los conectores SMA de las antenas sin sujetar la tarjeta."
+    },
+    {
+      "question": "¿Pierde rendimiento mi tarjeta gráfica si pongo la tarjeta de red en el segundo slot x16?",
+      "answer": "En la inmensa mayoría de placas base actuales el segundo o tercer slot largo depende del chipset, no de la CPU, por lo que la gráfica conserva sus 16 carriles íntegros. Solo placas de gama entusiasta con bifurcación x8/x8 reparten carriles de la CPU entre los dos primeros slots x16; incluso en ese raro caso, una GPU moderna en PCIe 4.0 x8 pierde menos del 2 %."
+    },
+    {
+      "question": "¿Se puede poner al revés una tarjeta PCIe x4 en una ranura x1?",
+      "answer": "No en una ranura x1 cerrada convencional, porque el tope plástico trasero impide insertarla. Únicamente funcionan las tarjetas x4 en ranuras x1 que tengan el extremo trasero abierto (open-ended), poco habituales en placas domésticas, y aun así la tarjeta quedaría limitada al ancho de banda de un solo carril."
+    }
+  ],
+  "relatedSlugs": [
+    "tarjeta-wifi-pcie-vs-adaptador-wifi-usb",
+    "por-que-pc-wifi-va-mas-lento-que-movil",
+    "saber-si-tarjeta-red-pc-es-gigabit-o-25g",
+    "mejores-cables-ethernet-rj45-cobre-puro"
+  ]
+}

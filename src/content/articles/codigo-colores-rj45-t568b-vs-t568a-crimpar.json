@@ -1,0 +1,176 @@
+{
+  "id": 57,
+  "slug": "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "Código de colores RJ45 T568B vs T568A: esquema para crimpar",
+  "metaDescription": "Esquema exacto pin a pin (1 al 8) del estándar T568B recomendado para viviendas y cómo respetar el trenzado hasta el final para garantizar 1–10 Gbps.",
+  "primaryKeyword": "codigo colores rj45 t568b t568a",
+  "secondaryKeywords": [
+    "codigo colores rj45 t568b t568a amazon",
+    "codigo colores rj45 t568b t568a espana latinoamerica",
+    "klein tools vdv226-110",
+    "cable matters conectores rj45 cat 6"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver codigo colores rj45 t568b t568a paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Klein Tools VDV226-110",
+    "Cable Matters Conectores RJ45 Cat 6"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Estándar TIA/EIA-568 (T568B / T568A)",
+    "coverageArea": "Soporte Gigabit, 2.5G, 10G y PoE",
+    "portsSpec": "Pinout 1 a 8 con pestaña hacia abajo",
+    "keyAlert": "Dejar más de 13 mm destrenzados arruina el enlace a 10 Gbps y dispara la diafonía."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 963,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para redes domésticas, el código recomendado es el estándar T568B aplicado igual en ambos extremos. Colocando el conector RJ45 con los contactos dorados hacia ti y la pestaña hacia abajo, el orden de izquierda a derecha es: 1 Blanco-Naranja, 2 Naranja, 3 Blanco-Verde, 4 Azul, 5 Blanco-Azul, 6 Verde, 7 Blanco-Marrón y 8 Marrón. T568A rinde igual pero intercambia los pares verde y naranja.",
+  "sections": [
+    {
+      "id": "esquema-pin-a-pin-t568b-y-t568a",
+      "heading": "Esquema exacto pin a pin (1 al 8): T568B vs T568A",
+      "level": 2,
+      "paragraphs": [
+        "Para identificar correctamente el Pin 1 al crimpar, sujeta la clavija RJ45 transparente frente a ti con los contactos dorados mirando hacia arriba y la pestaña de bloqueo hacia abajo (apuntando lejos de tus ojos): el Pin 1 queda siempre en el extremo izquierdo y el Pin 8 en el derecho.",
+        "No sirve usar cualquier orden arbitrario aunque lo repitas idéntico en ambos lados. Si mezclas colores de pares distintos (por ejemplo, combinando hilos de los pares azul y naranja en los pines 3 y 6), anulas el efecto del trenzado contra interferencias y el enlace caerá a 100 Mbps o perderá conexión."
+      ],
+      "table": {
+        "caption": "Orden exacto de colores T568B frente a T568A (Pin 1 a Pin 8)",
+        "headers": [
+          "Pin RJ45",
+          "T568B (Recomendado)",
+          "T568A",
+          "Función Gigabit / 10G"
+        ],
+        "rows": [
+          [
+            "Pin 1",
+            "Blanco / Naranja",
+            "Blanco / Verde",
+            "Par A+ (TX+ en 100M)"
+          ],
+          [
+            "Pin 2",
+            "Naranja",
+            "Verde",
+            "Par A- (TX- en 100M)"
+          ],
+          [
+            "Pin 3",
+            "Blanco / Verde",
+            "Blanco / Naranja",
+            "Par B+ (RX+ en 100M)"
+          ],
+          [
+            "Pin 4",
+            "Azul",
+            "Azul",
+            "Par C+ (Datos + PoE)"
+          ],
+          [
+            "Pin 5",
+            "Blanco / Azul",
+            "Blanco / Azul",
+            "Par C- (Datos + PoE)"
+          ],
+          [
+            "Pin 6",
+            "Verde",
+            "Naranja",
+            "Par B- (RX- en 100M)"
+          ],
+          [
+            "Pin 7",
+            "Blanco / Marrón",
+            "Blanco / Marrón",
+            "Par D+ (Datos + PoE)"
+          ],
+          [
+            "Pin 8",
+            "Marrón",
+            "Marrón",
+            "Par D- (Datos + PoE)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-entre-t568a-y-t568b-cables-cruzados",
+      "heading": "T568B o T568A: cuál usar y qué pasa con los cables cruzados",
+      "level": 2,
+      "paragraphs": [
+        "Eléctricamente ofrecen idéntica velocidad, latencia y alcance. La única regla obligatoria es mantener el mismo esquema en los dos extremos del cable. En España y Latinoamérica se utiliza casi universalmente T568B, el mismo estándar de los latiguillos comprados de fábrica.",
+        "Los antiguos cables cruzados (T568A en una punta y T568B en la otra) para unir dos PC o switches ya no hacen falta: todo puerto Gigabit o superior incluye Auto-MDI/MDI-X y conmuta los pares automáticamente."
+      ],
+      "callout": {
+        "label": "Si rematas una roseta de pared existente",
+        "text": "Antes de crimpar o pinchar una toma nueva, abre otra roseta ya instalada en la vivienda para comprobar si usaron T568B o T568A y respeta ese mismo esquema."
+      }
+    },
+    {
+      "id": "pasos-para-crimpar-sin-errores",
+      "heading": "Cómo crimpar un conector RJ45 paso a paso para garantizar 1–10 Gbps",
+      "level": 2,
+      "paragraphs": [
+        "Para garantizar 1 Gbps, 2.5 Gbps o 10 Gbps sin diafonía, la norma TIA exige no destrenzar más de 13 milímetros de hilo antes del conector. Pelar demasiado cable deja hilos sueltos fuera de la funda y arruina el rendimiento.",
+        "Usar una crimpadora de precisión como la Klein Tools VDV226-110 y conectores pasantes como los Cable Matters Conectores RJ45 Cat 6 evita fallos de alineación y falsos contactos."
+      ],
+      "bullets": [
+        "1. Pela 2,5 cm de cubierta sin cortar el plástico de los hilos; si hay cruceta central (Cat 6), recórtala al ras.",
+        "2. Destrenza y ordena los 8 hilos en T568B: B-Naranja, Naranja, B-Verde, Azul, B-Azul, Verde, B-Marrón, Marrón.",
+        "3. Iguala las puntas a 12–13 mm (o déjalas más largas si usas conector pass-through).",
+        "4. Empuja hasta el fondo verificando que la funda exterior entre dentro del RJ45 bajo la cuña de sujeción.",
+        "5. Comprueba los colores frontalmente y cierra la crimpadora de carraca hasta el tope."
+      ]
+    },
+    {
+      "id": "conectores-tradicionales-vs-pass-through",
+      "heading": "Conectores RJ45 cerrados frente a conectores pasantes (Pass-Through)",
+      "level": 2,
+      "paragraphs": [
+        "Los conectores pasantes (EZ-RJ45 o pass-through) permiten que los ocho hilos atraviesen el cuerpo del conector y salgan por la punta antes de crimpar, lo que te deja comprobar el código de colores sin que ningún hilo quede corto dentro y empujar bien la cubierta exterior.",
+        "Exigen obligatoriamente una crimpadora con cuchilla frontal afilada para cortar al ras; si quedan puntas sobresaliendo medio milímetro en puertos metálicos blindados o con PoE pueden provocar cortocircuitos. Si empleas cable Cat 6A grueso (23 AWG), compra conectores específicos para ese diámetro de aislamiento."
+      ]
+    },
+    {
+      "id": "fallos-comunes-al-crimpar-y-diagnostico",
+      "heading": "Fallos frecuentes que dejan la red limitada a 100 Mbps",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual tras crimpar es ver el enlace limitado a 100 Mbps en Windows o macOS. Fast Ethernet (100 Mbps) utiliza únicamente los pines 1, 2, 3 y 6, mientras que Gigabit Ethernet, 2.5G y 10G exigen que los 8 pines estén perfectamente conectados sin excepción.",
+        "Si uno de los hilos del par azul (pines 4 y 5) o del par marrón (pines 7 y 8) queda mal mordido por la cuchilla, el sistema negocia automáticamente 100 Mbps para mantener señal. Comprueba siempre con un tester LED que los 8 canales enciendan en orden correlativo del 1 al 8; si uno falla, corta el conector y repite el proceso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pasa algo si mezclo T568A en una habitación y T568B en otra?",
+      "answer": "No hay problema mientras cada cable individual respete el mismo estándar en sus dos extremos. Lo que nunca debe hacerse es crimpar T568A en una punta y T568B en la opuesta del mismo tramo."
+    },
+    {
+      "question": "¿Los cables planos o multifilares se crimpan igual que los rígidos de pared?",
+      "answer": "El orden de colores es el mismo, pero cambia el conector: los de cable sólido abrazan un alambre único, los de latiguillo perforan el haz multifilar y los cables planos finos rara vez quedan firmes tras crimparlos a mano."
+    },
+    {
+      "question": "¿Es mejor poner rosetas Keystone en pared o crimpar un RJ45 macho?",
+      "answer": "En cables rígidos de pared es muy superior instalar tomas hembra Keystone y conectar un latiguillo flexible hasta el equipo. Doblar cable rígido conectado directo con un macho termina fatigando y rompiendo el cobre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-kits-herramientas-testers-red-rj45",
+    "mejores-cables-ethernet-planos-bajo-puertas",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

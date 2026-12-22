@@ -1,0 +1,262 @@
+{
+  "id": 209,
+  "slug": "tp-link-archer-ax73-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "routers-wifi",
+  "title": "TP-Link Archer AX73 (AX5400): análisis y cobertura real",
+  "metaDescription": "¿Merece la pena el TP-Link Archer AX73 de 6 antenas frente al AX55? Revisamos su flujo 4x4 en 5 GHz, disipación térmica, pros, contras y opiniones.",
+  "primaryKeyword": "tp-link archer ax73 opiniones",
+  "secondaryKeywords": [
+    "tp-link archer ax73 opiniones amazon",
+    "tp-link archer ax73 opiniones espana latinoamerica",
+    "tp-link archer ax73",
+    "tp-link archer ax55"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para tp-link archer ax73 opiniones con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link Archer AX73",
+    "TP-Link Archer AX55",
+    "ASUS TUF Gaming AX3000 V2",
+    "Mercusys MR90X"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 AX5400 (4×4 en 5 GHz, 160 MHz)",
+    "coverageArea": "Viviendas 110–160 m²",
+    "portsSpec": "1 WAN + 4 LAN GbE + USB 3.0",
+    "keyAlert": "No incluye puerto 2.5G para conexiones de fibra superiores a 1 Gbps."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1538,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TP-Link Archer AX73 es una compra muy sólida para casas de hasta 160 m² con muchos dispositivos y fibra de hasta 1 Gbps. Su radio 4×4 en 5 GHz y su chasis ventilado sostienen velocidades altas tras varios muros mejor que el Archer AX55, aunque carece de puerto 2.5G.",
+  "comparisonTable": {
+    "caption": "TP-Link Archer AX73 frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Clase WiFi",
+      "Flujos 5 GHz",
+      "Puertos cableados",
+      "Punto fuerte",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "TP-Link Archer AX73",
+        "AX5400 (160 MHz)",
+        "4×4 MU-MIMO",
+        "1 WAN + 4 LAN GbE + USB 3.0",
+        "Alcance y estabilidad multicliente en 5 GHz",
+        "95–125 € / $105–$140"
+      ],
+      [
+        "TP-Link Archer AX55",
+        "AX3000 (160 MHz)",
+        "2×2 MU-MIMO",
+        "1 WAN + 4 LAN GbE + USB 3.0",
+        "Precio contenido para pisos medianos",
+        "65–85 € / $75–$90"
+      ],
+      [
+        "ASUS TUF Gaming AX3000 V2",
+        "AX3000 (160 MHz)",
+        "2×2 MU-MIMO",
+        "1 WAN 2.5G + 4 LAN GbE + USB 3.2",
+        "Puerto 2.5G, WireGuard rápido y AiProtection",
+        "110–140 € / $120–$150"
+      ],
+      [
+        "Mercusys MR90X",
+        "AX6000 (160 MHz)",
+        "4×4 MU-MIMO",
+        "1 WAN/LAN 2.5G + 3 LAN GbE",
+        "Hardware 4×4 con toma 2.5G a menor precio",
+        "95–120 € / $100–$130"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Archer AX73",
+      "badge": "🏆 El protagonista (4×4 estable)",
+      "bestFor": "Viviendas de 110–160 m² con 25–45 dispositivos y fibra ≤ 1 Gbps",
+      "wifiStandard": "WiFi 6 AX5400 (4×4 en 5 GHz, 160 MHz)",
+      "coverageArea": "110–160 m²",
+      "portsSpec": "1 WAN + 4 LAN GbE + USB 3.0",
+      "priceRange": "95–125 € / $105–$140",
+      "keySpecs": [
+        "CPU Broadcom Triple-Core 1.5 GHz",
+        "6 antenas externas con Beamforming",
+        "4×4 MU-MIMO y OFDMA en 5 GHz",
+        "EasyMesh + servidor OpenVPN/PPTP"
+      ],
+      "pros": [
+        "Radio 4×4 que sostiene mejor la señal tras 2–3 tabiques",
+        "Chasis superior microperforado con refrigeración pasiva excelente",
+        "Puerto USB 3.0 rápido para discos compartidos o Time Machine"
+      ],
+      "cons": [
+        "Sin puertos 2.5GbE para fibra multigigabit",
+        "Controles avanzados de HomeShield ligados a suscripción"
+      ],
+      "analysis": "El TP-Link Archer AX73 marca un salto claro frente a los routers AX3000 gracias a su arquitectura 4×4 en 5 GHz. Aunque un móvil estándar sea 2×2, disponer de cuatro cadenas en el router mejora la relación señal-ruido a media distancia y evita caídas cuando muchos clientes transmiten a la vez. Su cubierta superior perforada disipa muy bien el calor del procesador Triple-Core a 1.5 GHz, evitando estrangulamientos en verano. En cable ofrece cuatro puertos Gigabit (dos con agregación de enlaces) y un USB 3.0 capaz de rondar los 80 MB/s. Sus únicas pegas son la falta de puerto 2.5G y los filtros parentales avanzados tras muro de pago.",
+      "queryES": "TP-Link Archer AX73 AX5400",
+      "queryUS": "TP-Link Archer AX73 AX5400"
+    },
+    {
+      "name": "TP-Link Archer AX55",
+      "badge": "💰 Alternativa económica",
+      "bestFor": "Pisos de 75–110 m² sin muchos muros gruesos",
+      "wifiStandard": "WiFi 6 AX3000 (2×2, 160 MHz)",
+      "coverageArea": "75–110 m²",
+      "portsSpec": "1 WAN + 4 LAN GbE + USB 3.0",
+      "priceRange": "65–85 € / $75–$90",
+      "keySpecs": [
+        "Chipset Qualcomm Dual-Core 1.0 GHz",
+        "4 antenas externas orientables",
+        "Compatible con EasyMesh y WireGuard",
+        "Bajo consumo eléctrico"
+      ],
+      "pros": [
+        "Relación calidad-precio sobresaliente",
+        "Mismo soporte EasyMesh y USB 3.0",
+        "Formato algo más compacto"
+      ],
+      "cons": [
+        "Radio 2×2 con menor alcance tras paredes maestras",
+        "Menor margen bajo carga alta de clientes"
+      ],
+      "analysis": "El Archer AX55 comparte diseño y app con el AX73, pero recorta la banda de 5 GHz a 2×2 y monta un Qualcomm de doble núcleo. En la misma habitación entrega velocidades prácticamente idénticas con fibra de 1 Gbps, pero al cruzar dos paredes hacia dormitorios lejanos o al sumar más de treinta equipos activos, el AX73 mantiene modulaciones más altas y estables.",
+      "queryES": "TP-Link Archer AX55 AX3000",
+      "queryUS": "TP-Link Archer AX55 AX3000"
+    },
+    {
+      "name": "ASUS TUF Gaming AX3000 V2",
+      "badge": "🛡️ Mejor firmware y 2.5G",
+      "bestFor": "Teletrabajo con WireGuard y fibra de 1.5–2.5 Gbps",
+      "wifiStandard": "WiFi 6 AX3000 (2×2, 160 MHz)",
+      "coverageArea": "90–125 m²",
+      "portsSpec": "1 WAN 2.5G + 4 LAN GbE + USB 3.2",
+      "priceRange": "110–140 € / $120–$150",
+      "keySpecs": [
+        "Broadcom Quad-Core 1.7 GHz",
+        "Puerto WAN 2.5G dedicado",
+        "AiProtection Pro gratis sin cuotas",
+        "VPN Fusion y WireGuard nativo"
+      ],
+      "pros": [
+        "Puerto 2.5G para líneas multigigabit",
+        "Seguridad Trend Micro gratuita de por vida",
+        "Firmware ASUSWRT muy personalizable"
+      ],
+      "cons": [
+        "Radio 2×2 con menor alcance bruto que el AX73",
+        "Estética gaming llamativa"
+      ],
+      "analysis": "Por un precio similar al AX73, el ASUS TUF Gaming AX3000 V2 cambia la radio 4×4 por un puerto WAN 2.5G, CPU de cuatro núcleos a 1.7 GHz y el firmware ASUSWRT. Si usas VPN WireGuard en el router o quieres control parental y seguridad sin suscripciones, es claramente superior en software.",
+      "queryES": "ASUS TUF Gaming AX3000 V2",
+      "queryUS": "ASUS TUF Gaming AX3000 V2"
+    },
+    {
+      "name": "Mercusys MR90X",
+      "badge": "⚡ Rival 4×4 con 2.5G",
+      "bestFor": "Máximo alcance WiFi 6 4×4 y puerto 2.5G al mínimo coste",
+      "wifiStandard": "WiFi 6 AX6000 (4×4 en ambas bandas)",
+      "coverageArea": "120–170 m²",
+      "portsSpec": "1 WAN/LAN 2.5G + 3 LAN GbE",
+      "priceRange": "95–120 € / $100–$130",
+      "keySpecs": [
+        "MediaTek Quad-Core 1.6 GHz",
+        "8 antenas de alta ganancia",
+        "Puerto 2.5G configurable WAN o LAN",
+        "Soporte EasyMesh"
+      ],
+      "pros": [
+        "Hardware AX6000 con 4×4 y puerto 2.5G",
+        "Precio muy competitivo",
+        "Gran cobertura en viviendas grandes"
+      ],
+      "cons": [
+        "Sin puerto USB",
+        "Software más básico que TP-Link o ASUS"
+      ],
+      "analysis": "Fabricado por la segunda marca de TP-Link, el Mercusys MR90X ofrece radio AX6000 (4×4 también en 2.4 GHz) y un puerto 2.5G por un importe similar al AX73. A cambio, prescinde del puerto USB 3.0, reduce un puerto LAN y ofrece un panel de gestión más sencillo.",
+      "queryES": "Mercusys MR90X AX6000",
+      "queryUS": "Mercusys MR90X AX6000"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hardware-disipacion-y-arquitectura-4x4",
+      "heading": "Hardware, disipación térmica y ventaja real del 4×4 en 5 GHz",
+      "level": 2,
+      "paragraphs": [
+        "Al sacar el TP-Link Archer AX73 de la caja destacan sus dimensiones generosas y sus seis antenas fijas. En el interior monta un procesador Broadcom BCM6750 de tres núcleos a 1.5 GHz junto a amplificadores frontales (FEM) dedicados para sostener cuatro flujos espaciales en 5 GHz.",
+        "La carcasa superior en forma de rejilla perforada marca una diferencia práctica enorme frente a routers sellados: evacúa el calor de forma pasiva cuando trabajas con canales de 160 MHz y múltiples descargas, evitando caídas de rendimiento por sobrecalentamiento en verano."
+      ],
+      "callout": {
+        "label": "Ojo con el tamaño y la ubicación",
+        "text": "Mide unos 27 cm de ancho con las antenas desplegadas. No lo encierres dentro de un cuadro PAU metálico ni detrás del televisor si quieres aprovechar su cobertura."
+      }
+    },
+    {
+      "id": "cobertura-real-en-casas-de-ladrillo-y-velocidad-wifi",
+      "heading": "Cobertura en viviendas de ladrillo y velocidad con 160 MHz",
+      "level": 2,
+      "paragraphs": [
+        "En pisos y casas de ladrillo hueco de 110 a 150 m², el AX73 brilla especialmente en habitaciones intermedias y alejadas. Con el canal de 160 MHz activo (en banda DFS si no hay radares cercanos) y un portátil con tarjeta Intel AX210, alcanza 850–930 Mbps cerca del router y mantiene 420–550 Mbps tras dos tabiques a unos diez metros.",
+        "En 2.4 GHz funciona en modo 2×2 (574 Mbps teóricos), suficiente para enchufes WiFi, impresoras y cámaras. Además, incluye EasyMesh con enlace por cable (Ethernet backhaul) por si necesitas cubrir una segunda planta de hormigón armado."
+      ],
+      "bullets": [
+        "Exprime líneas de fibra de 1 Gbps al 94 % por WiFi en estancias cercanas.",
+        "Agregación de enlaces (Link Aggregation) en dos puertos LAN para conectar un NAS.",
+        "Puerto USB 3.0 compatible con Samba, servidor multimedia DLNA y Time Machine."
+      ]
+    },
+    {
+      "id": "software-tether-y-opiniones-de-usuarios-en-amazon",
+      "heading": "Firmware, app Tether y opiniones verificadas en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "La configuración desde TP-Link Tether lleva apenas cinco minutos y permite gestionar VLAN ID en WAN (imprescindible en España para Movistar, O2, Digi o Orange tras ONT), PPPoE, red de invitados y servidor OpenVPN. La mayoría de compradores en Amazon destacan su estabilidad tras meses de uso sin reinicios y el salto frente al router de operadora.",
+        "Las críticas más frecuentes se centran en dos aspectos: las funciones avanzadas de control parental de HomeShield exigen suscripción de pago y no incluye ningún puerto 2.5GbE para tarifas de fibra superiores a 1 Gbps."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar el Archer AX73 y cuándo elegir otro modelo",
+    "paragraphs": [
+      "El TP-Link Archer AX73 merece la pena si tienes una vivienda de entre 100 y 160 m² en una planta (o dos ligeras), fibra de 300 Mbps a 1 Gbps y más de veinte dispositivos conectados simultáneamente. Su punto diferencial frente al Archer AX55 está en mantener velocidad estable cuando hay varias videollamadas, streaming 4K y consolas repartidos tras paredes de ladrillo.",
+      "Antes de instalarlo para reemplazar el router de tu operador, comprueba si necesitas conservar telefonía fija RJ11 o el router en modo puente/bridge. En España, el AX73 admite etiquetado VLAN en WAN sin problemas, pero al no llevar ONT integrada requiere conectar el cable Ethernet desde la ONT o desde el HGU configurado en monopuesto.",
+      "Descarta el AX73 si ya cuentas con fibra simétrica de 2 Gbps o superior, o si tienes un NAS de 2.5GbE: en ese caso conviene ir directamente a por el Mercusys MR90X o el ASUS TUF Gaming AX3000 V2 por su puerto 2.5G. Si tu piso mide menos de 80 m², el Archer AX55 te dará un rendimiento muy parecido ahorrando unos 30 €."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el TP-Link Archer AX73 para sustituir el router de Movistar, Digi u Orange?",
+      "answer": "Sí, permite configurar VLAN ID en el puerto WAN (VLAN 6 para Movistar/O2 o VLAN 20 para Digi/Orange) junto con PPPoE o DHCP. Como no integra ONT óptica ni salida RJ11 para teléfono fijo, deberás conectarlo detrás de una ONT externa o del router de la operadora en modo bridge."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el Archer AX73 y el Archer AX55?",
+      "answer": "El AX73 monta radio 4×4 en 5 GHz (4804 Mbps teóricos), 6 antenas y CPU Triple-Core a 1.5 GHz, mientras que el AX55 es 2×2 (2402 Mbps) con 4 antenas y CPU Dual-Core a 1.0 GHz. En pisos pequeños rinden casi igual, pero en viviendas grandes el AX73 logra mejor alcance y estabilidad."
+    },
+    {
+      "question": "¿Hace falta pagar la suscripción HomeShield en el Archer AX73?",
+      "answer": "No. Sin pagar cuotas tienes firewall SPI, QoS por dispositivo, servidor VPN, red de invitados y controles básicos para pausar Internet por perfil. HomeShield Pro solo añade filtrado web avanzado por categorías e informes detallados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

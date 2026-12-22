@@ -1,0 +1,155 @@
+{
+  "id": 92,
+  "slug": "como-llevar-wifi-jardin-piscina-terraza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Cómo llevar WiFi estable al jardín, piscina o terraza (30–100m)",
+  "metaDescription": "Por qué el cristal doble Climalit y el ladrillo exterior matan el WiFi del salón y cómo instalar un AP exterior PoE con cable resistente al sol UV.",
+  "primaryKeyword": "llevar wifi jardin piscina terraza exterior",
+  "secondaryKeywords": [
+    "llevar wifi jardin piscina terraza exterior amazon",
+    "llevar wifi jardin piscina terraza exterior espana latinoamerica",
+    "tp-link omada eap225-outdoor",
+    "tp-link deco x50-outdoor"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver llevar wifi jardin piscina terraza exterior paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Omada EAP225-Outdoor",
+    "TP-Link Deco X50-Outdoor"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 5/6 Exterior IP65 / IP67 PoE",
+    "coverageArea": "30–120 m en campo abierto",
+    "portsSpec": "Gigabit PoE 802.3af/at + prensaestopas",
+    "keyAlert": "Un cable Ethernet de PVC normal se agrieta al sol en 12–18 meses; usa siempre cubierta PE resistente a rayos UV."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1157,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El WiFi del router interior se desploma al salir a la terraza o la piscina porque el cerramiento de fachada —ladrillo cara vista, aislante térmico metalizado y cristales dobles bajo emisivos tipo Climalit— actúa como una barrera de 20 a 35 dB. La forma fiable de cubrir de 30 a 100 metros sin cortes es sacar un único cable Ethernet Cat 6 resistente a rayos UV hasta un punto de acceso exterior PoE (como el TP-Link Omada EAP225-Outdoor o el Deco X50-Outdoor).",
+  "sections": [
+    {
+      "id": "por-que-cristal-climalit-y-fachada-matan-wifi",
+      "heading": "Por qué ves dos rayas de WiFi en el porche pero no cargan las páginas",
+      "level": 2,
+      "paragraphs": [
+        "La fachada exterior de una vivienda es la pared más opaca a la radiofrecuencia de toda la casa. Además de tener doble hoja de ladrillo o bloque de hormigón, suele integrar cámaras con poliuretano, lana mineral con papel kraft aluminizado y carpinterías con doble acristalamiento bajo emisivo (tipo Climalit Planitherm) que incorporan una lámina microscópica de óxidos metálicos para frenar el calor solar.",
+        "Esa capa metálica refleja las ondas de 5 GHz casi como un espejo. Incluso si el router interior consigue gritar con suficiente potencia para que tu móvil muestre una o dos rayas a diez metros de la ventana, el teléfono solo transmite con unos 15–20 mW de potencia. Su señal de retorno no logra volver a cruzar el cristal, generando tiempos muertos infinitos y desconexiones constantes."
+      ],
+      "callout": {
+        "label": "Error típico junto a la ventana",
+        "text": "Colocar un repetidor de enchufe dentro del salón pegado al ventanal no atraviesa un cristal bajo emisivo; solo añade más latencia a una señal ya ahogada en el camino de vuelta."
+      }
+    },
+    {
+      "id": "comparativa-soluciones-jardin-terraza-piscina",
+      "heading": "Opciones reales para cubrir de 30 a 100 metros en exteriores",
+      "level": 2,
+      "paragraphs": [
+        "Según la distancia desde la fachada hasta la piscina, cenador o pérgola, existen soluciones muy distintas en estabilidad y durabilidad frente a la lluvia, el rocío nocturno y el sol de verano.",
+        "Para distancias de hasta 15 metros en una terraza cubierta puede bastar un nodo Mesh en modo inalámbrico tras una ventana convencional, pero en jardines abiertos de 30 a 100 metros solo un punto de acceso de intemperie cableado garantiza ancho de banda constante para música, cámaras o teletrabajo bajo la pérgola."
+      ],
+      "table": {
+        "caption": "Rendimiento y alcance real en jardín según arquitectura instalada",
+        "headers": [
+          "Solución aplicada",
+          "Alcance efectivo libre",
+          "Velocidad a 40 m",
+          "Resistencia clima",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Repetidor interior junto a ventana",
+            "8 – 18 m",
+            "Inestable / sin red",
+            "Solo interior",
+            "Descartar con doble cristal"
+          ],
+          [
+            "Nodo Mesh exterior sin cable (backhaul WiFi)",
+            "20 – 45 m",
+            "80 – 180 Mbps",
+            "IP65 (Deco X50-Outdoor)",
+            "Útil si no puedes pasar cable"
+          ],
+          [
+            "AP Exterior PoE cableado (Omada EAP225-Outdoor)",
+            "50 – 120 m",
+            "250 – 450 Mbps",
+            "IP65 + protector rayos",
+            "La opción profesional y definitiva"
+          ],
+          [
+            "Mesh Exterior PoE cableado (Deco X50-Outdoor)",
+            "45 – 100 m",
+            "350 – 650 Mbps",
+            "IP65 dual PoE / AC",
+            "Ideal si ya tienes red TP-Link Deco"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "omada-eap225-outdoor-vs-deco-x50-outdoor",
+      "heading": "Qué hardware exterior elegir: Omada EAP225-Outdoor frente a Deco X50-Outdoor",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas cubrir un jardín largo, piscina y zona de barbacoa al mejor coste y con un alcance sobresaliente, el TP-Link Omada EAP225-Outdoor es un clásico infalible. Su carcasa IP65 resiste lluvia intensa, lleva dos antenas omnidireccionales desmontables de alta ganancia y funciona con PoE estándar 802.3af o PoE pasivo de 24V (inyector incluido), cubriendo sin problemas hasta 80–120 metros despejados en 2,4 GHz y unos 45–60 metros en 5 GHz.",
+        "Si en el interior de tu vivienda ya utilizas un sistema TP-Link Deco, el TP-Link Deco X50-Outdoor simplifica la administración al integrarse en la misma red con itinerancia continua (roaming) y estándar WiFi 6 AX3000. Además permite alimentarse tanto por PoE+ (802.3at) como mediante cable de corriente directa."
+      ]
+    },
+    {
+      "id": "cableado-uv-poe-y-seguridad-electrica-piscina",
+      "heading": "Cableado exterior anti-UV, alimentación PoE y protección contra agua",
+      "level": 2,
+      "paragraphs": [
+        "El error más caro al montar WiFi de jardín es sacar por fachada un latiguillo Ethernet gris normal de interior. La radiación ultravioleta del sol vuelve quebradiza su funda de PVC en poco más de un año: el plástico se raja, entra humedad por capilaridad hasta los pares de cobre y acaba sulfatando el puerto del router.",
+        "Exige siempre cable Cat 6 de cobre puro (nunca CCA de aluminio) con cubierta negra de polietileno (PE) para exterior resistente a rayos UV. Al alimentarlo mediante PoE desde el interior de la casa, no necesitas instalar un enchufe de 230V ni 120V cerca de la piscina, cumpliendo con seguridad eléctrica básica en zonas húmedas."
+      ],
+      "bullets": [
+        "Coloca el punto de acceso a entre 2,5 y 3,5 metros de altura en fachada o poste, evitando que sombrillas metálicas o setos tapen las antenas.",
+        "Forma un bucle de goteo (drip loop) en forma de U con el cable justo antes de entrar por el pasamuros hacia el interior para que la lluvia escurra hacia abajo.",
+        "Aprieta el prensaestopas estanco inferior del AP y mantén orientadas las antenas en vertical, nunca inclinadas hacia arriba."
+      ]
+    },
+    {
+      "id": "como-ajustar-canales-y-roaming-interior-exterior",
+      "heading": "Ajuste fino de potencia y canales para cambiar sin cortes entre salón y jardín",
+      "level": 2,
+      "paragraphs": [
+        "Una vez montado el equipo exterior, asigna el mismo nombre de red (SSID) y contraseña WPA2/WPA3 que tienes dentro de casa, pero usa un canal diferente y sin solapamiento (por ejemplo, canal 1 en 2,4 GHz dentro y canal 11 fuera; canal 36 en 5 GHz dentro y canal 100 o 48 en el exterior).",
+        "Si notas que el móvil se queda enganchado a la débil señal del salón al salir a la piscina, activa el roaming rápido (802.11k/v) o baja ligeramente la potencia de transmisión en 2,4 GHz del nodo interior para que el cambio al AP exterior sea instantáneo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un PLC en el enchufe de la depuradora o del porche para tener WiFi en la piscina?",
+      "answer": "Solo es recomendable como último recurso si es imposible perforar fachada o sacar cable Ethernet. Ten en cuenta que los circuitos de jardín y depuradora suelen colgar de un diferencial independiente con protección de alta sensibilidad, lo que atenúa mucho la señal PLC; además, los motores de la bomba de piscina generan ruido eléctrico severo cuando arrancan."
+    },
+    {
+      "question": "¿Qué distancia real cubre el TP-Link Omada EAP225-Outdoor sin obstáculos?",
+      "answer": "En espacio abierto sin árboles densos ni muros intermedios, ofrece conectividad estable en banda de 5 GHz hasta unos 45–60 metros y en 2,4 GHz supera con holgura los 100–130 metros para dispositivos móviles. Si hay árboles frondosos o casetas metálicas en la trayectoria, calcula aproximadamente la mitad de ese alcance."
+    },
+    {
+      "question": "¿Necesito un protector contra sobretensiones o rayos si monto un AP en un mástil?",
+      "answer": "Si el punto de acceso va atornillado bajo el alero de la fachada protegido por la propia altura del tejado, el riesgo directo es muy bajo. En cambio, si lo instalas en un mástil elevado aislado en mitad del jardín o en una pérgola metálica abierta, conviene intercalar un protector Ethernet PoE con puesta a tierra antes de que el cable entre en tu switch interior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

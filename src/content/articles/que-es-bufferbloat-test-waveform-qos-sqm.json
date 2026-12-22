@@ -1,0 +1,150 @@
+{
+  "id": 62,
+  "slug": "que-es-bufferbloat-test-waveform-qos-sqm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "Qué es el Bufferbloat, cómo medirlo y eliminarlo con QoS / SQM",
+  "metaDescription": "Aprende por qué tu ping se dispara a 200 ms cuando alguien sube un vídeo aunque tengas 600 Mbps y cómo sacar nota A+ en el test de Waveform.",
+  "primaryKeyword": "que es bufferbloat como solucionar qos sqm",
+  "secondaryKeywords": [
+    "que es bufferbloat como solucionar qos sqm amazon",
+    "que es bufferbloat como solucionar qos sqm espana latinoamerica",
+    "gl.inet gl-mt6000 flint 2",
+    "asus rt-ax86u pro"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver que es bufferbloat como solucionar qos sqm paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "GL.iNet GL-MT6000 Flint 2",
+    "ASUS RT-AX86U Pro"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "SQM (CAKE / fq_codel) & Adaptive QoS",
+    "coverageArea": "Redes con múltiples usuarios / subidas saturadas",
+    "portsSpec": "Wan/LAN Gigabit o 2.5GbE sin cuellos de botella CPU",
+    "keyAlert": "Limita tu ancho de banda al 85–95% en SQM para recuperar el control de la cola"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1172,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bufferbloat ocurre cuando los búferes sobredimensionados de tu router o módem acumulan demasiados paquetes en cola mientras alguien descarga o sube archivos pesados, disparando el ping de 15 ms a más de 200 ms aunque tengas fibra de 600 Mbps. Se mide gratuitamente con el Bufferbloat Test de Waveform y se corrige activando SQM (Smart Queue Management) con algoritmos CAKE o fq_codel limitando la velocidad máxima entre el 85 % y el 95 % de tu enlace real.",
+  "sections": [
+    {
+      "id": "por-que-ocurre-el-bufferbloat",
+      "heading": "Por qué se dispara tu ping aunque tengas cientos de megas",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de usuarios asocia el lag con falta de velocidad, pero puedes tener fibra simétrica de 600 Mbps o 1 Gbps y sufrir tirones insoportables en juegos online en cuanto otro dispositivo inicia una copia de seguridad en la nube, sube un vídeo a WhatsApp o descarga un parche de Steam. Esto pasa porque los routers domésticos —especialmente los de operadoras— emplean colas FIFO (primero en entrar, primero en salir) enormes.",
+        "Cuando un flujo pesado satura temporalmente tu enlace de subida o bajada, esos búferes gigantes se llenan en lugar de descartar paquetes a tiempo para que TCP frene. Tus pequeños paquetes de juego o audio de Discord quedan atrapados al final de una fila de datos masiva, añadiendo entre 100 y 500 ms de latencia extra sin que falte ancho de banda nominal."
+      ]
+    },
+    {
+      "id": "como-hacer-y-leer-test-waveform",
+      "heading": "Cómo hacer el Bufferbloat Test de Waveform paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener un diagnóstico fiable, conecta un ordenador directamente al router mediante cable Ethernet (el WiFi introduce su propia latencia variable y falsea el resultado) y cierra descargas activas en otros equipos. Entra en waveform.com/tools/bufferbloat y pulsa Start Test.",
+        "La prueba mide tres valores en milisegundos: tu latencia sin carga (Unloaded), la latencia bajo descarga activa (Download Active) y la latencia bajo subida activa (Upload Active). La calificación final de F a A+ depende del incremento añadido sobre tu ping base, no de cuántos megas totales alcance tu línea."
+      ],
+      "table": {
+        "caption": "Interpretación de resultados en el Bufferbloat Test de Waveform",
+        "headers": [
+          "Nota Waveform",
+          "Latencia añadida bajo carga",
+          "Impacto en gaming y videollamadas",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "A+ / A",
+            "+0 a +15 ms",
+            "Imperceptible; fluidez total bajo descargas",
+            "Sin cambios necesarios"
+          ],
+          [
+            "B",
+            "+16 a +45 ms",
+            "Leves microcortes en FPS competitivos",
+            "Activar QoS / SQM en subida"
+          ],
+          [
+            "C",
+            "+46 a +100 ms",
+            "Tirones claros y voz robotizada en Discord",
+            "Configurar SQM al 90 % real"
+          ],
+          [
+            "D / F",
+            "+101 a +400+ ms",
+            "Lag severo e injugable con cualquier subida",
+            "Router propio con SQM (CAKE)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-entre-qos-tradicional-y-sqm",
+      "heading": "QoS tradicional frente a SQM moderno (CAKE y fq_codel)",
+      "level": 2,
+      "paragraphs": [
+        "El QoS clásico basado en prioridades manuales o listas de puertos suele fracasar porque exige clasificar cada aplicación y no gestiona bien flujos cifrados ni colas en el módem de la operadora. Además, muchos routers baratos desactivan la aceleración por hardware al encender el QoS y hunden la velocidad máxima de la fibra.",
+        "El enfoque moderno se llama SQM (Smart Queue Management), implementado mediante algoritmos como fq_codel o CAKE (Common Applications Kept Enhanced). En lugar de adivinar qué juego usas, SQM crea subcolas independientes para cada flujo activo y da paso inmediato a paquetes pequeños (voz, telemetría de juegos, DNS) manteniendo llenas pero cortas las colas de descargas grandes."
+      ],
+      "callout": {
+        "label": "Regla de Oro del 85–95 %",
+        "text": "Para que tu router controle la cola y no el módem de la operadora, debes fijar el límite de SQM ligeramente por debajo de tu velocidad real medida (entre el 85 % y el 95 %). Así el cuello de botella ocurre en tu router inteligente y nunca en la caja del ISP."
+      }
+    },
+    {
+      "id": "como-configurar-sqm-y-hardware-necesario",
+      "heading": "Cómo ajustar CAKE/SQM y qué routers tienen CPU suficiente",
+      "level": 2,
+      "paragraphs": [
+        "Ejecuta tres tests de velocidad sin cargas en tu red y quédate con el valor estable de bajada y subida. Si tienes 300 Mbps simétricos reales, introduce unos 270 Mbps en SQM tanto de entrada como de salida, selecciona CAKE (o fq_codel si tu router no incluye CAKE) y vuelve a pasar el test de Waveform hasta ver cómo el incremento cae por debajo de +5 ms.",
+        "Ten en cuenta una limitación física crucial: el tráfico procesado por SQM pasa por la CPU principal del router, desactivando el NAT offload por hardware. Routers domésticos antiguos apenas mueven 100–150 Mbps con SQM encendido. Si tienes fibra de 500 Mbps a 1 Gbps y buscas nota A+, necesitas procesadores ARM de cuatro núcleos rápidos como el del GL.iNet GL-MT6000 Flint 2 (que ejecuta OpenWrt y CAKE nativo hasta ~900 Mbps) o el ASUS RT-AX86U Pro usando Adaptive QoS o firmware Merlin con CAKE."
+      ],
+      "bullets": [
+        "Fibra asimétrica o cable HFC (ej. 300/30 Mbps): prioriza activar SQM al menos en la subida.",
+        "Fibra simétrica rápida (600–1000 Mbps): usa un router con CPU Quad-Core de 2.0 GHz como el GL-MT6000 Flint 2.",
+        "Alternativa sin cambiar de router: limita el ancho de banda máximo dentro de Steam, torrent o copias en la nube."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-depurar-bufferbloat",
+      "heading": "Errores comunes que impiden conseguir nota A+ en Waveform",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual es activar SQM dejando el 100 % o más de la velocidad contratada en los campos de descarga y subida: si la cifra iguala o supera lo que entrega tu operador, la cola sigue formándose fuera de tu router y el bufferbloat permanece intacto. Baja el límite en escalones del 5 % hasta que desaparezca la latencia añadida.",
+        "El segundo error es hacer la prueba por WiFi pensando que el culpable es el router principal. En redes WiFi compartidas, la congestión del aire y las retransmisiones de señal generan picos idénticos al bufferbloat incluso con SQM activo; comprueba siempre primero por cable Ethernet antes de culpar a la configuración."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierdo mucha velocidad de fibra al activar SQM o CAKE en el router?",
+      "answer": "Al configurar el límite entre el 85 % y el 95 % para tomar el control de la cola, cedes de forma intencionada entre un 5 % y un 15 % de tu velocidad pico. En una fibra de 600 Mbps sigues descargando a unos 530–560 Mbps reales, pero a cambio ganas latencia plana de A+ mientras toda tu familia usa internet a la vez."
+    },
+    {
+      "question": "¿Puedo solucionar el bufferbloat en el router de Movistar, Orange o Digi?",
+      "answer": "Casi ningún router proporcionado por las operadoras incluye SQM real ni algoritmos CAKE o fq_codel. La solución estándar es poner el router del operador en modo bridge (puente) o DMZ y delegar el enrutamiento en un router propio potente como el GL.iNet GL-MT6000 Flint 2 o el ASUS RT-AX86U Pro."
+    },
+    {
+      "question": "¿Es obligatorio usar SQM si tengo fibra simétrica de 1 Gbps y juego solo en casa?",
+      "answer": "Si vives solo y nunca descargas juegos ni subes backups en la nube mientras juegas, probablemente no satures 1 Gbps y ya obtengas nota A o A+ en reposo. SQM se vuelve indispensable en hogares compartidos o en conexiones con subida limitada (como cable coaxial o 4G/5G), donde una simple subida de fotos colapsa el ping."
+    }
+  ],
+  "relatedSlugs": [
+    "ping-jitter-packet-loss-valores-ideales-gaming",
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

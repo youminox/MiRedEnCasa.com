@@ -1,0 +1,176 @@
+{
+  "id": 105,
+  "slug": "ancho-de-canal-20-40-80-160-320-mhz",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "routers-wifi",
+  "title": "Ancho de canal WiFi (20, 40, 80, 160 y 320 MHz): guía real",
+  "metaDescription": "Por qué subir el ancho de canal a 160 MHz duplica la velocidad cerca del router pero puede provocar microcortes en edificios saturados de vecinos.",
+  "primaryKeyword": "ancho de canal wifi 80 vs 160 mhz",
+  "secondaryKeywords": [
+    "ancho de canal wifi 80 vs 160 mhz amazon",
+    "ancho de canal wifi 80 vs 160 mhz espana latinoamerica",
+    "tp-link archer be550",
+    "tp-link archer ax73"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver ancho de canal wifi 80 vs 160 mhz paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer BE550",
+    "TP-Link Archer AX73"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "20 / 40 / 80 / 160 / 320 MHz",
+    "coverageArea": "Bandas 2.4, 5 y 6 GHz",
+    "portsSpec": "Reglas DFS y ruido vecinal",
+    "keyAlert": "160 MHz en 5 GHz suele caer por radar DFS si hay aeropuertos cerca."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1275,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ancho de canal funciona como los carriles de una autopista: pasar de 80 MHz a 160 MHz duplica el caudal máximo en la misma habitación, pero duplica también la exposición a interferencias y reduce la relación señal-ruido en 3 dB. En pisos con muchos vecinos conviene fijar 20 MHz en 2.4 GHz y 80 MHz en 5 GHz, reservando los 160 MHz o 320 MHz para casas aisladas o para la banda limpia de 6 GHz.",
+  "sections": [
+    {
+      "id": "que-es-ancho-de-canal-y-como-multiplica-velocidad",
+      "heading": "Qué es el ancho de canal y por qué afecta al alcance real",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que duplicas el ancho de canal WiFi, el router agrupa el doble de subportadoras de radio para enviar datos en paralelo. Por eso un cliente WiFi 6 estándar con dos antenas (2×2 MIMO) pasa de enlazar a 1.201 Mbps teóricos en 80 MHz a marcar 2.402 Mbps en 160 MHz.",
+        "Ese salto espectacular solo ocurre si la señal llega limpia. Al ensanchar la autopista al doble, la energía de transmisión del router se reparte sobre un espectro más amplio y entra el doble de ruido térmico de fondo, lo que equivale a perder unos 3 dB de margen antes de que los paquetes empiecen a retransmitirse."
+      ],
+      "table": {
+        "caption": "Velocidad teórica (2×2 MIMO), canales disponibles y uso recomendado según ancho de canal",
+        "headers": [
+          "Ancho de canal",
+          "Banda habitual",
+          "Enlace máx. 2×2 (WiFi 6/7)",
+          "Canales no solapados",
+          "Escenario óptimo"
+        ],
+        "rows": [
+          [
+            "20 MHz",
+            "2.4 GHz",
+            "287 Mbps (WiFi 6)",
+            "3 (canales 1, 6 y 11)",
+            "Domótica, IoT y pisos saturados"
+          ],
+          [
+            "40 MHz",
+            "2.4 GHz / 5 GHz",
+            "574 Mbps (WiFi 6)",
+            "1 en 2.4 GHz / 12 en 5 GHz",
+            "Solo 5 GHz o entornos rurales en 2.4 GHz"
+          ],
+          [
+            "80 MHz",
+            "5 GHz",
+            "1.201 Mbps (WiFi 6)",
+            "6 en 5 GHz (2 sin DFS)",
+            "Equilibrio ideal para fibra de 600–1000 Mbps"
+          ],
+          [
+            "160 MHz",
+            "5 GHz / 6 GHz",
+            "2.402 Mbps (WiFi 6/6E)",
+            "2 en 5 GHz / 3 en 6 GHz (UE)",
+            "Fibra >1 Gbps a corta distancia o banda 6 GHz"
+          ],
+          [
+            "320 MHz",
+            "6 GHz (WiFi 7)",
+            "5.764 Mbps (WiFi 7)",
+            "1 en 6 GHz (UE) / 3 (EE. UU.)",
+            "Transferencias multi-gigabit en la misma estancia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ancho-de-canal-wifi-80-vs-160-mhz-en-5-ghz",
+      "heading": "Ancho de canal WiFi 80 vs 160 MHz en la banda de 5 GHz",
+      "level": 2,
+      "paragraphs": [
+        "El debate sobre el ancho de canal wifi 80 vs 160 mhz aparece cuando alguien contrata fibra de 1 Gbps o 2,5 Gbps y ve que su móvil no supera los 650–750 Mbps reales junto al router. En 80 MHz, ese techo físico es normal tras descontar la sobrecarga de los encabezados WiFi.",
+        "Al activar 160 MHz en routers como el TP-Link Archer AX73, un portátil moderno alcanza entre 1.200 y 1.500 Mbps reales a dos metros sin obstáculos. El problema surge al entrar en los bloques de canales 52–64 y 100–128, que son obligatorios para juntar 160 MHz continuos en 5 GHz y pertenecen al espectro DFS compartido con radares meteorológicos y aeronáuticos."
+      ],
+      "bullets": [
+        "Si el router detecta radar en DFS, desconecta la banda de 5 GHz durante 60 segundos o baja automáticamente a 80 MHz.",
+        "En bloques densos, 160 MHz pisa media docena de redes vecinas y dispara el jitter en videollamadas y juegos.",
+        "A dos tabiques de distancia, un enlace estable a 80 MHz suele rendir más que uno inestable a 160 MHz."
+      ],
+      "callout": {
+        "label": "Regla práctica en 5 GHz",
+        "text": "En edificios con muchas redes vecinas, fija 80 MHz en los canales 36–48 para evitar cortes por radar DFS."
+      }
+    },
+    {
+      "id": "por-que-nunca-usar-40-mhz-en-24-ghz",
+      "heading": "Por qué 40 MHz en 2.4 GHz destruye tu estabilidad doméstica",
+      "level": 2,
+      "paragraphs": [
+        "La banda de 2.4 GHz apenas tiene 70–83 MHz de espectro útil, con solo tres canales limpios sin solapamiento: 1, 6 y 11, de 20 MHz cada uno.",
+        "Activar 40 MHz en 2.4 GHz ocupa dos tercios de la banda a la vez. Cualquier router vecino colisionará contigo y el protocolo forzará un repliegue continuo (20/40 Coexistence), causando microcortes en bombillas y cámaras."
+      ],
+      "bullets": [
+        "Configura siempre 20 MHz fijos en la banda de 2.4 GHz y selecciona manualmente el canal 1, 6 u 11 menos congestionado.",
+        "Evita canales intermedios como el 3, el 4 o el 9: sufren interferencia adyacente por ambos lados y empeoran el rendimiento de todo el vecindario."
+      ]
+    },
+    {
+      "id": "salto-a-320-mhz-en-wifi-7-y-banda-6-ghz",
+      "heading": "El salto a 160 y 320 MHz en la banda de 6 GHz con WiFi 7",
+      "level": 2,
+      "paragraphs": [
+        "Donde los canales ultraanchos sí tienen sentido es en la banda de 6 GHz introducida por WiFi 6E y ampliada por WiFi 7. Al carecer de dispositivos antiguos y tener menor alcance a través de muros, el espectro de 6 GHz permanece prácticamente vacío en la mayoría de hogares europeos y latinoamericanos.",
+        "Un router WiFi 7 tribanda como el TP-Link Archer BE550 habilita canales de 320 MHz en 6 GHz sin pisar radares DFS. Eso sí, conviene conocer las diferencias regionales: en España y el resto de Europa la banda de 6 GHz ocupa de 5.945 a 6.425 MHz (480 MHz totales, espacio para un único canal de 320 MHz), mientras que en Estados Unidos y varios países de América Latina con la banda completa abierta (1.200 MHz) caben hasta tres canales simultáneos de 320 MHz."
+      ],
+      "callout": {
+        "label": "Compatibilidad de clientes",
+        "text": "Aunque actives 320 MHz en un router WiFi 7, los teléfonos WiFi 6 o 6E seguirán negociando como máximo a 160 MHz. Además, en Europa los 320 MHz funcionan solo cerca del router por los límites de potencia EIRP en 6 GHz."
+      }
+    },
+    {
+      "id": "como-elegir-y-ajustar-el-ancho-paso-a-paso",
+      "heading": "Cómo ajustar el ancho de canal en tu router paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Muchos routers dejan el ancho en modo «Auto», lo que suele forzar 160 MHz sobre canales DFS saturados o 40 MHz en 2.4 GHz. Ajustarlo manualmente lleva menos de tres minutos.",
+        "Antes de editar nada, revisa con una app de análisis WiFi qué canales usan tus vecinos y mide velocidad y dBm desde tu zona de trabajo."
+      ],
+      "bullets": [
+        "Paso 1: Entra en la configuración inalámbrica avanzada del router (192.168.1.1 o 192.168.0.1).",
+        "Paso 2: En 2.4 GHz, fija 20 MHz y elige el canal 1, 6 u 11 más despejado.",
+        "Paso 3: En 5 GHz, fija 80 MHz para estabilidad en pisos, o prueba 160 MHz solo con fibra >1 Gbps sin cortes DFS.",
+        "Paso 4: En routers WiFi 6E/7 con 6 GHz, activa 160 o 320 MHz para máximo caudal cercano."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi WiFi va más lento tras activar 160 MHz?",
+      "answer": "Al duplicar el ancho de canal de 80 a 160 MHz entra el doble de ruido de radiofrecuencia y resulta mucho más fácil solaparse con redes vecinas o canales DFS afectados por radares. A media distancia tras una o dos paredes, la pérdida de 3 dB en relación señal-ruido obliga a tu móvil a bajar la modulación y retransmitir paquetes, dando menos velocidad real que con 80 MHz estables."
+    },
+    {
+      "question": "¿Qué ancho de canal es mejor para jugar online sin lag?",
+      "answer": "Para gaming competitivo por WiFi lo prioritario no es el caudal máximo sino una latencia constante sin picos de jitter. En la banda de 5 GHz, fijar 80 MHz en un canal limpio no DFS (36, 40, 44 o 48) ofrece ancho de sobra y evita las desconexiones de 60 segundos por detección de radar que provocan muchos canales de 160 MHz."
+    },
+    {
+      "question": "¿Mi móvil aprovecha los 160 MHz si es WiFi 6?",
+      "answer": "No todos los teléfonos WiFi 6 soportan canales de 160 MHz. Muchos modelos de gama media y los iPhone anteriores al 15 Pro (que operaban en WiFi 6 a 80 MHz) tienen su radio limitada a 80 MHz en 5 GHz. Solo los smartphones y portátiles con tarjetas WiFi 6 de 160 MHz, WiFi 6E o WiFi 7 aprovechan el salto completo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

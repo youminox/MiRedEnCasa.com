@@ -1,0 +1,154 @@
+{
+  "id": 317,
+  "slug": "conectar-switch-antes-o-despues-del-router",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "switches-red-local",
+  "title": "¿Se puede conectar un switch entre la ONT y el router? Error clave",
+  "metaDescription": "Por qué conectar dispositivos al switch antes del router deja sin internet a tu casa (solo 1 IP pública) y el orden obligatorio ONT → Router → Switch.",
+  "primaryKeyword": "conectar switch antes o despues del router",
+  "secondaryKeywords": [
+    "conectar switch antes o despues del router amazon",
+    "conectar switch antes o despues del router espana latinoamerica",
+    "tp-link tl-sg108",
+    "tp-link archer ax55"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver conectar switch antes o despues del router paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG108",
+    "TP-Link Archer AX55"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Topología FTTH: ONT → Router → Switch",
+    "coverageArea": "Instalaciones de fibra óptica domésticas",
+    "portsSpec": "WAN (1 IP pública) vs LAN (DHCP local)",
+    "keyAlert": "La ONT solo entrega una única IP pública por DHCP o PPPoE; cualquier switch delante del router provocará conflictos y desconexiones."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1242,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No debes conectar un switch no gestionable entre la ONT de fibra (o módem en modo bridge) y el router principal. El orden obligatorio en cualquier red doméstica es ONT → Router → Switch. La operadora asigna una única dirección IP pública; si pones un switch antes del router, el primer equipo que la capture navegará sin protección de cortafuegos y el resto de tu casa quedará sin internet.",
+  "sections": [
+    {
+      "id": "orden-obligatorio-ont-router-switch",
+      "heading": "Por qué el orden físico obligatorio es siempre ONT → Router → Switch",
+      "level": 2,
+      "paragraphs": [
+        "La ONT (Optical Network Terminal) o un módem en modo Bridge no es un enrutador: simplemente convierte las señales luminosas de la fibra óptica o coaxiales en tramas Ethernet. Su única función es entregar la conexión de acceso de tu proveedor al puerto WAN del router principal, como un TP-Link Archer AX55 o el equipo de tu operadora.",
+        "El router es el componente encargado de autenticarse frente al proveedor (por DHCP o PPPoE), recibir esa única dirección IP pública externa, aplicar traducción de direcciones (NAT), levantar un servidor DHCP local para repartir IPs privadas (como 192.168.0.x) y proteger tu red con un firewall. Solo después del router tiene sentido instalar un switch como el TP-Link TL-SG108 para multiplicar los puertos LAN hacia habitaciones, consolas, NAS o puntos de acceso."
+      ],
+      "table": {
+        "caption": "Comparativa de comportamiento según dónde conectes el switch Ethernet",
+        "headers": [
+          "Topología probada",
+          "¿Funciona internet en todos los equipos?",
+          "Seguridad y firewall",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "ONT → Switch → Router + PCs",
+            "No (fallo crítico)",
+            "Nula en los PCs del switch",
+            "Solo 1 IP pública disponible; el router o el PC compiten por ella"
+          ],
+          [
+            "ONT → Router → Switch → PCs",
+            "Sí (100 % estable)",
+            "Completa (NAT + Firewall)",
+            "El router recibe la IP pública y reparte IPs privadas al switch"
+          ],
+          [
+            "ONT → Router (Bridge) → Switch → Router neutro",
+            "No (salvo VLAN gestionada)",
+            "Riesgo de exposición directa",
+            "El modo Bridge sigue limitando la entrega a una sola sesión MAC"
+          ],
+          [
+            "Router neutro → Switch → Puntos de Acceso",
+            "Sí (arquitectura ideal)",
+            "Completa en toda la casa",
+            "Todos los equipos cableados y WiFi comparten la misma subred LAN"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-pasa-si-conectas-switch-antes-del-router",
+      "heading": "Qué ocurre exactamente si enchufas dispositivos al switch antes del router",
+      "level": 2,
+      "paragraphs": [
+        "Al colocar un switch convencional entre la ONT y el router e intentar enchufar además un ordenador o un televisor a ese mismo switch, desatas una carrera por la única concesión IP de la operadora. Si el ordenador arranca antes que el router, el PC tomará la IP pública directa y el router quedará en estado 'Sin conexión WAN', dejando sin internet a todo el WiFi de la vivienda.",
+        "Peor aún es la exposición de seguridad: ese ordenador conectado antes del router recibe una dirección pública directa en internet sin cortafuegos ni NAT de por medio, quedando expuesto a escaneos automatizados en segundos. En líneas que requieren etiquetado VLAN (como VLAN 6 de Movistar o VLAN 20 de Digi en España) y autenticación PPPoE, los equipos enchufados al switch antes del router ni siquiera obtendrán dirección IP alguna."
+      ],
+      "callout": {
+        "label": "Error frecuente en cajas de telecomunicaciones",
+        "text": "Si tu registro de entrada de fibra es pequeño y el router principal está en el salón, nunca uses un switch pasivo junto a la ONT para 'repartir internet por la casa' antes de llegar al router."
+      }
+    },
+    {
+      "id": "solucion-si-ont-esta-en-caja-y-router-en-salon",
+      "heading": "Cómo resolver el problema cuando la ONT y el router están en cuartos distintos",
+      "level": 2,
+      "paragraphs": [
+        "Este error suele aparecer cuando la operadora deja la ONT dentro del cuadro de comunicaciones de la entrada y solo llega un único cable Ethernet hasta el salón, donde el usuario quiere colocar su router WiFi para tener buena cobertura.",
+        "Si el tubo corrugado entre el cuadro de entrada y el salón no permite pasar un segundo cable Ethernet (uno de ida ONT→WAN y otro de vuelta LAN→Switch en el cuadro), tienes tres alternativas limpias sin romper la topología:"
+      ],
+      "bullets": [
+        "Instalar el router junto a la ONT (apagando su WiFi si el armario metálico atenúa la señal), conectar ahí el switch TP-Link TL-SG108 para las tomas de pared y colocar un punto de acceso WiFi en el salón.",
+        "Dejar un router compacto junto a la ONT dentro del registro y usar el router del salón en Modo Punto de Acceso (AP).",
+        "Emplear 'Router on a Stick' con dos switches gestionables 802.1Q para transportar por el mismo cable tanto la WAN de la ONT como el retorno de la red LAN."
+      ]
+    },
+    {
+      "id": "la-unica-excepcion-tecnica-switches-gestionables-vlans",
+      "heading": "La única excepción avanzada: switches gestionables con VLAN WAN y triple play",
+      "level": 2,
+      "paragraphs": [
+        "En instalaciones avanzadas o cuando es imposible tirar un segundo cable entre la ONT y el router, sí puede colocarse un switch gestionable entre ambos dispositivos, pero jamás un switch doméstico no gestionable. Configurando puertos de acceso y enlaces trunk 802.1Q, el switch encapsula el tráfico de la ONT en una VLAN aislada (por ejemplo VLAN 99) hasta el router y devuelve el tráfico ya enrutado por otra VLAN hacia el resto de puertos.",
+        "La segunda excepción ocurre en conexiones con decodificadores IPTV o telefonía VoIP de operadora que viajan en VLANs separadas desde la ONT. Incluso en esos casos, las tomas de usuario normal deben ir siempre conectadas detrás del router, nunca en el mismo dominio de difusión que el puerto óptico."
+      ]
+    },
+    {
+      "id": "como-conectar-switch-despues-del-router-paso-a-paso",
+      "heading": "Conexión correcta paso a paso detrás de tu router principal",
+      "level": 2,
+      "paragraphs": [
+        "Conectar un switch Gigabit como el TP-Link TL-SG108 detrás de un router como el TP-Link Archer AX55 no requiere configuración alguna: es un proceso Plug and Play que toma menos de dos minutos.",
+        "Asegúrate de que el cable procedente de la ONT entre siempre al puerto etiquetado como WAN (normalmente azul) de tu router. Después, conecta un latiguillo Ethernet Cat 6 desde cualquiera de los puertos LAN (amarillos o negros) del router hasta el puerto 1 de tu switch. Todos los puertos libres restantes del switch compartirán automáticamente el enlace Gigabit completo hacia el router y entre los propios equipos locales."
+      ],
+      "bullets": [
+        "Evita bucles: no conectes dos cables entre router y switch sin STP o agregación LACP, o provocarás una tormenta de broadcast.",
+        "Si encadenas varios switches, conéctalos en estrella hacia el switch central o el router para minimizar saltos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un switch a un router en modo Bridge para tener más puertos antes de otro router?",
+      "answer": "No funciona para conectar varios ordenadores o dos routers independientes a la vez. Cuando pones el equipo de la operadora en modo Bridge se comporta como una ONT pura y entrega una sola sesión MAC/IP pública. Debes conectar el puerto del módem o router en Bridge directamente al puerto WAN de tu único router neutro."
+    },
+    {
+      "question": "¿Pierdo velocidad de fibra al conectar mis PCs a través de un switch después del router?",
+      "answer": "No pierdes velocidad ni añades latencia perceptible si utilizas un switch Gigabit moderno como el TP-Link TL-SG108. La conmutación se realiza por hardware ASIC en pocos microsegundos. Lo único que debes tener en cuenta es que todos los puertos del switch comparten el enlace de 1 Gbps hacia el router cuando salen simultáneamente a internet."
+    },
+    {
+      "question": "¿Sirve el mismo orden ONT → Router → Switch si tengo varios puntos de acceso WiFi por casa?",
+      "answer": "Sí, es exactamente la arquitectura recomendada. El switch conectado detrás del router distribuye cable Ethernet hacia las distintas habitaciones donde colocas tus puntos de acceso WiFi (o nodos Mesh cableados), garantizando que todos reciban IP del mismo router principal sin riesgo de Doble NAT."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

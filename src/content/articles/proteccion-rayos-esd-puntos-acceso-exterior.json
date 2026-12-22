@@ -1,0 +1,149 @@
+{
+  "id": 204,
+  "slug": "proteccion-rayos-esd-puntos-acceso-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Protección ESD y descargas eléctricas en antenas WiFi exteriores",
+  "metaDescription": "Cómo usar protectores de sobretensión Ethernet (ETH-SP-G2), cable blindado exterior con hilo de drenaje y bucle antigoteo para no quemar tu switch.",
+  "primaryKeyword": "proteccion rayos esd antenas wifi exterior",
+  "secondaryKeywords": [
+    "proteccion rayos esd antenas wifi exterior amazon",
+    "proteccion rayos esd antenas wifi exterior espana latinoamerica",
+    "tp-link omada eap225-outdoor",
+    "cable matters cat 6a"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver proteccion rayos esd antenas wifi exterior paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Omada EAP225-Outdoor",
+    "Cable Matters Cat 6A"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Protección ESD ±15 kV / Surge PoE",
+    "coverageArea": "Puntos de acceso y enlaces exteriores",
+    "portsSpec": "Cable FTP/SFTP exterior + ETH-SP-G2 + Tierra",
+    "keyAlert": "Un cable UTP interior en fachada pierde su cubierta por el sol y conduce agua hasta el switch"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1081,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Proteger una antena o punto de acceso WiFi exterior no requiere un impacto directo de rayo para ser indispensable: el viento seco, la lluvia y los rayos lejanos inducen cargas electrostáticas (ESD) de miles de voltios en el cable Ethernet. La instalación segura exige tres elementos juntos: cable exterior blindado resistente a rayos UV con hilo de drenaje, conectores RJ45 metálicos y dos protectores de sobretensión Ethernet puestos a tierra.",
+  "sections": [
+    {
+      "id": "por-que-se-queman-puertos-sin-impacto-directo",
+      "heading": "Por qué se queman los puertos PoE sin que caiga un rayo en tu antena",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un punto de acceso de jardín o un enlace punto a punto aparece con el puerto Gigabit muerto tras una tormenta o un día de viento fuerte, rara vez se debe a un rayo directo. El culpable habitual es la descarga electrostática (ESD) acumulada por fricción del aire seco y polvo sobre el mástil, o bien el pulso electromagnético inducido por un rayo que cae a cientos de metros y convierte tu cable Ethernet en una antena receptora.",
+        "Como los chips físicos (PHY) de los switches PoE y routers domésticos trabajan a voltajes minúsculos por debajo de 3,3V, un pico transitorio de apenas unos cientos de voltios viajando por los pares trenzados destruye los transformadores de aislamiento o deja bloqueado el controlador PoE de forma irreversible."
+      ]
+    },
+    {
+      "id": "cable-blindado-exterior-e-hilo-de-drenaje",
+      "heading": "Cable exterior blindado (FTP/SFTP), cubierta UV e hilo de drenaje",
+      "level": 2,
+      "paragraphs": [
+        "El primer eslabón de la protección es descartar por completo el cable UTP gris o azul de interior. Bajo radiación solar directa, su cubierta de PVC se cuartea en menos de un año, absorbe humedad y permite que el agua baje por capilaridad dentro del cable directamente hasta tu switch interior.",
+        "Para tiradas exteriores usa siempre cable con cubierta negra de polietileno (PE) resistente a UV y apantallamiento con lámina metálica e hilo de drenaje (F/UTP o S/FTP), como variantes exteriores blindadas de Cable Matters Cat 6A. Ese hilo de drenaje metálico debe hacer contacto sólido con el cuerpo metálico de conectores RJ45 apantallados en ambos extremos para derivar la carga estática antes de que alcance los conductores de datos."
+      ],
+      "callout": {
+        "label": "Cuidado con el cable CCA (aluminio)",
+        "text": "En instalaciones exteriores con PoE utiliza exclusivamente cable de cobre sólido 100% (23 AWG o 24 AWG) y nunca aluminio bañado en cobre (CCA), que se sulfata y calienta con la corriente PoE."
+      }
+    },
+    {
+      "id": "protectores-sobretension-eth-sp-g2-y-puesta-a-tierra",
+      "heading": "Cómo instalar protectores de sobretensión Ethernet (ETH-SP-G2) y toma de tierra",
+      "level": 2,
+      "paragraphs": [
+        "Un protector de sobretensión Ethernet como el Ubiquiti ETH-SP-G2 incorpora tubos de descarga de gas (GDT) y diodos TVS diseñados para derivar picos de corriente tanto de los pares de datos como de la alimentación PoE (24V o 48V 802.3af/at) hacia tierra en nanosegundos.",
+        "En mástiles altos o fachadas expuestas, la práctica recomendada consiste en montar dos protectores: el primero a menos de un metro del punto de acceso exterior (por ejemplo, un TP-Link Omada EAP225-Outdoor) conectado al cable de tierra del mástil, y el segundo justo en el punto de entrada del cable al interior del edificio antes de llegar al inyector PoE o switch. Sin una conexión firme desde el borne de tierra del protector hacia la barra de tierra general de la vivienda (con cable de cobre de 10 a 14 AWG), el descargador no tiene adónde evacuar la energía."
+      ]
+    },
+    {
+      "id": "niveles-de-proteccion-y-componentes",
+      "heading": "Niveles de protección frente a descargas en redes exteriores",
+      "level": 2,
+      "paragraphs": [
+        "Cada capa añadida reduce drásticamente el riesgo de avería en el equipamiento interior, aunque conviene recordar que ningún protector Ethernet detiene un impacto directo de rayo sobre la antena."
+      ],
+      "table": {
+        "caption": "Eficacia real de las distintas medidas de protección eléctrica en puntos de acceso exteriores",
+        "headers": [
+          "Medida instalada",
+          "Protege frente a",
+          "Requisitos críticos",
+          "Nivel de seguridad"
+        ],
+        "rows": [
+          [
+            "Cable UTP interior estándar",
+            "Ninguno (alto riesgo)",
+            "Solo apto bajo tubo cerrado sin sol ni agua",
+            "Muy bajo (peligroso en fachada)"
+          ],
+          [
+            "Cable exterior F/UTP o S/FTP + RJ45 metálico",
+            "Estática leve por viento y degradación solar",
+            "Continuidad de pantalla e hilo de drenaje",
+            "Básico (insuficiente en tormentas)"
+          ],
+          [
+            "Doble protector Surge (ej. ETH-SP-G2) + Tierra",
+            "ESD severa ±15 kV y sobretensiones inducidas",
+            "Puesta a tierra física <10 Ohmios en vivienda",
+            "Alto (estándar recomendado)"
+          ],
+          [
+            "Aislamiento por fibra óptica + alimentación local",
+            "Cualquier sobretensión por cable de datos",
+            "Conversor de medios o switch SFP en cada lado",
+            "Máximo (aislamiento galvánico total)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bucle-antigoteo-y-errores-montaje",
+      "heading": "Bucle antigoteo, sellado IP y errores que arruinan la instalación",
+      "level": 2,
+      "paragraphs": [
+        "Además de la parte eléctrica, el agua sigue destruyendo más equipos exteriores que las tormentas secas. Aplica siempre estas reglas mecánicas al fijar el cableado:",
+        "En enlaces críticos entre dos edificios separados donde haya distinta referencia de tierra eléctrica, sustituir el cable Ethernet largo por fibra óptica preconectorizada elimina por completo los bucles de tierra y el riesgo de quemar los switches de ambos extremos."
+      ],
+      "bullets": [
+        "Bucle antigoteo (drip loop): deja siempre una curva en forma de U por debajo del conector inferior del AP y antes del agujero de entrada en la pared para que el agua resbale y gotee hacia abajo.",
+        "Prensaestopas y masilla butílica: cierra bien el prensaestopas de goma del TP-Link Omada EAP225-Outdoor y sella el pasamuros de la fachada con silicona neutra o masilla estanca.",
+        "Evita tomas de tierra improvisadas: jamás conectes el cable de tierra del protector Ethernet a tuberías de gas, bajantes de PVC o marcos de aluminio aislados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El protector ETH-SP-G2 funciona con PoE estándar 802.3af/at de 48V y Gigabit?",
+      "answer": "Sí. El ETH-SP-G2 soporta tráfico Ethernet Gigabit (1000 Mbps) y permite el paso tanto de PoE pasivo de 24V como de PoE activo estándar IEEE 802.3af/at de hasta 48–54V sin afectar a la negociación de potencia ni a la velocidad del enlace."
+    },
+    {
+      "question": "¿Sirve de algo poner un cable blindado y un protector si en mi casa no hay toma de tierra?",
+      "answer": "Sin toma de tierra real, un protector de sobretensión Ethernet pierde casi toda su eficacia porque los tubos de descarga necesitan un camino físico hacia tierra para derivar la carga. En casas antiguas sin tierra en el cuadro eléctrico, conviene habilitar una pica de tierra dedicada o aislar el tramo exterior mediante un pequeño enlace de fibra óptica."
+    },
+    {
+      "question": "¿Necesito protección ESD si la antena exterior está bajo un porche cubierto?",
+      "answer": "Aunque la lluvia no moje directamente el punto de acceso como ocurre bajo un porche, si el tramo de cable supera los 10 metros por el exterior o queda expuesto a corrientes de aire seco y tormentas cercanas, seguirás acumulando cargas estáticas e inducción. Usar cable apantallado y al menos un protector en la entrada al switch sigue siendo muy recomendable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

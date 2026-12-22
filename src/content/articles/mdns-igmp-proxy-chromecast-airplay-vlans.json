@@ -1,0 +1,157 @@
+{
+  "id": 316,
+  "slug": "mdns-igmp-proxy-chromecast-airplay-vlans",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Cómo hacer funcionar Chromecast, AirPlay e impresoras entre VLANs",
+  "metaDescription": "Configuración práctica de mDNS Reflector y reglas de firewall para controlar altavoces y TV en la VLAN IoT desde tu móvil en la VLAN principal.",
+  "primaryKeyword": "mdns chromecast airplay entre vlans",
+  "secondaryKeywords": [
+    "mdns chromecast airplay entre vlans amazon",
+    "mdns chromecast airplay entre vlans espana latinoamerica",
+    "ubiquiti cloud gateway ultra",
+    "tp-link omada er605"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver mdns chromecast airplay entre vlans paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Ubiquiti Cloud Gateway Ultra",
+    "TP-Link Omada ER605"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "IEEE 802.1Q VLANs · mDNS · UDP 5353",
+    "coverageArea": "Redes segmentadas Principal / IoT",
+    "portsSpec": "Routers con Firewall Stateful (UniFi / Omada)",
+    "keyAlert": "Activar mDNS sin reglas de retorno Established/Related o puertos de streaming bloqueará igualmente la reproducción."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1244,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Chromecast, AirPlay e impresoras en red usan Multicast DNS (mDNS, puerto UDP 5353 en la IP 224.0.0.251) para anunciarse, un tráfico que los routers bloquean por diseño entre VLANs distintas. Para verlos desde tu VLAN Principal mientras los mantienes aislados en la VLAN IoT debes activar un repetidor o reflector mDNS en el router y crear reglas de firewall que permitan el tráfico unicast de vuelta.",
+  "sections": [
+    {
+      "id": "por-que-falla-descubrimiento-entre-vlans",
+      "heading": "Por qué Chromecast, AirPlay e impresoras desaparecen al separar VLANs",
+      "level": 2,
+      "paragraphs": [
+        "Al segmentar tu red doméstica con VLANs (por ejemplo, VLAN 10 para ordenadores y móviles de confianza y VLAN 20 para televisores, altavoces inteligentes e impresoras), cada subred crea un dominio de difusión independiente. Los routers con soporte 802.1Q como el Ubiquiti Cloud Gateway Ultra o el TP-Link Omada ER605 bloquean por defecto el tráfico multicast de enlace local entre interfaces.",
+        "Tanto Google Cast como Apple Bonjour (AirPlay) e IPP para impresoras dependen de paquetes mDNS dirigidos a la dirección multicast 224.0.0.251 con TTL igual a 1. Como ese paquete muere en la frontera de la subred, tu teléfono en la VLAN 10 nunca recibe el anuncio del televisor en la VLAN 20 y muestra la lista de dispositivos vacía."
+      ],
+      "table": {
+        "caption": "Puertos y protocolos necesarios para descubrir y transmitir hacia dispositivos en la VLAN IoT",
+        "headers": [
+          "Servicio o protocolo",
+          "Puertos y transporte",
+          "Dirección de inicio",
+          "Función dentro de la red"
+        ],
+        "rows": [
+          [
+            "mDNS / Bonjour",
+            "UDP 5353 (224.0.0.251)",
+            "Bidireccional vía Reflector",
+            "Descubrimiento de nombres y servicios"
+          ],
+          [
+            "Google Chromecast",
+            "TCP 8008–8009, UDP efímeros",
+            "Principal → IoT (y retorno)",
+            "Control Cast y flujo multimedia"
+          ],
+          [
+            "Apple AirPlay / AirPrint",
+            "TCP 7000, 7100, 631 · UDP 6000–6010",
+            "Principal → IoT (y retorno)",
+            "Espejo de pantalla, audio e impresión"
+          ],
+          [
+            "SSDP / DLNA / Sonos",
+            "UDP 1900 (239.255.255.250) · TCP 1400",
+            "Requiere IGMP Proxy + Firewall",
+            "Descubrimiento UPnP y altavoces en grupo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mdns-reflector-vs-mdns-repeater-vs-igmp-proxy",
+      "heading": "Diferencia práctica entre mDNS Reflector, mDNS Repeater e IGMP Proxy",
+      "level": 2,
+      "paragraphs": [
+        "No todas las tecnologías de reenvío multicast resuelven el mismo problema. Un reflector o repetidor mDNS escucha específicamente los anuncios Bonjour/mDNS en el puerto UDP 5353 de una interfaz y los reinyecta en las interfaces seleccionadas, permitiendo que el móvil vea el icono de enviar vídeo o imprimir sin fusionar las subredes.",
+        "El IGMP Proxy, por su parte, gestiona grupos multicast routables (rango 224.0.0.0/4 distinto al enlace local) como los utilizados por decodificadores IPTV de operadoras o descubrimientos SSDP/UPnP de equipos antiguos. Para Chromecast, AirPlay e impresoras modernas AirPrint o IPP, la pieza imprescindible es el servicio mDNS; el IGMP Proxy solo es necesario como complemento si usas sistemas Sonos, Roku o servidores DLNA que dependen de SSDP en el puerto UDP 1900."
+      ],
+      "callout": {
+        "label": "Precaución de seguridad",
+        "text": "Habilita el servicio mDNS únicamente entre la VLAN Principal y la VLAN IoT. Nunca incluyas una VLAN de Invitados en el reflector mDNS si no quieres que las visitas vean tus altavoces o envíen contenido a tu televisor."
+      }
+    },
+    {
+      "id": "reglas-firewall-obligatorias-unifi-y-omada",
+      "heading": "Reglas de firewall exactas para no romper el envío tras descubrir el dispositivo",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual consiste en encender el reflector mDNS y asumir que ya está todo resuelto. En realidad, mDNS solo sirve para que el móvil descubra la IP y el puerto del televisor o impresora; en cuanto pulsas 'Enviar', se abre una conexión TCP/UDP directa entre ambas VLANs que el cortafuegos bloqueará si aislaste por completo la red IoT.",
+        "La regla de oro en cortafuegos stateful como los de UniFi Network (en el Ubiquiti Cloud Gateway Ultra) o el controlador Omada (en el TP-Link Omada ER605) sigue un orden estricto de arriba abajo:"
+      ],
+      "bullets": [
+        "Regla 1 (Allow Established/Related): permite desde cualquier VLAN hacia cualquier VLAN los paquetes de retorno pertenecientes a sesiones ya iniciadas.",
+        "Regla 2 (Allow Principal → IoT): autoriza a la VLAN Principal iniciar conexiones hacia la VLAN IoT (todos los puertos o restringido a puertos Cast, AirPlay e IPP 631).",
+        "Regla 3 (Allow IoT → Principal específico, opcional): algunos Chromecast antiguos y altavoces AirPlay abren un puerto efímero de vuelta hacia el teléfono; si falla la reproducción, habilita el rango UDP necesario o usa una regla por IP fija del televisor.",
+        "Regla 4 (Drop IoT → RFC1918): bloquea cualquier intento nuevo de la VLAN IoT hacia tus redes privadas (192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12) para contener dispositivos comprometidos."
+      ]
+    },
+    {
+      "id": "configuracion-en-ubiquiti-unifi-y-tp-link-omada",
+      "heading": "Pasos rápidos en Ubiquiti UniFi y TP-Link Omada",
+      "level": 2,
+      "paragraphs": [
+        "En un entorno gestionado por un Ubiquiti Cloud Gateway Ultra, entra en Settings > Networks > Global Network Settings y activa la casilla Multicast DNS (mDNS), marcando explícitamente las redes Principal e IoT. Acto seguido, en Settings > Security > Traffic & Firewall Rules, verifica que la regla de bloqueo hacia redes privadas esté por debajo de la regla de permitir Established/Related.",
+        "En TP-Link Omada con el router ER605 bajo el controlador Omada SDN, ve a Settings > Services > mDNS, crea una regla nueva en modo Repeater y selecciona en Device las interfaces de tu LAN principal y tu VLAN IoT. Si además usas altavoces que dependan de SSDP o IPTV, recuerda desactivar opciones como 'Client Isolation' o 'Block LAN to WLAN Multicast and Broadcast Data' en el SSID de la red inalámbrica IoT, ya que ese filtro WiFi suele bloquear respuestas ARP y paquetes multicast dentro del propio punto de acceso."
+      ]
+    },
+    {
+      "id": "resolucion-problemas-frecuentes-airplay-chromecast",
+      "heading": "Lista de verificación cuando el icono sigue sin aparecer en tu móvil",
+      "level": 2,
+      "paragraphs": [
+        "Si tras activar mDNS y ajustar el firewall el televisor aparece de forma intermitente o tarda más de diez segundos en detectarse, el culpable suele estar en la capa WiFi o en las opciones de privacidad del cliente, no en el router.",
+        "Revisa estos puntos en orden para estabilizar el descubrimiento entre subredes:"
+      ],
+      "bullets": [
+        "Desactiva 'Multicast Enhancement (IGMPv3)' temporalmente si un dispositivo IoT económico deja de responder paquetes multicast convertidos a unicast.",
+        "Comprueba que no hayas activado 'Aislamiento de clientes' (Guest Policy / AP Isolation) en el WiFi donde se conectan los Chromecast o impresoras.",
+        "En iPhone y Mac, asegúrate de conceder permisos de 'Red local' a la aplicación que intenta enviar vídeo (YouTube, Netflix o Spotify).",
+        "Asigna reserva DHCP fija a las impresoras en la VLAN IoT para poder añadirlas también por IP directa (protocolo IPP/TCP 9100) como respaldo si mDNS falla en Windows."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Activar mDNS entre mi VLAN principal y la VLAN IoT anula la seguridad de separar las redes?",
+      "answer": "No, siempre que mantengas una regla Drop bloqueando conexiones nuevas desde la VLAN IoT hacia la VLAN Principal. El reflector mDNS únicamente retransmite anuncios de descubrimiento de servicios en el puerto UDP 5353; un dispositivo IoT comprometido seguirá sin poder escanear puertos, acceder a tu NAS ni conectarse a tus ordenadores."
+    },
+    {
+      "question": "¿Por qué aparece mi Chromecast en la lista pero se queda cargando al enviar el vídeo?",
+      "answer": "Eso indica que el servicio mDNS funciona bien, pero el firewall está bloqueando el tráfico de datos posterior o las respuestas de retorno. Asegúrate de tener activa la regla Allow Established and Related antes de la regla de bloqueo entre VLANs y revisa que la VLAN Principal pueda alcanzar los puertos TCP 8008–8009 de la VLAN IoT."
+    },
+    {
+      "question": "¿Es mejor usar Ubiquiti Cloud Gateway Ultra o TP-Link Omada ER605 para gestionar múltiples VLANs con mDNS?",
+      "answer": "Ambos resuelven mDNS entre VLANs sin problemas. El Ubiquiti Cloud Gateway Ultra destaca por incluir el controlador integrado, interfaz visual muy clara y mayor potencia para inspección de tráfico hasta 1 Gbps, mientras que el TP-Link Omada ER605 es una alternativa muy económica si ya utilizas switches y puntos de acceso Omada con controlador dedicado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

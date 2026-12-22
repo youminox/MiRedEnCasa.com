@@ -1,0 +1,163 @@
+{
+  "id": 253,
+  "slug": "compartir-archivos-red-local-smb-280-mbs",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "switches-red-local",
+  "title": "Cómo transferir archivos a 280 MB/s en red local SMB entre PCs",
+  "metaDescription": "Pasos clave en Windows 11, macOS y NAS (SMB Multichannel y hardware 2.5GbE) para copiar copias de seguridad y vídeos 4K sin esperar horas.",
+  "primaryKeyword": "transferir archivos red local 280 mbs",
+  "secondaryKeywords": [
+    "transferir archivos red local 280 mbs amazon",
+    "transferir archivos red local 280 mbs espana latinoamerica",
+    "tp-link tl-sg105-m2",
+    "tp-link tx201"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver transferir archivos red local 280 mbs paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG105-M2",
+    "TP-Link TX201"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Ethernet 2.5GbE + SMB 3.1.1",
+    "coverageArea": "Red cableada entre PCs y NAS",
+    "portsSpec": "2.5 Gbps = ~280-295 MB/s reales",
+    "keyAlert": "Una red Gigabit estándar se clava en 112 MB/s por límite físico del cable."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1278,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para transferir archivos a unos 280 MB/s reales en tu red local necesitas superar el techo físico del Ethernet Gigabit (que apenas llega a 112 MB/s) pasando a hardware de 2.5GbE en ambos extremos —o combinando enlaces mediante SMB Multichannel— y contar con unidades SSD NVMe o arreglos RAID capaces de sostener esa escritura. Con tarjetas 2.5GbE, un switch multigigabit y protocolo SMB 3.x alcanzarás entre 275 y 295 MB/s sostenidos.",
+  "sections": [
+    {
+      "id": "por-que-gigabit-se-queda-en-112-mbs",
+      "heading": "Por qué nunca pasarás de 113 MB/s con puertos Gigabit tradicionales",
+      "level": 2,
+      "paragraphs": [
+        "Es fácil confundir megabits por segundo (Mbps o Gbps), unidad en la que se miden las redes, con megabytes por segundo (MB/s), unidad que muestra Windows o macOS al copiar carpetas. Un enlace Gigabit estándar de 1.000 Mbps equivale teóricamente a 125 MB/s, pero descontando la sobrecarga de cabeceras TCP/IP y del protocolo SMB, el máximo práctico en casa ronda los 110 a 113 MB/s.",
+        "Para ver la cifra de 280 MB/s en la barra de progreso necesitas un ancho de banda mínimo de 2,5 Gbps (2.5GbE), cuyo techo real descontando cabeceras se sitúa exactamente entre 280 y 295 MB/s. La ventaja es que 2.5GbE aprovecha los cables Cat 5e o Cat 6 ya tendidos por las paredes sin obligarte a recablear con fibra ni Cat 6A en distancias domésticas."
+      ],
+      "table": {
+        "caption": "Relación entre velocidad de enlace de red, techo SMB real y tiempo para copiar 100 GB",
+        "headers": [
+          "Estándar de red",
+          "Velocidad bruta",
+          "Velocidad real SMB (MB/s)",
+          "Tiempo para copiar 100 GB",
+          "Requisito de almacenamiento"
+        ],
+        "rows": [
+          [
+            "WiFi 6 típico (160 MHz cerca)",
+            "1.200 – 1.800 Mbps",
+            "85 – 145 MB/s",
+            "12 a 20 min",
+            "HDD o SSD SATA"
+          ],
+          [
+            "Ethernet 1GbE (Gigabit)",
+            "1.000 Mbps",
+            "110 – 113 MB/s",
+            "~15 min",
+            "HDD 7200 rpm o SSD"
+          ],
+          [
+            "Ethernet 2.5GbE (2.5GBASE-T)",
+            "2.500 Mbps",
+            "275 – 295 MB/s",
+            "~6 min",
+            "SSD SATA/NVMe o NAS RAID"
+          ],
+          [
+            "Doble 1GbE con SMB Multichannel",
+            "2 × 1.000 Mbps",
+            "215 – 225 MB/s",
+            "~7,5 min",
+            "Doble tarjeta red + SSD/RAID"
+          ],
+          [
+            "Ethernet 10GbE (10GBASE-T)",
+            "10.000 Mbps",
+            "950 – 1.150 MB/s",
+            "~1,5 min",
+            "SSD NVMe PCIe 4.0 rápido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hardware-minimo-switch-y-tarjetas-25gbe",
+      "heading": "Hardware imprescindible: switch 2.5GbE, adaptadores y discos rápidos",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de routers de operadora incluyen únicamente puertos LAN de 1 Gbps (o a lo sumo un único puerto de 2.5 Gbps reservado para internet). Si conectas dos ordenadores 2.5GbE a ese router, negociarán a 1 Gbps y seguirás clavado en 112 MB/s. La solución económica consiste en intercalar un switch no gestionable multigigabit como el TP-Link TL-SG105-M2 entre tus ordenadores de escritorio, el NAS y el router.",
+        "En los ordenadores de sobremesa con placa base de hace unos años puedes añadir una tarjeta PCIe económica como la TP-Link TX201 (con chip Realtek RTL8125 de 2.5GbE), mientras que en portátiles sin puerto RJ45 sirven adaptadores USB-C 2.5GbE siempre que vayan conectados a un puerto USB 3.2 Gen 1 o superior. Recuerda además que un disco duro mecánico antiguo (HDD de 5400 rpm) rara vez escribe de forma sostenida por encima de 110-140 MB/s; para sostener 280 MB/s tanto origen como destino deben usar SSD SATA/NVMe o un NAS con al menos dos o cuatro discos en RAID con caché."
+      ]
+    },
+    {
+      "id": "configurar-smb-windows-11-y-macos-sin-cuellos-de-botella",
+      "heading": "Cómo ajustar SMB en Windows 11, macOS y NAS para alcanzar los 280 MB/s",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con hardware de 2.5GbE, una configuración deficiente de software puede frenar las transferencias a la mitad. Tanto Windows 11 como macOS y los sistemas NAS modernos (Synology DSM, QNAP QTS, TrueNAS) utilizan SMB 3.1.1 por defecto, pero existen ajustes clave que conviene comprobar cuando la velocidad fluctúa.",
+        "En Windows 11, la firma obligatoria de paquetes SMB (SMB Signing) introducida o reforzada en actualizaciones recientes añade carga de CPU en equipos modestos y puede penalizar copias locales si está forzada sin aceleración AES-NI."
+      ],
+      "bullets": [
+        "Verifica en Windows que el enlace marca exactamente `2500/2500 Mbps` en Configuración > Red e Internet > Ethernet; si marca 1000 Mbps, revisa el cable o el latiguillo del switch.",
+        "Activa SMB 3 (con mínimo SMB 2) en la configuración de servicios de archivos de tu NAS y evita activar compresión o cifrado SMB forzado si no compartes datos por internet.",
+        "En macOS (Finder), desactiva la firma de paquetes SMB en redes locales de confianza creando o editando `/etc/nsmb.conf` con `signing_required=no` para evitar caídas drásticas al copiar miles de fotos.",
+        "Comprueba en el Administrador de dispositivos de Windows que las opciones `Receive Side Scaling (RSS)` y `Large Send Offload v2` están habilitadas en tu tarjeta 2.5GbE."
+      ],
+      "callout": {
+        "label": "Alternativa sin cambiar el switch: SMB Multichannel",
+        "text": "Si tienes dos ordenadores o un NAS con dos puertos Gigabit libres conectados al mismo switch 1GbE, SMB Multichannel permite sumar ambos enlaces y rozar los 220 MB/s usando dos cables por equipo."
+      }
+    },
+    {
+      "id": "diagnostico-si-la-copia-arranca-rapido-y-luego-cae",
+      "heading": "Por qué la transferencia empieza a 280 MB/s y cae en picado a los pocos segundos",
+      "level": 2,
+      "paragraphs": [
+        "Un síntoma clásico al copiar archivos pesados de 50 o 100 GB es ver cómo Windows marca 285 MB/s durante los primeros cinco segundos y después cae bruscamente a 70 o 90 MB/s. Ese comportamiento casi nunca es culpa de la red ni del switch: se debe al agotamiento de la caché RAM del sistema operativo o de la caché SLC dinámica de un SSD económico QLC.",
+        "Cuando la caché rápida del disco de destino se llena, la controladora del SSD escribe directamente sobre celdas lentas; en un NAS con discos mecánicos sin caché NVMe ocurre exactamente lo mismo en cuanto la memoria RAM libre del NAS queda saturada. Otra causa habitual de caídas a 100 Mbps en mitad de una copia es un cable Cat 5e mal crimpado o con un par flojo que renegocia a la baja cuando se calienta."
+      ]
+    },
+    {
+      "id": "pruebas-reales-con-iperf3-antes-de-culpar-a-los-discos",
+      "heading": "Cómo aislar si el freno está en la red o en los discos con iPerf3",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar ajustes en Windows o cambiar cables, separa el rendimiento puro de red del rendimiento de almacenamiento ejecutando iPerf3 en memoria RAM entre ambos ordenadores. En un PC inicia `iperf3 -s` y desde el otro lanza `iperf3 -c IP_DEL_SERVIDOR -P 4 -t 15`.",
+        "Si el resultado supera los 2,35 Gbps (unos 2.350 Mbps), tu switch TP-Link TL-SG105-M2, las tarjetas TP-Link TX201 y el cableado están entregando el 100 % del ancho de banda disponible; en ese caso, cualquier cuello de botella por debajo de 280 MB/s al usar carpetas compartidas proviene exclusivamente del disco duro de origen, el de destino o el antivirus analizando archivos en tiempo real."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito cambiar los cables de pared Cat 5e por Cat 6A para ir a 280 MB/s (2.5GbE)?",
+      "answer": "En la gran mayoría de viviendas no es necesario. La norma 2.5GBASE-T (IEEE 802.3bz) se diseñó específicamente para funcionar hasta 100 metros sobre cableado Cat 5e de cobre puro en buen estado. Si ya tienes Cat 5e o Cat 6 certificado en las paredes, bastará con cambiar el switch y las tarjetas de red."
+    },
+    {
+      "question": "¿Puedo alcanzar 280 MB/s por WiFi 6 o WiFi 7 en lugar de usar cable Ethernet?",
+      "answer": "En condiciones de laboratorio junto al router WiFi 7 con canal de 320 MHz y enlace MLO podrías acercarte a esas cifras, pero en una casa real con paredes y variaciones de latencia el WiFi suele estabilizarse entre 90 y 170 MB/s. Para transferencias sostenidas a 280 MB/s al editar vídeo o hacer copias diarias, el cable 2.5GbE sigue siendo muy superior."
+    },
+    {
+      "question": "¿Cómo activo SMB Multichannel en Windows 11 si tengo dos tarjetas de red?",
+      "answer": "En Windows 11 viene activado de forma predeterminada siempre que ambos equipos cuenten con al menos dos interfaces de red de la misma velocidad (o compatibles con RSS) conectadas a la misma subred. Puedes verificar que está activo ejecutando `Get-SmbMultichannelConnection` en PowerShell mientras copias un archivo grande."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

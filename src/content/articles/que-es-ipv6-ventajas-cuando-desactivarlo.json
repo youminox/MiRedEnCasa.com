@@ -1,0 +1,153 @@
+{
+  "id": 208,
+  "slug": "que-es-ipv6-ventajas-cuando-desactivarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "IPv6 en casa: ventajas reales, cómo probarlo y cuándo falla",
+  "metaDescription": "Cómo saber si tu operadora ofrece IPv6 nativo, cómo mejora conexiones P2P sin NAT y cómo diagnosticar apps antiguas que tardan en resolver DNS IPv6.",
+  "primaryKeyword": "que es ipv6 en casa ventajas activar",
+  "secondaryKeywords": [
+    "que es ipv6 en casa ventajas activar amazon",
+    "que es ipv6 en casa ventajas activar espana latinoamerica",
+    "asus rt-ax86u pro",
+    "avm fritz!box 7590 ax"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver que es ipv6 en casa ventajas activar paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "ASUS RT-AX86U Pro",
+    "AVM FRITZ!Box 7590 AX"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Dual Stack IPv4 + IPv6 / Prefix Delegation",
+    "coverageArea": "Fibra residencial con o sin CG-NAT",
+    "portsSpec": "Routers con soporte IPv6 nativo y firewall",
+    "keyAlert": "Si tu operador no asigna IPv6 nativo pero activas túneles 6to4, la latencia empeora."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1171,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "IPv6 es el protocolo de direcciones que sustituye al agotado IPv4, asignando a cada dispositivo de tu casa una IP pública enrutable sin depender de CG-NAT ni reenvío de puertos tradicional. Si tu operadora ofrece Dual Stack nativo (como O2, Movistar en pruebas/despliegues recientes, Digi en ciertas zonas o grandes cableras latinoamericanas), conviene mantenerlo activo para mejorar conexiones P2P y descargas; solo debes desactivarlo si usas apps antiguas o un router mal configurado que provoca esperas de varios segundos al resolver DNS.",
+  "sections": [
+    {
+      "id": "que-cambia-con-ipv6-frente-a-ipv4-y-cgnat",
+      "heading": "Qué resuelve IPv6 en un hogar con fibra óptica y CG-NAT",
+      "level": 2,
+      "paragraphs": [
+        "IPv4 dispone de unos 4.300 millones de direcciones públicas en todo el planeta, un límite ampliamente superado que obligó a las operadoras en España y Latinoamérica a compartir una misma IPv4 entre decenas de clientes mediante CG-NAT. Con CG-NAT no puedes abrir puertos para acceder a tu servidor NAS, montar una VPN WireGuard propia o conseguir NAT Abierta en ciertos juegos P2P.",
+        "IPv6 utiliza direcciones de 128 bits (como 2a01:4f8:...), un espacio prácticamente infinito que permite a tu operadora delegar un prefijo entero (/56 o /64) directamente a tu router doméstico. Así, cada ordenador, consola y teléfono recibe una dirección global única gestionada por el cortafuegos del router, eliminando la traducción de direcciones (NAT) y restaurando la conectividad directa punto a punto."
+      ],
+      "callout": {
+        "label": "No confundas eliminar NAT con quitar el firewall",
+        "text": "Tener IPv6 pública en tu PC no significa dejarlo expuesto a Internet. Un router doméstico bien diseñado aplica un firewall stateful que bloquea todo el tráfico entrante no solicitado salvo las reglas que tú abras expresamente."
+      }
+    },
+    {
+      "id": "como-comprobar-si-tu-operadora-ofrece-ipv6-nativo",
+      "heading": "Cómo saber en dos minutos si tu línea tiene IPv6 operativo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cambiar ajustes en tu router, verifica si tu proveedor de Internet realmente entrega conectividad IPv6 nativa. En muchos hogares el router tiene IPv6 activado por defecto en la red local (direcciones que empiezan por fe80::), pero sin salida hacia Internet porque la operadora solo sirve IPv4.",
+        "Abre el navegador y visita test-ipv6.com o ipv6-test.com desde un ordenador conectado a tu red principal. Si obtienes una puntuación de 10/10 y ves asignada una dirección pública (que normalmente arranca por 2001:, 2800:, 2a00: o similar), dispones de Dual Stack completo. Si marca 0/10 o indica «No se detectó dirección IPv6», tu operador aún no la entrega en tu zona o tu router neutro necesita configuración de Prefix Delegation (DHCPv6-PD)."
+      ],
+      "bullets": [
+        "En Windows ejecuta 'ipconfig' y busca si aparece una «Dirección IPv6» global además de la «IPv6 temporal».",
+        "En Linux o macOS ejecuta 'ip -6 addr' o 'ifconfig' y comprueba las direcciones bajo 'scope global'.",
+        "Si pasas el test pero ves fallos en webs concretas, verifica la resolución DNS IPv6 ejecutando 'nslookup -type=AAAA google.com'."
+      ]
+    },
+    {
+      "id": "tabla-ipv4-cgnat-vs-ipv6-en-casa",
+      "heading": "Diferencias prácticas entre IPv4 directo, CG-NAT e IPv6 Dual Stack",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume cómo afecta cada esquema de direccionamiento a las tareas habituales de juego en línea, teletrabajo y acceso remoto en casa."
+      ],
+      "table": {
+        "caption": "Impacto real de IPv4, CG-NAT e IPv6 en la red doméstica",
+        "headers": [
+          "Escenario / Uso",
+          "IPv4 público clásico",
+          "IPv4 bajo CG-NAT",
+          "Dual Stack (IPv4 + IPv6 nativo)"
+        ],
+        "rows": [
+          [
+            "Navegación web y streaming 4K",
+            "Rápido y universal",
+            "Rápido (salvo bloqueos de IP compartida)",
+            "Igual o ligeramente más ágil en grandes CDN"
+          ],
+          [
+            "Juegos en línea (Xbox, PS5, PC)",
+            "NAT Abierta / Moderada configurable",
+            "NAT Estricta en juegos P2P",
+            "Sin NAT en títulos con soporte IPv6 (Xbox Live)"
+          ],
+          [
+            "Acceso remoto a NAS o WireGuard",
+            "Directo abriendo puerto",
+            "Bloqueado (requiere Tailscale o túnel)",
+            "Directo por IPv6 si el cliente móvil también tiene IPv6"
+          ],
+          [
+            "Compatibilidad con apps antiguas",
+            "100 % compatible",
+            "100 % compatible en tráfico saliente",
+            "Requiere fallback Happy Eyeballs bien implementado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-falla-ipv6-y-conviene-desactivarlo",
+      "heading": "Cuándo da problemas IPv6 y en qué casos conviene desactivarlo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los sistemas operativos modernos usan el algoritmo Happy Eyeballs (RFC 8305) para probar IPv6 e IPv4 en paralelo y quedarse con el que responda antes, un despliegue defectuoso provoca lentitud notable. El síntoma clásico son aplicaciones de escritorio, clientes de videojuegos o Smart TVs que se quedan congelados entre 5 y 15 segundos antes de empezar a cargar contenido.",
+        "Esto ocurre principalmente por tres razones: que tengas activado un túnel de transición antiguo (6to4 o Teredo) en lugar de IPv6 nativo, que tu router bloquee mensajes esenciales de ICMPv6 rompiendo el descubrimiento de MTU, o que uses un bloqueador DNS tipo Pi-hole o AdGuard que responda con error lento a consultas AAAA mientras la operadora entrega un IPv6 intermitente. Además, muchas VPN comerciales antiguas solo encapsulan IPv4 y filtran fugas IPv6 desactivando el protocolo temporalmente; en cualquiera de estos escenarios, apagar IPv6 en la interfaz WAN del router devuelve la agilidad inmediata."
+      ]
+    },
+    {
+      "id": "configuracion-en-routers-neutros-asus-y-fritzbox",
+      "heading": "Cómo configurar IPv6 correctamente en routers neutros modernos",
+      "level": 2,
+      "paragraphs": [
+        "Si sustituyes el equipo de la operadora por un router avanzado como el ASUS RT-AX86U Pro o el AVM FRITZ!Box 7590 AX, la gestión de IPv6 mejora notablemente frente a los firmwares básicos de ISP. En ambos equipos conviene seleccionar el modo «Nativo» con «DHCP-PD» (Delegación de Prefijo) habilitado y «Autoconfiguración sin estado (SLAAC)» o «Stateful» según lo exija tu operadora, dejando siempre activo el firewall IPv6 integrado.",
+        "Ten muy presente un detalle de seguridad y rendimiento en redes domésticas: activa las extensiones de privacidad IPv6 en tus equipos clientes (habilitadas por defecto en Windows 11, macOS e iOS) para que naveguen con direcciones temporales rotatorias, evitando que cada página web rastree el identificador físico MAC de tu tarjeta de red. Y si tu operadora aún no ofrece IPv6 nativo, deja la opción en «Desactivado» dentro del router para evitar tráfico inútil en la red local."
+      ],
+      "callout": {
+        "label": "Regla de oro para túneles",
+        "text": "Nunca habilites modos como 6to4, 6in4 o Passthrough experimental si tu operador no te ha dado soporte oficial; introducen saltos extra por servidores públicos saturados y suben el ping."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Activar IPv6 baja el ping en videojuegos competitivos como Valorant o Warzone?",
+      "answer": "En la inmensa mayoría de juegos con servidores dedicados (Valorant, CS2, Warzone o League of Legends), el tráfico sigue yendo mayoritariamente por IPv4 o el ahorro de ruta es inferior a 1 o 2 milisegundos. Donde sí supone una diferencia clara es en juegos P2P y consolas Xbox, porque evita las restricciones de NAT Estricta provocadas por el CG-NAT."
+    },
+    {
+      "question": "¿Es peligroso tener IPv6 activado sin NAT en casa?",
+      "answer": "No es peligroso siempre que el firewall IPv6 de tu router esté activado, que es el ajuste predeterminado en prácticamente todos los routers domésticos modernos. Al igual que en IPv4, el cortafuegos bloquea por defecto cualquier conexión iniciada desde fuera hacia tu red interna; lo único que desaparece es la traducción de direcciones, no la protección."
+    },
+    {
+      "question": "¿Por qué algunas páginas cargan lento cuando activo IPv6?",
+      "answer": "Suele deberse a un fallo de Path MTU Discovery (cuando el firewall bloquea ICMPv6) o a que tu operador asigna una ruta IPv6 mal enrutada hacia ciertos servidores, obligando al navegador a esperar un tiempo de corte antes de reintentar por IPv4. Comprueba en test-ipv6.com si hay errores de tiempo de espera y, si persisten, desactiva IPv6 en el router."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

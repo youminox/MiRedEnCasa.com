@@ -1,0 +1,164 @@
+{
+  "id": 254,
+  "slug": "cambiar-tarjeta-wifi-interna-portatil-m2-2230",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "adaptadores-tarjetas-red",
+  "title": "Cómo cambiar la tarjeta WiFi interna de un portátil paso a paso",
+  "metaDescription": "Instrucciones seguras para desconectar los diminutos cables coaxiales U.FL/MHF4 sin dañar los pines, verificar CNVi y actualizar a WiFi 6E en 15 minutos.",
+  "primaryKeyword": "cambiar tarjeta wifi interna portatil",
+  "secondaryKeywords": [
+    "cambiar tarjeta wifi interna portatil amazon",
+    "cambiar tarjeta wifi interna portatil espana latinoamerica",
+    "intel ax210 wifi 6e m.2",
+    "intel be200 wifi 7 m.2"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver cambiar tarjeta wifi interna portatil paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Intel AX210 WiFi 6E M.2",
+    "Intel BE200 WiFi 7 M.2"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "M.2 2230 Key E / Key A+E",
+    "coverageArea": "Portátiles Windows y Linux",
+    "portsSpec": "Conectores coaxiales MHF4 (2 mm)",
+    "keyAlert": "Verifica si tu portátil usa interfaz CNVi o bloqueo BIOS antes de comprar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1276,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cambiar la tarjeta WiFi interna de un portátil requiere abrir la tapa inferior, desconectar la batería, retirar dos diminutos cables de antena MHF4 haciendo palanca vertical hacia arriba (nunca tirando del cable), desatornillar el módulo M.2 2230 y colocar el nuevo. Antes de comprar un chip como el Intel AX210 (WiFi 6E) o el Intel BE200 (WiFi 7), confirma que tu portátil no tiene la tarjeta soldada, no usa interfaz exclusiva Intel CNVio2 incompatible ni bloquea tarjetas por lista blanca en BIOS.",
+  "sections": [
+    {
+      "id": "comprobar-compatibilidad-m2-cnvi-y-bios",
+      "heading": "Comprobaciones obligatorias antes de comprar: M.2, CNVi y CPU",
+      "level": 2,
+      "paragraphs": [
+        "No todas las tarjetas M.2 2230 funcionan en cualquier portátil aunque encajen físicamente en la ranura. El error más frecuente al actualizar un equipo antiguo o con procesador AMD es confundir las tarjetas PCIe estándar con los módulos Intel CNVi / CNVio2 (como las Intel AX201, AX211 o AX411), que trasladan parte de la lógica de radio al procesador Intel y simplemente no arrancan en placas sin soporte CNVi.",
+        "También debes comprobar si la tarjeta actual viene soldada a la placa base (muy habitual en ultrabooks ultrafinos, MacBooks y portátiles convertibles modernos) buscando el modelo exacto en el Administrador de dispositivos y consultando el manual de servicio oficial."
+      ],
+      "table": {
+        "caption": "Compatibilidad de los principales módulos WiFi M.2 2230 de actualización",
+        "headers": [
+          "Modelo de tarjeta",
+          "Estándar WiFi / BT",
+          "Interfaz eléctrica",
+          "Compatibilidad CPU",
+          "Cuándo elegirla"
+        ],
+        "rows": [
+          [
+            "Intel AX210 NGW",
+            "WiFi 6E (6 GHz) / BT 5.3",
+            "PCIe + USB (Key A+E)",
+            "Intel y AMD Ryzen",
+            "Opción universal más segura y estable"
+          ],
+          [
+            "Intel BE200 NGW",
+            "WiFi 7 (320 MHz) / BT 5.4",
+            "PCIe + USB (Key E)",
+            "Intel (suele fallar en AMD)",
+            "Solo portátiles Intel recientes si buscas WiFi 7"
+          ],
+          [
+            "Qualcomm QCNCM865",
+            "WiFi 7 / BT 5.4",
+            "PCIe + USB (Key A+E)",
+            "AMD Ryzen e Intel",
+            "Alternativa WiFi 7 si usas procesador AMD"
+          ],
+          [
+            "Intel AX211 / AX201",
+            "WiFi 6E / WiFi 6",
+            "CNVio2 (propietario)",
+            "Solo Intel Gen 10-14 compatible",
+            "Solo como reemplazo exacto de otro CNVi"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Aviso sobre Intel BE200 y portátiles AMD",
+        "text": "La Intel BE200 presenta incompatibilidades de arranque y pantalla negra en la mayoría de placas base con procesadores AMD Ryzen. Si tienes un portátil AMD, elige la Intel AX210 (WiFi 6E) o la Qualcomm QCNCM865."
+      }
+    },
+    {
+      "id": "herramientas-y-descarga-previa-de-drivers",
+      "heading": "Preparación previa: drivers descargados y herramienta adecuada",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar un solo tornillo, descarga en el escritorio del portátil los controladores oficiales de WiFi y Bluetooth de la nueva tarjeta desde la web de Intel o del fabricante correspondiente. Al cambiar de marca (por ejemplo de Realtek o MediaTek a Intel AX210), Windows no siempre incluye el driver en caché y te quedarás sin conexión al encender el equipo.",
+        "Prepara un destornillador de precisión Phillips PH00 o PH0 (o Torx T5 en algunos Dell y HP), una púa de plástico para abrir las pestañas de la carcasa sin marcar el chasis y unas pinzas finas de punta curva no magnéticas si es posible."
+      ],
+      "bullets": [
+        "Descarga los instaladores de WiFi y Bluetooth antes de abrir el portátil y guárdalos en una carpeta visible.",
+        "Desinstala el software propietario antiguo de Realtek o Killer Network si existiera, aunque Windows suele gestionar bien el cambio.",
+        "Trabaja sobre una mesa despejada y toca una superficie metálica conectada a tierra para descargar electricidad estática."
+      ]
+    },
+    {
+      "id": "abrir-carcasa-desconectar-bateria-y-cables-mhf4",
+      "heading": "Cómo desconectar los diminutos cables U.FL/MHF4 sin romper el pin",
+      "level": 2,
+      "paragraphs": [
+        "Retira todos los tornillos de la tapa inferior organizándolos sobre un papel según su posición (algunos portátiles combinan tornillos cortos y largos). Usa la púa de plástico bordeando la junta para soltar los clips perimetrales con suavidad.",
+        "Una vez abierta la base, localiza la batería interna y desconecta su cable plano de la placa base antes de manipular nada; trabajar con la batería conectada puede provocar un cortocircuito en los pines M.2. A continuación ubica la tarjeta WiFi: es un rectángulo verde o azul de 22 × 30 mm sujeto por un solo tornillo y conectado a dos cables finos (blanco y negro) con etiqueta `1/MAIN` y `2/AUX`."
+      ],
+      "bullets": [
+        "Haz una foto nítida con el móvil a la posición de los cables blanco y negro antes de tocarlos.",
+        "Nunca tires del cable coaxial; desliza una espátula de plástico bajo la cabeza metálica circular MHF4 y haz palanca suave en vertical hacia arriba hasta oír un clic sutil.",
+        "Si hay un plástico adhesivo transparente sujetando los conectores, retíralo con calma para volver a pegarlo al terminar."
+      ]
+    },
+    {
+      "id": "instalar-nueva-tarjeta-y-conectar-antenas",
+      "heading": "Instalación del nuevo módulo M.2 y encaje de precisión de las antenas",
+      "level": 2,
+      "paragraphs": [
+        "Retira el tornillo de retención (cuidado porque suele ser muy pequeño y llevar fijador de roscas), extrae la tarjeta vieja en ángulo de 20 a 30 grados e inserta la nueva Intel AX210 o BE200 en el mismo ángulo asegurando que las muescas doradas encajan hasta el fondo. Presiona hacia abajo y vuelve a atornillarla sin apretar en exceso.",
+        "El paso más delicado es volver a conectar las dos cabezas MHF4 sobre los diminutos conectores circulares de la tarjeta nueva, que miden apenas 2 milímetros de diámetro. Alinea exactamente la punta sobre el zócalo paralelo a la placa antes de presionar con la yema del dedo o el extremo plano de una herramienta de plástico: si presionas torcido, aplastarás el pin central y perderás la antena de 5/6 GHz."
+      ],
+      "callout": {
+        "label": "Respetar la polaridad Main y Aux",
+        "text": "Conecta el cable negro (o marcado como 1 / triángulo blanco) en el puerto 1 (MAIN) de la nueva tarjeta y el cable blanco o gris (marcado como 2 / triángulo negro) en el puerto 2 (AUX)."
+      }
+    },
+    {
+      "id": "cierre-instalacion-drivers-y-comprobacion-6-ghz",
+      "heading": "Puesta en marcha, drivers y verificación de canales en Windows",
+      "level": 2,
+      "paragraphs": [
+        "Reconecta el cable de la batería interna, coloca la tapa inferior sin apretar los tornillos hasta comprobar que el equipo arranca correctamente y enciende el portátil. Si aparece un error de `Unauthorized Wireless Network Card` al encender (raro en portátiles posteriores a 2018, pero presente en algunos Lenovo o HP antiguos), significa que la BIOS tiene lista blanca y requerirá un módulo específico del fabricante.",
+        "Ya en Windows, ejecuta el instalador de WiFi y el de Bluetooth que descargaste previamente y reinicia. Abre el Administrador de dispositivos para confirmar que figuran `Intel(R) Wi-Fi 6E AX210 160MHz` (o tu modelo) y el nuevo Bluetooth sin triángulos amarillos, y verifica si tu router WiFi 6E o WiFi 7 ya aparece con el nuevo estándar de enlace."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Mejora también el Bluetooth al cambiar la tarjeta WiFi interna del portátil?",
+      "answer": "Sí. Las tarjetas M.2 2230 actuales integran tanto el chip WiFi como el controlador Bluetooth en el mismo módulo, comunicándose por las líneas PCIe y USB internas del zócalo. Al pasar de una tarjeta vieja a una Intel AX210 obtendrás automáticamente Bluetooth 5.3 con menor latencia y mayor alcance."
+    },
+    {
+      "question": "¿Por qué no me aparece la red de 6 GHz después de instalar la Intel AX210?",
+      "answer": "El soporte oficial completo de WiFi 6E (banda de 6 GHz) requiere Windows 11 o distribuciones Linux con kernel moderno; Windows 10 bloquea el acceso a 6 GHz en la mayoría de regiones por política de controladores. Además, tu router debe emitir en 6 GHz y el driver WiFi de Intel debe estar actualizado."
+    },
+    {
+      "question": "¿Qué hago si uno de los cables de antena se rompe o no hace clic al volver a ponerlo?",
+      "answer": "Si la cabeza metálica del cable MHF4 queda floja y salta al mover el portátil, revisa con una lupa que el pin dorado del módulo no esté aplastado y asegura el conector con un pequeño trozo de cinta Kapton encima. Si se ha partido el cabezal del propio cable coaxial, deberás sustituir el latiguillo de antena interno pasando uno nuevo por la bisagra o acudir a un servicio técnico."
+    }
+  ],
+  "relatedSlugs": [
+    "tarjeta-wifi-pcie-vs-adaptador-wifi-usb",
+    "por-que-pc-wifi-va-mas-lento-que-movil",
+    "saber-si-tarjeta-red-pc-es-gigabit-o-25g",
+    "mejores-cables-ethernet-rj45-cobre-puro"
+  ]
+}

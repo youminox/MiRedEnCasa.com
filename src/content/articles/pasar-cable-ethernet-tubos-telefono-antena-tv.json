@@ -1,0 +1,154 @@
+{
+  "id": 127,
+  "slug": "pasar-cable-ethernet-tubos-telefono-antena-tv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "Cómo pasar cable Ethernet por los tubos de teléfono o antena TV",
+  "metaDescription": "Guía práctica con guía pasacables de nylon, gel lubricante eléctrico y truco del cable antiguo como tirador para cablear tu casa sin hacer rozas.",
+  "primaryKeyword": "pasar cable ethernet por tubo corrugado",
+  "secondaryKeywords": [
+    "pasar cable ethernet por tubo corrugado amazon",
+    "pasar cable ethernet por tubo corrugado espana latinoamerica",
+    "cable matters bobina cat 6a",
+    "vce keystone cat 6a tool-less"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver pasar cable ethernet por tubo corrugado paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Cable Matters Bobina Cat 6A",
+    "VCE Keystone Cat 6A Tool-Less"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Cat 6 UTP / Cat 6A cobre puro sólido",
+    "coverageArea": "Tubo corrugado existente de 16–20 mm",
+    "portsSpec": "Remate en toma Keystone RJ45 hembra",
+    "keyAlert": "Nunca introduzcas cables Ethernet en tubos de corriente eléctrica (230 V / 120 V) por normativa y riesgo de descarga."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1231,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes cablear tu vivienda sin hacer obras aprovechando los tubos corrugados del teléfono fijo antiguo (RJ11) o de la antena coaxial de TV, pero jamás los de electricidad. La clave para no atascarte en las curvas consiste en pasar cable a granel sin conectores montados usando una guía pasacables de nylon de 4 mm, gel lubricante eléctrico y rematando ambos extremos en rosetas Keystone tool-less de pared.",
+  "sections": [
+    {
+      "id": "que-tubo-elegir-normativa-seguridad",
+      "heading": "Qué tubos puedes usar en casa y por qué nunca mezclar con electricidad",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas construidas desde finales de los años noventa en España y Latinoamérica, las líneas de telecomunicaciones circulan por canalizaciones independientes de la instalación eléctrica. El mejor candidato es el tubo de teléfono tradicional: suele medir entre 16 y 20 mm de diámetro y contiene únicamente un cable fino gris de dos o cuatro hilos que hoy casi nadie usa.",
+        "El tubo de antena coaxial de televisión es la segunda alternativa válida, aunque resulta algo más estrecho porque el cable coaxial RG-6 tiene una cubierta gruesa y rígida. Lo que está terminantemente prohibido —tanto por el Reglamento Electrotécnico para Baja Tensión (REBT) como por el código NEC— es meter cables de red junto a conductores de corriente de 230 V o 120 V: si un cable pierde aislamiento en un empalme eléctrico, toda tu electrónica conectada por RJ45 recibiría tensión de red."
+      ],
+      "callout": {
+        "label": "Regla de oro de inspección previa",
+        "text": "Abre las cajas de registro superiores cercanas al techo y sigue los tubos de telecomunicaciones antes de empujar la guía; te ahorrarás horas intentando cruzar un registro intermedio cerrado."
+      }
+    },
+    {
+      "id": "eleccion-cable-grosor-cat6-vs-cat6a",
+      "heading": "Elegir el cable Ethernet adecuado para que pase por tubos de 16 mm",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al cablear una vivienda es comprar un latiguillo ya montado con las clavijas RJ45 puestas o elegir un cable apantallado industrial excesivamente grueso y rígido. Un conector RJ45 mide casi 12 mm de ancho y se enganchará irremediablemente en el primer codo o junto al cable coaxial.",
+        "Compra siempre bobina de cable sólido de cobre puro (100 % Bare Copper, nunca CCA de aluminio bañado en cobre). En tiradas domésticas por tubo estrecho de 16 mm, un Cat 6 UTP de 23 o 24 AWG con cubierta lisa desliza con mucha mayor facilidad que un Cat 6A F/UTP apantallado, aunque en conductos holgados de 20 mm una bobina como Cable Matters Bobina Cat 6A U/UTP te garantiza hasta 10 Gbps en tiradas largas."
+      ],
+      "table": {
+        "caption": "Diámetro y facilidad de paso por tubo corrugado según categoría de cable",
+        "headers": [
+          "Tipo de cable (cobre sólido)",
+          "Diámetro exterior aprox.",
+          "Uso en tubo 16 mm con coaxial",
+          "Uso en tubo de teléfono libre",
+          "Velocidad máxima en 50 m"
+        ],
+        "rows": [
+          [
+            "Cat 6 UTP sin apantallar (23/24 AWG)",
+            "5,8 – 6,2 mm",
+            "Viable con lubricante",
+            "Muy fácil (caben hasta 2 cables)",
+            "10 Gbps (hasta 55 m) / 2.5 Gbps"
+          ],
+          [
+            "Cat 6 Slim / diámetro reducido",
+            "4,2 – 4,8 mm",
+            "Muy recomendable",
+            "Excelente en codos cerrados",
+            "1 Gbps / 2.5 Gbps fiable"
+          ],
+          [
+            "Cat 6A U/UTP (ej. Cable Matters)",
+            "6,8 – 7,5 mm",
+            "Complicado si hay curvas",
+            "Viable en tubo de 20 mm",
+            "10 Gbps certificados hasta 100 m"
+          ],
+          [
+            "Cat 6A / Cat 7 S/FTP apantallado",
+            "7,8 – 8,8 mm",
+            "Se atasca casi siempre",
+            "Solo conductos rectos ≥ 25 mm",
+            "10 Gbps (exige toma tierra)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "herramientas-guia-pasacables-gel-lubricante",
+      "heading": "Guía pasacables, lubricante eléctrico y punta cónica sin atascos",
+      "level": 2,
+      "paragraphs": [
+        "Para vencer los anillos internos del tubo corrugado necesitas una guía pasacables de nylon o poliéster trenzado de 4 mm de diámetro con puntera flexible en el extremo. Evita las guías de acero plano en instalaciones domésticas con cables de antena ya dentro, porque su borde metálico puede rasgar el aislamiento del coaxial si fuerzas en una curva.",
+        "Cuando la guía salga por la caja destino, no hagas un nudo grueso con el cable de red. Pela unos cinco centímetros de cubierta exterior del cable Ethernet, corta cuatro de los ocho hilos de cobre al ras y entrelaza los cuatro restantes por el ojal de la guía doblándolos hacia atrás. Cubre toda la unión con cinta aislante bien tensa formando una punta cónica afilada y aplica gel lubricante eléctrico específico —nunca aceite de cocina ni lavavajillas, que se secan y pegan los cables meses después—."
+      ],
+      "bullets": [
+        "Trabaja siempre entre dos personas: mientras una tira suavemente de la guía en destino, la otra empuja el cable y lo lubrica en el origen.",
+        "Si notas resistencia brusca, retrocede diez centímetros, gira un cuarto de vuelta el cable y vuelve a empujar sin dar tirones secos."
+      ]
+    },
+    {
+      "id": "truco-cable-antiguo-como-tirador",
+      "heading": "El truco del cable telefónico antiguo como tirador de emergencia",
+      "level": 2,
+      "paragraphs": [
+        "A veces el tubo corrugado hace un giro de noventa grados pegado a un pilar de hormigón donde incluso la guía pasacables rebota y se niega a cruzar. Antes de rendirte, comprueba si el cable telefónico antiguo se mueve unos centímetros cuando tiras de él con cuidado desde el registro central.",
+        "Si desliza, puedes sacrificar ese cable de teléfono para que haga de tirador. Ata firmemente una cuerda fina de albañil o hilo de nylon resistente al extremo del cable telefónico en la habitación y ve sacándolo desde el registro del pasillo hasta que aparezca la cuerda. Una vez cruzada la cuerda, úsala para arrastrar tanto el nuevo cable Ethernet como un cordel de repuesto o un cable telefónico nuevo si aún necesitaras conservar la línea analógica."
+      ]
+    },
+    {
+      "id": "remate-tomas-pared-keystone-tool-less",
+      "heading": "Por qué rematar en hembras Keystone tool-less en lugar de crimpar machos",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que el cable asoma por la pared, muchas personas intentan crimpar directamente una clavija macho RJ45. Con cable sólido rígido de 23 AWG resulta fácil dejar un pin mal mordido o partir un hilo tras mover el mueble varias veces. La instalación limpia profesional termina siempre en módulos hembra empotrados en el marco de mecanismos.",
+        "Los módulos como el VCE Keystone Cat 6A Tool-Less permiten encajar cada hilo según el código T568B sin crimpadora de impacto: cierras las tapas y las cuchillas muerden el cobre. Luego conectas un latiguillo flexible hasta el router o consola y compruebas los ocho pines con un tester RJ45."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pierde señal de televisión si paso un cable Ethernet junto al coaxial de antena?",
+      "answer": "No se producen interferencias apreciables entre las frecuencias de televisión TDT/satélite (47–2150 MHz en coaxial blindado) y los pares trenzados de un cable Cat 6 o Cat 6A. El único riesgo al compartir el mismo tubo corrugado es físico: evitar pellizcar o rasgar la malla exterior del cable de antena cuando empujas la guía pasacables por las curvas."
+    },
+    {
+      "question": "¿Puedo usar cable Ethernet plano debajo del rodapié si el tubo está atascado?",
+      "answer": "Sí, en tiradas cortas dentro de una misma habitación o pasillo un cable plano Cat 6 de cobre puro funciona a 1 Gbps sin problemas. No obstante, al tener conductores muy finos (30–32 AWG) y menor trenzado, sufre más atenuación en distancias largas y no es recomendable para alimentación PoE continua ni para velocidades de 2.5 o 10 Gbps."
+    },
+    {
+      "question": "¿Qué estándar de colores debo usar en las tomas Keystone de pared: T568A o T568B?",
+      "answer": "En la inmensa mayoría de instalaciones residenciales y comerciales de España y Latinoamérica se utiliza el estándar T568B. Lo verdaderamente obligatorio es mantener exactamente el mismo esquema (T568B en ambos extremos) en la roseta de origen y en la de destino; de lo contrario cruzarás los pares y el enlace no negociará Gigabit."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

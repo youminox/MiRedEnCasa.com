@@ -1,0 +1,268 @@
+{
+  "id": 98,
+  "slug": "sistemas-mesh-tp-link-deco-comparativa-gamas",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "sistemas-mesh",
+  "title": "TP-Link Deco: guía comparativa de series M, S, X, XE, PX y BE",
+  "metaDescription": "Aclaramos toda la línea TP-Link Deco en Amazon para que sepas exactamente qué diferencia al M4, X20, X50, X60, XE75, PX50 y BE65 antes de comprar.",
+  "primaryKeyword": "tp-link deco comparativa modelos",
+  "secondaryKeywords": [
+    "tp-link deco comparativa modelos amazon",
+    "tp-link deco comparativa modelos espana latinoamerica",
+    "tp-link deco m4",
+    "tp-link deco x20"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) en español para tp-link deco comparativa modelos con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link Deco M4",
+    "TP-Link Deco X20",
+    "TP-Link Deco X50",
+    "TP-Link Deco XE75",
+    "TP-Link Deco PX50",
+    "TP-Link Deco BE65"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 5 (M/S) · WiFi 6 (X) · 6E (XE) · G.hn (PX) · WiFi 7 (BE)",
+    "coverageArea": "250–650 m² según pack de 2 o 3 nodos",
+    "portsSpec": "2×/3× Gigabit hasta 4× 2.5GbE (BE65)",
+    "keyAlert": "Evita los modelos Deco E4 o S4 antiguos si tienes fibra > 100 Mbps; sus puertos Ethernet son Fast Ethernet."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1633,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la familia TP-Link Deco, la letra determina la tecnología clave: M y S usan WiFi 5 económico, X aporta WiFi 6 (con el Deco X50 como mejor compra global por su ancho de 160 MHz y 3 puertos Gigabit), XE añade una tercera banda de 6 GHz para enlace inalámbrico entre nodos (XE75), PX integra PLC G.hn eléctrico para traspasar hormigón (PX50) y BE introduce WiFi 7 con puertos de 2,5 Gbps (BE65).",
+  "comparisonTable": {
+    "caption": "Mapa comparativo de las series TP-Link Deco disponibles en Amazon",
+    "headers": [
+      "Modelo Deco",
+      "Serie y Estándar",
+      "Backhaul especial",
+      "Puertos por nodo",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "TP-Link Deco M4",
+        "Serie M · WiFi 5 AC1200",
+        "Doble banda estándar",
+        "2× Gigabit",
+        "Fibra 100–300 Mbps con presupuesto mínimo"
+      ],
+      [
+        "TP-Link Deco X20",
+        "Serie X · WiFi 6 AX1800",
+        "Doble banda (80 MHz)",
+        "2× Gigabit",
+        "Hogares pequeños que pasan a WiFi 6"
+      ],
+      [
+        "TP-Link Deco X50",
+        "Serie X · WiFi 6 AX3000",
+        "Doble banda (160 MHz)",
+        "3× Gigabit",
+        "Mejor compra calidad-precio hasta 1 Gbps"
+      ],
+      [
+        "TP-Link Deco XE75",
+        "Serie XE · WiFi 6E AXE5400",
+        "3.ª banda 6 GHz dedicada",
+        "3× Gigabit",
+        "Casas 2–3 plantas sin cable Ethernet"
+      ],
+      [
+        "TP-Link Deco PX50",
+        "Serie PX · WiFi 6 + G.hn",
+        "Eléctrico G.hn 1500 + WiFi",
+        "3× Gigabit",
+        "Muros de carga u hormigón entre plantas"
+      ],
+      [
+        "TP-Link Deco BE65",
+        "Serie BE · WiFi 7 BE11000",
+        "6 GHz 320 MHz + MLO",
+        "4× 2.5 Gbps + USB 3.0",
+        "Fibra multi-Gigabit y red cableada 2.5G"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Deco X50",
+      "badge": "🏆 Mejor Calidad-Precio Global",
+      "bestFor": "Pisos grandes y chalets con fibra de 600–1000 Mbps",
+      "wifiStandard": "WiFi 6 AX3000 (2402 + 574 Mbps)",
+      "coverageArea": "Hasta 420–600 m² (pack de 2 o 3)",
+      "portsSpec": "3× Gigabit auto-WAN/LAN por nodo",
+      "priceRange": "155–220 € / $160–$230 (pack 2–3)",
+      "keySpecs": [
+        "Canales de 160 MHz en 5 GHz",
+        "3 puertos Gigabit en cada torre",
+        "Backhaul Ethernet o inalámbrico inteligente",
+        "Compatible con cualquier otro Deco"
+      ],
+      "pros": [
+        "Supera ampliamente al X20 gracias a los 160 MHz",
+        "Un puerto extra para conectar PC o switch sin adaptadores",
+        "Precio muy competitivo frente a alternativas tri-banda"
+      ],
+      "cons": [
+        "Sin banda dedicada de 6 GHz (pierde velocidad en saltos sin cable)",
+        "HomeShield avanzado requiere suscripción"
+      ],
+      "analysis": "El TP-Link Deco X50 equilibra precio y rendimiento en el catálogo Deco. Frente al X20 (80 MHz y dos puertos), el X50 habilita canales de 160 MHz en 5 GHz y suma un tercer puerto Gigabit en cada unidad. Unido por cable Ethernet alcanza 750–900 Mbps en cada planta; en enlace inalámbrico a un salto mantiene 350–550 Mbps reales, superando en rentabilidad al X60.",
+      "queryES": "TP-Link Deco X50 AX3000 sistema mesh",
+      "queryUS": "TP-Link Deco X50 AX3000 Whole Home Mesh WiFi 6"
+    },
+    {
+      "name": "TP-Link Deco XE75",
+      "badge": "📡 Mejor Mesh Inalámbrico Tri-Banda",
+      "bestFor": "Casas de 2 o 3 plantas donde no puedes pasar cable entre nodos",
+      "wifiStandard": "WiFi 6E AXE5400 Tri-Banda (6 + 5 + 2,4 GHz)",
+      "coverageArea": "Hasta 500–670 m² (pack 2–3)",
+      "portsSpec": "3× Gigabit por nodo",
+      "priceRange": "240–340 € / $250–$350 (pack 2–3)",
+      "keySpecs": [
+        "Banda de 6 GHz para backhaul entre nodos",
+        "Hasta 200 dispositivos simultáneos",
+        "Tres puertos Gigabit por satélite",
+        "Sin congestión vecinal en 6 GHz"
+      ],
+      "pros": [
+        "No recorta a la mitad la banda de 5 GHz",
+        "Mantiene 450–700 Mbps sin cableado",
+        "Admite clientes WiFi 6E en 6 GHz"
+      ],
+      "cons": [
+        "Puertos de 1 Gbps (no 2.5G)",
+        "Sensible a muros metálicos en 6 GHz"
+      ],
+      "analysis": "El TP-Link Deco XE75 resuelve el cuello de botella de los Mesh doble banda sin cable Ethernet. Mientras el X20 o X50 comparten la radio de 5 GHz entre clientes y nodos, el XE75 reserva una autopista limpia de 6 GHz para enlazar satélites, manteniendo libre los 5 GHz y duplicando la estabilidad en viviendas de dos o tres plantas.",
+      "queryES": "TP-Link Deco XE75 WiFi 6E AXE5400 pack",
+      "queryUS": "TP-Link Deco XE75 AXE5400 Tri-Band WiFi 6E Mesh"
+    },
+    {
+      "name": "TP-Link Deco PX50",
+      "badge": "🧱 Mejor para Muros de Carga y Hormigón",
+      "bestFor": "Casas antiguas, sótanos o dúplex donde el WiFi entre plantas muere",
+      "wifiStandard": "WiFi 6 AX3000 + Powerline G.hn 1500",
+      "coverageArea": "Hasta 420–600 m² + enlace eléctrico",
+      "portsSpec": "3× Gigabit por nodo",
+      "priceRange": "220–295 € / $230–$300 (pack 2–3)",
+      "keySpecs": [
+        "Backhaul híbrido WiFi + G.hn eléctrico",
+        "G.hn MIMO hasta 1500 Mbps brutos",
+        "Tres puertos Gigabit por unidad",
+        "Unifica PLC y Mesh en una app"
+      ],
+      "pros": [
+        "Atraviesa forjados de hormigón y ladrillo macizo",
+        "Suma caudal eléctrico y aéreo automáticamente",
+        "Tres salidas Gigabit por satélite"
+      ],
+      "cons": [
+        "Sensible a cuadros trifásicos antiguos",
+        "Sin enchufe frontal Pass-Through"
+      ],
+      "analysis": "El TP-Link Deco PX50 está pensado para viviendas donde ni un Mesh tri-banda supera losas de hormigón o buhardillas aisladas. Integra Powerline G.hn sobre el cableado eléctrico junto al WiFi 6 AX3000 como columna vertebral híbrida. Si las plantas comparten fase eléctrica, recupera el caudal donde otros sistemas caen, enchufándolo siempre directo a pared.",
+      "queryES": "TP-Link Deco PX50 AX3000 G.hn Powerline Mesh",
+      "queryUS": "TP-Link Deco PX50 AX3000 + G1500 Powerline Mesh"
+    },
+    {
+      "name": "TP-Link Deco BE65",
+      "badge": "🚀 Mejor WiFi 7 Multi-Gigabit 2.5G",
+      "bestFor": "Fibra de 2 Gbps, redes domésticas exigentes y cableado 2.5GbE",
+      "wifiStandard": "WiFi 7 BE11000 Tri-Banda (6 + 5 + 2,4 GHz)",
+      "coverageArea": "Hasta 550–700 m² (pack 2–3)",
+      "portsSpec": "4× 2.5 Gbps + 1× USB 3.0 por nodo",
+      "priceRange": "450–650 € / $450–$650 (pack 2–3)",
+      "keySpecs": [
+        "4 puertos 2,5 Gbps por unidad",
+        "320 MHz en 6 GHz y 4K-QAM",
+        "Backhaul MLO 5 GHz + 6 GHz",
+        "Puerto USB 3.0 integrado"
+      ],
+      "pros": [
+        "Conectividad completa 2.5GbE en cada nodo",
+        "Backhaul inalámbrico MLO muy veloz",
+        "Vida útil larga para fibra multi-Gigabit"
+      ],
+      "cons": [
+        "Precio elevado frente a series X y XE",
+        "Torres grandes y pesadas"
+      ],
+      "analysis": "El TP-Link Deco BE65 traslada toda la red doméstica a multi-Gigabit real. Su ventaja frente al XE75 combina WiFi 7 con canales de 320 MHz, MLO y cuatro puertos de 2,5 Gbps más USB 3.0 en cada nodo. Permite fibra de 2 Gbps, backhaul cableado a 2,5G o enlace aéreo MLO superando el gigabit real. Para presupuestos bajos o 100–300 Mbps, el Deco M4 sigue siendo el acceso económico con bocas Gigabit.",
+      "queryES": "TP-Link Deco BE65 WiFi 7 BE11000 2.5G",
+      "queryUS": "TP-Link Deco BE65 BE11000 Tri-Band Wi-Fi 7 Mesh"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mapa-nomenclatura-m-s-x-xe-px-be",
+      "heading": "Qué significa cada letra de TP-Link Deco: M, S, X, XE, PX y BE",
+      "level": 2,
+      "paragraphs": [
+        "El catálogo de TP-Link Deco parece confuso porque conviven decenas de referencias con diseños cilíndricos casi idénticos, pero su código alfabético sigue una lógica muy clara. Las series M (M4, M5) y S (S4, S7) corresponden a la generación WiFi 5; son equivalentes en prestaciones básicas, diferenciándose principalmente en el formato físico y la cantidad de flujos AC1200 frente a AC1900.",
+        "La serie X da el salto a WiFi 6 en doble banda: el X20 es el escalón AX1800 (80 MHz), el X50 sube a AX3000 (160 MHz y 3 puertos) y el X60 añade cuatro flujos 4×4 en 5 GHz (útil solo con muchísimos dispositivos simultáneos). Por encima, XE añade la banda de 6 GHz (WiFi 6E), PX suma enlace eléctrico Powerline G.hn para paredes imposibles, y BE representa WiFi 7 con puertos multi-Gigabit."
+      ],
+      "callout": {
+        "label": "Precaución con E4 y S4 frente a M4",
+        "text": "Comprueba siempre la hoja técnica antes de comprar ofertas muy baratas: el Deco E4 tiene puertos Fast Ethernet de 100 Mbps que arruinan cualquier fibra actual; el M4 o S4 sí son Gigabit."
+      }
+    },
+    {
+      "id": "backhaul-cableado-vs-tribanda-vs-powerline",
+      "heading": "Backhaul cableado, tri-banda 6 GHz o Powerline: cuál necesitas según tu casa",
+      "level": 2,
+      "paragraphs": [
+        "El factor que más decide la velocidad final en un sistema Mesh no es si la caja pone AX1800 o AX5400, sino cómo se comunican los satélites con el nodo principal conectado al router. Si tu vivienda tiene tomas Ethernet en las paredes, un kit doble banda como el Deco X50 cableado rinde incluso más que un XE75 funcionando sin cable.",
+        "Cuando no hay tubos libres para pasar cable Cat 6, debes compensar esa pérdida de salto aéreo. En tabiques normales de pladur o ladrillo hueco, la tercera banda de 6 GHz del Deco XE75 o el MLO del BE65 evitan el cuello de botella. Si hay hormigón armado o plantas muy aisladas, el backhaul eléctrico G.hn del Deco PX50 suele ser la única vía fiable sin obras."
+      ]
+    },
+    {
+      "id": "compatibilidad-mezclar-modelos-deco",
+      "heading": "¿Se pueden mezclar distintas gamas Deco en la misma red?",
+      "level": 2,
+      "paragraphs": [
+        "Sí: una de las mayores virtudes de esta familia es que todos los TP-Link Deco pueden convivir bajo un único nombre WiFi en la misma aplicación. Puedes instalar hoy un pack de dos Deco X50 y añadir en dos años un XE75 o un PX50 para cubrir un sótano.",
+        "La única regla práctica es colocar siempre el modelo más potente y con mejores puertos (por ejemplo, BE65, XE75 o X50) como nodo principal conectado al router de fibra, dejando los nodos más sencillos como satélites en estancias secundarias."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu pack TP-Link Deco sin pagar de más",
+    "paragraphs": [
+      "Descarta primero lo innecesario: si tu fibra no supera 300 Mbps, el Deco M4 sigue siendo fiable y económico. Para fibra de 600–1000 Mbps, salta al Deco X50 por sus 160 MHz y tres puertos Gigabit por nodo.",
+      "En casas de dos o tres plantas sin cable Ethernet y tabiques convencionales, el Deco XE75 evita perder velocidad gracias a su banda dedicada de 6 GHz. Si hay muros de hormigón o sótanos aislados, el Deco PX50 usa la red eléctrica G.hn.",
+      "Reserva el Deco BE65 para fibra superior a 1 Gbps y redes locales 2.5GbE. Recuerda que en pisos de 70–100 m² un pack de dos nodos bien separados rinde mejor que tres unidades juntas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué diferencia real hay entre el TP-Link Deco X50 y el Deco X60?",
+      "answer": "El Deco X60 suele comercializarse en versión AX3000 o AX5400 (4×4 en 5 GHz), pensada para gestionar muchos flujos concurrentes en casas con decenas de clientes activos a la vez. Sin embargo, para un hogar típico con móviles y portátiles 2×2, el Deco X50 rinde prácticamente igual a menor precio y además suele incluir 3 puertos Gigabit frente a los 2 puertos de muchas revisiones del X60."
+    },
+    {
+      "question": "¿Puedo conectar todos los nodos Deco por cable Ethernet entre sí?",
+      "answer": "Sí, y es la configuración más recomendable siempre que tengas rosetas en la pared. Todos los modelos analizados detectan automáticamente el backhaul por cable Ethernet al conectarlos a un switch o al nodo principal, liberando el 100 % de sus radios inalámbricas para tus dispositivos."
+    },
+    {
+      "question": "¿Cuántos nodos Deco necesito según los metros cuadrados de mi vivienda?",
+      "answer": "Como norma práctica, 1 nodo cubre unos 80–110 m² diáfanos; un pack de 2 nodos es ideal para pisos grandes o casas de dos plantas de entre 110 y 220 m²; y un pack de 3 nodos se recomienda para viviendas de tres alturas o más de 220–250 m². Colocar demasiados nodos en pisos pequeños empeora el roaming."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-wifi-mesh-casa-dos-tres-plantas",
+    "amazon-eero-6-plus-vs-tp-link-deco-x50",
+    "tp-link-deco-x50-analisis-opiniones",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

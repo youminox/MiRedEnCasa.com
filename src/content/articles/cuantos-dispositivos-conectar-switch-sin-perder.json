@@ -1,0 +1,155 @@
+{
+  "id": 309,
+  "slug": "cuantos-dispositivos-conectar-switch-sin-perder",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "switches-red-local",
+  "title": "¿Cuántos equipos puedes conectar a un switch sin perder velocidad?",
+  "metaDescription": "La diferencia entre ancho de banda de conmutación interna (Backplane) y enlace ascendente al router explicada con ejemplos reales de hogar.",
+  "primaryKeyword": "cuantos dispositivos conectar a un switch",
+  "secondaryKeywords": [
+    "cuantos dispositivos conectar a un switch amazon",
+    "cuantos dispositivos conectar a un switch espana latinoamerica",
+    "tp-link tl-sg108",
+    "tp-link tl-sg116"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver cuantos dispositivos conectar a un switch paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG108",
+    "TP-Link TL-SG116"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Conmutación Ethernet Gigabit / 2.5GbE Full-Duplex",
+    "coverageArea": "Red cableada doméstica, despacho y rack PAU",
+    "portsSpec": "8 a 16 puertos RJ45 con backplane no bloqueante",
+    "keyAlert": "Conectar más equipos al switch NO divide tu velocidad de internet mientras no saturen a la vez el cable hacia el router."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1363,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Puedes llenar todos los puertos de un switch Gigabit doméstico —como los 8 puertos del TP-Link TL-SG108 o los 16 puertos del TP-Link TL-SG116— sin perder velocidad porque su matriz interna (backplane) conmuta todos los puertos a 1 Gbps simultáneamente. La única limitación real aparece en el cable único hacia el router (uplink de 1 Gbps): solo notarás pérdida de velocidad si varios dispositivos descargan de internet o acceden a internet al mismo tiempo sumando más de 1.000 Mbps.",
+  "sections": [
+    {
+      "id": "mito-dividir-velocidad-por-puerto",
+      "heading": "El mito de dividir la velocidad del router al conectar más cables a un switch",
+      "level": 2,
+      "paragraphs": [
+        "Una duda muy extendida al ampliar los puertos del hogar es pensar que si conectas ocho aparatos a un switch conectado a un único cable del router, cada puerto se queda con una octava parte de la velocidad. Esa confusión viene de los antiguos concentradores (hubs) de los años noventa, que repetían cada trama eléctrica hacia todos los cables provocando colisiones.",
+        "Un switch Ethernet moderno trabaja de forma completamente distinta: mantiene una tabla de direcciones MAC y crea circuitos virtuales punto a punto entre el puerto origen y el puerto destino. Además, funciona en modo full-duplex, lo que permite enviar y recibir a 1.000 Mbps de manera simultánea en cada puerto sin colisiones mientras los dispositivos estén en reposo o intercambien tráfico local."
+      ],
+      "callout": {
+        "label": "Tu televisor apagado no consume ancho de banda",
+        "text": "Un dispositivo enchufado por cable que no está transfiriendo archivos ni reproduciendo vídeo en ese instante consume exactamente 0 Mbps del enlace ascendente. Llenar un switch de 16 puertos con impresoras, consolas en reposo y puentes domóticos no ralentiza tu PC."
+      }
+    },
+    {
+      "id": "backplane-interno-vs-enlace-ascendente",
+      "heading": "Backplane interno frente a enlace ascendente (uplink): dónde está el cuello de botella",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular si perderás rendimiento debes separar dos cifras técnicas que aparecen en la ficha de cualquier switch. La primera es la capacidad de conmutación interna o backplane: en un modelo de 8 puertos Gigabit como el TP-Link TL-SG108 equivale a 16 Gbps (8 puertos × 2 Gbps bidireccionales), y en un TP-Link TL-SG116 de 16 puertos alcanza los 32 Gbps. Se trata de switches no bloqueantes capaces de mover tráfico entre pares de puertos locales sin ahogarse jamás.",
+        "La segunda cifra es el ancho de banda del enlace ascendente (uplink), es decir, el único cable Ethernet que une el switch con tu router. Si ese enlace negocia a 1 Gbps (unos 940 Mbps útiles reales tras descontar cabeceras TCP/IP), todo el tráfico simultáneo hacia internet —o hacia dispositivos conectados a otros puertos del router— debe compartir ese túnel de 940 Mbps."
+      ],
+      "table": {
+        "caption": "Ejemplos reales de saturación en un switch Gigabit con uplink de 1 Gbps al router",
+        "headers": [
+          "Escenario doméstico",
+          "Tráfico interno en el switch",
+          "Tráfico por el cable al router",
+          "¿Pierdes velocidad?",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "8 equipos (TV, consola, 2 PCs, impresora, NAS, domótica) en uso normal",
+            "Transferencia PC–NAS a 112 MB/s (940 Mbps)",
+            "Solo 40 Mbps de streaming 4K + navegación",
+            "No, rendimiento completo",
+            "Switch Gigabit estándar (TL-SG108)"
+          ],
+          [
+            "16 equipos en vivienda grande con varios Smart TV y teletrabajo",
+            "Comunicación local fluida entre estancias",
+            "150–300 Mbps en horas punta",
+            "No, sobra margen hasta 940 Mbps",
+            "Switch 16 puertos Gigabit (TL-SG116)"
+          ],
+          [
+            "Dos PCs descargando juegos de Steam a la vez con fibra de 1 Gbps",
+            "Mínimo",
+            "Se reparten los 940 Mbps (~470 Mbps cada uno)",
+            "Sí, se reparte el uplink de 1 Gbps",
+            "Normal en fibra 1G; usar QoS o limitar descargas"
+          ],
+          [
+            "Fibra de 2 Gbps+ o NAS 2.5GbE sirviendo a dos estaciones de edición",
+            "Saturado si los puertos son solo 1G",
+            "Capado a 940 Mbps en enlace Gigabit",
+            "Sí, cuello de botella del estándar 1G",
+            "Switch 2.5GbE o con puertos uplink SFP+ 10G"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ejemplos-practicos-hogar-nas-fibra",
+      "heading": "Casos prácticos en casa: NAS local, consolas y fibra simétrica",
+      "level": 2,
+      "paragraphs": [
+        "Imagina que tienes un servidor NAS y tu ordenador de sobremesa conectados ambos al mismo TP-Link TL-SG108 en el despacho. Cuando copias 50 GB de vídeo desde el ordenador al NAS a 115 MB/s, esos paquetes entran por el puerto 2 y salen directamente por el puerto 3 sin pasar siquiera por el cable que va al router. Mientras tanto, la consola del salón conectada a otro puerto del mismo switch puede seguir jugando en línea o descargando parches de internet a velocidad máxima sin verse afectada por la copia local.",
+        "El reparto de velocidad ocurre únicamente cuando dos o más equipos compiten al mismo tiempo por cruzar el mismo cable hacia el router, o cuando dos ordenadores intentan leer simultáneamente de un único disco NAS conectado a un solo puerto de 1 Gbps. En ambos casos la limitación no está en el número de enchufes ocupados, sino en el techo físico de 1.000 Mbps del puerto único de destino o salida."
+      ],
+      "bullets": [
+        "Si tienes un NAS y varios PCs en el estudio, conéctalos todos al mismo switch para mantener el tráfico pesado dentro de su backplane local.",
+        "Evita encadenar tres o cuatro switches en serie (daisy-chain) desde una sola toma de pared: toda la cascada compartirá el primer cable de 1 Gbps.",
+        "Siempre que puedas, lleva cables directos desde cada habitación al switch central del cuadro de comunicaciones (topología en estrella)."
+      ]
+    },
+    {
+      "id": "cuando-necesitas-2-5gbe-o-agregacion",
+      "heading": "Cuándo conviene dar el salto a 2.5GbE o a switches con enlace ascendente de 10G",
+      "level": 2,
+      "paragraphs": [
+        "Para el noventa por ciento de hogares con fibra de 300 Mbps, 600 Mbps o 1 Gbps, un switch Gigabit de 8 o 16 puertos como el TP-Link TL-SG108 o el TP-Link TL-SG116 no genera ningún cuello de botella apreciable en el día a día. La reproducción en 4K apenas exige 25 Mbps por televisor y las videollamadas rondan los 4 a 8 Mbps.",
+        "Solo necesitarás saltar a un switch multigigabit 2.5GbE o con puerto SFP+ de 10 Gbps en dos escenarios concretos: si contratas tarifas de fibra de 2 a 10 Gbps con un router compatible para exprimir descargas simultáneas por encima de los 940 Mbps, o si trabajas con edición de vídeo y copias masivas contra un NAS equipado con tarjetas de red de 2,5 o 10 Gbps."
+      ]
+    },
+    {
+      "id": "buenas-practicas-cableado-para-no-perder-velocidad",
+      "heading": "Detalles físicos que sí hacen caer la velocidad de un switch a 100 Mbps",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces la pérdida de velocidad tras instalar un switch no tiene nada que ver con la cantidad de dispositivos conectados, sino con un latiguillo defectuoso que obliga al enlace entre el router y el switch a negociar a 100 Mbps (Fast Ethernet) en lugar de 1.000 Mbps. Un solo hilo roto o mal crimpado en los pares 4-5 o 7-8 basta para capar toda la red de ese switch a menos de 95 Mbps reales.",
+        "Acostúmbrate a comprobar los LEDs de los puertos tras conectar todo: en casi todos los switches TP-Link y Netgear, un LED verde indica enlace a 1.000 Mbps mientras que un LED ámbar o naranja advierte negociación a 10/100 Mbps. Usa cables certificados Cat 5e o Cat 6 de cobre puro (evita cables CCA de aluminio recubierto de cobre) para garantizar que cada puerto entregue el ancho de banda completo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un switch de 8 puertos a otro switch de 8 puertos sin perder velocidad?",
+      "answer": "Sí, puedes encadenar dos switches Gigabit sin problema y cada uno conservará su capacidad interna para los equipos conectados a él. La única precaución es recordar que todo el tráfico que cruce de un switch al otro compartirá el único cable de 1 Gbps que los une, igual que ocurre con el cable hacia el router."
+    },
+    {
+      "question": "¿Por qué mi TP-Link TL-SG108 enciende una luz naranja en lugar de verde en un puerto?",
+      "answer": "La luz naranja o ámbar indica que ese enlace ha negociado a 10 o 100 Mbps en lugar de 1.000 Mbps. Puede ser normal en televisores antiguos, impresoras o puentes domóticos con tarjeta Fast Ethernet, pero si ocurre en el cable hacia el router o un PC moderno, revisa o sustituye el cable Ethernet por un Cat 6."
+    },
+    {
+      "question": "¿Cuántos dispositivos soporta como máximo la tabla MAC de un switch doméstico?",
+      "answer": "Switches domésticos como el TP-Link TL-SG108 o el TP-Link TL-SG116 suelen almacenar entre 4.000 y 8.000 direcciones MAC en memoria interna. En una vivienda estándar resulta virtualmente imposible agotar esa tabla incluso conectando otros switches o puntos de acceso WiFi aguas abajo."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

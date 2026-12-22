@@ -1,0 +1,160 @@
+{
+  "id": 256,
+  "slug": "que-es-dmz-router-riesgos-pc-vs-consola",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "Qué es DMZ en el router y por qué activarlo en un PC es peligroso",
+  "metaDescription": "Explicamos qué hace exactamente la zona desmilitarizada (DMZ), por qué solo debe usarse temporalmente en consolas o routers en cascada y alternativas seguras.",
+  "primaryKeyword": "que es dmz router riesgos consola pc",
+  "secondaryKeywords": [
+    "que es dmz router riesgos consola pc amazon",
+    "que es dmz router riesgos consola pc espana latinoamerica",
+    "asus tuf gaming ax3000 v2",
+    "tp-link archer ax55"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver que es dmz router riesgos consola pc paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "ASUS TUF Gaming AX3000 V2",
+    "TP-Link Archer AX55"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "NAT 1:1 / Redirección Total de Puertos",
+    "coverageArea": "Router principal y consolas domésticas",
+    "portsSpec": "65.535 puertos TCP/UDP expuestos",
+    "keyAlert": "La DMZ doméstica desactiva el bloqueo entrante del firewall hacia la IP elegida."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1211,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La DMZ (Zona Desmilitarizada) de un router doméstico redirige absolutamente todos los puertos TCP y UDP entrantes no reclamados por otra regla hacia una única IP local de tu casa. Activarlo en un PC es muy peligroso porque expone directamente a internet servicios sensibles como SMB, Escritorio Remoto o paneles locales ante escaneos automáticos de bots. Solo tiene sentido usarlo en un router secundario conectado en cascada o de forma puntual para diagnosticar una consola de videojuegos.",
+  "sections": [
+    {
+      "id": "que-es-realmente-la-dmz-en-un-router-domestico",
+      "heading": "Qué hace exactamente la DMZ de tu router (y por qué no es una DMZ real)",
+      "level": 2,
+      "paragraphs": [
+        "En redes corporativas, una zona desmilitarizada es una subred aislada entre dos cortafuegos que separa los servidores públicos de la red interna de la empresa. Sin embargo, en los routers domésticos de operadoras o en modelos comerciales como un TP-Link Archer AX55, el ajuste llamado DMZ Host funciona simplemente como un comodín de reenvío total (NAT 1 a 1).",
+        "Cuando introduces una dirección IP local —por ejemplo, 192.168.1.50— en la casilla DMZ, el router deja de bloquear el tráfico entrante no solicitado hacia ese dispositivo. Cualquier conexión procedente de internet que llame a cualquiera de los 65.535 puertos TCP o UDP, salvo aquellos ya asignados manualmente en reglas de Port Forwarding previas, aterrizará sin filtro directamente en esa máquina."
+      ],
+      "callout": {
+        "label": "Si tienes CG-NAT, la DMZ no sirve",
+        "text": "Antes de tocar puertos o activar la DMZ en España o Latinoamérica, comprueba si la IP WAN del router coincide con tu IP pública real. Si tu operadora usa CG-NAT, las conexiones entrantes se detienen en sus servidores y la DMZ no abrirá la NAT."
+      }
+    },
+    {
+      "id": "por-que-activar-dmz-en-un-pc-es-peligroso",
+      "heading": "Por qué poner un ordenador Windows, Mac o Linux en DMZ es un riesgo grave",
+      "level": 2,
+      "paragraphs": [
+        "En internet operan miles de redes de bots escaneando rangos completos de direcciones IPv4 las 24 horas del día en busca de puertos abiertos. Si colocas tu PC en DMZ, en cuestión de minutos esos rastreadores automatizados descubrirán qué servicios responden en tu equipo y lanzarán ataques de fuerza bruta o explotarán vulnerabilidades sin que el router frene el primer golpe.",
+        "Aunque confíes en el cortafuegos integrado de Windows Defender, basta un error al conceder permisos de red privada, un cliente P2P mal configurado, una carpeta compartida por SMB en el puerto 445, un servidor SSH en el 22 o el Escritorio Remoto (RDP en el 3389) para entregar acceso directo a tus archivos o convertir el ordenador en víctima de ransomware."
+      ],
+      "bullets": [
+        "Puertos críticos expuestos: SMB (445), RDP (3389), VNC (5900), bases de datos locales y paneles web de desarrollo.",
+        "Ausencia de aislamiento lateral: si un atacante compromete el PC dentro de una DMZ doméstica, sigue estando en la misma LAN que tus móviles, NAS y cámaras.",
+        "Falsos positivos de seguridad: los juegos modernos en PC no necesitan abrir miles de puertos; suelen exigir solo 2 o 4 puertos específicos o funcionan con UPnP."
+      ]
+    },
+    {
+      "id": "diferencia-riesgo-consola-vs-pc-vs-router",
+      "heading": "Consola frente a PC: niveles reales de riesgo y alternativas seguras",
+      "level": 2,
+      "paragraphs": [
+        "En una consola cerrada como PlayStation 5, Xbox Series X o Nintendo Switch el riesgo es bastante inferior al de un PC, porque su sistema operativo está firmado, no ejecuta servicios de archivos compartidos ni escritorio remoto y solo abre puertos cuando un juego concreto los escucha activamente. Aun así, dejar la consola permanentemente en DMZ sigue siendo una práctica perezosa frente a soluciones más limpias.",
+        "La tabla siguiente resume cuándo compensa cada método para conseguir NAT Abierta o Tipo 2 sin sacrificar la seguridad de tu red doméstica."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos para abrir tráfico entrante en casa",
+        "headers": [
+          "Método",
+          "Puertos expuestos",
+          "Nivel de riesgo",
+          "Cuándo usarlo"
+        ],
+        "rows": [
+          [
+            "UPnP activo en el router",
+            "Solo los pedidos bajo demanda",
+            "Bajo–Medio (según firmware)",
+            "Uso diario con 2 o más consolas en casa"
+          ],
+          [
+            "Port Forwarding manual (IP fija)",
+            "Únicamente 2–6 puertos del juego",
+            "Bajo",
+            "Mejor opción para PC gaming, servidores o 1 consola"
+          ],
+          [
+            "DMZ hacia una consola",
+            "Todos los puertos hacia la consola",
+            "Medio-Bajo",
+            "Solo pruebas rápidas para descartar bloqueos de NAT"
+          ],
+          [
+            "DMZ hacia un ordenador (PC/Mac)",
+            "Todos los puertos hacia el sistema",
+            "Muy Alto",
+            "Nunca recomendado en redes domésticas"
+          ],
+          [
+            "DMZ hacia router propio en cascada",
+            "Todos hacia la WAN del 2.º router",
+            "Bajo (protege su propio firewall)",
+            "Cuando el router del operador no tiene modo Bridge"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-unico-uso-recomendable-router-en-cascada",
+      "heading": "El único caso ideal para la DMZ: conectar un router neutro en cascada",
+      "level": 2,
+      "paragraphs": [
+        "Existe un escenario doméstico donde la DMZ resulta útil y completamente segura: cuando la operadora te obliga a mantener su router principal para conservar la línea telefónica fija o la televisión IPTV, pero quieres delegar todo el WiFi, el QoS gaming y la gestión de red a un router neutro propio como el ASUS TUF Gaming AX3000 V2 o el TP-Link Archer AX55.",
+        "Si el equipo de la compañía carece de modo Puente (Bridge) real, asigna una IP estática al puerto WAN de tu router nuevo y coloca esa única IP dentro de la DMZ del router del operador. De ese modo evitas los problemas de doble NAT en juegos y videollamadas mientras el firewall SPI del ASUS o del TP-Link sigue filtrando todas las conexiones antes de que lleguen a tu ordenador o consola."
+      ]
+    },
+    {
+      "id": "alternativas-seguras-para-nat-abierta",
+      "heading": "Cómo conseguir NAT Abierta en juegos sin usar la DMZ",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas resolver el mensaje de NAT Estricta o Tipo 3 en consola o PC, asigna primero una reserva DHCP para que el dispositivo reciba siempre la misma IP interna. Después, activa UPnP en un router actualizado con parches recientes o crea reglas de Port Forwarding únicamente para los puertos oficiales del juego o plataforma (por ejemplo, UDP 3074 en Xbox Live o TCP/UDP 3478-3480 en PlayStation Network).",
+        "En routers modernos como el ASUS TUF Gaming AX3000 V2 incluso dispones de perfiles preconfigurados de Open NAT por juego que aplican las reglas exactas en segundos, evitando dejar el resto de tu equipo expuesto al exterior."
+      ],
+      "callout": {
+        "label": "Regla de higiene si usaste DMZ para probar",
+        "text": "Si activaste la DMZ durante diez minutos para comprobar si el problema de conexión venía de tus puertos, recuerda desactivar la casilla y reiniciar el router en cuanto termines la prueba."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Activar la DMZ reduce el ping o la latencia en videojuegos online?",
+      "answer": "No. La DMZ no acorta la ruta hasta el servidor del juego ni reduce los milisegundos de latencia. Únicamente permite que otros jugadores o servidores inicien conexiones entrantes sin bloqueo del firewall, lo que mejora el emparejamiento (matchmaking) y el chat de voz en títulos peer-to-peer."
+    },
+    {
+      "question": "¿Puedo poner dos consolas a la vez en la DMZ del mismo router?",
+      "answer": "No es posible. La DMZ de un router doméstico solo admite una única dirección IP local como destino de todo el tráfico entrante. Si tienes dos consolas o un PC y una consola jugando a la vez en casa, la solución adecuada es usar UPnP en un router moderno con buena gestión de tabla NAT."
+    },
+    {
+      "question": "¿Es peligroso usar la DMZ si conecto un segundo router en cascada?",
+      "answer": "No, siempre que el segundo router esté funcionando en modo router completo con su cortafuegos SPI activado y hayas conectado todos tus dispositivos personales a ese segundo router. Así el equipo del operador pasa el tráfico sin filtrar, pero el router nuevo aplica su propia protección."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

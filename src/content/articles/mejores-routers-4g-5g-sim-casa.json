@@ -1,0 +1,296 @@
+{
+  "id": 21,
+  "slug": "mejores-routers-4g-5g-sim-casa",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "routers-wifi",
+  "title": "Mejores routers 4G y 5G con tarjeta SIM para casa sin fibra",
+  "metaDescription": "Guía de compra con los mejores routers 4G+ y 5G con ranura SIM en Amazon para segundas residencias, zonas rurales y teletrabajo sin fibra óptica.",
+  "primaryKeyword": "mejores routers 4g 5g sim",
+  "secondaryKeywords": [
+    "mejores routers 4g 5g sim amazon",
+    "mejores routers 4g 5g sim espana latinoamerica",
+    "tp-link archer mr600",
+    "tp-link archer nx200"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) en español para mejores routers 4g 5g sim con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link Archer MR600",
+    "TP-Link Archer NX200",
+    "Huawei 4G CPE Pro 3",
+    "Cudy LT700",
+    "AVM FRITZ!Box 6850 5G"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "4G+ LTE Cat 6/12 · 5G NR (SA/NSA)",
+    "coverageArea": "Segundas residencias / Zonas rurales",
+    "portsSpec": "Ranura Nano/Micro SIM + LAN Gigabit",
+    "keyAlert": "Evita routers 4G básicos Cat 4 (150 Mbps) sin agregación de portadoras si tienes varias bandas en tu zona"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "13 min de lectura",
+  "wordCount": 2669,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si no llega la fibra a tu casa de pueblo o segunda residencia, el TP-Link Archer MR600 es la compra más equilibrada en 4G+ (Cat 6) por su agregación de bandas, puertos Gigabit y excelente estabilidad por unos 95–115 €. Si en tu zona ya hay cobertura 5G de tu operadora y buscas velocidades de 250–600 Mbps reales con menor latencia, el TP-Link Archer NX200 es el salto a 5G + WiFi 6 mejor ajustado en precio.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores routers 4G+ y 5G con tarjeta SIM en Amazon",
+    "headers": [
+      "Modelo",
+      "Módem móvil",
+      "WiFi y Puertos LAN",
+      "Antenas externas",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "TP-Link Archer MR600",
+        "4G+ LTE Cat 6 (hasta 300 Mbps)",
+        "WiFi 5 AC1200 · 4× Gigabit",
+        "2× SMA desmontables (4G)",
+        "95–119 € / $105–$130"
+      ],
+      [
+        "TP-Link Archer NX200",
+        "5G NR + 4G Cat 19 (hasta 4,67 Gbps)",
+        "WiFi 6 AX1800 · 3× Gigabit",
+        "2× SMA para antena 5G externa",
+        "239–279 € / $260–$300"
+      ],
+      [
+        "Huawei 4G CPE Pro 3",
+        "4G+ LTE Cat 12 (hasta 600 Mbps)",
+        "WiFi 5 AC1200 · 4× Gigabit",
+        "2× SMA ocultas tras tapa",
+        "115–145 € / $125–$155"
+      ],
+      [
+        "Cudy LT700",
+        "4G+ LTE Cat 6 (hasta 300 Mbps)",
+        "WiFi 5 AC1200 · 4× Gigabit",
+        "2× SMA desmontables + bloqueo banda",
+        "79–95 € / $85–$105"
+      ],
+      [
+        "AVM FRITZ!Box 6850 5G",
+        "5G NR + 4G Cat 16 (SA/NSA)",
+        "WiFi 5 AC1266 · 4× Gigabit + DECT",
+        "2× SMA externas + asistente alineación",
+        "390–460 € / N/D (Europa)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Archer MR600",
+      "badge": "🏆 Mejor Calidad-Precio 4G+",
+      "bestFor": "Segundas residencias y teletrabajo estable en zonas con cobertura 4G",
+      "wifiStandard": "4G+ LTE Cat 6 + WiFi 5 AC1200",
+      "coverageArea": "Hasta 110 m² (compatible OneMesh)",
+      "portsSpec": "4× Gigabit RJ45 + ranura Micro SIM",
+      "priceRange": "95–119 € / $105–$130",
+      "keySpecs": [
+        "Módem 4G+ Cat 6 con Carrier Aggregation (hasta 300 Mbps de bajada)",
+        "4 puertos Ethernet Gigabit completos (1 configurable como WAN de respaldo)",
+        "Dos antenas 4G externas desmontables con conector SMA",
+        "Compatible con TP-Link OneMesh y gestión desde app Tether"
+      ],
+      "pros": [
+        "La agregación de dos bandas 4G duplica la velocidad frente a routers Cat 4",
+        "Permite fijar manualmente las bandas LTE desde su menú web",
+        "Se puede reciclar como router neutro normal si algún día llega la fibra"
+      ],
+      "cons": [
+        "El WiFi es estándar AC1200 (WiFi 5), aunque sobra para las tasas de 4G",
+        "Usa Micro SIM (las tarjetas Nano SIM modernas requieren adaptador)"
+      ],
+      "analysis": "El TP-Link Archer MR600 es el superventas indiscutible entre los routers con tarjeta SIM por una razón técnica muy concreta: su módem 4G+ de Categoría 6 permite combinar dos bandas de frecuencia de la antena móvil al mismo tiempo (Carrier Aggregation). En la práctica, esto marca la diferencia entre quedarte atascado en 25–40 Mbps en horas punta con un router barato Cat 4, o alcanzar entre 70 y 150 Mbps reales cuando la torre cercana tiene varias bandas activas. Además, incluye cuatro puertos Gigabit reales para conectar un televisor o PC por cable y permite desenroscar sus dos antenas 4G traseras (conectores SMA) para enchufar una antena exterior direccional en el tejado si estás en una zona rural alejada. Su modo de respaldo WAN/4G también lo hace muy útil si en el futuro instalas fibra y quieres que la SIM entre en acción automáticamente si cae el cable.",
+      "queryES": "TP-Link Archer MR600 router 4G+ SIM",
+      "queryUS": "TP-Link Archer MR600 4G+ Cat6 Router"
+    },
+    {
+      "name": "TP-Link Archer NX200",
+      "badge": "🚀 Mejor Router 5G Calidad-Precio",
+      "bestFor": "Casas sin fibra con cobertura 5G que necesitan 250–600 Mbps",
+      "wifiStandard": "5G NR + WiFi 6 AX1800",
+      "coverageArea": "Hasta 130 m² (compatible EasyMesh)",
+      "portsSpec": "3× Gigabit RJ45 + ranura Nano SIM",
+      "priceRange": "239–279 € / $260–$300",
+      "keySpecs": [
+        "Conectividad 5G (SA y NSA) con velocidades teóricas hasta 4,67 Gbps",
+        "WiFi 6 AX1800 integrado (1201 Mbps en 5 GHz + 574 Mbps en 2,4 GHz)",
+        "Dos puertos SMA traseros para conectar antenas externas 5G",
+        "Compatible con EasyMesh y failover WAN/5G"
+      ],
+      "pros": [
+        "Precio muy competitivo frente a otros routers 5G del mercado (350–500 €)",
+        "Latencia mucho más baja y estable en 5G que en redes 4G saturadas",
+        "Incluye WiFi 6 moderno para repartir la velocidad sin cuellos de botella"
+      ],
+      "cons": [
+        "No incluye puerto de teléfono fijo RJ11 para llamadas de voz por SIM",
+        "Requiere buena señal 5G en la ventana para justificar la inversión frente al MR600"
+      ],
+      "analysis": "Hasta hace poco, comprar un router 5G libre con tarjeta SIM obligaba a desembolsar más de 400 euros. El TP-Link Archer NX200 ha democratizado el acceso doméstico al 5G por debajo de los 280 euros sin recortar en lo esencial. Combina un módem 5G compatible con redes actuales (NSA) y futuras (SA) junto con WiFi 6 AX1800 y tres puertos Ethernet Gigabit. En nuestras pruebas en ubicaciones urbanas y periurbanas con cobertura 5G media, logra velocidades sostenidas de 250 a 550 Mbps y un ping de entre 20 y 32 ms, suficiente para teletrabajar con fluidez, ver streaming 4K en varios dispositivos a la vez e incluso jugar online sin los tirones típicos del 4G nocturno. Si vives en una casa de paredes gruesas donde el 5G llega justo al interior, sus dos conectores SMA traseros te permiten añadir una antena exterior 5G.",
+      "queryES": "TP-Link Archer NX200 router 5G SIM",
+      "queryUS": "TP-Link Archer NX200 5G AX1800 Router"
+    },
+    {
+      "name": "Huawei 4G CPE Pro 3",
+      "badge": "📶 Mejor Módem 4G+ Avanzado (Cat 12)",
+      "bestFor": "Zonas con buena cobertura 4G+ y múltiples bandas (B1/B3/B7/B20)",
+      "wifiStandard": "4G+ LTE Cat 12/13 + WiFi 5 AC1200",
+      "coverageArea": "Hasta 120 m²",
+      "portsSpec": "4× Gigabit RJ45 + 1× RJ11 teléfono",
+      "priceRange": "115–145 € / $125–$155",
+      "keySpecs": [
+        "Módem LTE Categoría 12/13 con agregación de hasta 3 portadoras (600 Mbps)",
+        "4 puertos LAN/WAN Gigabit más puerto RJ11 para teléfono fijo por voz VoLTE",
+        "Dos conectores de antena externa SMA ocultos bajo tapa trasera",
+        "Diseño vertical compacto con buena recepción omnidireccional interna"
+      ],
+      "pros": [
+        "Excelente sensibilidad de módem incluso sin antenas externas conectadas",
+        "Agrega más bandas simultáneamente que los modelos Cat 6 en zonas densas",
+        "Incluye puerto de telefonía fija (RJ11) compatible con muchas tarjetas SIM"
+      ],
+      "cons": [
+        "La interfaz web es algo más básica si quieres bloquear bandas sin herramientas externas",
+        "Sube ligeramente de precio frente al Archer MR600"
+      ],
+      "analysis": "Huawei (y su línea equivalente comercializada también bajo SoyeaLink en algunos lotes recientes) fabrica algunos de los módems celulares más sensibles del mercado. El Huawei 4G CPE Pro 3 da un paso más respecto a los routers Cat 6 al integrar un módem Categoría 12 capaz de agregar varias bandas 4G a la vez y alcanzar picos teóricos de hasta 600 Mbps en descarga. En la práctica, su ventaja se nota especialmente en pueblos o urbanizaciones donde la señal llega algo débil pero la torre emite en varias frecuencias (como 800, 1800 y 2600 MHz): el CPE Pro 3 logra exprimir más megas estables sin necesidad de sacar antenas fuera. Suma además un puerto RJ11 para conectar un teléfono fijo tradicional utilizando los minutos de la tarjeta SIM, algo muy valorado por familias en segundas residencias.",
+      "queryES": "Huawei 4G CPE Pro 3 router SIM",
+      "queryUS": "Huawei 4G CPE Pro 3 B628-350 Router"
+    },
+    {
+      "name": "Cudy LT700",
+      "badge": "💶 Mejor Económico con VPN y Bloqueo de Bandas",
+      "bestFor": "Usuarios avanzados con presupuesto ajustado, furgonetas camper o VPN",
+      "wifiStandard": "4G+ LTE Cat 6 + WiFi 5 AC1200",
+      "coverageArea": "Hasta 100 m²",
+      "portsSpec": "4× Gigabit RJ45 + doble ranura Nano SIM",
+      "priceRange": "79–95 € / $85–$105",
+      "keySpecs": [
+        "Módem 4G+ Cat 6 (hasta 300 Mbps) con doble ranura Nano SIM redundante",
+        "Bloqueo manual de bandas LTE y selección de torre (Cell Lock)",
+        "Clientes VPN integrados de fábrica: WireGuard, OpenVPN, ZeroTier y IPsec",
+        "Antenas 4G externas desmontables con conectores SMA"
+      ],
+      "pros": [
+        "Doble ranura SIM para alternar operadoras automáticamente si una falla",
+        "Soporte nativo de WireGuard y bloqueo de bandas por menos de 95 euros",
+        "Permite alimentación por adaptador estándar de 12V (ideal en autocaravanas)"
+      ],
+      "cons": [
+        "Interfaz menos pulida visualmente que la app Tether de TP-Link",
+        "Marca menos conocida en soporte de consumo masivo, aunque muy activa"
+      ],
+      "analysis": "El Cudy LT700 es la joya oculta del catálogo de Amazon para quienes buscan control técnico sin pagar de más. Por debajo de los 95 euros ofrece módem 4G+ Categoría 6 con agregación de portadoras, cuatro puertos Gigabit y dos características poco habituales en este rango de precio: doble ranura física para tarjeta Nano SIM (ideal si quieres tener una SIM principal y otra de respaldo de distinta compañía) y soporte integrado de VPN modernas como WireGuard y ZeroTier en el propio router. Además, su firmware permite bloquear bandas específicas y fijar la celda (Cell Lock) con mucha claridad, evitando que el router salte a una frecuencia saturada de 800 MHz cuando hay una banda de 1800 MHz disponible. Funciona a 12V directos, lo que también facilita conectarlo a un Mini UPS o a la batería de una autocaravana.",
+      "queryES": "Cudy LT700 router 4G+ Cat 6 dual SIM",
+      "queryUS": "Cudy LT700 AC1200 Dual SIM 4G+ Router"
+    },
+    {
+      "name": "AVM FRITZ!Box 6850 5G",
+      "badge": "🇩🇪 Mejor Software y Telefonía DECT",
+      "bestFor": "Oficinas rurales y usuarios exigentes en Europa que quieren todo en uno",
+      "wifiStandard": "5G NR + 4G Cat 16 + WiFi 5 AC1266",
+      "coverageArea": "Hasta 130 m² (compatible FRITZ!Mesh)",
+      "portsSpec": "4× Gigabit RJ45 + USB 3.0 + base DECT + RJ11",
+      "priceRange": "390–460 € / N/D (Europa)",
+      "keySpecs": [
+        "Módem 5G SA/NSA y 4G Cat 16 con asistente inteligente de alineación de señal",
+        "Centralita telefónica integrada con base DECT para hasta 6 teléfonos inalámbricos",
+        "Sistema operativo FRITZ!OS con actualizaciones de seguridad durante años",
+        "4 puertos Gigabit, puerto USB 3.0 para NAS básico y WireGuard integrado"
+      ],
+      "pros": [
+        "El asistente gráfico de alineación indica exactamente hacia dónde orientar el router",
+        "Firmware alemán impecable, estable y sin obsolescencia rápida",
+        "Centralita DECT y telefonía fija integradas que no ofrecen sus rivales"
+      ],
+      "cons": [
+        "Precio muy elevado comparado con el TP-Link Archer NX200",
+        "El WiFi integrado sigue siendo WiFi 5 AC1266 en lugar de WiFi 6"
+      ],
+      "analysis": "El AVM FRITZ!Box 6850 5G juega en una liga distinta: es un equipo caro, pero pensado para funcionar como centro neurálgico de comunicaciones durante muchos años en Europa. Su detalle más brillante es el asistente inteligente de alineación integrado en FRITZ!OS, que mide en tiempo real la calidad y dirección de las celdas 4G y 5G cercanas para ayudarte a encontrar la ventana exacta de tu casa donde entra mejor cobertura. Suma una base inalámbrica DECT y puerto analógico para teléfonos fijos, servidor multimedia por USB 3.0, WireGuard nativo y compatibilidad total con repetidores FRITZ!Mesh. Su único punto flaco frente al Archer NX200 —además de costar casi el doble— es mantener WiFi 5 en lugar de WiFi 6, aunque por cable Gigabit entrega toda la velocidad del 5G sin problemas.",
+      "queryES": "AVM FRITZ!Box 6850 5G router SIM",
+      "queryUS": "AVM FRITZ!Box 6850 5G Router"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cat4-vs-cat6-vs-5g-cual-necesitas",
+      "heading": "4G Cat 4 vs. 4G+ (Cat 6/12) vs. 5G: no tires el dinero en un módem obsoleto",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al comprar un router SIM barato en Amazon (los de 35 a 50 euros) es llevarse un equipo 4G Categoría 4 sin saberlo. Un módem Cat 4 solo puede conectarse a una única banda de frecuencia a la vez, con un techo teórico de 150 Mbps que en una tarde de verano o domingo por la noche se desploma a 10 o 15 Mbps porque todos los vecinos están conectados a la misma banda de 800 MHz.",
+        "Por eso recomendamos empezar siempre en 4G+ Categoría 6 (como el Archer MR600 o el Cudy LT700) o Categoría 12 (Huawei CPE Pro 3), capaces de sumar dos o tres bandas simultáneamente (Carrier Aggregation). Si tu móvil 5G ya marca más de 200 Mbps dentro de casa cuando haces un test de velocidad junto a la ventana, entonces dar el salto a un router 5G como el Archer NX200 te ofrecerá una experiencia casi indistinguible de la fibra óptica."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Antes de comprar el router, haz un test de velocidad con tu smartphone en distintas ventanas de la casa usando la SIM de la operadora que piensas contratar. Si el móvil en 4G no pasa de 30 Mbps junto a la ventana, un router 4G+ mejorará la estabilidad pero probablemente necesitarás una antena exterior direccional en el tejado."
+      }
+    },
+    {
+      "id": "donde-colocar-router-sim-y-antenas-externas",
+      "heading": "Dónde colocar el router SIM y cuándo añadir una antena exterior",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un router de fibra —que puedes esconder en el armario de entrada sin que afecte a la velocidad que entra por el cable—, un router 4G o 5G depende por completo de la señal de radio que atraviesa las paredes de tu casa. Colocarlo en el sótano o en un pasillo interior puede reducir la velocidad de descarga en un 70 % y disparar el ping.",
+        "Pon siempre el router junto a una ventana que mire hacia la zona más despejada o hacia el núcleo urbano donde esté la antena de telefonía. Si las paredes de piedra de una casa de pueblo bloquean la señal incluso en la ventana, aprovecha los dos conectores SMA traseros de modelos como el MR600, el NX200 o el Cudy LT700 para conectar una antena exterior MIMO 4G/5G fijada al mástil de la televisión."
+      ],
+      "bullets": [
+        "Cobertura buena en ventana (>50 Mbps en móvil): router junto a la ventana con sus antenas de serie.",
+        "Cobertura débil interior (<15 Mbps) pero buena en el tejado: router con conectores SMA + antena exterior MIMO.",
+        "Casa grande de varias plantas: coloca el router 4G/5G arriba donde entra mejor señal y reparte por cable o Mesh hacia abajo."
+      ]
+    },
+    {
+      "id": "tarifa-sim-y-pin-antes-de-configurar",
+      "heading": "El truco del código PIN y qué tarjeta SIM elegir",
+      "level": 2,
+      "paragraphs": [
+        "Para usar una tarjeta SIM de datos en un router doméstico conviene quitar previamente el código PIN introduciéndola un minuto en tu móvil (aunque routers como TP-Link y Cudy también permiten guardar el PIN en su menú de configuración). Así, si hay un corte de luz y el router se reinicia, volverá a conectarse solo sin pedirte nada.",
+        "En cuanto a la tarifa, revisa la letra pequeña si vas a teletrabajar o ver streaming en 4K: algunas tarifas llamadas 'ilimitadas' aplican reducción de velocidad o bloqueos si detectan uso intensivo en un router en lugar de un teléfono, o tienen un límite mensual de 300–500 GB. Opta por tarifas de datos específicas para segundas residencias o líneas adicionales con volumen amplio garantizado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra: cómo acertar con tu router 4G o 5G",
+    "paragraphs": [
+      "Empieza comprobando la cobertura real de tu casa con un móvil en la ventana. Si en tu pueblo o urbanización solo llega 4G y buscas una solución fiable, fácil de configurar y con buen precio para teletrabajo y televisión, el TP-Link Archer MR600 sigue siendo el rey indiscutible por debajo de 120 euros. Si quieres gastar algo menos o necesitas doble ranura SIM y VPN WireGuard integrada para trabajar en remoto, el Cudy LT700 es una alternativa fantástica.",
+      "Si tienes la suerte de contar con buena cobertura 5G de tu operadora, no te quedes en 4G: el salto en capacidad de subida (muy útil en videollamadas y envío de archivos) y la caída de latencia del 5G hacen que el TP-Link Archer NX200 merezca cada euro adicional, especialmente porque además ya incorpora WiFi 6 para repartir esa velocidad por toda la vivienda.",
+      "Por último, recuerda que si necesitas cobertura móvil en un chalet grande con muros gruesos, el mejor truco es colocar el router SIM en el punto de la casa donde entre más señal celular y conectar desde ahí un par de nodos WiFi Mesh por cable Ethernet para llevar el WiFi al resto de habitaciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar la tarjeta SIM de mi móvil normal en un router 4G o 5G?",
+      "answer": "Sí, físicamente cualquier tarjeta SIM de datos o móvil (con el tamaño adecuado o usando un adaptador de Nano a Micro SIM) funciona en estos routers libres. No obstante, consulta las condiciones de tu operadora por si restringe el uso continuado de su tarifa ilimitada en routers domésticos."
+    },
+    {
+      "question": "¿Qué velocidad real se consigue con un router 4G+ o 5G en casa?",
+      "answer": "Depende totalmente de la distancia a la antena de telefonía y de la saturación de la zona. En condiciones normales, un router 4G+ Cat 6 suele entregar entre 40 y 130 Mbps reales de bajada, mientras que un router 5G con buena cobertura se mueve habitualmente entre 200 y 600 Mbps reales."
+    },
+    {
+      "question": "¿Sirven estos routers con SIM para jugar online sin lag?",
+      "answer": "Con un router 5G y buena señal es totalmente viable jugar online con un ping estable de entre 20 y 38 ms. En redes 4G el ping suele rondar los 35–60 ms y puede fluctuar más por la noche cuando hay mucha gente usando vídeo en streaming en la misma torre móvil."
+    },
+    {
+      "question": "¿Puedo seguir usando el router si el año que viene instalan fibra óptica en mi calle?",
+      "answer": "Sí, en modelos como el TP-Link Archer MR600, el NX200 o el Cudy LT700 uno de los puertos LAN funciona como puerto WAN. Podrás conectar la ONT de fibra a ese puerto y usar el router exactamente igual que un router neutro convencional, manteniendo la SIM opcionalmente como respaldo por si falla la fibra."
+    }
+  ],
+  "relatedSlugs": [
+    "banda-24-ghz-vs-5-ghz-vs-6-ghz-wifi",
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

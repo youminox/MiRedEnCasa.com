@@ -1,0 +1,154 @@
+{
+  "id": 108,
+  "slug": "enlace-inalambrico-punto-a-punto-dos-casas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Cómo montar un enlace Punto a Punto (PtP) entre dos edificios",
+  "metaDescription": "Guía práctica para compartir fibra entre tu casa y un garaje, taller o finca a cientos de metros usando dos antenas direccionales alineadas.",
+  "primaryKeyword": "como hacer enlace wifi punto a punto",
+  "secondaryKeywords": [
+    "como hacer enlace wifi punto a punto amazon",
+    "como hacer enlace wifi punto a punto espana latinoamerica",
+    "ubiquiti nanostation loco 5ac",
+    "tp-link cpe510"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver como hacer enlace wifi punto a punto paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Ubiquiti NanoStation Loco 5AC",
+    "TP-Link CPE510"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Puente PtP Direccional 5 GHz",
+    "coverageArea": "50 m a >5 km con visión directa",
+    "portsSpec": "PoE Pasivo 24V + Cable Exterior",
+    "keyAlert": "Requiere línea de vista despejada; un árbol denso bloquea los 5 GHz."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1238,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para llevar internet de una casa a otro edificio, garaje o nave sin tirar fibra ni zanjas, debes instalar una pareja de antenas direccionales exteriores (CPE) en la banda de 5 GHz apuntándose frente a frente con visión directa despejada. Una antena actúa como Estación Base conectada al router principal y la otra como Cliente en el destino, creando un puente Ethernet transparente al que luego enchufas un router o punto de acceso interior.",
+  "sections": [
+    {
+      "id": "por-que-necesitas-dos-antenas-direccionales-y-no-un-repetidor",
+      "heading": "Por qué necesitas dos antenas direccionales y no un punto de acceso exterior",
+      "level": 2,
+      "paragraphs": [
+        "Quien busca como hacer enlace wifi punto a punto suele intentar primero colocar un router o punto de acceso omnidireccional en la ventana mirando hacia el jardín. Eso funciona a 15 o 20 metros, pero falla estrepitosamente a 80, 300 o 1.000 metros porque la antena del teléfono móvil o portátil no tiene potencia suficiente para devolver la señal hasta la casa principal.",
+        "Un puente Punto a Punto (PtP) usa dos radios exteriores dedicadas —como una pareja de Ubiquiti NanoStation Loco 5AC o TP-Link CPE510— que concentran toda su energía en un haz estrecho de unos 45 grados. Ambas antenas hablan únicamente entre sí a través de un protocolo propietario estable y actúan exactamente igual que un cable Ethernet invisible tendido por el aire."
+      ],
+      "table": {
+        "caption": "Hardware habitual para enlaces Punto a Punto (PtP) entre viviendas y naves",
+        "headers": [
+          "Modelo",
+          "Velocidad real típica",
+          "Puerto Ethernet",
+          "Distancia recomendada",
+          "Detalle clave de compra"
+        ],
+        "rows": [
+          [
+            "Ubiquiti NanoStation Loco 5AC",
+            "300–450 Mbps reales",
+            "1× Gigabit (1000 Mbps)",
+            "50 m a 3–5 km (LoS)",
+            "No incluye inyector PoE 24V en la caja (comprar aparte)"
+          ],
+          [
+            "TP-Link CPE510",
+            "85–95 Mbps reales",
+            "1× Fast Ethernet (100 Mbps)",
+            "50 m a 3–5 km (LoS)",
+            "Incluye inyector PoE 24V; limitado a 100 Mbps por su puerto"
+          ],
+          [
+            "Ubiquiti NanoBeam 5AC Gen2",
+            "350–500 Mbps reales",
+            "2× Gigabit (PoE Passthrough)",
+            "100 m a 8+ km (LoS)",
+            "Mejor aislamiento lateral en zonas urbanas con ruido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-de-oro-linea-de-vista-y-zona-de-fresnel",
+      "heading": "Línea de vista directa y zona de Fresnel: qué obstruye un enlace de 5 GHz",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar nada, súbete a ambos tejados o fachadas y comprueba si puedes ver físicamente el punto exacto donde irá la otra antena. Las frecuencias de 5 GHz (y todavía más las de 60 GHz) necesitan línea de vista despejada: atravesar una pared de hormigón, un tejado metálico o la copa frondosa de varios pinos hunde la señal hasta hacer inviable el enlace.",
+        "Además de la línea visual recta, las ondas de radio se expanden en forma de elipse entre ambas antenas (la llamada zona de Fresnel). En un enlace de 500 metros a 5 GHz, esa elipse mide alrededor de 2,7 metros de radio en su punto central; conviene elevar los mástiles un par de metros por encima de cumbreras de tejados, vallas metálicas o ramas que puedan crecer en primavera."
+      ],
+      "callout": {
+        "label": "Precaución con el puerto de 100 Mbps",
+        "text": "El TP-Link CPE510 es muy fiable y trae el inyector PoE incluido, pero su puerto Ethernet es Fast Ethernet (100 Mbps). Si quieres aprovechar más de 95 Mbps reales de tu fibra en el segundo edificio, elige un equipo con puerto Gigabit como el Ubiquiti NanoStation Loco 5AC."
+      }
+    },
+    {
+      "id": "material-necesario-y-topologia-completa",
+      "heading": "Lista completa de materiales para no quedarte a medias al instalar",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al pedir antenas PtP es olvidar que la antena exterior solo transporta el enlace entre fachadas; no da WiFi a los móviles dentro de la segunda casa (muchos modelos usan protocolos TDMA incompatibles con smartphones). Necesitarás completar la instalación en ambos extremos."
+      ],
+      "bullets": [
+        "Dos antenas PtP idénticas (por ejemplo, 2× Ubiquiti NanoStation Loco 5AC) y dos inyectores PoE pasivos de 24 V si no vienen incluidos en la caja.",
+        "Cable Ethernet exterior con cubierta UV negra (preferiblemente Cat 6 FTP apantallado con toma de tierra y conectores RJ45 blindados) para bajar por la fachada sin que el sol agriete la funda en dos veranos.",
+        "Dos mástiles o soportes de pared en L galvanizados para separar las antenas del muro y apuntarlas libremente.",
+        "Un Punto de Acceso WiFi o router configurado en modo AP dentro del segundo edificio para repartir cobertura inalámbrica y puertos de red en el destino."
+      ]
+    },
+    {
+      "id": "configuracion-paso-a-paso-modo-bridge",
+      "heading": "Configuración paso a paso en mesa antes de subir al tejado",
+      "level": 2,
+      "paragraphs": [
+        "Configura siempre ambas antenas en una mesa dentro de casa antes de atornillarlas en altura. Así trabajas cómodo y verificas que el puente funciona sin subir y bajar de una escalera.",
+        "Tanto en airOS de Ubiquiti como en Pharos de TP-Link, el esquema lógico es idéntico:"
+      ],
+      "bullets": [
+        "Paso 1 (IPs de gestión fijas): Asigna a la antena emisora una IP estática dentro de tu red (ej. 192.168.1.251) y a la receptora otra correlativa (ej. 192.168.1.252) para poder entrar a revisarlas en el futuro.",
+        "Paso 2 (Emisora en modo Access Point PtP): Activa el modo Bridge transparente (WDS en TP-Link / PtP Access Point en Ubiquiti), elige un canal limpio de 5 GHz de 40 u 80 MHz y fija una contraseña WPA2 robusta.",
+        "Paso 3 (Receptora en modo Station PtP): Configúrala como Cliente/Estación en modo Bridge, busca el SSID de la antena emisora, enlázala y desactiva cualquier servidor DHCP en las antenas.",
+        "Paso 4 (Alineación fina en exteriores): Coloca las antenas en los mástiles apuntando a ojo y ajusta milímetro a milímetro usando los LEDs de intensidad o la pantalla web hasta lograr una señal entre -45 y -58 dBm y cadenas equilibradas (Chain 0 y Chain 1 con menos de 3 dB de diferencia)."
+      ]
+    },
+    {
+      "id": "potencia-legal-y-mantenimiento-en-espana-latam",
+      "heading": "Ajuste de potencia TX y buenas prácticas climáticas",
+      "level": 2,
+      "paragraphs": [
+        "Al configurar las antenas para distancias cortas de 50 a 300 metros, muchos usuarios cometen el fallo de subir la potencia de emisión al máximo pensando que irá más rápido. Si las antenas están cerca, saturarás el receptor del otro lado (señal más fuerte de -35 dBm), generando distorsión y bajando la modulación.",
+        "Baja la potencia TX manualmente hasta que la señal recibida en el otro extremo ronde entre -45 y -55 dBm. Además, selecciona siempre tu país real en el asistente inicial para respetar los canales y límites EIRP legales de España o tu país latinoamericano, evitando interferir con radares meteorológicos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se corta un enlace Punto a Punto de 5 GHz cuando llueve fuerte o hay niebla?",
+      "answer": "En enlaces cortos de menos de 1 o 2 kilómetros con buena línea de vista y margen de señal (-50 dBm), la lluvia o la niebla apenas atenúan 1 o 2 dB en la banda de 5 GHz y la conexión no se corta. La lluvia intensa solo afecta de forma severa a enlaces de muy larga distancia o a equipos que operan en la banda de 60 GHz."
+    },
+    {
+      "question": "¿Puedo conectar solo una antena y captar la señal directamente con el móvil en la otra casa?",
+      "answer": "No es recomendable ni posible en la mayoría de equipos modernos. Las Ubiquiti 5AC utilizan el protocolo propietario airMAX TDMA, incompatible con móviles y portátiles. Incluso en modelos que permiten desactivar el protocolo TDMA, el teléfono no tiene potencia para responder a cientos de metros; siempre necesitas la pareja de antenas PtP más un punto de acceso interior en destino."
+    },
+    {
+      "question": "¿Necesito el mismo modelo exacto en ambos extremos?",
+      "answer": "Es altamente recomendable comprar la pareja idéntica del mismo fabricante (por ejemplo, dos NanoStation Loco 5AC o dos CPE510). Mezclar marcas impide usar sus protocolos propietarios de alto rendimiento (airMAX o MAXtream) y suele multiplicar los problemas de incompatibilidad y pérdida de velocidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

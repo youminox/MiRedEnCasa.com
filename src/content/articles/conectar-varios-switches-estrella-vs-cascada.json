@@ -1,0 +1,154 @@
+{
+  "id": 141,
+  "slug": "conectar-varios-switches-estrella-vs-cascada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "switches-red-local",
+  "title": "Cómo conectar varios switches en casa: estrella vs cascada",
+  "metaDescription": "¿Se pierde velocidad al encadenar dos switches Gigabit entre habitaciones? Explicamos los cuellos de botella de enlace troncal y la topología óptima.",
+  "primaryKeyword": "conectar varios switches en casa cascada",
+  "secondaryKeywords": [
+    "conectar varios switches en casa cascada amazon",
+    "conectar varios switches en casa cascada espana latinoamerica",
+    "tp-link tl-sg108",
+    "tp-link tl-sg105"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver conectar varios switches en casa cascada paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG108",
+    "TP-Link TL-SG105"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Topología Estrella vs Cascada",
+    "coverageArea": "Switch Gigabit / 2.5GbE",
+    "portsSpec": "Full-Duplex 1000 Mbps por enlace",
+    "keyAlert": "Nunca conectes dos cables entre switches no gestionables o crearás un bucle."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes conectar varios switches en casa en cascada sin pérdida apreciable de latencia ni velocidad en uso cotidiano: un switch Gigabit moderno como el TP-Link TL-SG108 añade apenas entre 5 y 15 microsegundos de retardo por salto. Sin embargo, si varios equipos de distintos switches transfieren archivos pesados a la vez hacia el router o un NAS, compartirán un único enlace de subida de 1 Gbps; por eso, cuando puedas tirar cables independientes desde un switch central, la topología en estrella resulta más robusta.",
+  "sections": [
+    {
+      "id": "que-pasa-al-encadenar-switches-en-cascada",
+      "heading": "Qué ocurre realmente cuando conectas varios switches en casa en cascada",
+      "level": 2,
+      "paragraphs": [
+        "Un miedo extendido al cablear una vivienda es pensar que conectar varios switches en casa cascada divide la velocidad a la mitad en cada salto, como sucedía en los antiguos hubs. Un switch Ethernet Gigabit actual conmuta paquetes en modo full-duplex: cada puerto negocia 1.000 Mbps de subida y 1.000 Mbps de bajada simultáneos.",
+        "Al encadenar un TP-Link TL-SG105 detrás de un TP-Link TL-SG108 conectado al router, el enlace entre ambos mantiene unos 940 Mbps reales efectivos y añade menos de 0,02 milisegundos de retardo. Para jugar online, ver streaming 4K o trabajar en videollamadas, un par de saltos resultan indistinguibles de una toma directa al router."
+      ]
+    },
+    {
+      "id": "estrella-vs-cascada-comparativa-tecnica",
+      "heading": "Topología en estrella frente a cascada: cuello de botella troncal y fallos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el cable Cat 5e/Cat 6 no pierde velocidad en tiradas domésticas (hasta 100 metros), la topología física determina cómo se reparte el ancho de banda durante descargas simultáneas y qué ocurre si un aparato se apaga.",
+        "En estrella, un switch principal centraliza un cable independiente hacia cada habitación. En cascada (daisy chain), el tráfico de las últimas estancias atraviesa el switch intermedio creando un único enlace troncal compartido (uplink)."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre conectar switches domésticos en estrella o en cascada",
+        "headers": [
+          "Criterio de red",
+          "Topología en estrella",
+          "Topología en cascada (encadenados)"
+        ],
+        "rows": [
+          [
+            "Cableado necesario",
+            "1 cable independiente desde el punto central a cada sala",
+            "1 único cable troncal reutilizado de sala en sala"
+          ],
+          [
+            "Ancho de banda compartido",
+            "Cada switch secundario tiene su enlace de 1 Gbps al núcleo",
+            "Todos los switches tras el primer salto comparten 1 Gbps total"
+          ],
+          [
+            "Latencia añadida",
+            "1 salto (~0,01 ms)",
+            "2 o más saltos (~0,02–0,04 ms, imperceptible)"
+          ],
+          [
+            "Tolerancia a fallos",
+            "Si cae un switch de habitación, el resto sigue online",
+            "Si se desenchufa el switch intermedio, caen los posteriores"
+          ],
+          [
+            "Uso ideal en casa",
+            "Reformas o armario RITI con tubos por habitación",
+            "Pisos donde solo pasa un cable hacia el despacho"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuello-de-botella-en-uplink-y-ejemplos-reales",
+      "heading": "Cuándo aparece el cuello de botella del enlace troncal y cómo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "Imagina un PC en el despacho conectado a un switch en cascada y una consola más un televisor en el salón conectados al switch intermedio, ambos comunicándose con tu NAS o la fibra de 1 Gbps en el router. Cuando solo un equipo descarga al máximo, alcanza sin problema los ~940 Mbps.",
+        "El embudo aparece si el PC copia archivos pesados al NAS a 800 Mbps mientras alguien descarga un juego en la consola: al compartir un único cable troncal de 1 Gbps, ambos se reparten esos 1.000 Mbps (~450–500 Mbps cada uno). Si usas fibra multi-gigabit o NAS de trabajo, resuélvelo con enlaces troncales de 2.5GbE en tu switch central."
+      ],
+      "bullets": [
+        "Conecta los equipos de mayor tráfico local (NAS, PC principal, punto de acceso WiFi 6E/7) directamente al switch central o al router.",
+        "Si el switch secundario solo alimenta televisor, decodificador y consola en el salón, 1 Gbps troncal sobra porque rara vez superan 150 Mbps simultáneos."
+      ]
+    },
+    {
+      "id": "como-conectar-switches-sin-crear-bucles",
+      "heading": "Reglas obligatorias al conectar dos switches: puerto uplink y bucles de red",
+      "level": 2,
+      "paragraphs": [
+        "En switches antiguos había puertos uplink dedicados o cables cruzados. Hoy cualquier switch Gigabit doméstico como el TP-Link TL-SG105 o el TL-SG108 incluye Auto-MDI/MDIX en todas sus bocas: enchufa el latiguillo directo T568B en cualquiera de ellas.",
+        "Lo que jamás debes hacer con switches domésticos no gestionables es conectar dos cables entre el mismo par de switches buscando duplicar velocidad. Al carecer de agregación LACP y de protocolo Spanning Tree (STP), un segundo cable crea un bucle infinito."
+      ],
+      "callout": {
+        "label": "Alerta de tormenta de broadcast",
+        "text": "Si conectas dos cables entre un TL-SG108 y un TL-SG105 (o entre un switch y dos puertos del mismo router), las tramas de broadcast saturarán la red en segundos y tumbarán tanto el cable como el WiFi."
+      }
+    },
+    {
+      "id": "guia-practica-cableado-domestico",
+      "heading": "Cómo diseñar la topología óptima en un piso o vivienda de dos plantas",
+      "level": 2,
+      "paragraphs": [
+        "La solución más equilibrada combina estrella donde puedas pasar tubo y cascada solo donde la obra impida tirar otro cable. Sitúa un switch central de 8 puertos (TP-Link TL-SG108) junto al router y distribuye desde él un cable Cat 6 hacia cada planta o estancia clave.",
+        "Si al mueble del salón solo llega una toma Ethernet y necesitas cuatro puertos, añade ahí un switch compacto de 5 puertos (TP-Link TL-SG105) sin miedo al ping. Limita la cascada a dos o tres saltos en toda la casa para no depender de varias regletas intermedias."
+      ],
+      "bullets": [
+        "Paso 1: Coloca el switch principal junto al router o en la caja de comunicaciones (RITI) con margen de puertos libres.",
+        "Paso 2: Lleva un único cable Ethernet Cat 6 desde el switch central hasta el switch secundario de la habitación.",
+        "Paso 3: Etiqueta ambos extremos de cada cable troncal y evita regletas que alguien pueda apagar por la noche."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos switches se pueden conectar en cascada sin que falle la red?",
+      "answer": "En redes Ethernet conmutadas modernas no existe un límite técnico estricto de 4 saltos como en los antiguos hubs de 10 Mbps. A nivel práctico doméstico, encadenar 2 o 3 switches Gigabit funciona sin degradar el ping; superar tres niveles vuelve la red frágil ante cortes eléctricos intermedios y complica localizar averías."
+    },
+    {
+      "question": "¿Pierdo velocidad de fibra o suben los ms en juegos al poner un segundo switch?",
+      "answer": "No para un único equipo. Un switch Gigabit conmuta paquetes por hardware ASIC en 5 a 15 microsegundos (menos de 0,02 ms), algo inapreciable en el ping de cualquier juego online. Tu velocidad rondará los 940 Mbps en Gigabit salvo que otro dispositivo detrás del mismo switch sature simultáneamente el cable troncal."
+    },
+    {
+      "question": "¿Tengo que conectar los switches en un puerto específico o en el puerto 1?",
+      "answer": "No es obligatorio. Modelos actuales como el TP-Link TL-SG108 o el TL-SG105 tienen todos sus puertos equivalentes con detección automática Auto-MDI/MDIX. Puedes enchufar el cable procedente del router en el puerto 1, en el último o en cualquiera libre."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

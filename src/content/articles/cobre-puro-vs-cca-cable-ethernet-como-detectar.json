@@ -1,0 +1,150 @@
+{
+  "id": 56,
+  "slug": "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "Cobre Puro vs CCA (Aluminio): cómo detectar cables falsos",
+  "metaDescription": "Por qué los cables baratos CCA fallan con PoE, se parten al doblarlos y pierden Gigabit en 20 metros, más 3 pruebas visuales rápidas para identificarlos.",
+  "primaryKeyword": "cobre puro vs cca cable ethernet",
+  "secondaryKeywords": [
+    "cobre puro vs cca cable ethernet amazon",
+    "cobre puro vs cca cable ethernet espana latinoamerica",
+    "cable matters bobina cat 6a",
+    "kabeldirekt cat 7"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver cobre puro vs cca cable ethernet paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Cable Matters Bobina Cat 6A",
+    "KabelDirekt Cat 7"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Cobre Puro (Bare Copper) vs CCA",
+    "coverageArea": "CCA falla en PoE y tiradas > 20–30 m",
+    "portsSpec": "Resistencia DC 55 % superior en CCA",
+    "keyAlert": "Los cables CCA incumplen normas UL/TIA y representan riesgo térmico con PoE."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 921,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cable Ethernet CCA (Copper Clad Aluminum) utiliza un núcleo de aluminio barato cubierto con una capa microscópica de cobre. Aunque parece cobre real, su resistencia eléctrica es un 55 % mayor, se quiebra al crimparlo, degrada Gigabit más allá de 20–35 metros y se calienta peligrosamente con PoE. Puedes detectarlo raspando un hilo con cuchilla, aplicando un mechero durante dos segundos o comprobando el peso y un imán.",
+  "sections": [
+    {
+      "id": "diferencias-electricas-cobre-vs-cca",
+      "heading": "Qué es el cable CCA y por qué falla en redes reales",
+      "level": 2,
+      "paragraphs": [
+        "Las siglas CCA responden a Copper Clad Aluminum (aluminio revestido de cobre). Los fabricantes de bajo coste usan aluminio porque cuesta menos de la mitad que el cobre electrolítico y lo recubren con una película externa de cobre para simular su tono rojizo al pelar la cubierta.",
+        "El problema técnico es que ninguna norma ANSI/TIA-568 ni ISO/IEC permite conductores de aluminio en cableado Ethernet de par trenzado. Su conductividad muy inferior atenúa prematuramente las señales de alta frecuencia y convierte parte de la corriente continua PoE en calor peligroso dentro de las paredes o canaletas."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre cable Ethernet de Cobre Puro y cable CCA",
+        "headers": [
+          "Parámetro técnico",
+          "Cobre Puro (Bare Copper / OFC)",
+          "CCA (Aluminio bañado en cobre)"
+        ],
+        "rows": [
+          [
+            "Cumplimiento TIA/ISO",
+            "Sí (certificado Cat 5e/6/6A)",
+            "No (prohibido por TIA-568)"
+          ],
+          [
+            "Resistencia eléctrica DC",
+            "Baja (~9,38 Ω / 100 m)",
+            "Un 55–60 % mayor"
+          ],
+          [
+            "Soporte PoE / PoE+",
+            "Seguro y estable hasta 100 m",
+            "Riesgo térmico y caídas de tensión"
+          ],
+          [
+            "Alcance 1–10 Gbps",
+            "Hasta 100 m sin errores",
+            "Caídas a 100 Mbps tras 20–35 m"
+          ],
+          [
+            "Resistencia mecánica",
+            "Dúctil y firme al crimpar",
+            "Quebradizo, se parte en las cuchillas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peligros-poe-y-crimpado-en-pared",
+      "heading": "Por qué los cables CCA arruinan instalaciones PoE y empotradas",
+      "level": 2,
+      "paragraphs": [
+        "Al conectar un punto de acceso WiFi o cámara de vigilancia PoE sobre una bobina CCA de más de 15 metros, el equipo suele reiniciarse o ni siquiera enciende porque el voltaje de 48 V cae por debajo del umbral operativo y el exceso de resistencia calienta el mazo en el tubo.",
+        "Además, el aluminio se parte con facilidad ante la fatiga mecánica y se oxida con la humedad. Al crimpar un conector RJ45, las cuchillas metálicas muerden el núcleo blando de aluminio; meses después, un movimiento ligero o la dilatación térmica rompen el contacto y el enlace cae de 1000 Mbps a 100 Mbps."
+      ],
+      "callout": {
+        "label": "Alerta en bobinas económicas",
+        "text": "Si ves una caja de 100 o 305 metros de 'Cat 6' por debajo de 40–50 € / $45, es casi seguro que sea CCA o CCS (acero bañado en cobre) aunque el título lo omita."
+      }
+    },
+    {
+      "id": "tres-pruebas-para-detectar-cca",
+      "heading": "3 pruebas rápidas para detectar si un cable es CCA falso",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un certificador Fluke para comprobar un rollo o latiguillo sospechoso. Con un trozo sobrante de cinco centímetros puedes aplicar estas tres comprobaciones físicas en menos de un minuto.",
+        "Realiza siempre al menos la prueba del raspado o del mechero antes de meter cable nuevo por tubos corrugados empotrados."
+      ],
+      "bullets": [
+        "Raspado con cúter: pela un hilo y raspa suavemente el metal. Si aparece un interior plateado brillante bajo una capa rojiza, es CCA; el cobre puro es cobrizo por dentro y por fuera.",
+        "Prueba del mechero: acerca una llama 2–3 segundos a la punta pelada. El aluminio funde a 660 °C, así que el CCA se doblará o derretirá en una bolita; el cobre puro (1085 °C) solo se ennegrece por el hollín.",
+        "Peso e imán: una bobina CCA pesa mucho menos que una de cobre. Si además un imán atrae ligeramente el hilo pelado, es CCS (acero bañado en cobre), todavía peor."
+      ]
+    },
+    {
+      "id": "leer-etiquetas-y-marcas-fiables",
+      "heading": "Cómo identificar cobre real en fichas de Amazon y cubiertas",
+      "level": 2,
+      "paragraphs": [
+        "Desconfía de descripciones vagas como 'aleación de cobre' o 'cobre CCA'. Los fabricantes serios imprimen '100% Bare Copper', 'Solid Copper' o 'Cobre Puro' tanto en la ficha técnica como serigrafiado sobre la funda del cable.",
+        "Para cableado largo por paredes, elige referencias contrastadas como Cable Matters Bobina Cat 6A de cobre sólido 23 AWG; para latiguillos hechos, modelos como KabelDirekt Cat 7 de cobre puro garantizan estabilidad sin sorpresas."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ya-instalaste-cca",
+      "heading": "Qué hacer si ya tienes cable CCA instalado en la pared",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes un tramo corto de CCA empotrado (menos de 20 metros) únicamente para datos hacia un televisor o PC sin alimentación PoE y sincroniza estable a 1000 Mbps sin errores de transmisión, puedes conservarlo temporalmente.",
+        "En cambio, debes sustituirlo de inmediato por cable de cobre puro si planeas alimentar cámaras de seguridad o puntos de acceso mediante PoE, o si experimentas bajadas aleatorias de velocidad a 100 Mbps y cortes intermitentes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El cable CCS (acero recubierto de cobre) es mejor o peor que el CCA?",
+      "answer": "Es peor para Ethernet. El CCS usa núcleo de acero, tiene aún menor conductividad en datos y su rigidez rompe conectores RJ45 con facilidad. Sirve para cable coaxial de antena, pero no para redes de datos ni PoE."
+    },
+    {
+      "question": "¿Un latiguillo corto CCA de 1 o 2 metros también da problemas?",
+      "answer": "Al principio suele enlazar a 1 Gbps sin PoE, pero sus hilos de aluminio se parten al doblarlos tras muebles o equipos. Por uno o dos euros de diferencia, siempre compensa elegir latiguillos de cobre puro."
+    },
+    {
+      "question": "¿Puedo detectar un cable CCA solo con un tester RJ45 de luces LED?",
+      "answer": "No. Un tester básico de luces del 1 al 8 solo comprueba continuidad y orden de pines, no mide resistencia eléctrica ni atenuación, por lo que dará todo en verde incluso en cables CCA defectuosos."
+    }
+  ],
+  "relatedSlugs": [
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-kits-herramientas-testers-red-rj45",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

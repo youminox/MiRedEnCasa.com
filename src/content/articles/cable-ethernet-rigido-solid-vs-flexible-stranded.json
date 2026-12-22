@@ -1,0 +1,155 @@
+{
+  "id": 95,
+  "slug": "cable-ethernet-rigido-solid-vs-flexible-stranded",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "Cable Ethernet Rígido (Solid) vs Flexible (Stranded): diferencias",
+  "metaDescription": "Por qué debes usar cable sólido 23 AWG dentro de paredes hacia rosetas Keystone y cable multifilar flexible en los latiguillos hacia PC y router.",
+  "primaryKeyword": "cable ethernet rigido solid vs flexible stranded",
+  "secondaryKeywords": [
+    "cable ethernet rigido solid vs flexible stranded amazon",
+    "cable ethernet rigido solid vs flexible stranded espana latinoamerica",
+    "cable matters bobina cat 6a",
+    "ugreen cat 6 utp"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver cable ethernet rigido solid vs flexible stranded paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Cable Matters Bobina Cat 6A",
+    "UGREEN Cat 6 UTP"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Solid 23 AWG vs Stranded 24–28 AWG",
+    "coverageArea": "Solid hasta 100 m / Stranded en latiguillos ≤ 5–10 m",
+    "portsSpec": "Keystone IDC (Solid) vs RJ45 macho (Stranded)",
+    "keyAlert": "No crimpes conectores RJ45 estándar sobre cable sólido si puedes terminar en roseta Keystone."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1240,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cable Ethernet rígido (Solid) utiliza un único hilo macizo de cobre por cada uno de los ocho conductores, ofrece menor atenuación hasta 100 metros y está diseñado para pasar por paredes y terminarse en rosetas Keystone o paneles de parcheo IDC. El cable flexible (Stranded) agrupa siete o más filamentos finos por conductor para soportar dobleces continuos sin partirse, por lo que debe reservarse para los latiguillos cortos que conectan la roseta de pared con el router, switch o PC.",
+  "sections": [
+    {
+      "id": "diferencia-interna-solid-vs-stranded",
+      "heading": "Qué diferencia internamente un cable sólido (Solid) de uno flexible (Stranded)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por fuera dos cables Cat 6 pueden parecer idénticos bajo la cubierta de PVC o LSZH, su comportamiento mecánico y eléctrico cambia por completo al pelar la funda. Un cable sólido (Solid Core) emplea un único alambre macizo de cobre puro en cada uno de los ocho hilos internos, normalmente de calibre 23 AWG en Cat 6/6A o 24 AWG en Cat 5e.",
+        "Por el contrario, un cable flexible o multifilar (Stranded) sustituye cada conductor macizo por un haz de siete filamentos finos trenzados entre sí (en latiguillos ultrafinos 28 AWG pueden ser incluso hilos más delgados). Esa estructura trenzada permite doblar, enrollar y mover el cable cientos de veces detrás del escritorio sin fatigar el metal ni provocar roturas internas invisibles."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre cable Ethernet rígido (Solid) y flexible (Stranded)",
+        "headers": [
+          "Característica",
+          "Cable Rígido (Solid)",
+          "Cable Flexible (Stranded)"
+        ],
+        "rows": [
+          [
+            "Estructura del conductor",
+            "1 hilo macizo de cobre por cada par",
+            "7 o más filamentos finos trenzados por hilo"
+          ],
+          [
+            "Calibre habitual",
+            "23 AWG (Cat 6/6A) o 24 AWG",
+            "24 AWG, 26 AWG o 28 AWG (slim)"
+          ],
+          [
+            "Pérdida de señal (atenuación)",
+            "Mínima; certificado hasta 100 m (90 m permanentes)",
+            "Entre 20 % y 50 % superior; ideal en tramos de 0,5 a 5 m"
+          ],
+          [
+            "Terminación recomendada",
+            "Rosetas Keystone hembra y patch panel (IDC)",
+            "Conectores macho RJ45 ya crimpados de fábrica"
+          ],
+          [
+            "Rendimiento PoE / PoE+",
+            "Óptimo; menor resistencia y calentamiento",
+            "Solo recomendable en latiguillos cortos"
+          ],
+          [
+            "Resistencia al movimiento",
+            "Baja; se quiebra si se dobla repetidamente",
+            "Alta; soporta flexión detrás de muebles y racks"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "atenuacion-distancia-y-poe",
+      "heading": "Atenuación, distancia y PoE: por qué el cable flexible falla en tiradas largas",
+      "level": 2,
+      "paragraphs": [
+        "La norma ANSI/TIA-568 establece un canal completo de 100 metros compuesto por 90 metros de cableado horizontal sólido dentro de la infraestructura y hasta 10 metros repartidos en latiguillos flexibles en ambos extremos. El motivo es físico: los huecos de aire entre los siete filamentos del cable Stranded aumentan la resistencia eléctrica en corriente continua y disparan la pérdida de inserción en frecuencias de 250 a 500 MHz.",
+        "En un latiguillo de dos metros entre la toma de pared y tu ordenador esa pérdida extra resulta despreciable. Sin embargo, si pasas una bobina multifilar de 40 metros por el falso techo para alimentar un punto de acceso WiFi PoE o llevar 2,5 Gbps a otra planta, la caída de voltaje y la diafonía pueden reducir el enlace a 100 Mbps o provocar microcortes constantes."
+      ],
+      "callout": {
+        "label": "Regla de instalación limpia",
+        "text": "Nunca pases latiguillos prefabricados flexibles de 25 o 30 metros por conductos empotrados. Para tramos largos por pared o canaleta utiliza siempre bobina de cobre sólido 23 AWG."
+      }
+    },
+    {
+      "id": "conectores-rj45-y-rosetas-keystone",
+      "heading": "Conectores RJ45 y rosetas Keystone: el error de crimpar el conector equivocado",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más habituales al montar una red doméstica es comprar una bobina de cable rígido Solid y crimpar directamente conectores macho RJ45 diseñados para cable flexible. Cada tipo de cable exige una geometría de cuchilla distinta para hacer buen contacto sin dañar el cobre.",
+        "Las rosetas hembra Keystone y los paneles de parcheo usan ranuras IDC (Insulation Displacement Contact) en forma de V pensadas para morder un conductor macizo sólido y mantener presión constante durante décadas. Si metes cable multifilar en un bloque IDC, los filamentos finos se aplastan, se sueltan con el tiempo y generan paquetes perdidos intermitentes."
+      ],
+      "bullets": [
+        "Conectores para cable Stranded: llevan cuchillas de dos puntas alineadas que perforan entre los filamentos trenzados; si las usas en un hilo macizo, suelen desviarse o partir la pestaña.",
+        "Conectores para cable Solid (o universales de tres puntas): sus dientes están escalonados para abrazar ambos lados del hilo macizo de cobre.",
+        "Solución profesional en casa: termina toda tirada de cable sólido en rosetas Keystone hembra en la pared y conecta los equipos con latiguillos flexibles comerciales."
+      ]
+    },
+    {
+      "id": "combinar-ambos-cables-en-casa",
+      "heading": "Cómo combinar cable rígido y flexible en una red doméstica sin fallos",
+      "level": 2,
+      "paragraphs": [
+        "La arquitectura más fiable para aprovechar una fibra óptica simétrica de 1 Gbps o 2,5 Gbps consiste en separar claramente el tendido fijo del cableado visible. En los tubos corrugados o canaletas perimetrales entre el cuadro de comunicaciones (PAU) y las habitaciones debes instalar cable de cobre puro sólido, como la Cable Matters Bobina Cat 6A de 23 AWG, que mantiene margen eléctrico para 10 Gbps y PoE sin sufrir interferencias.",
+        "Una vez rematados ambos extremos en sus respectivas rosetas Keystone T568B, solo necesitas latiguillos cortos flexibles —por ejemplo modelos probados de fábrica como los UGREEN Cat 6 UTP multifilares— para unir la pared con el router, el switch, el televisor o el PC. De este modo, si el día de mañana mueves la mesa o pisas accidentalmente el cable visto, cambias un latiguillo de cinco euros en diez segundos sin tocar jamás el cableado empotrado."
+      ]
+    },
+    {
+      "id": "calibre-23-awg-vs-24-awg-vs-28-awg",
+      "heading": "Qué calibre elegir según el uso: 23 AWG, 24 AWG o latiguillos ultrafinos 28 AWG",
+      "level": 2,
+      "paragraphs": [
+        "El grosor del conductor se mide según la escala americana AWG, donde un número menor indica un hilo más grueso y con menor resistencia. Para tiradas estructurales sólidas Cat 6 y Cat 6A el estándar de referencia es 23 AWG: resulta algo más rígido al doblarlo en cajas de registro estrechas, pero disipa mejor el calor en instalaciones PoE y soporta frecuencias de hasta 500 MHz con estabilidad total.",
+        "En latiguillos flexibles de corta distancia verás dos opciones principales: 24/26 AWG estándar para uso general y modelos ultrafinos 28 AWG pensados para racks ordenados o detrás de televisores pegados a la pared. Los 28 AWG son comodísimos para organizar muchos puertos juntos, siempre que no superen los 3–5 metros ni alimenten dispositivos PoE de alto consumo agrupados en un mazo apretado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo crimpar un conector macho RJ45 directamente en un cable rígido Solid?",
+      "answer": "Sí, pero debes comprar conectores macho específicos para conductor sólido (o universales de tres puntas escalonadas compatibles con 23 AWG) y evitar doblar ese extremo con frecuencia. Aun así, en instalaciones fijas siempre es más fiable y duradero terminar el cable sólido en una roseta hembra Keystone y usar un latiguillo flexible."
+    },
+    {
+      "question": "¿Qué pasa si uso cable flexible Stranded dentro de un tubo corrugado de la pared?",
+      "answer": "En tiradas cortas de 8 o 10 metros probablemente funcione a 1 Gbps sin errores aparentes, aunque fuera de norma. Sin embargo, si el recorrido supera los 20 o 30 metros o alimentas cámaras y puntos de acceso PoE, la mayor atenuación del cable multifilar aumenta la pérdida de paquetes y el riesgo de caída a 100 Mbps."
+    },
+    {
+      "question": "¿Un latiguillo flexible Cat 6 de fábrica limita mi conexión a 1 Gbps?",
+      "answer": "No. Un latiguillo flexible de cobre puro certificado Cat 6 de entre 0,5 y 5 metros alcanza sin problemas velocidades de 2,5 Gbps, 5 Gbps e incluso 10 Gbps en distancias cortas. Lo único que debes vigilar es que sea cobre 100 % puro (Bare Copper) y nunca aluminio revestido CCA."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

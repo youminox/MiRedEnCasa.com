@@ -1,0 +1,155 @@
+{
+  "id": 93,
+  "slug": "montar-red-domestica-25-gbps-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "switches-red-local",
+  "title": "Cómo montar una red local de 2.5 Gbps aprovechando tus cables",
+  "metaDescription": "Guía práctica de costes y componentes para pasar de 112 MB/s a 280 MB/s en tu red doméstica sin cambiar los cables Cat 5e o Cat 6 ya empotrados.",
+  "primaryKeyword": "montar red domestica 2.5 gbps",
+  "secondaryKeywords": [
+    "montar red domestica 2.5 gbps amazon",
+    "montar red domestica 2.5 gbps espana latinoamerica",
+    "tp-link tl-sg105-m2",
+    "ugreen usb-c 2.5g"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver montar red domestica 2.5 gbps paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG105-M2",
+    "UGREEN USB-C 2.5G"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "2.5GBASE-T (IEEE 802.3bz)",
+    "coverageArea": "Hasta 100 m sobre Cat 5e / Cat 6",
+    "portsSpec": "Switch 5×/8× 2.5GbE + adaptadores 2.5G",
+    "keyAlert": "No necesitas recablear tu casa a Cat 6A: la norma 2.5GBASE-T nació para funcionar sobre Cat 5e existente."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1182,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dar el salto de Gigabit Ethernet (112 MB/s reales) a 2.5 Gbps (280–295 MB/s) apenas requiere inversión ni obras si ya tienes cableado Cat 5e o Cat 6 empotrado en la pared. El estándar 2.5GBASE-T se diseñó para operar hasta 100 metros sobre cables Cat 5e de cobre puro. Basta añadir un switch multigigabit como el TP-Link TL-SG105-M2 y actualizar los equipos que aún tengan puerto de 1 Gbps mediante tarjetas PCIe o adaptadores como el UGREEN USB-C 2.5G.",
+  "sections": [
+    {
+      "id": "por-que-elegir-25-gbps-en-lugar-de-10-gbps",
+      "heading": "Por qué 2.5 Gbps es el punto dulce frente a 10 Gbps en casa",
+      "level": 2,
+      "paragraphs": [
+        "Durante quince años el límite de la red doméstica cableada ha sido 1 Gbps, lo que en transferencias reales hacia un NAS o entre ordenadores equivale a unos 112–118 MB/s. Ese techo se queda corto cuando mueves copias de seguridad completas, editas vídeo 4K en red o aprovechas tarifas de fibra de 2 Gbps o 10 Gbps.",
+        "Saltar directamente a 10GbE obliga casi siempre a sustituir cables antiguos por Cat 6A apantallado, usar switches ruidosos con ventilador de alto consumo eléctrico y gastar bastante más en tarjetas. En cambio, 2.5GBASE-T (norma IEEE 802.3bz) multiplica por 2,5 tu velocidad —alcanzando 280 a 295 MB/s reales— con electrónica silenciosa sin ventiladores y manteniendo los tubos de tu vivienda intactos."
+      ],
+      "callout": {
+        "label": "Freno típico de los discos duros",
+        "text": "Recuerda que un disco duro mecánico HDD tradicional suele leer o escribir entre 150 y 220 MB/s en secuencia; notarás todo el potencial de los 280 MB/s cuando el NAS o los PC trabajen con caché NVMe o en arreglo RAID."
+      }
+    },
+    {
+      "id": "comprobar-si-tus-cables-actuales-soportan-25-gbps",
+      "heading": "Cómo verificar si tus cables Cat 5e o Cat 6 empotrados son válidos",
+      "level": 2,
+      "paragraphs": [
+        "La especificación oficial 802.3bz garantiza enlaces de 2.5 Gbps hasta 100 metros sobre cable Cat 5e y Cat 6 de cobre puro (100 % Cu) con los ocho hilos bien crimpados según el código T568B. En distancias domésticas habituales de 10 a 35 metros, casi cualquier tendido Cat 5e correctamente terminado sincroniza a 2500 Mbps sin errores de CRC.",
+        "Solo tendrás problemas si el instalador montó cable Cat 5 antiguo de cuatro hilos, si empleó cable barato CCA (aluminio bañado en cobre) muy propenso a oxidarse en las rosetas o si existen empalmes mal hechos con cinta aislante dentro de las cajas de registro. En esos casos, el switch negociará a la baja a 1000 Mbps o perderá paquetes."
+      ],
+      "bullets": [
+        "Lee la serigrafía del cable en el cuadro de comunicaciones: busca 'CAT5E' o 'CAT6' junto a '24AWG' o '23AWG' y 'CU' (cobre).",
+        "Comprueba en las rosetas RJ45 de pared que están conectados los 8 hilos en todas las patillas.",
+        "Si un tramo falla al negociar 2,5 Gbps, re-crimpar o sanear la toma hembra suele bastar sin cambiar el cable entero."
+      ]
+    },
+    {
+      "id": "lista-componentes-y-presupuesto-red-25g",
+      "heading": "Componentes necesarios y presupuesto real para actualizar tu red",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta sustituir toda tu infraestructura de golpe. Basta identificar los equipos que realmente mueven archivos pesados —habitualmente tu PC principal, un portátil de trabajo, un servidor NAS y, si lo tienes, un punto de acceso WiFi 6E/7— y unirlos en un mismo núcleo de 2.5 Gbps.",
+        "Un switch no gestionable como el TP-Link TL-SG105-M2 actúa como corazón silencioso: cuesta menos de lo que imaginas, tiene carcasa metálica sin ventiladores y negocia automáticamente 100M / 1G / 2.5G puerto por puerto."
+      ],
+      "table": {
+        "caption": "Desglose práctico de actualización por elemento de red",
+        "headers": [
+          "Componente",
+          "Modelo o especificación recomendada",
+          "Función en la red",
+          "Coste aproximado"
+        ],
+        "rows": [
+          [
+            "Switch central 2.5G",
+            "TP-Link TL-SG105-M2 (5 puertos 2.5GbE)",
+            "Interconecta PC, NAS, router y tomas de pared",
+            "85 – 115 € / $90 – $120"
+          ],
+          [
+            "Adaptador portátil / NAS",
+            "UGREEN USB-C 2.5G (chip RTL8156B)",
+            "Añade puerto 2.5GbE sin abrir el equipo",
+            "20 – 30 € / $22 – $32"
+          ],
+          [
+            "Tarjeta sobremesa",
+            "PCIe 2.5G (Intel I226-V o Realtek RTL8125B)",
+            "Máxima estabilidad en PC torre o servidor",
+            "18 – 30 € / $20 – $35"
+          ],
+          [
+            "Latiguillos cortos",
+            "Cat 6 cobre puro (0,5 a 2 metros)",
+            "Conectar switch con PC/NAS sin cuellos",
+            "4 – 8 € / $5 – $10 c/u"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "topologia-cuando-tu-router-solo-tiene-puertos-gigabit",
+      "heading": "Cómo conectar el switch 2.5G si el router de tu operadora es Gigabit",
+      "level": 2,
+      "paragraphs": [
+        "Una duda muy frecuente surge al mirar el router de fibra: casi todos los modelos estándar de operadora traen cuatro puertos LAN de 1 Gbps. Eso no impide en absoluto montar una red local de 2.5 Gbps.",
+        "Conecta un único cable desde un puerto LAN del router hacia el puerto 1 del TP-Link TL-SG105-M2, y enchufa tu ordenador de sobremesa, tu portátil (con el UGREEN USB-C 2.5G) y tu NAS en los puertos 2, 3 y 4 del switch. El tráfico local entre tu PC y el NAS irá directo por el switch a 2.5 Gbps (280 MB/s) sin pasar por el router, mientras todos salen a Internet compartiendo el enlace Gigabit hacia la fibra."
+      ]
+    },
+    {
+      "id": "pasos-verificacion-velocidad-y-errores-comunes",
+      "heading": "Verificación paso a paso tras conectar los equipos",
+      "level": 2,
+      "paragraphs": [
+        "Una vez encendidos todos los dispositivos, verifica los LED del TP-Link TL-SG105-M2: normalmente brillan en verde o azul cuando el enlace negocia a 2.5 Gbps, y en ámbar si algún tramo ha caído a 1 Gbps o 100 Mbps por culpa de un latiguillo defectuoso.",
+        "En Windows o macOS, abre la configuración del adaptador de red y confirma que la velocidad de vínculo marca '2500/2500 Mbps'. Si deseas medir el rendimiento puro antes de mover archivos pesados, ejecuta una prueba con `iperf3` entre dos equipos cableados: deberías leer entre 2,35 y 2,38 Gbps sostenidos tras descontar cabeceras TCP/IP."
+      ],
+      "bullets": [
+        "En portátiles antiguos, conecta el UGREEN USB-C 2.5G siempre en puertos USB 3.0 / USB-C de al menos 5 Gbps (nunca en puertos USB 2.0 limitados a 480 Mbps).",
+        "Evita activar Jumbo Frames (MTU 9000) salvo que todos los dispositivos de la subred los soporten de forma idéntica.",
+        "Actualiza los drivers del chip Realtek RTL8156B o Intel I225/I226 si notas desconexiones en reposo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto mejora realmente el rendimiento frente a Gigabit al copiar archivos a un NAS?",
+      "answer": "En la práctica pasas de un tope estricto de 112–115 MB/s a mover archivos grandes a 275–290 MB/s, es decir, tardas menos de la mitad de tiempo en copiar una carpeta de 100 GB siempre que las unidades SSD o RAID de ambos extremos puedan sostener esa lectura y escritura."
+    },
+    {
+      "question": "¿El adaptador UGREEN USB-C 2.5G sirve también para conectar un NAS antiguo por USB?",
+      "answer": "En muchos NAS de Synology, QNAP o Asustor se puede usar mediante controladores comunitarios (como el paquete r8152 para chips Realtek RTL8156B), aunque en modelos muy recientes o en versiones de firmware actualizadas el soporte USB para tarjetas de red varía. En portátiles Windows, macOS y Linux funciona sin complicaciones tras instalar el driver."
+    },
+    {
+      "question": "¿Se calienta mucho un switch 2.5 Gbps sin ventilador como el TL-SG105-M2?",
+      "answer": "Trabaja más templado al tacto que un switch Gigabit tradicional porque los chips multigigabit consumen entre 6 y 10 W cuando todos los puertos enlazan a 2.5 Gbps. Su carcasa metálica disipa ese calor de forma pasiva y silenciosa; basta no encerrarlo en un armario hermético sin ventilación junto a un router caliente."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "id": 116,
+  "slug": "ubiquiti-unifi-casa-guia-compra-ecosistema",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "puntos-acceso-poe",
+  "title": "Ubiquiti UniFi para casa: guía de compra de gateways y APs",
+  "metaDescription": "Qué piezas exactas necesitas para montar una red doméstica Ubiquiti UniFi en Amazon sin comprar equipo de más: gateway, switch PoE y puntos de acceso.",
+  "primaryKeyword": "ubiquiti unifi para casa guia compra",
+  "secondaryKeywords": [
+    "ubiquiti unifi para casa guia compra amazon",
+    "ubiquiti unifi para casa guia compra espana latinoamerica",
+    "ubiquiti cloud gateway ultra",
+    "ubiquiti unifi u6 pro"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) en español para ubiquiti unifi para casa guia compra con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Ubiquiti Cloud Gateway Ultra",
+    "Ubiquiti UniFi U6 Pro",
+    "Ubiquiti UniFi U7 Pro",
+    "Ubiquiti Lite 8 PoE",
+    "Ubiquiti UniFi Express"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 (U6) y WiFi 7 Tri-Banda (U7)",
+    "coverageArea": "Modular por puntos de acceso (120–400+ m²)",
+    "portsSpec": "WAN 2.5GbE + Switch PoE+ Gigabit",
+    "keyAlert": "Los APs de techo UniFi no suelen incluir inyector PoE ni adaptador de corriente en la caja"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "12 min de lectura",
+  "wordCount": 2501,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Montar una red Ubiquiti UniFi en casa sin gastar de más exige separar tres funciones: enrutamiento, alimentación PoE y emisión WiFi. Para la mayoría de viviendas con fibra de 1 Gbps, la combinación ganadora es el Ubiquiti Cloud Gateway Ultra como cerebro central, el switch Lite 8 PoE para alimentar cableado de pared/techo y uno o dos puntos de acceso UniFi U6 Pro (o U7 Pro si tienes red 2.5G). Si vives en un piso pequeño y quieres empezar gastando lo mínimo, el UniFi Express integra todo en un cubo compacto.",
+  "comparisonTable": {
+    "caption": "Piezas clave del ecosistema doméstico Ubiquiti UniFi en Amazon",
+    "headers": [
+      "Modelo",
+      "Rol en la red",
+      "Puertos / Velocidad",
+      "PoE / Alimentación",
+      "WiFi / Capacidad",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Ubiquiti Cloud Gateway Ultra",
+        "Router + Controlador UniFi",
+        "1× WAN 2.5G + 4× LAN 1G",
+        "USB-C (sin salida PoE)",
+        "Sin WiFi integrado / 1 Gbps IDS",
+        "105–125 € / $129–$145"
+      ],
+      [
+        "Ubiquiti Lite 8 PoE",
+        "Switch de distribución PoE+",
+        "8× Gigabit RJ45",
+        "4× PoE+ (52 W totales)",
+        "Gestionable VLAN por UniFi",
+        "110–130 € / $109–$129"
+      ],
+      [
+        "Ubiquiti UniFi U6 Pro",
+        "Punto de acceso WiFi 6",
+        "1× Gigabit Ethernet",
+        "Requiere PoE 802.3at (13 W)",
+        "WiFi 6 AX5300 (4×4 en 5 GHz)",
+        "155–180 € / $159–$179"
+      ],
+      [
+        "Ubiquiti UniFi U7 Pro",
+        "Punto de acceso WiFi 7",
+        "1× 2.5GbE RJ45",
+        "Requiere PoE+ 802.3at (21 W)",
+        "WiFi 7 BE9300 (6 GHz 320 MHz)",
+        "195–225 € / $189–$215"
+      ],
+      [
+        "Ubiquiti UniFi Express",
+        "Router + Controlador + AP",
+        "1× WAN 1G + 1× LAN 1G",
+        "USB-C (sin salida PoE)",
+        "WiFi 6 AX3000 (máx. 4 APs extra)",
+        "145–170 € / $149–$169"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ubiquiti Cloud Gateway Ultra",
+      "badge": "🧠 Cerebro Recomendado",
+      "bestFor": "Centralizar la red UniFi con fibra hasta 1–2.5 Gbps, VLANs y WireGuard",
+      "wifiStandard": "Sin WiFi integrado (requiere puntos de acceso externos)",
+      "coverageArea": "Gestiona hasta 30 dispositivos UniFi y 300 clientes",
+      "portsSpec": "1× WAN 2.5GbE + 4× LAN Gigabit (sin PoE)",
+      "priceRange": "105–125 € / $129–$145",
+      "keySpecs": [
+        "Controlador UniFi Network integrado sin necesidad de servidor externo ni Cloud Key",
+        "Rendimiento de enrutamiento de 1 Gbps con inspección profunda IDS/IPS activa",
+        "Soporte nativo de doble WAN (failover 4G/fibra), WireGuard y OpenVPN",
+        "Pequeña pantalla LCD frontal con tráfico y estado en tiempo real"
+      ],
+      "pros": [
+        "Precio muy ajustado frente a las consolas Dream Machine de formato rack",
+        "Gestiona decenas de VLANs para aislar domótica IoT e invitados con facilidad",
+        "Consumo eléctrico mínimo y funcionamiento totalmente silencioso"
+      ],
+      "cons": [
+        "Ninguno de sus puertos LAN entrega PoE para alimentar puntos de acceso",
+        "Los puertos LAN son Gigabit (1 Gbps), limitando el tráfico local a 2.5G hacia un NAS"
+      ],
+      "analysis": "El Ubiquiti Cloud Gateway Ultra (UCG-Ultra) convirtió UniFi en una opción sensata para viviendas sin rack profesional. Este equipo compacto integra el controlador UniFi Network completo, un puerto WAN de 2.5 Gbps y cuatro LAN Gigabit, con capacidad de enrutamiento de 1 Gbps incluso con prevención de intrusiones IDS/IPS activa. Permite aislar domótica en VLANs separadas y levantar túneles WireGuard en segundos. Ten en cuenta antes de comprarlo que no emite WiFi ni entrega PoE: necesitarás acompañarlo de un switch PoE o inyectores para tus antenas.",
+      "queryES": "Ubiquiti Cloud Gateway Ultra UCG-Ultra",
+      "queryUS": "Ubiquiti UniFi Cloud Gateway Ultra UCG-Ultra"
+    },
+    {
+      "name": "Ubiquiti Lite 8 PoE",
+      "badge": "🔌 Switch PoE Doméstico",
+      "bestFor": "Alimentar hasta 4 puntos de acceso o cámaras UniFi desde el cuadro de red",
+      "wifiStandard": "Switch Capa 2 gestionable (sin WiFi)",
+      "coverageArea": "Hasta 100 m por tirada de cable Cat 6",
+      "portsSpec": "8× Gigabit RJ45 (4 puertos PoE+ 802.3at hasta 52 W totales)",
+      "priceRange": "110–130 € / $109–$129",
+      "keySpecs": [
+        "4 puertos PoE+ (802.3at/af) con presupuesto total de 52 vatios",
+        "4 puertos Gigabit estándar adicionales para PC, televisor, NAS o consola",
+        "Soporte completo de perfiles de puerto, VLANs y estadísticas por boca",
+        "Incluye soporte de montaje mural y fuente externa silenciosa"
+      ],
+      "pros": [
+        "Diseño sin ventiladores: cero ruido incluso instalado en un pasillo o despacho",
+        "Los 52 W de PoE+ bastan para dos U7 Pro o tres U6 Pro sin apuros",
+        "Se adopta en un clic dentro de la consola del Cloud Gateway Ultra"
+      ],
+      "cons": [
+        "No dispone de puertos 2.5GbE (limitado a 1 Gbps por puerto)",
+        "El adaptador de corriente externo de 60 W es algo voluminoso en cuadros PAU pequeños"
+      ],
+      "analysis": "Para evitar un amasijo de transformadores junto a cada antena, conviene centralizar la energía en un switch PoE. El Ubiquiti Lite 8 PoE (USW-Lite-8-PoE) aporta ocho bocas Gigabit, cuatro de ellas con PoE+ estándar hasta 52 W combinados, suficiente para alimentar tres U6 Pro o dos U7 Pro más una cámara IP. Al integrarse en el panel UniFi, permite reiniciar puntos de acceso cortando su alimentación a distancia o asignar VLANs por puerto. Su refrigeración pasiva garantiza cero ruido, aunque limita el tráfico interno a 1 Gbps.",
+      "queryES": "Ubiquiti UniFi Lite 8 PoE switch",
+      "queryUS": "Ubiquiti UniFi Switch Lite 8 PoE"
+    },
+    {
+      "name": "Ubiquiti UniFi U6 Pro",
+      "badge": "🏆 Punto de Acceso Más Equilibrado",
+      "bestFor": "Conseguir WiFi 6 estable y de gran alcance en hogares con fibra hasta 1 Gbps",
+      "wifiStandard": "WiFi 6 AX5300 (4×4 MIMO en 5 GHz + 2×2 en 2.4 GHz)",
+      "coverageArea": "130–160 m² en espacio abierto (60–90 m² tras tabiques)",
+      "portsSpec": "1× Gigabit RJ45 (alimentación PoE 802.3at, máx. 13 W)",
+      "priceRange": "155–180 € / $159–$179",
+      "keySpecs": [
+        "Radio de 5 GHz 4×4 MU-MIMO basado en chipset Qualcomm de alta estabilidad",
+        "Ancho de canal de hasta 160 MHz y capacidad para más de 300 clientes",
+        "Sellado IP54 resistente a salpicaduras para instalación en techo o pared",
+        "Compatible con alimentación PoE estándar (inyector no incluido)"
+      ],
+      "pros": [
+        "Alcance en 5 GHz superior a modelos Lite/+ gracias a sus 4 cadenas espaciales",
+        "Consumo contenido de 13 W y temperaturas de trabajo moderadas",
+        "Estabilidad sobresaliente con dispositivos Apple, domótica y videollamadas"
+      ],
+      "cons": [
+        "No incluye inyector PoE en la caja; hay que comprarlo aparte si no tienes switch PoE",
+        "Su puerto Gigabit limita el pico inalámbrico real a unos 940 Mbps"
+      ],
+      "analysis": "El UniFi U6 Pro es el punto de acceso más equilibrado para uso residencial serio. A diferencia de los modelos Lite o U6+ con antenas 2×2, monta una radio 4×4 MIMO en 5 GHz sobre chipset Qualcomm muy estable, mejorando la recepción tras dos tabiques y la convivencia con decenas de sensores domóticos. Instalado en el techo del pasillo central, cubre un piso de 100 m² a velocidades de 600–850 Mbps reales. Es la apuesta ideal si tienes fibra hasta 1 Gbps y priorizas silencio y fiabilidad contrastada.",
+      "queryES": "Ubiquiti UniFi U6 Pro punto de acceso",
+      "queryUS": "Ubiquiti UniFi U6 Pro Access Point"
+    },
+    {
+      "name": "Ubiquiti UniFi U7 Pro",
+      "badge": "🚀 WiFi 7 y Banda de 6 GHz",
+      "bestFor": "Quienes tienen clientes WiFi 6E/7, puerto 2.5G y buscan máxima velocidad limpia",
+      "wifiStandard": "WiFi 7 BE9300 Tri-Banda (2.4 GHz + 5 GHz + 6 GHz 320 MHz)",
+      "coverageArea": "120–150 m² (banda 6 GHz óptima en la misma estancia o contigua)",
+      "portsSpec": "1× 2.5GbE RJ45 (requiere PoE+ 802.3at, máx. 21 W)",
+      "priceRange": "195–225 € / $189–$215",
+      "keySpecs": [
+        "Banda de 6 GHz libre de interferencias con canales de hasta 320 MHz",
+        "Puerto de enlace ascendente a 2.5 Gbps para superar la barrera del Gigabit",
+        "Soporte Multi-Link Operation (MLO) para clientes compatibles con WiFi 7",
+        "Incluye placa metálica de montaje profesional en techo o pared"
+      ],
+      "pros": [
+        "Supera los 1.4–1.8 Gbps reales por WiFi al conectarse a un switch 2.5GbE",
+        "La banda de 6 GHz elimina el ruido de las redes WiFi de edificios saturados",
+        "Precio muy competitivo frente a routers domésticos WiFi 7 convencionales"
+      ],
+      "cons": [
+        "Incorpora un pequeño ventilador interno que puede activar en cargas prolongadas",
+        "Si lo conectas al switch Lite 8 PoE (1 Gbps), desaprovechas su puerto de 2.5G"
+      ],
+      "analysis": "El Ubiquiti UniFi U7 Pro lleva WiFi 7 y la banda de 6 GHz al ámbito doméstico a un precio muy competitivo. Su puerto de 2.5GbE y los canales de 320 MHz ofrecen espectro libre de interferencias en pisos saturados y superan el gigabit real inalámbrico. Conviene planificar bien su instalación: la banda de 6 GHz atenúa rápido tras paredes de hormigón, requiere un switch 2.5G PoE+ (802.3at de 21 W) para exprimirlo y añade un pequeño ventilador interno que se activa bajo carga alta.",
+      "queryES": "Ubiquiti UniFi U7 Pro WiFi 7",
+      "queryUS": "Ubiquiti UniFi U7 Pro WiFi 7 Access Point"
+    },
+    {
+      "name": "Ubiquiti UniFi Express",
+      "badge": "📦 Todo en Uno Compacto",
+      "bestFor": "Pisos pequeños (60–85 m²) o usuarios que quieren probar UniFi con una sola caja",
+      "wifiStandard": "WiFi 6 AX3000 integrado (2×2 MIMO en 2.4 y 5 GHz)",
+      "coverageArea": "80–120 m² (ampliable con hasta 4 nodos UniFi)",
+      "portsSpec": "1× WAN Gigabit + 1× LAN Gigabit (alimentación USB-C)",
+      "priceRange": "145–170 € / $149–$169",
+      "keySpecs": [
+        "Integra Cloud Gateway, controlador UniFi Network y punto de acceso WiFi 6",
+        "Tamaño minúsculo de sobremesa con pantalla frontal de estado",
+        "Admite enlace Mesh inalámbrico con otros puntos de acceso UniFi",
+        "Puede reconfigurarse como simple nodo satélite si luego compras un UCG-Ultra"
+      ],
+      "pros": [
+        "Arranque inmediato sin cables en techo ni compra de switch PoE obligatorio",
+        "Diseño discreto que pasa desapercibido en cualquier estantería del salón",
+        "Aprovechable en el futuro como punto de acceso Mesh si amplías la vivienda"
+      ],
+      "cons": [
+        "Solo incluye un puerto LAN Gigabit libre; obliga a añadir un switch si cableas equipos",
+        "Límite estricto de 4 dispositivos UniFi gestionados y sin soporte IDS/IPS completo"
+      ],
+      "analysis": "El Ubiquiti UniFi Express (UX) es la entrada más sencilla al ecosistema para pisos pequeños sin cableado en techo. En una carcasa compacta reúne enrutador, controlador UniFi y radio WiFi 6 AX3000 para cubrir 70–100 m², y si amplías tu red en el futuro puedes adoptarlo como nodo satélite de un Cloud Gateway Ultra. Sus límites frente al UCG-Ultra son claros: interfaz algo más lenta, tope de cuatro dispositivos UniFi gestionados y un único puerto LAN Gigabit libre.",
+      "queryES": "Ubiquiti UniFi Express UX router",
+      "queryUS": "Ubiquiti UniFi Express UX Cloud Gateway"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-unifi-que-piezas-necesitas",
+      "heading": "La arquitectura mínima de UniFi en casa: evita compras duplicadas",
+      "level": 2,
+      "paragraphs": [
+        "Quien entra por primera vez en el catálogo de Ubiquiti suele cometer uno de estos dos errores: comprar solo un punto de acceso U6 Pro pensando que es un router completo, o gastar demasiado en una consola de rack profesional cuando bastaba un gateway compacto. En UniFi las funciones están separadas por diseño, lo que garantiza estabilidad pero exige elegir bien las tres piezas.",
+        "Primero necesitas un Cloud Gateway (como el UCG-Ultra) para sustituir al router de tu operadora o colocarlo tras la ONT gestionando el DHCP, el firewall y la app UniFi. Segundo, necesitas llevar energía a los puntos de acceso mediante un switch PoE (como el Lite 8 PoE) o mediante inyectores PoE individuales en cada cable. Tercero, colocas los puntos de acceso (U6 Pro o U7 Pro) en los techos o paredes estratégicas conectados por cable Cat 6."
+      ],
+      "bullets": [
+        "Escenario piso pequeño (70–90 m²): 1× UniFi Express (y opcionalmente un switch Flex Mini si tienes consola o TV por cable).",
+        "Escenario piso grande o dúplex (110–180 m²): 1× Cloud Gateway Ultra + 1× Lite 8 PoE + 2× UniFi U6 Pro.",
+        "Escenario red multi-Gigabit (fibra >1 Gbps + NAS): 1× Cloud Gateway Max (con puertos 2.5G) + switch 2.5G PoE+ + UniFi U7 Pro."
+      ]
+    },
+    {
+      "id": "instalacion-poe-e-integracion-con-operadora",
+      "heading": "Cómo integrarlo con la fibra de tu operadora y elegir el PoE correcto",
+      "level": 2,
+      "paragraphs": [
+        "En España y Latinoamérica la mayoría de operadoras entregan un router HGU que combina ONT y router en un solo aparato. Para aprovechar un Cloud Gateway Ultra sin sufrir doble NAT, lo ideal es activar el modo Bridge (monopuesto) en el router de la compañía o configurar el puerto WAN del Gateway Ultra con la VLAN de internet del operador (por ejemplo VLAN 6 en Movistar/O2 o VLAN 20 en Digi) tras una ONT independiente.",
+        "Respecto a la alimentación eléctrica, revisa siempre el estándar PoE requerido antes de comprar. Tanto el U6 Pro como el U7 Pro utilizan PoE activo estándar 802.3at (PoE+), jamás PoE pasivo de 24 V de generaciones antiguas. Si solo vas a instalar un único punto de acceso en toda la casa, no necesitas comprar el switch Lite 8 PoE: un inyector oficial Ubiquiti U-PoE-at de unos 15 euros conectado junto al gateway cumple la misma función."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si decides usar el UniFi U7 Pro, recuerda que exige PoE+ (802.3at) capaz de entregar al menos 21 W. Un inyector antiguo 802.3af de 15 W provocará reinicios aleatorios cuando varios clientes WiFi 7 descarguen a la vez."
+      }
+    },
+    {
+      "id": "cuando-compensa-unifi-frente-a-mesh-domestico",
+      "heading": "¿Merece la pena UniFi frente a un sistema Mesh tradicional como Deco o Eero?",
+      "level": 2,
+      "paragraphs": [
+        "Un kit Mesh de consumo se configura en diez minutos y requiere cero mantenimiento, pero suele ofrecer controles básicos, poca transparencia ante fallos y dependencia de aplicaciones en la nube. Ubiquiti UniFi está a medio camino entre el mercado doméstico y el profesional: te entrega telemetría detallada de interferencias por canal, roaming ajustado por potencia de transmisión, múltiples SSIDs aislados en VLANs y servidor WireGuard sin cuotas mensuales.",
+        "A cambio, requiere pasar cables de red Ethernet hasta las zonas donde irán los puntos de acceso —aunque admiten Mesh inalámbrico de emergencia, su fuerte es el cableado— y dedicar una tarde inicial a entender conceptos como subredes y reglas de firewall. Si disfrutas teniendo control total de tu red doméstica durante años sin reiniciar routers colgados, el salto a UniFi compensa cada euro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra paso a paso para montar tu lista en Amazon",
+    "paragraphs": [
+      "Empieza definiendo cuántos cables Ethernet llegan al cuadro de comunicaciones de tu casa. Si tienes entre cuatro y ocho tomas repartidas por las habitaciones y planeas instalar uno o dos puntos de acceso en techo o pared, el dúo formado por el Ubiquiti Cloud Gateway Ultra y el switch Lite 8 PoE resuelve toda la parte central por poco más de 220 euros. Recuerda añadir latiguillos Cat 6 cortos de cobre puro para interconectar ambos equipos limpiamente.",
+      "A la hora de elegir antenas, no te dejes cegar automáticamente por la etiqueta WiFi 7 del U7 Pro si el resto de tu red es Gigabit. Para el 85% de los hogares con fibra de 600 Mbps o 1 Gbps, el UniFi U6 Pro es más silencioso al carecer de ventilador, consume menos vatios y ofrece una penetración en 5 GHz excelente gracias a su arquitectura 4×4 MIMO. Reserva el U7 Pro únicamente si cuentas con portátiles o móviles compatibles con 6 GHz y estás dispuesto a invertir también en un switch 2.5GbE PoE+.",
+      "Por último, comprueba siempre la caja antes de finalizar el pedido: los puntos de acceso individuales de Ubiquiti no traen adaptador de corriente ni inyector PoE incluido (solo los packs de varios APs a veces omiten accesorios igualmente). Si no compras el switch PoE, añade el inyector PoE+ 802.3at en el mismo pedido para no quedarte sin poder encenderlo el día de la instalación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito un ordenador encendido todo el día o comprar una Cloud Key para usar UniFi?",
+      "answer": "No si eliges el Ubiquiti Cloud Gateway Ultra o el UniFi Express, ya que ambos integran el software controlador UniFi Network OS directamente en su hardware interno. Solo necesitarías instalar el controlador en un PC, Raspberry Pi o NAS si compraras únicamente los puntos de acceso U6 Pro o U7 Pro para usarlos junto a un router de otra marca."
+    },
+    {
+      "question": "¿Puedo poner un UniFi U6 Pro sobre una estantería en lugar de atornillarlo al techo?",
+      "answer": "Sí, aunque el patrón de radiación de los modelos de disco está optimizado para emitir en forma de cúpula desde el techo hacia abajo. Colocado horizontalmente sobre una mesa alta funciona bien en una misma planta, pero si quieres cobertura vertical hacia pisos inferiores o superiores obtendrás mejor señal fijándolo al techo o usando un soporte de pared en ángulo."
+    },
+    {
+      "question": "¿Funcionan los puntos de acceso UniFi sin cable de red entre ellos (en modo Mesh inalámbrico)?",
+      "answer": "Sí, todos los puntos de acceso UniFi recientes admiten Wireless Meshing entre sí. No obstante, el nodo remoto seguirá necesitando un cable Ethernet corto conectado a un inyector PoE enchufado a la pared para recibir electricidad, y perderá aproximadamente la mitad de velocidad disponible en 5 GHz respecto a un enlace cableado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

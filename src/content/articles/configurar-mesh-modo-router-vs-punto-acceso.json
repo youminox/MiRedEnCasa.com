@@ -1,0 +1,158 @@
+{
+  "id": 106,
+  "slug": "configurar-mesh-modo-router-vs-punto-acceso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-mesh",
+  "title": "Sistema Mesh en modo Router vs Punto de Acceso (evitar Doble NAT)",
+  "metaDescription": "Qué modo elegir al conectar tu sistema Mesh al router de la operadora, qué funciones se desactivan en modo AP y cómo evitar conflictos de red.",
+  "primaryKeyword": "mesh modo router vs punto de acceso",
+  "secondaryKeywords": [
+    "mesh modo router vs punto de acceso amazon",
+    "mesh modo router vs punto de acceso espana latinoamerica",
+    "tp-link deco x50",
+    "amazon eero 6+"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver mesh modo router vs punto de acceso paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Deco X50",
+    "Amazon eero 6+"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Modo Router vs Modo Bridge/AP",
+    "coverageArea": "Topología sin Doble NAT",
+    "portsSpec": "WAN/LAN con router ISP o ONT",
+    "keyAlert": "Nunca dejes el WiFi del router ISP encendido con el mismo nombre."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1235,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si mantienes el router de tu operadora haciendo de enrutador principal porque necesitas teléfono fijo o televisión por IPTV, debes configurar tu sistema Mesh en modo Punto de Acceso (AP o Puente) para evitar el Doble NAT. En cambio, si puedes poner el router del operador en modo Bridge o conectar el nodo principal directo a la ONT, usa el Mesh en modo Router para conservar el control parental, QoS y reservas DHCP.",
+  "sections": [
+    {
+      "id": "diferencia-real-modo-router-vs-punto-acceso",
+      "heading": "Qué cambia exactamente entre modo Router y modo Punto de Acceso",
+      "level": 2,
+      "paragraphs": [
+        "Cuando sacas de la caja un kit como el TP-Link Deco X50 o el Amazon eero 6+, viene configurado de fábrica en modo Router. En ese estado, el nodo conectado por cable actúa como frontera de red: levanta un servidor DHCP propio, aplica cortafuegos y realiza traducción de direcciones (NAT).",
+        "Si enchufas ese nodo directamente al router de tu operadora sin cambiar nada, creas dos redes privadas encadenadas (Doble NAT). El tráfico saliente atraviesa dos traducciones seguidas, lo que complica abrir puertos para consolas o servidores NAS y aísla los dispositivos conectados al cable del router antiguo respecto a los conectados al WiFi del Mesh."
+      ],
+      "table": {
+        "caption": "Comparativa técnica al configurar un sistema Mesh en modo Router frente a modo Punto de Acceso (AP)",
+        "headers": [
+          "Función / Comportamiento",
+          "Mesh en modo Router",
+          "Mesh en modo Punto de Acceso (AP / Bridge)"
+        ],
+        "rows": [
+          [
+            "Quién asigna las IPs (DHCP)",
+            "El nodo principal del sistema Mesh",
+            "El router de tu operadora o router neutro"
+          ],
+          [
+            "Riesgo de Doble NAT",
+            "Alto si hay otro router delante sin modo Bridge",
+            "Nulo (toda la casa comparte una única subred)"
+          ],
+          [
+            "Roaming rápido (802.11k/v/r)",
+            "Activo entre todos los nodos Mesh",
+            "Activo entre todos los nodos Mesh"
+          ],
+          [
+            "Control parental, QoS y VPN cliente",
+            "Disponibles en la app del Mesh",
+            "Desactivados (los gestiona el router principal)"
+          ],
+          [
+            "Uso de puertos Ethernet en nodos",
+            "1 WAN + puertos LAN libres",
+            "Todos los puertos funcionan como switch LAN"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-elegir-modo-punto-de-acceso",
+      "heading": "Cuándo conviene usar el Mesh en modo Punto de Acceso (AP / Bridge)",
+      "level": 2,
+      "paragraphs": [
+        "El debate sobre configurar un mesh modo router vs punto de acceso se resuelve mirando qué servicios dependen de tu operador. En España y buena parte de América Latina, los routers integrados (HGU de fibra o cablemódems HFC) gestionan la telefonía VoIP y los decodificadores de televisión IPTV por VLANs internas difíciles de replicar en un Mesh doméstico.",
+        "En esos casos, pasar el sistema Mesh a modo Punto de Acceso (llamado Modo Bridge en eero) es la opción más limpia y rápida. Desactivas el WiFi del router de la operadora desde su panel web, dejas que siga asignando IPs y enrutando el teléfono o la TV, y delegas el 100 % de la cobertura inalámbrica a los nodos Mesh conectados por cable al router."
+      ],
+      "bullets": [
+        "Todos tus equipos por cable (NAS, consola, PC de sobremesa) y por WiFi se verán entre sí sin barreras para Chromecast, AirPlay o carpetas compartidas.",
+        "Eliminas el Doble NAT sin tocar configuraciones complejas de VLAN ni perder el teléfono fijo conectado al puerto RJ11 del operador.",
+        "Los puertos Ethernet de todos los nodos Mesh pasan a comportarse como un switch LAN transparente hacia el router principal."
+      ],
+      "callout": {
+        "label": "Paso imprescindible al pasar a modo AP",
+        "text": "Apaga siempre las radios WiFi de 2.4 y 5 GHz del router de la operadora. Si las dejas encendidas con el mismo nombre o diferente, provocarás interferencias de canal y tus móviles se quedarán pegados a la señal débil del router viejo."
+      }
+    },
+    {
+      "id": "cuando-elegir-modo-router-sin-doble-nat",
+      "heading": "Cuándo usar el modo Router y cómo hacerlo sin crear Doble NAT",
+      "level": 2,
+      "paragraphs": [
+        "Si valoras las funciones avanzadas de tu sistema Mesh —como limitar horarios por perfil, priorizar tráfico QoS, usar VLANs de invitados aisladas o activar DNS cifrado desde la app—, necesitas mantener el Mesh en modo Router. En modo AP, casi todos los fabricantes ocultan esas herramientas.",
+        "Para lograrlo sin sufrir Doble NAT, el equipo del operador debe dejar de enrutar. Existen dos caminos según tu instalación de fibra o cable coaxial:"
+      ],
+      "bullets": [
+        "Opción A (ONT independiente): Desenchufa el router de la operadora y conecta el cable de red de la ONT directamente al puerto WAN del nodo principal, configurando el usuario PPPoE o la VLAN de internet (por ejemplo, VLAN 6 en Movistar/O2 o VLAN 20 en Orange/Jazztel si tu Mesh la soporta).",
+        "Opción B (Router integrado en Bridge): Activa el modo Bridge o monopuesto en el router/cablemódem de tu operadora y conecta su puerto LAN 1 al puerto WAN del primer nodo Mesh para que este reciba la IP pública directamente."
+      ]
+    },
+    {
+      "id": "que-funciones-se-pierden-en-modo-ap-y-excepciones",
+      "heading": "Qué funciones se desactivan en modo AP en Deco y eero",
+      "level": 2,
+      "paragraphs": [
+        "Conviene saber qué sacrificas al cambiar a modo AP. En sistemas como TP-Link Deco X50, el modo AP mantiene el roaming 802.11k/v/r, el backhaul Ethernet, la red de invitados y los canales, pero deshabilita la redirección de puertos, el servidor VPN, el DDNS, la reserva DHCP y el control QoS.",
+        "En Amazon eero 6+ ocurre algo similar en modo Bridge: la app conserva el estado de nodos y dispositivos conectados, pero desactiva estadísticas avanzadas, reservas de IP y las funciones de suscripción eero Plus. Además, un nodo eero debe ir cableado antes de cualquier switch que alimente al resto."
+      ]
+    },
+    {
+      "id": "errores-tipicos-al-cablear-el-mesh",
+      "heading": "Errores de cableado que bloquean la red al cambiar de modo",
+      "level": 2,
+      "paragraphs": [
+        "Incluso eligiendo bien entre modo Router y modo AP, muchos cortes intermitentes provienen de conectar los cables Ethernet en el orden equivocado cuando se combina un switch con varios nodos cableados por casa.",
+        "En modo Router, jamás conectes los nodos satélite directamente al router de la operadora ni a un switch colocado antes del nodo principal: todo el tráfico debe pasar obligatoriamente por el nodo principal y salir de su segundo puerto hacia el switch que reparte cable al resto de la vivienda. En modo Punto de Acceso sí puedes colgar todos los nodos en paralelo de un mismo switch conectado al router de la operadora."
+      ],
+      "callout": {
+        "label": "Diagnóstico rápido de Doble NAT",
+        "text": "Si quieres comprobar en 10 segundos si tienes Doble NAT, mira la IP WAN dentro de la app de tu Mesh: si empieza por 192.168.x.x o 10.x.x.x en lugar de tu IP pública (y no estás bajo CG-NAT del operador), tienes dos routers activos."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El roaming WiFi entre nodos funciona igual en modo Punto de Acceso?",
+      "answer": "Sí. El cambio transparente de un nodo a otro mientras caminas por casa (protocolos 802.11k/v/r y band steering) lo gestiona el propio sistema Mesh de forma interna y sigue funcionando exactamente igual en modo AP que en modo Router, tanto si los nodos se comunican por WiFi como por cable Ethernet."
+    },
+    {
+      "question": "¿Puedo usar un solo puerto del router de la operadora y un switch si pongo el Mesh en modo AP?",
+      "answer": "Sí, es la topología más flexible. En modo Punto de Acceso el router de tu operadora sigue siendo el centro de la red, así que puedes enchufar un switch Gigabit a uno de sus puertos y distribuir desde ahí cables hacia todos los nodos Mesh repartidos por la casa sin provocar conflictos de IPs."
+    },
+    {
+      "question": "¿Afecta el Doble NAT a navegar o ver Netflix?",
+      "answer": "Para navegar, ver streaming o trabajar con correo electrónico no notarás diferencia perceptible. El Doble NAT sí genera problemas al jugar online en consolas (NAT Estricta o Tipo 3 que bloquea chats de voz y partidas), al intentar acceder desde fuera a un NAS o cámaras locales y al ejecutar clientes VPN propios."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-wifi-mesh-casa-dos-tres-plantas",
+    "amazon-eero-6-plus-vs-tp-link-deco-x50",
+    "tp-link-deco-x50-analisis-opiniones",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

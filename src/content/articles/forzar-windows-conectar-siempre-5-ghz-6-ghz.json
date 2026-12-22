@@ -1,0 +1,150 @@
+{
+  "id": 174,
+  "slug": "forzar-windows-conectar-siempre-5-ghz-6-ghz",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "adaptadores-tarjetas-red",
+  "title": "Cómo forzar a Windows a usar siempre 5 GHz o 6 GHz en el WiFi",
+  "metaDescription": "Ajusta la propiedad 'Banda preferida' y agresividad de itinerancia en el Administrador de Dispositivos para que tu portátil no baje solo a 2.4 GHz.",
+  "primaryKeyword": "forzar windows conectar wifi 5 ghz",
+  "secondaryKeywords": [
+    "forzar windows conectar wifi 5 ghz amazon",
+    "forzar windows conectar wifi 5 ghz espana latinoamerica",
+    "tp-link archer txe75e",
+    "tp-link archer ax55"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver forzar windows conectar wifi 5 ghz paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer TXE75E",
+    "TP-Link Archer AX55"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 5 / WiFi 6 / WiFi 6E (5 GHz y 6 GHz)",
+    "coverageArea": "Portátiles y sobremesas con Windows 10 u 11",
+    "portsSpec": "Propiedades avanzadas del adaptador PCIe / M.2 / USB",
+    "keyAlert": "Si el router usa Band Steering en un único SSID, Windows puede caer a 2,4 GHz en cada microcorte de señal."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1233,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para forzar a Windows a priorizar siempre 5 GHz o 6 GHz, abre el Administrador de dispositivos, despliega Adaptadores de red, entra en Propiedades de tu tarjeta WiFi, ve a la pestaña Opciones avanzadas y cambia 'Banda preferida' a '3. Preferir banda de 5 GHz' o '4. Preferir banda de 6 GHz'. Si aun así baja a 2,4 GHz en un router con un solo SSID, ajusta 'Modo inalámbrico' para desactivar 2,4 GHz o separa los nombres de red en el router.",
+  "sections": [
+    {
+      "id": "por-que-windows-baja-solo-a-24-ghz",
+      "heading": "Por qué Windows salta a 2,4 GHz aunque tengas un router WiFi 6 o 6E",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de routers actuales —como el TP-Link Archer AX55 o los modelos modernos de operadoras— activan de serie una función llamada Band Steering o Smart Connect. Su objetivo es emitir las bandas de 2,4 GHz, 5 GHz y 6 GHz bajo un único nombre de red (SSID) para que cada equipo elija la más conveniente.",
+        "El problema aparece en ordenadores situados a dos paredes del router o tras reiniciar el equipo: al detectar la señal de 2,4 GHz ligeramente más potente en decibelios (-58 dBm frente a -66 dBm en 5 GHz), el controlador de Windows se engancha a 2,4 GHz. El resultado es pasar de 600 Mbps simétricos a apenas 40 o 70 Mbps reales con latencia inestable por interferencias de vecinos y Bluetooth."
+      ],
+      "callout": {
+        "label": "Verifica en qué banda estás ahora",
+        "text": "En Windows 11 ve a Configuración > Red e internet > Wi-Fi > Propiedades de tu red y mira el parámetro 'Banda de red': te confirmará al instante si estás en 2,4 GHz, 5 GHz o 6 GHz."
+      }
+    },
+    {
+      "id": "ajustar-banda-preferida-y-modo-inalambrico",
+      "heading": "Cómo configurar Banda preferida y Modo inalámbrico en el Administrador de dispositivos",
+      "level": 2,
+      "paragraphs": [
+        "Tanto si usas el WiFi integrado de un portátil como una tarjeta PCIe dedicada tipo TP-Link Archer TXE75E con chip Intel AX210, Windows te permite modificar el comportamiento interno del controlador sin instalar programas de terceros. Pulsa con el botón derecho sobre el icono de Inicio, abre Administrador de dispositivos y despliega Adaptadores de red.",
+        "Haz doble clic sobre tu tarjeta inalámbrica (por ejemplo, Intel Wi-Fi 6E AX210 o Realtek 8852BE) y abre la pestaña Opciones avanzadas. La nomenclatura varía ligeramente según el fabricante del silicio, por lo que conviene consultar qué hace exactamente cada ajuste antes de guardarlo."
+      ],
+      "table": {
+        "caption": "Opciones avanzadas en Windows para priorizar o bloquear frecuencias",
+        "headers": [
+          "Propiedad en Administrador de dispositivos",
+          "Fabricante habitual",
+          "Valor recomendado",
+          "Efecto real en la conexión"
+        ],
+        "rows": [
+          [
+            "Banda preferida (Preferred Band)",
+            "Intel / Qualcomm / MediaTek",
+            "Preferir banda de 5 GHz (o 6 GHz en WiFi 6E)",
+            "Prioriza 5/6 GHz al conectar, pero permite 2,4 GHz si no hay señal"
+          ],
+          [
+            "Modo inalámbrico 802.11a/b/g",
+            "Intel",
+            "5. Dual Band 802.11a/g o solo 802.11a",
+            "Si eliges 802.11a (solo 5 GHz), bloquea físicamente los 2,4 GHz"
+          ],
+          [
+            "Modo inalámbrico 802.11n/ac/ax",
+            "Intel / Realtek",
+            "802.11ax (WiFi 6) o 802.11ac",
+            "Habilita modulación rápida; no lo bajes a 802.11n"
+          ],
+          [
+            "Agresividad de itinerancia",
+            "Intel / Realtek",
+            "1. Mínima o 2. Media-baja (PC fijo)",
+            "Evita que el PC salte de banda ante caídas breves de señal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-entre-preferir-y-bloquear-24-ghz",
+      "heading": "Preferir 5 GHz frente a forzar el bloqueo estricto de 2,4 GHz",
+      "level": 2,
+      "paragraphs": [
+        "Existe una diferencia crucial entre cambiar 'Banda preferida' y deshabilitar los modos de 2,4 GHz. El ajuste 'Preferir banda de 5 GHz' es simplemente una sugerencia de peso para el algoritmo: si el equipo está en un ordenador de sobremesa fijo y un día tu router cambia de canal DFS por detección de radar meteorológico, el PC perderá momentáneamente los 5 GHz, caerá a 2,4 GHz y es posible que no vuelva a subir hasta que apagues y enciendas el WiFi.",
+        "Si el equipo nunca sale de casa (como un PC de torre con la TP-Link Archer TXE75E) y quieres una solución radical sin separar redes en el router, busca en Opciones avanzadas la propiedad 'Modo inalámbrico 802.11a/b/g' y selecciona únicamente '802.11a'. En portátiles de trabajo que llevas a hoteles o cafeterías con WiFi antiguo de 2,4 GHz, no apliques ese bloqueo estricto o no verás esas redes."
+      ],
+      "bullets": [
+        "En tarjetas Realtek que no muestran 'Modo inalámbrico 802.11a', busca la propiedad 'Wireless Mode' y elige 'IEEE 802.11a/ac/ax' o '5G Only' si está disponible.",
+        "Desmarca 'Permitir que el equipo apague este dispositivo para ahorrar energía' en la pestaña Administración de energía.",
+        "Para usar 6 GHz con tarjetas WiFi 6E como la Archer TXE75E, necesitas obligatoriamente Windows 11 y cifrado WPA3."
+      ]
+    },
+    {
+      "id": "separar-ssid-en-el-router-la-solucion-limpia",
+      "heading": "La alternativa más fiable si usas portátil: separar los nombres WiFi en el router",
+      "level": 2,
+      "paragraphs": [
+        "Cuando trabajas con un portátil que mueves por distintas habitaciones, manipular los modos internos del adaptador de Windows suele ser engorroso. La opción más limpia y determinista consiste en entrar en el panel de tu router (por ejemplo, un TP-Link Archer AX55 o el router de tu operadora) y desactivar la casilla Smart Connect / Band Steering.",
+        "Una vez desactivada, asigna nombres distinguibles a cada frecuencia: por ejemplo 'MiRed_5G' para 5 GHz y 'MiRed_24G' para 2,4 GHz. En Windows, haz clic en 'Dejar de recordar' sobre la red de 2,4 GHz y conecta el portátil únicamente a 'MiRed_5G'. Así garantizas que Windows jamás bajará de banda a tus espaldas, manteniendo intacta la capacidad de conectarte a 2,4 GHz si alguna vez sales al jardín."
+      ]
+    },
+    {
+      "id": "requisitos-especiales-para-forzar-6-ghz",
+      "heading": "Por qué no aparece la banda de 6 GHz en Windows aunque la elijas en el driver",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios instalan una tarjeta WiFi 6E como la TP-Link Archer TXE75E esperando conectarse de inmediato a los 6 GHz y descubren que Windows ni siquiera lista ese SSID. Esto ocurre por tres barreras específicas del estándar WiFi 6E: primero, Microsoft bloquea la banda de 6 GHz en Windows 10, por lo que debes actualizar a Windows 11.",
+        "Segundo, los drivers antiguos descargados por Windows Update suelen ocultar la opción de 6 GHz hasta que instalas el paquete oficial reciente de Intel o del fabricante. Tercero, la banda de 6 GHz exige obligatoriamente seguridad WPA3-Personal en el router y tiene menor alcance tras muros de hormigón que los 5 GHz, por lo que conviene ubicar las antenas externas en una zona despejada sobre la mesa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no me aparece la opción 'Banda preferida' en el Administrador de dispositivos de Windows?",
+      "answer": "Algunos adaptadores WiFi USB económicos o chips Realtek antiguos con drivers básicos no exponen esa propiedad en la pestaña Opciones avanzadas. En ese caso, actualiza el controlador desde la web del fabricante del chip o separa las redes WiFi de 2,4 GHz y 5 GHz con nombres distintos en tu router."
+    },
+    {
+      "question": "¿Qué pasa si fuerzo el modo 802.11a en mi portátil para usar solo 5 GHz?",
+      "answer": "Tu portátil ignorará por completo todas las redes de 2,4 GHz. En casa funciona perfecto para no sufrir bajones de velocidad, pero cuando vayas a una cafetería, hotel o casa rural donde solo exista WiFi de 2,4 GHz no podrás ver ni conectarte a esa red hasta volver a poner el modo Dual Band."
+    },
+    {
+      "question": "¿Si fuerzo 5 GHz o 6 GHz en Windows tendré más alcance en toda la casa?",
+      "answer": "No, al contrario. Las frecuencias de 5 GHz y 6 GHz ofrecen velocidades mucho más altas y menos interferencias, pero se atenúan antes al atravesar paredes de ladrillo u hormigón. Si estás demasiado lejos del router TP-Link Archer AX55, forzar 5 GHz puede provocar desconexiones donde antes aguantabas con 2,4 GHz."
+    }
+  ],
+  "relatedSlugs": [
+    "tarjeta-wifi-pcie-vs-adaptador-wifi-usb",
+    "por-que-pc-wifi-va-mas-lento-que-movil",
+    "saber-si-tarjeta-red-pc-es-gigabit-o-25g",
+    "mejores-cables-ethernet-rj45-cobre-puro"
+  ]
+}

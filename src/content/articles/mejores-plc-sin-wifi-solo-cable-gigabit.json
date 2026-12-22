@@ -1,0 +1,255 @@
+{
+  "id": 99,
+  "slug": "mejores-plc-sin-wifi-solo-cable-gigabit",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "repetidores-plc",
+  "title": "Mejores PLC sin WiFi solo cable Gigabit para PC y consolas",
+  "metaDescription": "Si solo necesitas llevar conexión cableada estable a tu escritorio, consola o Smart TV sin añadir otra red WiFi, estos son los kits PLC más fiables.",
+  "primaryKeyword": "mejores plc solo cable ethernet gigabit",
+  "secondaryKeywords": [
+    "mejores plc solo cable ethernet gigabit amazon",
+    "mejores plc solo cable ethernet gigabit espana latinoamerica",
+    "tp-link tl-pa7017p",
+    "tp-link pg2400p"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) en español para mejores plc solo cable ethernet gigabit con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link TL-PA7017P",
+    "TP-Link PG2400P",
+    "TP-Link TL-PA4010P",
+    "FRITZ!Powerline 1220E"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "G.hn 2400 · HomePlug AV2 1200/1000 · AV600",
+    "coverageArea": "Hasta 300 m de circuito eléctrico",
+    "portsSpec": "1× o 2× RJ45 Gigabit + toma Pass-Through",
+    "keyAlert": "El popular TP-Link TL-PA4010P solo trae puerto de 100 Mbps; si tienes fibra > 100 Mbps, elige Gigabit."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1661,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor PLC sin WiFi solo cable Gigabit para exprimir fibra de 600–1000 Mbps en PC o consola es el TP-Link PG2400P gracias a su chipset G.hn 2400 MIMO y sus dos puertos Gigabit por adaptador. Si prefieres HomePlug AV2 con gran estabilidad y doble boca RJ45, el FRITZ!Powerline 1220E es una apuesta segura; si buscas el menor precio con puerto Gigabit real y enchufe integrado, elige el TP-Link TL-PA7017P, evitando el básico TL-PA4010P salvo en conexiones de hasta 100 Mbps.",
+  "comparisonTable": {
+    "caption": "Comparativa de kits PLC sin WiFi disponibles en Amazon",
+    "headers": [
+      "Modelo PLC",
+      "Estándar eléctrico",
+      "Puertos por unidad",
+      "Toma Pass-Through",
+      "Velocidad real típica"
+    ],
+    "rows": [
+      [
+        "TP-Link PG2400P",
+        "G.hn Wave 2 2400 MIMO",
+        "2× Gigabit (1000 Mbps)",
+        "Sí (filtrada, hasta 16 A)",
+        "350–550 Mbps reales"
+      ],
+      [
+        "FRITZ!Powerline 1220E",
+        "HomePlug AV2 1200 MIMO",
+        "2× Gigabit (1000 Mbps)",
+        "Sí (filtrada, hasta 16 A)",
+        "220–420 Mbps reales"
+      ],
+      [
+        "TP-Link TL-PA7017P",
+        "HomePlug AV2 1000 SISO",
+        "1× Gigabit (1000 Mbps)",
+        "Sí (filtrada, hasta 16 A)",
+        "130–250 Mbps reales"
+      ],
+      [
+        "TP-Link TL-PA4010P",
+        "HomePlug AV 600 SISO",
+        "1× Fast Ethernet (100 Mbps)",
+        "Sí (filtrada, hasta 16 A)",
+        "55–90 Mbps (tope puerto)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link PG2400P",
+      "badge": "🏆 Mejor PLC Solo Cable Gigabit",
+      "bestFor": "Gaming competitivo, teletrabajo pesado y fibra de 600–1000 Mbps",
+      "wifiStandard": "G.hn Wave 2 hasta 2400 Mbps MIMO (sin WiFi)",
+      "coverageArea": "Hasta 300 m de cableado eléctrico",
+      "portsSpec": "2× Gigabit por adaptador + enchufe integrado",
+      "priceRange": "95–120 € / $105–$130",
+      "keySpecs": [
+        "Estándar G.hn MIMO de mayor espectro útil",
+        "2 puertos Gigabit en emisor y receptor",
+        "Enchufe frontal filtrado Pass-Through",
+        "Latencia muy estable sin picos por WiFi"
+      ],
+      "pros": [
+        "Supera ampliamente en velocidad neta a cualquier AV1000/AV1200",
+        "Conecta PC y consola a la vez sin switch aparte",
+        "Excelente inmunidad frente a ruido eléctrico"
+      ],
+      "cons": [
+        "Incompatible con PLC antiguos HomePlug AV2",
+        "Tamaño ancho en enchufes dobles pegados"
+      ],
+      "analysis": "El TP-Link PG2400P es la referencia cuando necesitas llevar el máximo ancho de banda posible por la red eléctrica sin añadir redes WiFi innecesarias. Al sustituir el viejo HomePlug AV2 por el protocolo G.hn Wave 2 con MIMO 2×2, aprovecha frecuencias más limpias sobre fase, neutro y tierra. En viviendas con buena instalación eléctrica supera los 350–550 Mbps reales manteniendo un ping casi plano para jugar online, y sus dos puertos Gigabit permiten cablear ordenador y consola directamente.",
+      "queryES": "TP-Link PG2400P kit PLC G.hn 2400",
+      "queryUS": "TP-Link PG2400P G.hn 2400 Powerline Kit"
+    },
+    {
+      "name": "FRITZ!Powerline 1220E",
+      "badge": "🛡️ Mejor Calidad Constructiva AV2",
+      "bestFor": "Usuarios exigentes con estabilidad 24/7 o router FRITZ!Box",
+      "wifiStandard": "HomePlug AV2 1200 MIMO (sin WiFi)",
+      "coverageArea": "Hasta 300 m por circuito monofásico",
+      "portsSpec": "2× Gigabit por adaptador + enchufe integrado",
+      "priceRange": "95–125 € / $110–$140",
+      "keySpecs": [
+        "MIMO 2×2 por fase, neutro y toma de tierra",
+        "Doble puerto Gigabit en ambas unidades",
+        "Software FRITZ!Powerline con diagnóstico real",
+        "Consumo inferior a 0,5 W en espera"
+      ],
+      "pros": [
+        "Muestra la tasa exacta de sincronización eléctrica",
+        "Compatible con otros kits HomePlug AV2",
+        "Cero reinicios en funcionamiento continuo"
+      ],
+      "cons": [
+        "Algo menos veloz que G.hn a igual distancia",
+        "Precio similar al PG2400P siendo HomePlug AV2"
+      ],
+      "analysis": "El kit FRITZ!Powerline 1220E (compuesto por dos adaptadores gemelos 1220E con enchufe Pass-Through) destaca por su fiabilidad alemana y herramientas de diagnóstico. Si ya posees adaptadores HomePlug AV2 previos o un router FRITZ!Box, encaja sin incompatibilidades y muestra desde su utilidad o interfaz web a cuántos Mbps reales sincroniza el tramo eléctrico. Ofrece dos puertos Gigabit en cada extremo y tecnología MIMO 2×2, rindiendo entre 220 y 420 Mbps estables según el estado del cableado.",
+      "queryES": "FRITZ!Powerline 1220E set PLC Gigabit",
+      "queryUS": "AVM FRITZ Powerline 1220E Set Gigabit"
+    },
+    {
+      "name": "TP-Link TL-PA7017P",
+      "badge": "💶 Mejor PLC Gigabit Económico",
+      "bestFor": "Presupuesto ajustado en PC de estudio, TV o consola",
+      "wifiStandard": "HomePlug AV2 1000 SISO (sin WiFi)",
+      "coverageArea": "Hasta 300 m en mismo cuadro",
+      "portsSpec": "1× Gigabit por unidad + enchufe integrado",
+      "priceRange": "48–62 € / $55–$68",
+      "keySpecs": [
+        "Puerto Ethernet Gigabit real (supera los 100 Mbps)",
+        "Toma de corriente filtrada en ambos adaptadores",
+        "Instalación Plug & Play sin software",
+        "Formato compacto que no bloquea el marco"
+      ],
+      "pros": [
+        "Mitad de precio que los modelos MIMO de gama alta",
+        "Elimina microcortes WiFi en videollamadas y gaming",
+        "Conserva los dos enchufes de pared libres"
+      ],
+      "cons": [
+        "Al ser SISO rinde típicamente 130–250 Mbps reales",
+        "Solo incluye un puerto RJ45 por adaptador"
+      ],
+      "analysis": "El TP-Link TL-PA7017P es la compra más inteligente si quieres gastar alrededor de 50–60 euros sin caer en la trampa de los PLC de 100 Mbps. Su electrónica AV1000 SISO prescinde del MIMO avanzado y de los puertos múltiples, pero conserva dos elementos esenciales: un conector Gigabit capaz de entregar entre 130 y 250 Mbps reales según tu piso y enchufe Pass-Through con filtro antiparasitario en ambos extremos. Para trabajar desde casa o jugar sin picos de lag es más que suficiente.",
+      "queryES": "TP-Link TL-PA7017P kit PLC AV1000 Gigabit",
+      "queryUS": "TP-Link TL-PA7017P AV1000 Gigabit Powerline"
+    },
+    {
+      "name": "TP-Link TL-PA4010P",
+      "badge": "⚠️ Básico 100 Mbps (No Gigabit)",
+      "bestFor": "Solo líneas <= 100 Mbps, Smart TV antigua o impresora en red",
+      "wifiStandard": "HomePlug AV 600 SISO (sin WiFi)",
+      "coverageArea": "Hasta 300 m eléctricos",
+      "portsSpec": "1× Fast Ethernet 100 Mbps + enchufe",
+      "priceRange": "35–45 € / $40–$50",
+      "keySpecs": [
+        "Puerto limitado a 10/100 Mbps",
+        "Enchufe integrado filtrado",
+        "Tamaño reducido",
+        "Compatible con HomePlug AV"
+      ],
+      "pros": [
+        "Muy barato en ofertas de Amazon",
+        "Suficiente para impresora, deco o streaming HD"
+      ],
+      "cons": [
+        "NO es Gigabit: limita cualquier conexión a ~94 Mbps",
+        "Solo merece la pena si cuesta mucho menos que el TL-PA7017P"
+      ],
+      "analysis": "Incluimos el TP-Link TL-PA4010P como advertencia necesaria porque aparece entre los más vendidos de Amazon bajo la etiqueta AV600 y muchos compradores asumen que alcanza 600 Mbps. En realidad monta un puerto Fast Ethernet de 100 Mbps, por lo que jamás superarás los 94 Mbps reales aunque tengas fibra de 1 Gbps. Por unos 10–15 euros adicionales, el TL-PA7017P duplica o triplica la velocidad útil; compra el PA4010P únicamente para un televisor secundario o periférico sencillo.",
+      "queryES": "TP-Link TL-PA4010P kit PLC AV600",
+      "queryUS": "TP-Link TL-PA4010P AV600 Powerline Kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-plc-sin-wifi",
+      "heading": "Por qué un PLC solo cable suele rendir mejor para PC y consola",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el objetivo es conectar un ordenador de sobremesa, una PlayStation, una Xbox o un NAS al otro lado de la casa, añadir un punto de acceso WiFi en el PLC no solo encarece el kit entre 30 y 60 euros, sino que introduce otra red inalámbrica compitiendo en el mismo canal si no la configuras correctamente.",
+        "Los kits solo cableados dedican todo el presupuesto al circuito Powerline y a los puertos Ethernet. En juegos online, esa conexión directa por RJ45 hasta el adaptador elimina la pérdida de paquetes y los picos de jitter provocados por interferencias de microondas o redes vecinas en la habitación."
+      ],
+      "callout": {
+        "label": "No confundas Mbps teóricos con puerto Gigabit",
+        "text": "Muchos kits baratos anuncian 'AV600' en grande pero integran puertos de 100 Mbps. Para aprovechar tu fibra necesitas siempre puertos 10/100/1000 Mbps (Gigabit) como en el PA7017P, 1220E o PG2400P."
+      }
+    },
+    {
+      "id": "ghn-2400-vs-homeplug-av2",
+      "heading": "G.hn 2400 frente a HomePlug AV2: velocidad real y compatibilidad",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de velocidad entre un TP-Link TL-PA7017P y un TP-Link PG2400P nace de dos saltos técnicos acumulados. El primero es el uso de MIMO 2×2 sobre el cable de toma de tierra (presente en el PG2400P y el FRITZ!Powerline 1220E), que dobla las vías disponibles respecto al SISO básico de dos hilos.",
+        "El segundo salto es el estándar G.hn Wave 2 del PG2400P, más eficiente ante ruido eléctrico doméstico que HomePlug AV2. Recuerda únicamente que G.hn y HomePlug AV2 hablan idiomas distintos: si ya tienes otros PLC en casa que quieres conservar, elige HomePlug AV2; si montas una pareja nueva desde cero, G.hn ofrece mayor rendimiento neto."
+      ]
+    },
+    {
+      "id": "reglas-enchufe-y-instalacion-electrica",
+      "heading": "Tres reglas eléctricas para no perder la mitad de la velocidad",
+      "level": 2,
+      "paragraphs": [
+        "Incluso el mejor PLC Gigabit del mercado caerá a velocidades pobres si se enchufa mal o en una vivienda con fases separadas sin acoplador. Cumple estas comprobaciones antes de evaluar el rendimiento del kit:"
+      ],
+      "bullets": [
+        "Enchufa siempre ambos PLC directamente a la toma de pared y conecta la regleta encima de su enchufe integrado Pass-Through, nunca al revés.",
+        "Evita tomas que dependan de circuitos con electrodomésticos pesados (horno, lavadora, termos) si existe otro enchufe cercano en el circuito de iluminación o habitaciones.",
+        "En viviendas antiguas sin toma de tierra real, los modelos MIMO siguen funcionando en modo SISO, reduciendo la ventaja sobre kits económicos como el TL-PA7017P."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué PLC Gigabit elegir según tu fibra y presupuesto",
+    "paragraphs": [
+      "Empieza descartando los adaptadores con puerto de 100 Mbps como el TL-PA4010P salvo que tengas una tarifa de ADSL/fibra básica o vayas a conectar únicamente una impresora o reproductor secundario. Por una diferencia mínima en Amazon, dar el salto a puerto Gigabit garantiza que el cuello de botella no esté en la boca RJ45.",
+      "Si tienes un presupuesto ajustado de alrededor de 50 euros y necesitas llevar 150–250 Mbps estables a un único PC o consola en un piso de una planta, el TP-Link TL-PA7017P ofrece exactamente lo imprescindible con enchufe integrado en ambos extremos. Si quieres conectar dos equipos a la vez y vives en un piso moderno con toma de tierra, subir al FRITZ!Powerline 1220E aporta doble puerto Gigabit y diagnóstico preciso.",
+      "Para fibra de 600 Mbps o 1 Gbps con descargas frecuentes de juegos, copias hacia un NAS o enlace entre dos plantas dentro del mismo cuadro eléctrico, la elección clara es el TP-Link PG2400P. Su tecnología G.hn 2400 MIMO marca una diferencia tangible en caudal neto y estabilidad frente a cualquier kit AV1000 clásico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un switch Gigabit detrás de un PLC de un solo puerto como el TL-PA7017P?",
+      "answer": "Sí, sin ningún problema. Si compras un kit económico de un solo puerto como el TP-Link TL-PA7017P y más adelante quieres cablear PC, consola y televisor en la misma habitación, basta con conectar un switch Gigabit de 5 puertos (unos 15 €) al PLC receptor para repartir la conexión entre todos."
+    },
+    {
+      "question": "¿Qué velocidad real puedo esperar de un PLC Gigabit en una casa estándar?",
+      "answer": "En la práctica un PLC entrega entre el 15 % y el 35 % de la cifra comercial anunciada en la caja. Con el TL-PA7017P (AV1000) lo habitual son 130–250 Mbps reales; con el FRITZ! 1220E (AV1200 MIMO) entre 220–420 Mbps; y con el PG2400P (G.hn 2400) entre 350 y 550 Mbps si el cableado está en buen estado."
+    },
+    {
+      "question": "¿Funcionan estos PLC Gigabit si el router está en la planta baja y el PC en el piso de arriba?",
+      "answer": "Sí, siempre que ambas plantas compartan el mismo contador y la misma fase eléctrica (instalación monofásica habitual en pisos y muchos chalets). Al atravesar distintos magnetotérmicos se pierde algo de señal, por lo que entre plantas conviene elegir modelos MIMO o G.hn como el PG2400P o el 1220E."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": 44,
+  "slug": "velocidad-cable-ethernet-limitada-100-mbps-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "switches-red-local",
+  "title": "Por qué tu cable Ethernet se queda en 100 Mbps y cómo subirlo a 1 Gbps",
+  "metaDescription": "Los 5 culpables reales del cuello de botella a 100 Mbps (un hilo mal crimpado, cable Cat 5 viejo, switch antiguo o ajuste de dúplex) y cómo arreglarlo.",
+  "primaryKeyword": "cable ethernet limitado a 100 mbps solucion",
+  "secondaryKeywords": [
+    "cable ethernet limitado a 100 mbps solucion amazon",
+    "cable ethernet limitado a 100 mbps solucion espana latinoamerica",
+    "tp-link tl-sg108",
+    "cable matters cat 6a"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver cable ethernet limitado a 100 mbps solucion paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG108",
+    "Cable Matters Cat 6A"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "100BASE-TX vs 1000BASE-T",
+    "coverageArea": "Enlaces cableados hasta 100 m",
+    "portsSpec": "8 hilos (4 pares) para 1 Gbps",
+    "keyAlert": "Si falla un solo hilo en los pines 4, 5, 7 u 8, el enlace cae a 100 Mbps."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1052,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un test por cable se clava en 92–95 Mbps teniendo fibra de 300 Mbps o 1 Gbps, la tarjeta de red ha negociado a 100 Mbps (Fast Ethernet) en lugar de 1.000 Mbps (Gigabit). Casi siempre es un fallo físico: un conector RJ45 con un hilo partido, una roseta de pared mal ponchada, un cable antiguo Cat 5 de solo 4 hilos o un switch 10/100 antiguo. También puede deberse al ajuste de Speed & Duplex.",
+  "sections": [
+    {
+      "id": "por-que-100-mbps-exactos",
+      "heading": "La física detrás del límite de 100 Mbps: 4 hilos frente a 8 hilos",
+      "level": 2,
+      "paragraphs": [
+        "Fast Ethernet (100BASE-TX) solo utiliza dos pares de cobre —cuatro hilos en los pines 1, 2, 3 y 6 del conector RJ45— para alcanzar 100 Mbps, que equivalen a unos 94 Mbps reales tras descontar cabeceras TCP/IP.",
+        "Gigabit Ethernet (1000BASE-T) exige los cuatro pares completos: ocho hilos con continuidad limpia. Basta con que un único hilo de los pines 4, 5, 7 u 8 esté suelto, oxidado o mal crimpado para que ambos extremos degraden el enlace automáticamente a 100 Mbps."
+      ],
+      "callout": {
+        "label": "Comprobación en 10 segundos",
+        "text": "En Windows abre Configuración > Red e Internet > Propiedades y verifica si la velocidad del vínculo marca 100/100 Mbps o 1000/1000 Mbps. En macOS revísalo en Ajustes > Red > Ethernet > Detalles > Hardware."
+      }
+    },
+    {
+      "id": "cinco-culpables-principales",
+      "heading": "Los 5 culpables reales del cuello de botella a 100 Mbps",
+      "level": 2,
+      "paragraphs": [
+        "Nueve de cada diez casos se deben a un componente físico entre el router y el ordenador. La forma más rápida de acotar el fallo es probar un latiguillo corto certificado —como un Cable Matters Cat 6A de cobre puro— directo del router al equipo. Si así sube a 1.000 Mbps, el router y la tarjeta están sanos."
+      ],
+      "table": {
+        "caption": "Mapa de diagnóstico para resolver un enlace Ethernet clavado en 100 Mbps",
+        "headers": [
+          "Culpable",
+          "Pista visual o síntoma",
+          "Cómo comprobarlo",
+          "Solución definitiva"
+        ],
+        "rows": [
+          [
+            "RJ45 mal crimpado o cable doblado",
+            "LED ámbar/naranja en el puerto o cortes al mover la clavija",
+            "Probar con latiguillo directo corto al router o tester de 8 LEDs",
+            "Cambiar latiguillo por Cat 6/6A o recrimpar extremos"
+          ],
+          [
+            "Roseta de pared o splitter Y",
+            "Directo al router va a 1G; desde la toma de pared cae a 100M",
+            "Abrir tapa de la roseta y revisar si hay 8 hilos en norma T568B",
+            "Reponchar los 8 hilos y quitar bifurcadores 1-a-2"
+          ],
+          [
+            "Cable viejo Cat 5 de 4 hilos",
+            "Latiguillo antiguo de router ADSL o decodificador TV",
+            "Mirar clavija transparente: solo entran 4 cables de colores",
+            "Sustituir por cable de 8 hilos (Cat 5e, Cat 6 o Cat 6A)"
+          ],
+          [
+            "Switch antiguo o PLC 10/100",
+            "Todos los equipos tras ese cajetín quedan a 94 Mbps",
+            "Leer etiqueta del equipo: si indica 10/100, ese es su tope",
+            "Cambiar por switch Gigabit como el TP-Link TL-SG108"
+          ],
+          [
+            "Driver o Speed & Duplex limitado",
+            "Otro portátil en el mismo cable sí negocia 1 Gbps",
+            "Administrador de dispositivos > Opciones avanzadas",
+            "Fijar Negociación automática y desactivar Green Ethernet"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cableado-pared-rosetas-y-latiguillos",
+      "heading": "Cables Cat 5 viejos, rosetas de pared y cables CCA",
+      "level": 2,
+      "paragraphs": [
+        "Muchos cajones guardan latiguillos antiguos que venían con routers ADSL o impresoras fabricados con solo cuatro hilos de cobre. Aunque encajen en cualquier puerto RJ45, jamás superarán los 100 Mbps.",
+        "En tomas empotradas de pared ocurre algo similar: a veces un técnico dividió un cable de 8 hilos en dos rosetas distintas, o dejó un hilo mal insertado en la regleta keystone. Si compras cableado nuevo, evita cables CCA (aluminio bañado en cobre) y elige cobre puro certificado como Cable Matters Cat 6A para evitar atenuaciones."
+      ],
+      "bullets": [
+        "Verifica en la funda del cable que indique mínimo CAT 5e, CAT 6 o CAT 6A.",
+        "Cuenta a contraluz los ocho hilos llegando hasta los pines dorados del RJ45.",
+        "Retira cualquier adaptador divisor pasivo ('splitter RJ45' 1 a 2)."
+      ]
+    },
+    {
+      "id": "switches-antiguos-y-ajustes-del-sistema",
+      "heading": "Switches 10/100 ocultos y ajustes de Windows o macOS",
+      "level": 2,
+      "paragraphs": [
+        "Detrás del televisor o bajo la mesa suele esconderse un switch viejo Fast Ethernet (10/100) que frena toda la habitación. Sustituirlo por un switch Gigabit metálico y silencioso como el TP-Link TL-SG108 de ocho puertos resuelve el embudo al instante.",
+        "Si otro ordenador sí logra 1 Gbps en el mismo cable, revisa el driver. En Windows, entra en Administrador de dispositivos > Adaptadores de red > Opciones avanzadas, coloca 'Velocidad y dúplex' en 'Negociación automática' y desactiva 'Green Ethernet' o 'Energy-Efficient Ethernet' para evitar bajadas forzadas a 100 Mbps."
+      ]
+    },
+    {
+      "id": "protocolo-comprobacion-paso-a-paso",
+      "heading": "Protocolo paso a paso para recuperar el Gigabit hoy mismo",
+      "level": 2,
+      "paragraphs": [
+        "Para no cambiar piezas a ciegas, sigue una prueba ordenada desde el router hacia tu escritorio hasta aislar el tramo defectuoso. Cuando el enlace marque 1000 Mbps en los ajustes del sistema, confirma que el LED del puerto cambie al color Gigabit indicado por tu router."
+      ],
+      "bullets": [
+        "Paso 1: Conecta el PC directo al router con un cable corto Cat 6/6A y comprueba la velocidad de vínculo.",
+        "Paso 2: Si logra 1 Gbps directo, prueba sustituyendo primero el cable final entre la roseta y tu PC.",
+        "Paso 3: Si falla desde la pared, revisa la roseta T568B o cambia switches 10/100 intermedios."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi test de velocidad da 94 Mbps exactos con fibra de 600 Mbps o 1 Gbps?",
+      "answer": "Porque la tarjeta de red ha negociado el enlace a 100 Mbps en lugar de 1.000 Mbps. El rendimiento útil máximo tras las cabeceras TCP/IP en un enlace Fast Ethernet es de 92 a 95 Mbps reales. Suele deberse a un hilo partido en los pines 4, 5, 7 u 8, un cable de 4 hilos o un switch 10/100."
+    },
+    {
+      "question": "¿Un cable Cat 5e sirve para 1 Gbps o necesito obligatoriamente Cat 6?",
+      "answer": "Un Cat 5e de ocho hilos de cobre puro soporta perfectamente 1 Gbps hasta 100 metros e incluso 2,5 Gbps en distancias cortas. Aun así, al comprar latiguillos nuevos conviene elegir Cat 6 o Cat 6A por su mayor aislamiento frente a interferencias y mejor sujeción mecánica por casi el mismo precio."
+    },
+    {
+      "question": "¿Puede ser culpa de la tarjeta de red del dispositivo?",
+      "answer": "En ordenadores de los últimos doce años es raro, ya que casi todos son Gigabit. Donde sí ocurre a menudo es en televisores Smart TV (muchos siguen llevando puerto Ethernet de 100 Mbps), consolas antiguas o adaptadores USB 2.0 a Ethernet económicos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-switches-ethernet-25g-multigigabit",
+    "mejores-switches-poe-silenciosos-camaras-aps",
+    "mejores-switches-gestionables-igmp-snooping-iptv",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

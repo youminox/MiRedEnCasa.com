@@ -1,0 +1,262 @@
+{
+  "id": 101,
+  "slug": "mejores-switches-economicos-5-puertos-escritorio",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "switches-red-local",
+  "title": "Mejores switches Ethernet baratos de 5 puertos para escritorio",
+  "metaDescription": "Soluciones compactas desde 12 €/USD para multiplicar una sola toma Ethernet detrás de la tele o escritorio hacia PC, consola y decodificador.",
+  "primaryKeyword": "switch ethernet 5 puertos barato",
+  "secondaryKeywords": [
+    "switch ethernet 5 puertos barato amazon",
+    "switch ethernet 5 puertos barato espana latinoamerica",
+    "tp-link ls1005g",
+    "tp-link tl-sg105"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) en español para switch ethernet 5 puertos barato con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link LS1005G",
+    "TP-Link TL-SG105",
+    "Netgear GS305",
+    "Mercusys MS105G"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Conmutación Gigabit IEEE 802.3ab",
+    "coverageArea": "Escritorio o mueble de TV",
+    "portsSpec": "5× RJ45 Gigabit (4 útiles + 1 router)",
+    "keyAlert": "Evita modelos 10/100 sin la letra 'G': capan la fibra a 100 Mbps"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1297,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si solo llega un cable Ethernet al escritorio o al televisor, un switch Gigabit de 5 puertos ofrece cuatro tomas cableadas a velocidad completa sin configurar nada. El TP-Link TL-SG105 es la opción más recomendable gracias a su caja metálica e IGMP Snooping para IPTV, mientras que el TP-Link LS1005G y el Mercusys MS105G recortan el precio al mínimo en formato ultracompacto.",
+  "comparisonTable": {
+    "caption": "Comparativa de switches Gigabit económicos de 5 puertos",
+    "headers": [
+      "Modelo",
+      "Chasis",
+      "Conmutación",
+      "IGMP / QoS",
+      "Consumo",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "TP-Link TL-SG105",
+        "Acero + anclaje pared",
+        "10 Gbps",
+        "IGMP v1/v2/v3 + 802.1p",
+        "~2,6 W",
+        "16–22 € / $16–$22"
+      ],
+      [
+        "TP-Link LS1005G",
+        "Plástico compacto",
+        "10 Gbps",
+        "QoS 802.1p",
+        "~2,8 W",
+        "12–16 € / $14–$18"
+      ],
+      [
+        "Netgear GS305",
+        "Metal + anclaje pared",
+        "10 Gbps",
+        "Básico Plug & Play",
+        "~2,3 W",
+        "18–25 € / $18–$24"
+      ],
+      [
+        "Mercusys MS105G",
+        "Plástico mini",
+        "10 Gbps",
+        "Básico Plug & Play",
+        "~2,5 W",
+        "10–14 € / $12–$16"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link TL-SG105",
+      "badge": "🏆 Mejor Valor Global",
+      "bestFor": "Salones con decodificador IPTV y escritorios fijos",
+      "wifiStandard": "Gigabit 10/100/1000 Mbps",
+      "coverageArea": "Mesa o montaje tras mueble",
+      "portsSpec": "5× RJ45 Auto-MDI/MDIX",
+      "priceRange": "16–22 € / $16–$22",
+      "keySpecs": [
+        "Caja de acero con disipación pasiva y ranuras de pared",
+        "IGMP Snooping v1/v2/v3 para flujos multicast IPTV",
+        "Priorización QoS 802.1p / DSCP",
+        "Tramas Jumbo 16 KB y ahorro Green Ethernet"
+      ],
+      "pros": [
+        "Evita microcortes cuando conviven decodificador de TV y PC/consola",
+        "Chasis metálico sólido que no vuelca con cables rígidos",
+        "LEDs diferenciados para velocidad 1000M vs 100M"
+      ],
+      "cons": [
+        "Algo más grande que los modelos plásticos",
+        "Fuente de alimentación externa de 5V/9V según lote"
+      ],
+      "analysis": "Por apenas 4 o 5 euros más que los switches plásticos básicos, el TP-Link TL-SG105 suma dos ventajas decisivas en uso doméstico. Su chasis metálico aporta peso y disipación térmica para encerrarlo detrás del mueble de la tele o atornillarlo bajo el escritorio. Además, integra IGMP Snooping: si conectas un decodificador IPTV (Movistar, Orange u otros operadores) junto a tu consola y PC, filtra el tráfico multicast para que no inunde los puertos restantes ni genere tirones en partidas online. Su matriz de 10 Gbps sostiene 940 Mbps reales por puerto sin latencia añadida.",
+      "queryES": "TP-Link TL-SG105 switch 5 puertos gigabit",
+      "queryUS": "TP-Link TL-SG105 5 Port Gigabit Switch"
+    },
+    {
+      "name": "TP-Link LS1005G",
+      "badge": "💶 Mejor Opción Económica",
+      "bestFor": "Escritorios con PC, portátil y consola sin IPTV",
+      "wifiStandard": "Gigabit 10/100/1000 Mbps",
+      "coverageArea": "Escritorios pequeños",
+      "portsSpec": "5× RJ45 Gigabit con LED integrado",
+      "priceRange": "12–16 € / $14–$18",
+      "keySpecs": [
+        "Carcasa compacta de 90 × 72 × 23 mm",
+        "Arquitectura sin bloqueo de 10 Gbps",
+        "Soporte QoS 802.1p y Jumbo 16 KB",
+        "Sin ventiladores (0 dB reales)"
+      ],
+      "pros": [
+        "Precio muy competitivo bajo los 15 euros",
+        "Tamaño minúsculo fácil de ocultar",
+        "Consumo en reposo cercano a 1 W"
+      ],
+      "cons": [
+        "Plástico ligero que puede deslizarse con cables Cat 6A gruesos",
+        "Sin IGMP Snooping ni ranuras para tornillos"
+      ],
+      "analysis": "El TP-Link LS1005G recorta el coste en envoltorio y metal manteniendo intacto el conmutador Gigabit de 10 Gbps. Resulta ideal para multiplicar la toma de tu habitación entre ordenador, consola y portátil del trabajo con consumo eléctrico mínimo y silencio total. Por su peso ligero, conviene usar latiguillos flexibles o fijarlo con cinta de doble cara si empleas cables Cat 6 rígidos. Revisa siempre que el nombre incluya la 'G' final, ya que el LS1005 estándar solo alcanza 100 Mbps.",
+      "queryES": "TP-Link LS1005G switch 5 puertos gigabit",
+      "queryUS": "TP-Link LS1005G 5 Port Gigabit Switch"
+    },
+    {
+      "name": "Netgear GS305",
+      "badge": "🛡️ Construcción Metálica Duradera",
+      "bestFor": "Funcionamiento continuo 24/7 y cableado trasero ordenado",
+      "wifiStandard": "Gigabit 10/100/1000 Mbps",
+      "coverageArea": "Escritorio o montaje vertical en pared",
+      "portsSpec": "5× RJ45 traseros + LEDs frontales",
+      "priceRange": "18–25 € / $18–$24",
+      "keySpecs": [
+        "Chasis de acero robusto con 3 años de garantía",
+        "Puertos alineados atrás y LEDs limpios al frente",
+        "Capacidad 10 Gbps non-blocking",
+        "Eficiencia energética IEEE 802.3az"
+      ],
+      "pros": [
+        "Excelente fiabilidad térmica en uso ininterrumpido",
+        "Estética limpia sin cables cruzando por delante",
+        "Ranuras inferiores para montaje en pared"
+      ],
+      "cons": [
+        "Algo más caro que el TL-SG105 sin incluir IGMP",
+        "Su adaptador de corriente puede tapar tomas vecinas"
+      ],
+      "analysis": "El Netgear GS305 es un clásico de escritorio diseñado para instalarse y olvidarse de él durante años. Su caja metálica gris oscuro ofrece gran resistencia mecánica y una ergonomía muy práctica: coloca los cinco puertos Gigabit y la alimentación en la trasera para mantener los cables ocultos, dejando al frente únicamente los indicadores LED. Sostiene tráfico sostenido de 940 Mbps entre PC y NAS sin calentarse ni perder paquetes, siendo una apuesta segura en entornos de estudio y teletrabajo.",
+      "queryES": "Netgear GS305 switch 5 puertos gigabit",
+      "queryUS": "Netgear GS305 5 Port Gigabit Switch"
+    },
+    {
+      "name": "Mercusys MS105G",
+      "badge": "💸 El Más Barato Confiable",
+      "bestFor": "Presupuestos mínimos y habitaciones secundarias",
+      "wifiStandard": "Gigabit 10/100/1000 Mbps",
+      "coverageArea": "Escritorio o televisor secundario",
+      "portsSpec": "5× RJ45 Gigabit auto-negociación",
+      "priceRange": "10–14 € / $12–$16",
+      "keySpecs": [
+        "Submarca económica de TP-Link con chip Gigabit",
+        "Tamaño reducido de 105 × 70 × 24,9 mm",
+        "Auto-MDI/MDIX Plug & Play inmediato",
+        "Silencioso y ligero"
+      ],
+      "pros": [
+        "El switch Gigabit más económico de Amazon",
+        "Velocidad real idéntica en navegación y descargas",
+        "Cero configuración requerida"
+      ],
+      "cons": [
+        "Un solo LED verde por puerto (no distingue 100M de 1G)",
+        "Sin IGMP Snooping ni anclaje de pared"
+      ],
+      "analysis": "Mercusys fabrica la gama de acceso de TP-Link, y el MS105G entrega cinco bocas Gigabit reales por poco más de diez euros. Prescinde de carcasa metálica y filtrado multicast, pero cumple perfectamente en cuartos de estudio o junto a un televisor con consola y reproductor multimedia. Al igual que en TP-Link, evita confundirlo con el MS105 sin la 'G'. Como detalle práctico, comprueba la velocidad negociada desde Windows o la consola, ya que sus LEDs no cambian de color entre 100M y 1G.",
+      "queryES": "Mercusys MS105G switch 5 puertos gigabit",
+      "queryUS": "Mercusys MS105G 5 Port Gigabit Switch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-5-puertos-utiles-y-velocidad-real",
+      "heading": "Por qué un switch de 5 puertos da 4 tomas útiles y no divide la fibra",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los cinco puertos recibe obligatoriamente el cable del router o roseta de pared, dejando exactamente cuatro conexiones libres para tus equipos.",
+        "Tampoco parte la velocidad a la mitad: cualquier puerto aprovecha hasta 1.000 Mbps completos, con 10 Gbps de capacidad interna simultánea."
+      ],
+      "callout": {
+        "label": "Evita la trampa 10/100",
+        "text": "Verifica siempre '10/100/1000 Mbps' o 'Gigabit'. Modelos casi idénticos sin la letra G (LS1005, MS105, TL-SF1005D) capan tu fibra a 94 Mbps."
+      }
+    },
+    {
+      "id": "plastico-vs-metal-en-switches-de-escritorio",
+      "heading": "Chasis metálico frente a plástico en switches compactos",
+      "level": 2,
+      "paragraphs": [
+        "Los modelos plásticos pesan menos de 100 gramos y se mueven con facilidad cuando enchufas latiguillos Cat 6 rígidos.",
+        "Las cajas de acero (TL-SG105 y GS305) se mantienen estables, disipan mejor el calor en muebles cerrados e integran ranuras para atornillar en pared."
+      ],
+      "bullets": [
+        "Elige metal si va dentro de un mueble cerrado o colgado bajo la mesa.",
+        "Elige plástico si buscas el precio mínimo sobre una superficie ventilada.",
+        "Si ya ocupas las 4 bocas útiles hoy, valora un switch de 8 puertos por pocos euros más."
+      ]
+    },
+    {
+      "id": "igmp-snooping-para-tv-operadora",
+      "heading": "El papel del IGMP Snooping con decodificadores IPTV",
+      "level": 2,
+      "paragraphs": [
+        "Los decodificadores de televisión por IP emiten tráfico multicast continuo que, en switches sin IGMP Snooping, se replica hacia todos los puertos.",
+        "Un switch económico con IGMP Snooping como el TL-SG105 aísla ese flujo hacia el decodificador, evitando tirones en consolas y ordenadores conectados al mismo tiempo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu switch barato de 5 puertos",
+    "paragraphs": [
+      "Cuenta primero cuántos aparatos conectarás ahora y a corto plazo: un switch de 5 puertos ofrece cuatro salidas reales. Si necesitas enchufar tele, consola, decodificador y reproductor, quedarás al límite y quizá te convenga saltar al formato de 8 puertos.",
+      "Para el salón con televisión de operadora o muebles cerrados, el TP-Link TL-SG105 es la apuesta más sólida por su chasis metálico e IGMP Snooping. Para un escritorio sencillo con PC y consola, el TP-Link LS1005G o el Mercusys MS105G ofrecen idéntico ancho de banda Gigabit por menos dinero.",
+      "Completa la instalación con latiguillos cortos Cat 5e o Cat 6 de cobre puro y verifica en tu ordenador que la tarjeta negocie enlace a 1.0 Gbps."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Pierdo velocidad o aumenta el ping al poner un switch?",
+      "answer": "No. Un switch Gigabit conmuta paquetes por hardware con latencias por debajo de 0,01 ms, totalmente imperceptibles al jugar o descargar a 940 Mbps."
+    },
+    {
+      "question": "¿Puedo conectar un switch a otro switch en cascada?",
+      "answer": "Sí. Solo tienes que llevar un cable Ethernet desde cualquier puerto libre del primer switch hasta el segundo; ambos seguirán funcionando a velocidad Gigabit automáticamente."
+    },
+    {
+      "question": "¿Hace falta configurar algo o abrir puertos?",
+      "answer": "Nada. Son switches Plug & Play no gestionables; el router principal seguirá asignando IPs por DHCP y gestionando el NAT exactamente igual."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

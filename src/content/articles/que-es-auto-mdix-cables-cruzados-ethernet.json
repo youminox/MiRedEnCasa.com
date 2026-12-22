@@ -1,0 +1,154 @@
+{
+  "id": 285,
+  "slug": "que-es-auto-mdix-cables-cruzados-ethernet",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "switches-red-local",
+  "title": "Qué es Auto-MDI/MDIX y por qué ya no necesitas cables cruzados",
+  "metaDescription": "Explicamos cómo los switches y tarjetas Gigabit detectan automáticamente los pares de transmisión y recepción para que cualquier cable directo T568B funcione.",
+  "primaryKeyword": "que es auto mdi mdix cable cruzado",
+  "secondaryKeywords": [
+    "que es auto mdi mdix cable cruzado amazon",
+    "que es auto mdi mdix cable cruzado espana latinoamerica",
+    "tp-link tl-sg108",
+    "cable matters cat 6a"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver que es auto mdi mdix cable cruzado paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG108",
+    "Cable Matters Cat 6A"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "IEEE 802.3ab / 1000BASE-T",
+    "coverageArea": "Enlaces Ethernet hasta 100 m",
+    "portsSpec": "MDI / MDI-X automático en RJ45",
+    "keyAlert": "Gigabit exige los 4 pares; evita cables cruzados antiguos de 2 pares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 965,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Auto-MDI/MDIX es la función electrónica que permite a un puerto Ethernet detectar automáticamente qué pares del cable transmiten datos (TX) y cuáles los reciben (RX), invirtiendo sus conexiones internas si hace falta. Gracias a esta tecnología, integrada de serie en switches y tarjetas Gigabit como el TP-Link TL-SG108, puedes unir dos ordenadores o dos switches usando un latiguillo directo T568B sin fabricar ni comprar cables cruzados.",
+  "sections": [
+    {
+      "id": "diferencia-mdi-mdix-en-ethernet",
+      "heading": "Qué significan MDI y MDI-X en un puerto RJ45",
+      "level": 2,
+      "paragraphs": [
+        "En los antiguos enlaces Fast Ethernet 10BASE-T y 100BASE-TX solo se usaban cuatro de los ocho hilos del conector RJ45: el par de pines 1-2 y el par 3-6. Los equipos terminales (PC, impresora de red o puerto WAN de un router) usaban una interfaz MDI que transmitía por 1-2 y recibía por 3-6. Los hubs y switches clásicos usaban MDI-X, con el cruce hecho internamente para recibir por 1-2 y transmitir por 3-6.",
+        "Al unir un PC (MDI) con un switch (MDI-X) mediante un cable directo T568B, transmisor y receptor coincidían. El fallo aparecía al conectar dos equipos iguales entre sí —PC con PC o switch con switch—: ambos transmitían por el mismo par de cobre y el enlace quedaba sin señal, obligando a crimpar un cable cruzado T568A en un extremo y T568B en el otro."
+      ],
+      "bullets": [
+        "Puerto MDI (PC, consola, tarjeta de red): TX en pines 1-2 y RX en pines 3-6.",
+        "Puerto MDI-X (switch clásico, hub): RX en pines 1-2 y TX en pines 3-6.",
+        "Cable directo (T568B a T568B): conexión pin a pin estándar para redes actuales."
+      ]
+    },
+    {
+      "id": "como-funciona-auto-mdix-en-la-capa-fisica",
+      "heading": "Cómo negocia Auto-MDI/MDIX los pares en milisegundos",
+      "level": 2,
+      "paragraphs": [
+        "Auto-MDI/MDIX, estandarizado dentro de IEEE 802.3ab para Gigabit Ethernet, sustituye el cruce físico de cables por una matriz electrónica integrada en el transceptor PHY de la tarjeta o del switch.",
+        "Cuando conectas un latiguillo como un Cable Matters Cat 6A entre dos puertos, ambos chips PHY ejecutan un algoritmo pseudoaleatorio de detección durante la autonegociación. Cada puerto alterna entre modo MDI y MDI-X enviando pulsos rápidos de enlace (FLP) hasta detectar respuesta válida en el par opuesto. En menos de medio segundo, un extremo se fija como MDI y el otro como MDI-X. Basta con que uno de los dos equipos soporte Auto-MDI/MDIX para que un cable directo funcione."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "En Gigabit Ethernet (1000BASE-T) los cuatro pares transmiten y reciben de forma simultánea y bidireccional mediante cancelación de eco, por lo que el estándar exige detección automática de polaridad y Auto-MDI/MDIX."
+      }
+    },
+    {
+      "id": "comparativa-cables-directos-vs-cruzados",
+      "heading": "Cable directo T568B frente a cable cruzado: compatibilidad real",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las tiendas siguen vendiendo latiguillos crossover para equipos industriales heredados, en cualquier hogar u oficina actual el cable directo T568B en ambos extremos es la única opción recomendable:"
+      ],
+      "table": {
+        "caption": "Comportamiento entre cable directo T568B y cable cruzado según el hardware",
+        "headers": [
+          "Escenario",
+          "Cable directo (T568B)",
+          "Cable cruzado (T568A-T568B)",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Router a switch Gigabit (ej. TP-Link TL-SG108)",
+            "1 Gbps sin problemas",
+            "Solo si cruza los 4 pares",
+            "Usar cable directo"
+          ],
+          [
+            "PC a otro PC moderno (sin switch)",
+            "Funciona por Auto-MDI/MDIX",
+            "Funciona si es de 4 pares",
+            "Cable directo estándar"
+          ],
+          [
+            "Switch Gigabit a switch 10/100 antiguo",
+            "El switch nuevo se cruza solo",
+            "Funciona",
+            "Cable directo funciona"
+          ],
+          [
+            "Dos switches 10/100 sin Auto-MDIX",
+            "No enlaza sin puerto Uplink",
+            "Obligatorio para enlazar",
+            "Renovar hardware obsoleto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-sigue-fallando-y-peligro-cables-viejos",
+      "heading": "Cuándo falla la detección y por qué evitar cables cruzados viejos",
+      "level": 2,
+      "paragraphs": [
+        "Existen dos situaciones prácticas donde Auto-MDI/MDIX falla o recorta la velocidad. La primera ocurre si fuerzas manualmente '100 Mbps Full Duplex' o '1 Gbps' en las propiedades del adaptador de red en Windows o Linux: desactivar la autonegociación congela también el cruce automático en muchos controladores Realtek o Intel antiguos.",
+        "La segunda trampa consiste en reutilizar un cable cruzado antiguo guardado en un cajón. Muchos cables crossover de la época 100BASE-TX solo cruzaban los pares 1-2 y 3-6, dejando los hilos 4-5 y 7-8 sin cruzar o desconectados. Al enchufarlo en un switch Gigabit como el TP-Link TL-SG108, la negociación Gigabit falla o cae a 100 Mbps."
+      ],
+      "bullets": [
+        "Mantén 'Velocidad y dúplex' del sistema operativo en 'Negociación automática'.",
+        "Comprueba que los 8 hilos lleguen al fondo del conector RJ45.",
+        "Si el LED del switch queda en ámbar (100 Mbps), sustituye el latiguillo por un Cable Matters Cat 6A nuevo."
+      ]
+    },
+    {
+      "id": "hardware-recomendado-para-renovar-enlaces",
+      "heading": "Qué hardware usar para olvidarte de los cables cruzados",
+      "level": 2,
+      "paragraphs": [
+        "Si todavía conservas un hub o switch antiguo sin Auto-MDI/MDIX que exige cables cruzados o puertos Uplink, la solución más limpia es sustituirlo por un switch Gigabit metálico como el TP-Link TL-SG108. Por unos 20 euros/dólares ofrece 8 puertos con Auto-MDI/MDIX, soporte de tramas Jumbo y conmutación sin ventiladores.",
+        "Combínalo siempre con latiguillos premoldeados de cobre puro T568B en ambas puntas, como los Cable Matters Cat 6A, para asegurar enlaces Gigabit y 10G estables entre routers, ordenadores, consolas y servidores NAS."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar dos ordenadores directamente con un cable Ethernet normal sin switch?",
+      "answer": "Sí. Si al menos uno de los PCs tiene tarjeta Gigabit o Fast Ethernet con Auto-MDI/MDIX (casi cualquiera fabricado desde 2006), un cable directo T568B establecerá enlace al instante. Solo deberás asignar IPs manuales en el mismo rango (por ejemplo 192.168.50.1 y 192.168.50.2) si no hay servidor DHCP."
+    },
+    {
+      "question": "¿Un cable cruzado antiguo funciona en un switch Gigabit moderno?",
+      "answer": "Si cruza los cuatro pares según la norma Gigabit, Auto-MDI/MDIX lo revertirá y funcionará a 1 Gbps. Sin embargo, si es un cable cruzado viejo de solo dos pares (1-2 y 3-6), limitará la conexión a 100 Mbps o impedirá el enlace."
+    },
+    {
+      "question": "¿Auto-MDI/MDIX sigue funcionando en redes de 2.5 Gbps y 10 Gbps?",
+      "answer": "Sí. Los estándares Multi-Gigabit (2.5GBASE-T, 5GBASE-T) y 10GBASE-T incluyen de forma obligatoria detección de polaridad y cruce automático dentro de su secuencia física, así que los cables directos Cat 6 y Cat 6A sirven en cualquier dirección."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "id": 261,
+  "slug": "ubiquiti-unifi-flex-mini-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "switches-red-local",
+  "title": "Ubiquiti UniFi Flex Mini: análisis del mini switch USB-C/PoE",
+  "metaDescription": "Evaluamos el diminuto UniFi Flex Mini (y su versión 2.5G): alimentable por USB-C o por PoE desde el switch principal, VLANs limpias y precio muy ajustado.",
+  "primaryKeyword": "ubiquiti unifi flex mini analisis",
+  "secondaryKeywords": [
+    "ubiquiti unifi flex mini analisis amazon",
+    "ubiquiti unifi flex mini analisis espana latinoamerica",
+    "ubiquiti unifi flex mini",
+    "ubiquiti flex mini 2.5g"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para ubiquiti unifi flex mini analisis con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Ubiquiti UniFi Flex Mini",
+    "Ubiquiti Flex Mini 2.5G",
+    "TP-Link TL-SG105E",
+    "TP-Link TL-SG105"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Switch Layer 2 Gigabit",
+    "coverageArea": "5 puertos RJ45 10/100/1000 Mbps",
+    "portsSpec": "PoE In (Puerto 1) o USB-C 5V/1A",
+    "keyAlert": "Sin LACP, STP ni PoE Out; gestión exclusiva desde UniFi Network"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Ubiquiti UniFi Flex Mini (USW-Flex-Mini) es el switch gestionable de 5 puertos más práctico para escritorios y muebles de televisor gracias a su tamaño diminuto y doble alimentación por PoE (puerto 1) o USB-C. Permite asignar VLANs limpias desde UniFi Network por unos 30–39 €, aunque recorta funciones como LACP, STP y salidas PoE.",
+  "comparisonTable": {
+    "caption": "Ubiquiti UniFi Flex Mini frente a su versión 2.5G y switches compactos TP-Link",
+    "headers": [
+      "Modelo",
+      "Puertos",
+      "Alimentación",
+      "Gestión / VLANs",
+      "Chasis",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Ubiquiti UniFi Flex Mini",
+        "5× GbE RJ45",
+        "PoE In o USB-C",
+        "UniFi Network (VLAN)",
+        "Policarbonato",
+        "30–39 € / $29–$39"
+      ],
+      [
+        "Ubiquiti Flex Mini 2.5G",
+        "5× 2.5GbE RJ45",
+        "PoE In o USB-C",
+        "UniFi (VLAN + RSTP)",
+        "Policarbonato",
+        "52–65 € / $49–$59"
+      ],
+      [
+        "TP-Link TL-SG105E",
+        "5× GbE RJ45",
+        "Fuente DC 5V",
+        "Web Easy Smart (VLAN)",
+        "Acero metálico",
+        "20–26 € / $20–$25"
+      ],
+      [
+        "TP-Link TL-SG105",
+        "5× GbE RJ45",
+        "Fuente DC 5V",
+        "No gestionable",
+        "Acero metálico",
+        "14–18 € / $14–$18"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ubiquiti UniFi Flex Mini",
+      "badge": "🏆 Modelo Analizado",
+      "bestFor": "Usuarios UniFi que necesitan más tomas en escritorio o salón sin enchufes extra",
+      "wifiStandard": "Conmutación Layer 2 (10 Gbps totales)",
+      "coverageArea": "Escritorio, mueble TV o caja de registro",
+      "portsSpec": "5× Gigabit (Puerto 1 PoE In 802.3af/at) + USB-C",
+      "priceRange": "30–39 € / $29–$39",
+      "keySpecs": [
+        "Consumo ultrabajo de 2,5 W vía PoE o USB-C",
+        "Medidas mínimas: 107 × 70 × 21 mm (150 g)",
+        "VLANs por puerto, port isolation y mirroring",
+        "Incluye adaptador USB-C en la caja individual"
+      ],
+      "pros": [
+        "Se alimenta desde el switch PoE central con un solo cable",
+        "Precio muy ajustado dentro del ecosistema UniFi",
+        "Silencioso (0 dB) y apenas genera calor"
+      ],
+      "cons": [
+        "Sin interfaz web local: exige controlador UniFi",
+        "Sin LACP, sin STP/RSTP ni salidas PoE"
+      ],
+      "analysis": "El Ubiquiti UniFi Flex Mini resuelve con limpieza la falta de rosetas tras el televisor o bajo la mesa de trabajo. Al admitir entrada PoE 802.3af/at en el puerto 1 y consumir apenas 2,5 W, arranca con el mismo cable que llega del cuadro sin ocupar un enchufe; si no tienes PoE, usa USB-C (con cargador incluido en el paquete individual). Conmuta los 5 puertos a velocidad Gigabit completa (~940 Mbps por flujo), pero su silicio económico recorta funciones avanzadas: no soporta agregación LACP, protocolo STP/RSTP ni perfiles personalizados complejos de VLANs.",
+      "queryES": "Ubiquiti UniFi Flex Mini",
+      "queryUS": "Ubiquiti UniFi Flex Mini"
+    },
+    {
+      "name": "Ubiquiti Flex Mini 2.5G",
+      "badge": "🚀 Salto a 2.5 Gbps",
+      "bestFor": "Redes UniFi con NAS rápido, placas 2.5GbE o fibra superior a 1 Gbps",
+      "wifiStandard": "Conmutación Layer 2 2.5GbE (25 Gbps)",
+      "coverageArea": "Escritorios de trabajo y homelabs rápidos",
+      "portsSpec": "5× 2.5GbE RJ45 (PoE In 802.3af) + USB-C",
+      "priceRange": "52–65 € / $49–$59",
+      "keySpecs": [
+        "Cinco puertos multigigabit (2.5G / 1G / 100M)",
+        "Añade soporte RSTP/STP frente a bucles",
+        "Consumo máximo de 5 W por PoE o USB-C",
+        "Formato compacto de 117 × 90 × 21 mm"
+      ],
+      "pros": [
+        "Multiplica por 2,5 el ancho de banda por poco dinero más",
+        "Corrige la ausencia de STP del modelo original",
+        "Mantiene alimentación flexible por PoE o USB-C"
+      ],
+      "cons": [
+        "Chasis plástico sin salidas PoE hacia otros equipos",
+        "Algo más ancho que el Flex Mini original"
+      ],
+      "analysis": "El Ubiquiti Flex Mini 2.5G es la evolución directa del modelo clásico para redes actuales. Por unos 22 € extra ofrece cinco puertos de 2.5 Gbps capaces de mover 280 MB/s hacia un NAS o aprovechar fibras de 2 Gbps sin añadir tamaño ni ventiladores. Además de la velocidad, incorpora soporte STP/RSTP para evitar bucles accidentales si alguien conecta dos cables por error, manteniendo la doble alimentación PoE 802.3af o USB-C.",
+      "queryES": "Ubiquiti Flex Mini 2.5G",
+      "queryUS": "Ubiquiti Flex Mini 2.5G"
+    },
+    {
+      "name": "TP-Link TL-SG105E",
+      "badge": "💶 Gestionable Sin Controlador",
+      "bestFor": "Quien necesita VLANs 802.1Q o IGMP Snooping fuera del ecosistema UniFi",
+      "wifiStandard": "Switch Easy Smart Gigabit (10 Gbps)",
+      "coverageArea": "Redes mixtas con routers de operadora",
+      "portsSpec": "5× Gigabit RJ45 + entrada DC 5V",
+      "priceRange": "20–26 € / $20–$25",
+      "keySpecs": [
+        "Interfaz web integrada sin servidores externos",
+        "VLAN 802.1Q, QoS por puerto e IGMP Snooping",
+        "Carcasa metálica resistente con anclaje a pared",
+        "Comprobación básica de integridad de cable"
+      ],
+      "pros": [
+        "Más barato y construido en acero macizo",
+        "Gestión directa desde navegador sin controlador",
+        "IGMP Snooping ideal para decodificadores IPTV"
+      ],
+      "cons": [
+        "No admite alimentación PoE (requiere enchufe)",
+        "Interfaz sencilla y gestión aislada por equipo"
+      ],
+      "analysis": "El TP-Link TL-SG105E es la opción lógica si no utilizas controladores UniFi pero necesitas segmentar tráfico con VLANs o aislar decodificadores IPTV mediante IGMP Snooping. Su caja de acero disipa mejor el calor y se configura en dos minutos desde cualquier navegador web sin instalar software adicional, a costa de perder la alimentación PoE y el mapa unificado de UniFi.",
+      "queryES": "TP-Link TL-SG105E",
+      "queryUS": "TP-Link TL-SG105E"
+    },
+    {
+      "name": "TP-Link TL-SG105",
+      "badge": "🔌 Máxima Sencillez Plug & Play",
+      "bestFor": "Ampliar bocas Ethernet en casa sin tocar configuraciones ni VLANs",
+      "wifiStandard": "Switch no gestionable Gigabit (10 Gbps)",
+      "coverageArea": "Salones, consolas y escritorios simples",
+      "portsSpec": "5× Gigabit RJ45 + entrada DC 5V",
+      "priceRange": "14–18 € / $14–$18",
+      "keySpecs": [
+        "Enchufar y funcionar sin dirección IP ni ajustes",
+        "Chasis metálico compacto de 100 × 98 mm",
+        "Ahorro energético automático por puerto",
+        "Auto-negociación MDI/MDIX en todas las bocas"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el Flex Mini",
+        "Cero mantenimiento ni fallos de configuración",
+        "Construcción metálica muy duradera"
+      ],
+      "cons": [
+        "Sin VLANs, estadísticas ni aislamiento de puertos",
+        "Depende obligatoriamente de toma eléctrica"
+      ],
+      "analysis": "Si en tu casa no segmentas dispositivos por VLAN ni usas UniFi Network, el TP-Link TL-SG105 metálico ofrece exactamente la misma velocidad Gigabit por unos 15 €. No tiene visibilidad en mapa ni PoE, pero es indestructible y evita pagar por funciones de gestión que no vas a usar.",
+      "queryES": "TP-Link TL-SG105",
+      "queryUS": "TP-Link TL-SG105"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alimentacion-poe-usbc-y-tamano",
+      "heading": "Alimentación híbrida PoE/USB-C y diseño de bolsillo",
+      "level": 2,
+      "paragraphs": [
+        "Con 107 × 70 × 21 mm y 150 gramos, el Ubiquiti UniFi Flex Mini cabe oculto detrás de un televisor colgado o en una canaleta de escritorio. Su mayor baza es la alimentación dual: recibe energía por el puerto 1 desde cualquier switch PoE 802.3af/at consumiendo 2,5 W, o mediante USB-C con el cargador de 5V/1A incluido en la caja individual.",
+        "Ojo al comprar el paquete de tres unidades (3-pack): Ubiquiti lo comercializa sin adaptadores USB-C pensando en instalaciones alimentadas íntegramente por PoE."
+      ],
+      "bullets": [
+        "LEDs frontales de actividad apagables por completo desde el panel UniFi.",
+        "Los puertos 2 al 5 son solo de datos: no alimentan cámaras ni puntos de acceso."
+      ]
+    },
+    {
+      "id": "gestion-unifi-y-recortes-tecnicos",
+      "heading": "Gestión en UniFi Network, VLANs y recortes técnicos clave",
+      "level": 2,
+      "paragraphs": [
+        "Una vez adoptado en UniFi Network Controller, permite ver la topología de equipos conectados, tráfico por puerto y asignar una VLAN nativa por boca (muy útil para aislar consolas o Smart TVs) o bloquear puertos sin uso.",
+        "Conviene conocer sus límites de silicio: no admite perfiles de VLAN personalizadas combinadas (Custom Port Profiles), ni agregación LACP, ni Spanning Tree (STP/RSTP). Evita crear bucles físicos y no lo uses como switch troncal de laboratorio."
+      ],
+      "callout": {
+        "label": "Aviso de Compatibilidad",
+        "text": "Si necesitas STP contra bucles o pasar solo ciertas VLANs etiquetadas hacia otro switch, elige el nuevo Flex Mini 2.5G o un UniFi Lite 8 PoE."
+      }
+    },
+    {
+      "id": "flex-mini-vs-flex-mini-25g",
+      "heading": "¿Flex Mini Gigabit o saltar directamente al Flex Mini 2.5G?",
+      "level": 2,
+      "paragraphs": [
+        "El modelo Gigabit original sigue teniendo sentido tras el televisor para Smart TVs (casi todas con puerto de 100 Mbps), consolas o impresoras donde 1 Gbps sobra y prima gastar lo mínimo.",
+        "En un escritorio con ordenador moderno, Mac o copias contra un NAS rápido, el Flex Mini 2.5G aporta 2,5 veces más ancho de banda y añade protección RSTP por apenas 20–25 € adicionales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre el UniFi Flex Mini y sus alternativas",
+    "paragraphs": [
+      "Lo primero es confirmar si usas controlador UniFi Network en casa. Si tienes puntos de acceso o router UniFi, el Flex Mini se integra en segundos y ordena toda tu topología; sin controlador UniFi, perderás las VLANs y estadísticas y te convendrá más un TP-Link TL-SG105E gestionable por web.",
+      "Revisa también si necesitas enviar energía PoE hacia otro aparato. El Flex Mini solo recibe PoE por el puerto 1 para funcionar él mismo, pero no entrega energía en las cuatro bocas restantes; si buscas alimentar un AP o cámara desde el escritorio necesitarás el UniFi Switch Flex (USW-Flex).",
+      "Por último, decide la velocidad pensando a cinco años: si es para streaming y consola, el Flex Mini Gigabit ahorra dinero; si vas a mover archivos pesados hacia un NAS o fibra multigigabit, apuesta por el Flex Mini 2.5G."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona el UniFi Flex Mini sin controlador UniFi instalado?",
+      "answer": "Sí funciona como switch Gigabit básico Plug & Play nada más conectarlo, repartiendo red en tu subred principal. Sin embargo, carece de interfaz web propia, por lo que necesitarás UniFi Network Server o una consola UniFi para configurar VLANs, actualizar firmware o apagar LEDs."
+    },
+    {
+      "question": "¿Puede alimentar puntos de acceso o cámaras por PoE?",
+      "answer": "No. El puerto 1 admite entrada PoE (PoE In 802.3af/at) para alimentar el propio switch prescindiendo del USB-C, pero los puertos 2 al 5 son únicamente de datos sin salida eléctrica."
+    },
+    {
+      "question": "¿Incluye el cargador USB-C dentro de la caja?",
+      "answer": "La unidad suelta (1-pack) sí incluye el adaptador de corriente USB-C de 5V/1A. En cambio, el pack de tres unidades (3-pack) se vende sin cargadores porque está pensado para alimentarse desde switches PoE."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

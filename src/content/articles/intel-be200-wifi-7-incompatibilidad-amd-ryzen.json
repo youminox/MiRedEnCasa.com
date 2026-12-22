@@ -1,0 +1,167 @@
+{
+  "id": 142,
+  "slug": "intel-be200-wifi-7-incompatibilidad-amd-ryzen",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "adaptadores-tarjetas-red",
+  "title": "Incompatibilidad de Intel WiFi 7 BE200 con placas AMD Ryzen",
+  "metaDescription": "Aclaramos por qué muchos equipos AMD AM4/AM5 no arrancan o no detectan el chip Intel BE200 y qué alternativas WiFi 7 (Qualcomm/MediaTek) sí funcionan.",
+  "primaryKeyword": "intel be200 incompatible amd ryzen",
+  "secondaryKeywords": [
+    "intel be200 incompatible amd ryzen amazon",
+    "intel be200 incompatible amd ryzen espana latinoamerica",
+    "intel ax210 wifi 6e m.2",
+    "qualcomm qcncm865 wifi 7"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver intel be200 incompatible amd ryzen paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Intel AX210 WiFi 6E M.2",
+    "Qualcomm QCNCM865 WiFi 7"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 7 M.2 (BE200 vs QCNCM865)",
+    "coverageArea": "Placas AMD AM4 / AM5 y Portátiles",
+    "portsSpec": "M.2 2230 Key E (PCIe + USB)",
+    "keyAlert": "Intel BE200 provoca fallos de POST o error Código 10 en la mayoría de Ryzen."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1090,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El módulo WiFi 7 Intel BE200 es oficialmente incompatible con sistemas AMD Ryzen, provocando en la mayoría de placas AM4, AM5 y portátiles AMD que el ordenador no supere el arranque (POST), entre en bucle de reinicios o no detecte la tarjeta en Windows. Aunque usa interfaz PCIe física, su gestión de energía depende de chipsets Intel; para añadir WiFi 7 a un PC AMD elige un módulo Qualcomm QCNCM865 o MediaTek MT7925/MT7927, o bien la Intel AX210 si te basta WiFi 6E.",
+  "sections": [
+    {
+      "id": "sintomas-reales-intel-be200-en-amd",
+      "heading": "Síntomas reales al pinchar una Intel BE200 en un equipo AMD Ryzen",
+      "level": 2,
+      "paragraphs": [
+        "Quienes actualizan un portátil o sobremesa Ryzen a WiFi 7 suelen comprar la tarjeta M.2 Intel BE200NGW por su bajo precio pensando que funcionará igual que la Intel AX210. Sin embargo, al pincharla en plataformas AMD el comportamiento cambia por completo.",
+        "En placas AM4 (B450, B550, X570), gran parte de las AM5 y portátiles Ryzen 5000–8000, el fallo ocurre antes de cargar Windows: la pantalla queda en negro en el POST con el LED de diagnóstico fijo en VGA o BOOT. En los pocos equipos donde arranca, funciona el Bluetooth por USB pero el WiFi desaparece o marca error Código 10/43."
+      ],
+      "bullets": [
+        "Bloqueo total de POST (pantalla negra) nada más insertar el módulo M.2 o la tarjeta PCIe x1 basada en BE200.",
+        "Desaparición del adaptador al salir de suspensión o pantallazos azules (BSOD) al activar el ahorro de energía PCIe.",
+        "Bluetooth operativo (vía pines USB del zócalo M.2) mientras la interfaz WiFi PCIe permanece invisible."
+      ]
+    },
+    {
+      "id": "por-que-intel-be200-no-funciona-en-amd",
+      "heading": "Por qué ocurre el bloqueo técnico: PCIe estándar en el papel, bloqueo en BIOS",
+      "level": 2,
+      "paragraphs": [
+        "Conviene distinguir entre la Intel BE201 (que usa interfaz propietaria CNVio2/CNVio3 exclusiva de CPU Intel) y la Intel BE200, que sobre el papel utiliza buses estándar PCIe para WiFi y USB para Bluetooth. ¿Por qué falla entonces si no es CNVio?",
+        "El conflicto nace en la negociación de los estados de energía PCIe (ASPM), las señales de reloj y la inicialización ACPI entre la BE200 y el controlador raíz PCIe de AMD. Intel especifica que la BE200 no soporta plataformas AMD; aunque algunas placas AM5 recibieron parches parciales de BIOS AGESA para lograr arrancar, la estabilidad sigue sin estar garantizada."
+      ],
+      "callout": {
+        "label": "Cuidado con las tarjetas PCIe genéricas de Amazon",
+        "text": "Muchas tarjetas WiFi 7 PCIe x1 con disipador llamativo de Amazon montan internamente una Intel BE200 sobre un adaptador M.2-a-PCIe. Si tienes procesador AMD Ryzen, revisa la letra pequeña: suelen indicar 'Solo compatible con Intel'."
+      }
+    },
+    {
+      "id": "alternativas-wifi-7-y-6e-compatibles-amd",
+      "heading": "Alternativas WiFi 7 y WiFi 6E que sí funcionan al 100% en AMD Ryzen",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar devoluciones y pantallas negras, existen tres chipsets inalámbricos M.2 Key E (o tarjetas PCIe basadas en ellos) totalmente estables con procesadores AMD en Windows 11 y Linux.",
+        "La referencia directa para WiFi 7 real de 320 MHz y MLO en AMD es el Qualcomm FastConnect 7800 (QCNCM865), usado en tarjetas como la MSI Herald-BE NCM865. Como alternativa de fábrica en placas X670E y X870 destaca el MediaTek MT7925/MT7927. Y si aún usas router WiFi 6 o 6E, la Intel AX210 sigue siendo la mejor compra."
+      ],
+      "table": {
+        "caption": "Compatibilidad de módulos WiFi M.2 2230 en plataformas AMD Ryzen (AM4 / AM5)",
+        "headers": [
+          "Chipset / Modelo",
+          "Estándar WiFi",
+          "Ancho máx. 6 GHz",
+          "Compatibilidad AMD Ryzen",
+          "Sistema recomendado"
+        ],
+        "rows": [
+          [
+            "Intel BE200",
+            "WiFi 7 + BT 5.4",
+            "320 MHz",
+            "Incompatible / Muy problemática",
+            "Solo plataformas Intel"
+          ],
+          [
+            "Intel BE201",
+            "WiFi 7 (CNVio)",
+            "320 MHz",
+            "Incompatible por hardware",
+            "Solo Intel Core recientes"
+          ],
+          [
+            "Qualcomm QCNCM865",
+            "WiFi 7 + BT 5.3/5.4",
+            "320 MHz",
+            "Totalmente compatible",
+            "Windows 11 24H2+ / Linux 6.9+"
+          ],
+          [
+            "MediaTek MT7925 / MT7927",
+            "WiFi 7 + BT 5.4",
+            "160 / 320 MHz",
+            "Totalmente compatible",
+            "Windows 11 24H2+ / Linux reciente"
+          ],
+          [
+            "Intel AX210",
+            "WiFi 6E + BT 5.3",
+            "160 MHz",
+            "Totalmente compatible",
+            "Windows 10 / 11 / Linux"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "requisitos-sistema-operativo-y-m2-key-e",
+      "heading": "Requisitos clave antes de instalar Qualcomm QCNCM865 o Intel AX210",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir un reemplazo compatible conviene comprobar dos requisitos de sistema y ranura física que suelen pasarse por alto.",
+        "Primero, WiFi 7 completo (banda de 6 GHz a 320 MHz y Multi-Link Operation) exige Windows 11 versión 24H2 o superior; Windows 10 no habilita la banda de 6 GHz en ningún chip. Segundo, confirma que tu placa o portátil tenga zócalo M.2 Key E o A+E (no Key M de SSD NVMe), o usa una tarjeta PCIe x1 con cable USB interno de 9 pines para el Bluetooth."
+      ],
+      "bullets": [
+        "En portátiles antiguos (Lenovo, HP), verifica que la BIOS no imponga lista blanca (whitelist) de tarjetas WiFi autorizadas.",
+        "Descarga los drivers de Qualcomm o MediaTek antes de desmontar la tarjeta vieja si no dispones de cable Ethernet tras el cambio.",
+        "Encaja los minúsculos conectores IPEX4/MHF4 de antena en vertical para no doblar el pin central."
+      ]
+    },
+    {
+      "id": "decision-practica-segun-tu-router",
+      "heading": "Qué tarjeta comprar según tu router y placa base AMD",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un router WiFi 7 tribanda con banda de 6 GHz y buscas velocidades multi-gigabit en tu AMD Ryzen bajo Windows 11 24H2, elige directamente una tarjeta con Qualcomm QCNCM865 (como la MSI Herald-BE o módulo M.2 equivalente) para disfrutar de 320 MHz nativos sin bloqueos.",
+        "Si tu router es WiFi 6, 6E o WiFi 7 básico sin 6 GHz, pagar el doble por WiFi 7 no aporta mejoras reales. La Intel AX210 WiFi 6E M.2 ronda los 20–25 €, funciona de maravilla en placas AM4/AM5 tanto en Windows 10 como 11 y negocia hasta 2.402 Mbps teóricos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona la Intel BE200 en AMD si actualizo la BIOS de mi placa AM5?",
+      "answer": "En algunos modelos concretos de placas AM5 con BIOS AGESA recientes el PC supera el POST y arranca con la BE200, pero sigue sin ser una combinación validada por Intel. Suelen reportarse desapariciones del módulo tras suspensiones o actualizaciones, por lo que es mucho más seguro elegir Qualcomm QCNCM865."
+    },
+    {
+      "question": "¿La Intel AX210 también es incompatible con AMD Ryzen?",
+      "answer": "No. La Intel AX210 (WiFi 6E) es totalmente compatible con procesadores y placas AMD Ryzen AM4 y AM5 porque usa PCIe estándar sin el bloqueo de plataforma de la BE200. Las que debes evitar en AMD de generaciones previas son las Intel AX201, AX211 y AX411 por usar interfaz propietaria CNVio2."
+    },
+    {
+      "question": "¿Puedo usar WiFi 7 con Qualcomm QCNCM865 en Windows 10?",
+      "answer": "No de forma completa. Microsoft limitó el soporte oficial de WiFi 7 (y la banda de 6 GHz de WiFi 6E) a Windows 11, siendo necesaria la compilación Windows 11 24H2 o superior para usar canales de 320 MHz y Multi-Link Operation. En Windows 10 te conviene una tarjeta WiFi 6 o Linux moderno."
+    }
+  ],
+  "relatedSlugs": [
+    "tarjeta-wifi-pcie-vs-adaptador-wifi-usb",
+    "por-que-pc-wifi-va-mas-lento-que-movil",
+    "saber-si-tarjeta-red-pc-es-gigabit-o-25g",
+    "mejores-cables-ethernet-rj45-cobre-puro"
+  ]
+}

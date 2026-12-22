@@ -1,0 +1,254 @@
+{
+  "id": 179,
+  "slug": "tp-link-re505x-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "repetidores-plc",
+  "title": "TP-Link RE505X (AX1500): análisis del repetidor WiFi 6",
+  "metaDescription": "Evaluamos el TP-Link RE505X: rendimiento real en 5 GHz y 2.4 GHz, antenas externas orientables, puerto Gigabit y para qué tarifa de internet basta.",
+  "primaryKeyword": "tp-link re505x opiniones",
+  "secondaryKeywords": [
+    "tp-link re505x opiniones amazon",
+    "tp-link re505x opiniones espana latinoamerica",
+    "tp-link re505x",
+    "tp-link re700x"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para tp-link re505x opiniones con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link RE505X",
+    "TP-Link RE700X",
+    "TP-Link RE305",
+    "Mercusys ME60X"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 AX1500 (5 GHz 1201 + 2.4 GHz 300 Mbps)",
+    "coverageArea": "Ampliación de 1–3 habitaciones (~80–110 m²)",
+    "portsSpec": "1× Ethernet Gigabit (1000 Mbps)",
+    "keyAlert": "Solo la banda de 5 GHz es WiFi 6 (la de 2.4 GHz es WiFi 4 N300); enchúfalo a mitad de camino, nunca donde ya no hay señal."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1281,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TP-Link RE505X es un repetidor WiFi 6 AX1500 fiable para pisos medianos con fibra hasta 300–500 Mbps, destacando por sus dos antenas externas orientables, puerto Gigabit, soporte OneMesh/EasyMesh y modo Punto de Acceso. Ten presente que su banda de 2.4 GHz sigue siendo WiFi 4 (300 Mbps) y en repetidor puro divide el caudal a la mitad: si tienes 1 Gbps, conviene subir al RE700X.",
+  "comparisonTable": {
+    "caption": "TP-Link RE505X frente a sus principales alternativas en Amazon",
+    "headers": [
+      "Modelo",
+      "Clase WiFi",
+      "5 GHz / 2.4 GHz",
+      "Puerto Ethernet",
+      "Malla",
+      "Fibra ideal"
+    ],
+    "rows": [
+      [
+        "TP-Link RE505X",
+        "AX1500",
+        "1201 / 300 Mbps",
+        "1× Gigabit",
+        "OneMesh / EasyMesh",
+        "Hasta 500 Mbps"
+      ],
+      [
+        "TP-Link RE700X",
+        "AX3000",
+        "2402 / 574 Mbps",
+        "1× Gigabit",
+        "OneMesh / EasyMesh",
+        "Hasta 1 Gbps"
+      ],
+      [
+        "TP-Link RE305",
+        "AC1200",
+        "867 / 300 Mbps",
+        "1× 100 Mbps",
+        "OneMesh",
+        "Hasta 100 Mbps"
+      ],
+      [
+        "Mercusys ME60X",
+        "AX1500",
+        "1201 / 300 Mbps",
+        "1× Gigabit",
+        "EasyMesh",
+        "Hasta 500 Mbps"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link RE505X",
+      "badge": "🏆 Protagonista Analizado",
+      "bestFor": "Ampliar el WiFi a un dormitorio o despacho con tarifas hasta 500 Mbps",
+      "wifiStandard": "WiFi 6 AX1500 (1201 Mbps en 5 GHz + 300 Mbps en 2.4 GHz)",
+      "coverageArea": "Extensión de 1–3 habitaciones (~80–110 m²)",
+      "portsSpec": "1× Gigabit RJ45 (incluye modo Punto de Acceso)",
+      "priceRange": "45–60 € / $49–$65",
+      "keySpecs": [
+        "Dos antenas externas orientables para optimizar recepción",
+        "LED frontal inteligente que guía la ubicación exacta",
+        "Compatible con TP-Link OneMesh y estándar EasyMesh",
+        "Modo Punto de Acceso cableado mediante su puerto Gigabit"
+      ],
+      "pros": [
+        "Puerto Gigabit versátil para PC/consola o cable directo al router",
+        "Antenas orientables que rinden mejor en pasillos desfavorables",
+        "Configuración rápida desde la app Tether"
+      ],
+      "cons": [
+        "La banda de 2.4 GHz es WiFi 4 (300 Mbps), no WiFi 6",
+        "Sin tercera radio dedicada, la velocidad en repetidor cae a la mitad"
+      ],
+      "analysis": "El TP-Link RE505X es el repetidor WiFi 6 de entrada más equilibrado de TP-Link. Conviene aclarar un detalle clave de su etiqueta AX1500: solo la banda de 5 GHz utiliza WiFi 6 (1201 Mbps a 80 MHz), mientras que los 2.4 GHz permanecen en WiFi 4 (300 Mbps) para domótica y alcance básico. Colocado a mitad de camino entre el router y la zona muerta, entrega entre 220 y 360 Mbps reales en modo repetidor inalámbrico. Si puedes llevarle un cable Ethernet al puerto Gigabit inferior y activarlo en modo Punto de Acceso, elimina la pérdida del doble salto y alcanza 600–750 Mbps inalámbricos.",
+      "queryES": "TP-Link RE505X",
+      "queryUS": "TP-Link RE505X"
+    },
+    {
+      "name": "TP-Link RE700X",
+      "badge": "⚡ Hermano Mayor AX3000",
+      "bestFor": "Fibra de 600 Mbps o 1 Gbps y routers con canales de 160 MHz",
+      "wifiStandard": "WiFi 6 AX3000 (2402 Mbps en 5 GHz 160 MHz + 574 Mbps)",
+      "coverageArea": "Extensión hasta ~130 m²",
+      "portsSpec": "1× Gigabit RJ45 + EasyMesh/OneMesh",
+      "priceRange": "65–85 € / $70–$89",
+      "keySpecs": [
+        "WiFi 6 real en 5 GHz y 2.4 GHz (574 Mbps)",
+        "Canales de 160 MHz en 5 GHz para enlace troncal más ancho",
+        "Chasis limpio sin antenas externas sobresalientes",
+        "Modo Punto de Acceso cableado incluido"
+      ],
+      "pros": [
+        "Duplica la capacidad inalámbrica en 5 GHz frente al RE505X",
+        "WiFi 6 completo también en la banda de 2.4 GHz"
+      ],
+      "cons": [
+        "Cuesta unos 20–25 € más que el RE505X",
+        "Más ancho en regletas o enchufes dobles"
+      ],
+      "analysis": "El TP-Link RE700X es la mejora directa del RE505X. Incorpora WiFi 6 real en ambas bandas y canales de 160 MHz en 5 GHz (2402 Mbps). Si tu router también soporta 160 MHz y tienes fibra de 1 Gbps, logra rondar los 450–650 Mbps en habitaciones donde el RE505X queda por debajo de 350 Mbps.",
+      "queryES": "TP-Link RE700X",
+      "queryUS": "TP-Link RE700X"
+    },
+    {
+      "name": "Mercusys ME60X",
+      "badge": "💸 Clon AX1500 Más Barato",
+      "bestFor": "Misma ficha técnica que el RE505X al precio más bajo",
+      "wifiStandard": "WiFi 6 AX1500 (1201 + 300 Mbps)",
+      "coverageArea": "1–2 habitaciones (~80 m²)",
+      "portsSpec": "1× Gigabit RJ45",
+      "priceRange": "32–42 € / $35–$45",
+      "keySpecs": [
+        "Especificación AX1500 con puerto Gigabit inferior",
+        "Dos antenas externas orientables",
+        "Compatibilidad con malla estándar EasyMesh",
+        "Modos Repetidor y Punto de Acceso"
+      ],
+      "pros": [
+        "Entre un 20 % y 30 % más barato que el RE505X",
+        "Rendimiento práctico casi calcado en 5 GHz"
+      ],
+      "cons": [
+        "Sin compatibilidad OneMesh para routers TP-Link antiguos",
+        "App Mercusys más básica que Tether"
+      ],
+      "analysis": "Mercusys pertenece al mismo grupo que TP-Link y su ME60X replica la receta del RE505X: AX1500 en 5 GHz, dos antenas orientables, EasyMesh y puerto Gigabit por unos 15 euros menos. Ideal si no necesitas OneMesh propietario.",
+      "queryES": "Mercusys ME60X",
+      "queryUS": "Mercusys ME60X"
+    },
+    {
+      "name": "TP-Link RE305",
+      "badge": "⚠️ A Evitar en Fibra Actual",
+      "bestFor": "Solo conexiones antiguas de menos de 80 Mbps",
+      "wifiStandard": "WiFi 5 AC1200 (867 + 300 Mbps)",
+      "coverageArea": "1–2 habitaciones pequeñas",
+      "portsSpec": "1× Fast Ethernet (100 Mbps)",
+      "priceRange": "25–35 € / $28–$35",
+      "keySpecs": [
+        "WiFi 5 AC1200 con dos antenas externas",
+        "Compatible con TP-Link OneMesh",
+        "Indicador LED de señal frontal",
+        "Puerto limitado a Fast Ethernet"
+      ],
+      "pros": [
+        "Precio muy bajo en ofertas",
+        "Suficiente para tareas básicas"
+      ],
+      "cons": [
+        "Puerto Ethernet capado a 100 Mbps",
+        "Sin WiFi 6 ni eficiencia OFDMA"
+      ],
+      "analysis": "El TP-Link RE305 aparece barato en Amazon pero su puerto Ethernet de 100 Mbps y la falta de WiFi 6 lo dejan obsoleto frente a fibras modernas. Por poco dinero más, el RE505X da diez veces más puerto cableado.",
+      "queryES": "TP-Link RE305",
+      "queryUS": "TP-Link RE305"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-antenas-y-puerto-gigabit",
+      "heading": "Construcción, antenas orientables y puerto Gigabit en la base",
+      "level": 2,
+      "paragraphs": [
+        "El TP-Link RE505X monta dos antenas externas articuladas que ayudan a captar entre un 10 % y un 15 % mejor la señal del router que los repetidores sin antenas en enchufes difíciles. Su LED frontal cambia de azul a rojo si lo alejas demasiado.",
+        "En la base incorpora un puerto RJ45 Gigabit (1000 Mbps) con doble utilidad: dar cable estable a una Smart TV o PC cercano, o recibir un cable Ethernet del router para funcionar como Punto de Acceso."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Nunca enchufes el repetidor dentro de la habitación sin cobertura. Sitúalo a mitad de camino donde el LED marque azul fijo: solo amplifica la señal que recibe bien."
+      }
+    },
+    {
+      "id": "rendimiento-real-repetidor-vs-punto-acceso",
+      "heading": "Rendimiento real: modo repetidor inalámbrico vs Punto de Acceso",
+      "level": 2,
+      "paragraphs": [
+        "En modo repetidor inalámbrico de doble banda, el RE505X recibe y reenvía usando los mismos 5 GHz, reduciendo el caudal a la mitad: con fibra rápida lo normal es obtener 220–360 Mbps estables para streaming 4K y videollamadas.",
+        "Si conectas un cable Ethernet desde el router y activas el Modo Punto de Acceso en la app Tether, desaparece el cuello de botella y la radio de 5 GHz alcanza 600–750 Mbps limpios."
+      ]
+    },
+    {
+      "id": "onemesh-easymesh-y-cuando-saltar-a-mesh",
+      "heading": "OneMesh, EasyMesh y cuándo conviene dar el salto a un Mesh",
+      "level": 2,
+      "paragraphs": [
+        "Con routers TP-Link compatibles con OneMesh o EasyMesh unifica nombre y contraseña para cambiar de nodo sin cortes. Con routers estándar de operadora funciona igualmente como repetidor universal.",
+        "Si tu casa supera los 120 m² o tiene varias plantas de hormigón sin cableado, un kit Mesh de dos nodos o unos PLC Gigabit con passthrough rendirán mejor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿para quién merece la pena el TP-Link RE505X?",
+    "paragraphs": [
+      "El TP-Link RE505X es recomendable en pisos de 70 a 110 m² con una o dos estancias alejadas, tarifas de 100 a 500 Mbps y un presupuesto cercano a 50 euros con puerto Gigabit incluido.",
+      "También destaca como Punto de Acceso económico si tienes una toma de red RJ45 en una buhardilla o despacho y solo necesitas añadir cobertura WiFi 6 limpia.",
+      "Salta al TP-Link RE700X (AX3000) si tienes fibra de 1 Gbps y router de 160 MHz, o elige un sistema Mesh si buscas cubrir varias plantas completas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona el TP-Link RE505X con cualquier router de operadora?",
+      "answer": "Sí, es compatible como repetidor universal con routers de Movistar, Digi, Orange, Vodafone, Telmex o Claro. Solo el roaming unificado OneMesh/EasyMesh exige que el router principal soporte también ese protocolo."
+    },
+    {
+      "question": "¿Por qué el RE505X ronda los 250–350 Mbps con fibra de 1 Gbps?",
+      "answer": "Porque al ser doble banda sin radio troncal dedicada transmite y recibe por 5 GHz dividiendo el caudal útil a la mitad, y su techo físico en 5 GHz es de 1201 Mbps a 80 MHz."
+    },
+    {
+      "question": "¿Puedo conectar una Smart TV o PC por cable al puerto del RE505X?",
+      "answer": "Sí. En modo repetidor su puerto Gigabit entrega red por cable a cualquier televisor, consola u ordenador, y si le conectas cable desde el router trabaja en modo Punto de Acceso."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

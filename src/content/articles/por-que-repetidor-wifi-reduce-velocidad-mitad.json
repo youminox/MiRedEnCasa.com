@@ -1,0 +1,148 @@
+{
+  "id": 32,
+  "slug": "por-que-repetidor-wifi-reduce-velocidad-mitad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "Por qué un repetidor WiFi tradicional reduce tu velocidad a la mitad",
+  "metaDescription": "Explicación clara de la operación half-duplex en repetidores de una sola radio y cómo evitar ese desplome usando modo Punto de Acceso o Tri-Banda.",
+  "primaryKeyword": "repetidor wifi reduce velocidad a la mitad",
+  "secondaryKeywords": [
+    "repetidor wifi reduce velocidad a la mitad amazon",
+    "repetidor wifi reduce velocidad a la mitad espana latinoamerica",
+    "tp-link re700x",
+    "tp-link deco xe75"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver repetidor wifi reduce velocidad a la mitad paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link RE700X",
+    "TP-Link Deco XE75"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Half-Duplex WiFi vs Tri-Banda / Modo AP",
+    "coverageArea": "Impacto directo en ancho de banda útil",
+    "portsSpec": "Solución cableada RJ45 o backhaul 6 GHz",
+    "keyAlert": "Una sola radio en 5 GHz no puede hablar con el router y con tu móvil a la vez"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1186,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un repetidor WiFi tradicional reduce la velocidad a la mitad porque opera en modo semidúplex (half-duplex) usando la misma antena y canal para recibir datos del router y reenviarlos a tu dispositivo. Como no puede transmitir y escuchar al mismo tiempo, cada paquete ocupa el doble de tiempo de emisión en el aire. Para evitar esa caída del 50 %, conéctalo por cable Ethernet en modo Punto de Acceso o usa un sistema Mesh Tri-Banda con canal de retorno dedicado.",
+  "sections": [
+    {
+      "id": "mecanismo-half-duplex-aire-compartido",
+      "heading": "El culpable real: operación half-duplex y tiempo de emisión (airtime)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un cable Ethernet moderno —que envía y recibe datos en paralelo por pares de hilos separados (full-duplex)—, el WiFi funciona como un walkie-talkie: en un mismo canal de radiofrecuencia solo puede hablar un equipo a la vez. Cuando conectas un ordenador directamente al router, la trama viaja en un único salto de aire.",
+        "Al intercalar un repetidor tradicional de doble banda (una radio de 2,4 GHz y una radio de 5 GHz), el aparato debe recibir primero el paquete de datos desde el router por 5 GHz, almacenarlo brevemente en memoria, esperar turno en el canal (mecanismo CSMA/CA) y volver a transmitirlo hacia tu móvil por esa misma banda de 5 GHz. Ese doble viaje consume el doble de airtime y recorta automáticamente el rendimiento máximo disponible alrededor del 50 %, incluso antes de contar la pérdida por muros."
+      ],
+      "callout": {
+        "label": "Por qué a veces cae más del 50 %",
+        "text": "Si además de repetir en half-duplex el repetidor está enchufado en una habitación donde la señal ya llega débil, la modulación de datos baja de nivel y ese doble salto puede dejar una fibra de 600 Mbps en apenas 70 u 80 Mbps reales."
+      }
+    },
+    {
+      "id": "comparativa-perdida-segun-arquitectura",
+      "heading": "Cuánta velocidad pierdes según el tipo de extensor o Mesh",
+      "level": 2,
+      "paragraphs": [
+        "No todos los equipos sufren la misma penalización. Dependiendo de cuántas radios independientes incorpore el hardware o de si aprovecha un cable de red, la pérdida pasa del 50 % clásico a prácticamente cero."
+      ],
+      "table": {
+        "caption": "Impacto real en velocidad máxima según arquitectura de repetición WiFi",
+        "headers": [
+          "Arquitectura de red",
+          "Radios activas",
+          "Pérdida por repetición",
+          "Comportamiento típico en fibra 600 Mbps"
+        ],
+        "rows": [
+          [
+            "Repetidor barato doble banda (1 radio 5 GHz)",
+            "2 radios (2,4 + 5 GHz)",
+            "45 % – 60 % de caída",
+            "Entrega 150 – 280 Mbps en condiciones ideales"
+          ],
+          [
+            "Repetidor AX3000 Cross-Band (ej. TP-Link RE700X)",
+            "2 radios con 160 MHz + gestión alterna",
+            "30 % – 45 % si usa bandas cruzadas",
+            "Entrega 280 – 430 Mbps cerca del router"
+          ],
+          [
+            "Sistema Mesh Tri-Banda (ej. TP-Link Deco XE75)",
+            "3 radios (2,4 + 5 + 6 GHz dedicada)",
+            "0 % – 15 % (enlace troncal separado)",
+            "Entrega 500 – 600 Mbps constantes tras 2 tabiques"
+          ],
+          [
+            "Repetidor / Mesh en Modo Punto de Acceso cableado",
+            "Backhaul por cable Ethernet Gigabit",
+            "0 % de penalización inalámbrica",
+            "Entrega el 100 % de la tarifa (hasta ~940 Mbps)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucion-uno-crossband-y-160mhz",
+      "heading": "Solución 1: Cross-Band Repeating y ancho de canal de 160 MHz",
+      "level": 2,
+      "paragraphs": [
+        "Una forma parcial de mitigar la regla del 50 % sin tirar cables consiste en usar repetidores con Cross-Band Repeating y radios WiFi 6 de gran capacidad como el TP-Link RE700X. La técnica Cross-Band permite que el repetidor reciba los datos desde el router por una banda (por ejemplo, 5 GHz) y los reenvíe simultáneamente hacia el cliente por la otra banda (2,4 GHz), evitando los turnos de espera en una sola frecuencia.",
+        "El inconveniente es que la banda de 2,4 GHz tiene un techo de velocidad bajo (alrededor de 80–150 Mbps reales en entornos con vecinos), por lo que sigue siendo preferible trabajar en 5 GHz con canales de 160 MHz si necesitas alta velocidad: aunque dividas por dos una portadora AX3000 muy ancha, la mitad de 900 Mbps sigue siendo una cifra muy cómoda para cualquier hogar."
+      ]
+    },
+    {
+      "id": "solucion-dos-modo-punto-acceso-ethernet",
+      "heading": "Solución 2: usar el puerto Ethernet en modo Punto de Acceso",
+      "level": 2,
+      "paragraphs": [
+        "La solución más barata y definitiva para eliminar el recorte a la mitad es cambiar el modo de funcionamiento en la app de tu repetidor —siempre que cuente con conector RJ45 Gigabit— a Modo Punto de Acceso (Access Point). En lugar de captar el WiFi por aire, llevas un cable Ethernet Cat 6 desde el router hasta el repetidor en la habitación o pasillo donde lo colocas.",
+        "Al hacerlo, el puerto físico absorbe todo el tráfico de ida y vuelta hacia el router en modo full-duplex sin consumir tiempo de radio, y las antenas WiFi 6 del dispositivo se dedican exclusivamente a comunicarse con tus teléfonos y portátiles. La mejora en latencia y estabilidad es inmediata."
+      ]
+    },
+    {
+      "id": "solucion-tres-mesh-tribanda-dedicado",
+      "heading": "Solución 3: dar el salto a un sistema WiFi Mesh Tri-Banda",
+      "level": 2,
+      "paragraphs": [
+        "Si te resulta imposible pasar un cable Ethernet hasta la segunda planta o la parte trasera de la casa, el reemplazo natural de un repetidor que reduce tu velocidad a la mitad es un kit Mesh Tri-Banda, como el TP-Link Deco XE75 (WiFi 6E) o modelos equivalentes con tercera radio dedicada.",
+        "Estos equipos incorporan una tercera antena exclusiva en la banda de 6 GHz (o una segunda banda alta de 5 GHz) que funciona como autopista privada entre los nodos de la casa. Mientras tus móviles navegan por la banda principal de 5 GHz, los nodos intercambian datos en paralelo por la banda de 6 GHz sin pisarse los turnos, eliminando el cuello de botella half-duplex de los repetidores convencionales."
+      ],
+      "bullets": [
+        "No encadenes dos repetidores seguidos de forma inalámbrica: un segundo salto half-duplex vuelve a dividir la velocidad restante a la mitad (25 % o menos de la tarifa original).",
+        "Desactiva la emisión WiFi del repetidor si solo lo usas para dar cable a un PC o consola (Modo Puente/Media Bridge), liberando aire y reduciendo interferencias."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si mi repetidor anuncia AX3000 en la caja, por qué mi test solo da 300 Mbps?",
+      "answer": "La cifra AX3000 suma la velocidad teórica bruta de 2,4 GHz (574 Mbps) y 5 GHz (2402 Mbps) en condiciones de laboratorio. En uso real, la banda de 5 GHz rara vez supera 800–900 Mbps efectivos en un dispositivo 2×2; al aplicar la pérdida del 50 % por repetición half-duplex y cruzar una o dos paredes de ladrillo, obtener entre 250 y 380 Mbps reales es exactamente lo esperado."
+    },
+    {
+      "question": "¿Un repetidor reduce también a la mitad la velocidad de los equipos conectados al router principal?",
+      "answer": "Sí puede afectarlos ligeramente si el repetidor emite en el mismo canal de 5 GHz y genera mucho tráfico. Como todos los dispositivos en el mismo canal comparten el tiempo de aire, cada transmisión que repite el extensor ocupa espacio de emisión que el router principal no puede usar en ese instante."
+    },
+    {
+      "question": "¿Un adaptador PLC evita la pérdida del 50 % de los repetidores WiFi?",
+      "answer": "Sí elimina la pérdida por half-duplex inalámbrico porque el tramo entre el router y el receptor viaja por los cables eléctricos de cobre. Aunque la velocidad final del PLC dependerá de la calidad y antigüedad de tu instalación eléctrica, el punto WiFi del receptor no tendrá que compartir su radio para recibir la señal del router."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "wifi-mesh-vs-repetidor-vs-plc-powerline",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

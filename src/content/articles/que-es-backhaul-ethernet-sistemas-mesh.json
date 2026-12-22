@@ -1,0 +1,155 @@
+{
+  "id": 74,
+  "slug": "que-es-backhaul-ethernet-sistemas-mesh",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-mesh",
+  "title": "Qué es el Backhaul Ethernet en WiFi Mesh y cómo configurarlo",
+  "metaDescription": "Conectar los nodos Mesh entre sí por cable RJ45 libera el 100% del espectro inalámbrico y multiplica hasta por 3× la velocidad en pisos superiores.",
+  "primaryKeyword": "que es backhaul ethernet wifi mesh",
+  "secondaryKeywords": [
+    "que es backhaul ethernet wifi mesh amazon",
+    "que es backhaul ethernet wifi mesh espana latinoamerica",
+    "tp-link deco x50",
+    "tp-link tl-sg108"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver que es backhaul ethernet wifi mesh paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Deco X50",
+    "TP-Link TL-SG108"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi Mesh Dual/Tri-Band + Backhaul RJ45",
+    "coverageArea": "Casas de 2 a 3 plantas y muros gruesos",
+    "portsSpec": "Enlace Gigabit / 2.5GbE directo entre nodos",
+    "keyAlert": "Los nodos satélite nunca deben conectarse al router de la operadora en paralelo al nodo principal si el Mesh está en modo Router."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1234,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El backhaul Ethernet consiste en unir los nodos satélite de un sistema WiFi Mesh al nodo principal mediante cable de red RJ45 (directo por pared o pasando por un switch como el TP-Link TL-SG108) en lugar de usar la señal WiFi para comunicarse entre ellos. Al trasladar todo el tráfico troncal al cable, liberas el 100% de las radios inalámbricas para tus móviles y portátiles, reduciendo la latencia a la mitad y multiplicando hasta por tres la velocidad real en plantas alejadas.",
+  "sections": [
+    {
+      "id": "que-es-backhaul-por-que-importa",
+      "heading": "Qué es el backhaul y por qué el enlace inalámbrico frena tu Mesh",
+      "level": 2,
+      "paragraphs": [
+        "Todo sistema WiFi Mesh maneja dos tipos de tráfico al mismo tiempo: el fronthaul (la conexión entre tu teléfono, portátil o televisor y el nodo más cercano) y el backhaul (el puente interno que lleva esos datos desde el nodo satélite hasta el nodo principal conectado a Internet).",
+        "En un kit Mesh estándar de doble banda como el TP-Link Deco X50 funcionando de forma inalámbrica, los nodos comparten la misma radio de 5 GHz para hablar con tus dispositivos y para hablar entre sí. Como el WiFi es half-duplex (no emite y recibe a la vez en el mismo canal), cada salto inalámbrico recorta el ancho de banda real alrededor de un 45–50% y añade latencia si la señal debe atravesar un forjado de hormigón."
+      ],
+      "table": {
+        "caption": "Comparativa de rendimiento real según el tipo de backhaul en un sistema WiFi Mesh",
+        "headers": [
+          "Tipo de backhaul",
+          "Velocidad útil habitual (fibra 1 Gbps)",
+          "Latencia añadida",
+          "Comportamiento tras muros gruesos",
+          "Requisitos de hardware"
+        ],
+        "rows": [
+          [
+            "WiFi Doble Banda (2.4 + 5 GHz)",
+            "180–350 Mbps en satélite",
+            "+4 a +12 ms",
+            "Cae rápido tras 2 tabiques o 1 planta",
+            "Solo enchufe eléctrico por nodo"
+          ],
+          [
+            "WiFi Tribanda / 6 GHz dedicado",
+            "350–650 Mbps en satélite",
+            "+2 a +6 ms",
+            "Sensible a hormigón armado en 6 GHz",
+            "Kit Mesh tribanda más caro"
+          ],
+          [
+            "Backhaul Ethernet Cableado",
+            "850–940 Mbps (hasta 2.3 Gbps en 2.5G)",
+            "< 1 ms",
+            "Inmune a distancia (hasta 100 m por cable)",
+            "Cable Cat 5e/6 + switch Gigabit si hay varios nodos"
+          ],
+          [
+            "Adaptadores PLC / MoCA intermedios",
+            "120–350 Mbps (PLC) / 900 Mbps (MoCA)",
+            "+2 a +5 ms",
+            "PLC depende del estado eléctrico",
+            "Pareja PLC o adaptadores coaxiales MoCA"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "topologias-correctas-backhaul-ethernet",
+      "heading": "Topologías correctas para conectar tus nodos Mesh por cable",
+      "level": 2,
+      "paragraphs": [
+        "Para que el backhaul Ethernet funcione sin bucles ni desconexiones en la aplicación del fabricante, la jerarquía física de cables debe respetar una regla estricta: el nodo Mesh principal siempre actúa como puerta de enlace hacia el resto de nodos satélite si el sistema trabaja en modo Router.",
+        "Cuando no tienes un cable directo desde el salón hasta cada habitación porque todos los cables de pared convergen en el armario de entrada de la vivienda, la solución más limpia es colocar un switch no gestionable de 5 u 8 puertos —como el fiable TP-Link TL-SG108— justo en el punto de encuentro para distribuir el enlace hacia los satélites."
+      ],
+      "bullets": [
+        "Conexión directa en cadena: Router/ONT → Nodo Principal (puerto 1) → puerto 2 del Nodo Principal → Satélite 1 (puerto 1) → puerto 2 → Satélite 2.",
+        "Conexión en estrella con switch (la más habitual en pisos cableados): Router/ONT → Nodo Principal (puerto 1) → puerto 2 del Nodo Principal → Switch TP-Link TL-SG108 → cables de pared hacia Satélite 1 y Satélite 2.",
+        "Topología en modo Punto de Acceso (AP): si tu router principal sigue siendo el de la operadora o un router dedicado (como un ASUS o Ubiquiti), pones el Mesh en modo AP y entonces sí puedes colgar todos los nodos en paralelo desde el mismo switch central."
+      ],
+      "callout": {
+        "label": "Error Crítico que Tumba la Red",
+        "text": "Si dejas tu sistema Mesh en modo Router (por defecto) y conectas tanto el nodo principal como un satélite a diferentes puertos del router de tu operadora, los nodos no se verán en la misma red local o crearán un conflicto IP que bloqueará Internet."
+      }
+    },
+    {
+      "id": "configuracion-paso-a-paso-deco-eero",
+      "heading": "Cómo activarlo paso a paso sin complicarse",
+      "level": 2,
+      "paragraphs": [
+        "En la gran mayoría de kits modernos como TP-Link Deco X50, Amazon eero o ASUS ZenWiFi, no hace falta activar ningún interruptor oculto para usar el backhaul por cable: la detección es automática en cuanto el sistema detecta señal estable por el puerto RJ45.",
+        "El orden más seguro para evitar fallos consiste en emparejar primero todos los nodos inalámbricamente en la misma habitación junto al router principal usando la app oficial. Una vez actualizados de firmware y con el SSID configurado, apagas los satélites, los llevas a sus estancias definitivas y conectas el cable de red. En menos de dos minutos la app cambiará el icono de conexión del satélite de señal WiFi a icono de cable Ethernet."
+      ]
+    },
+    {
+      "id": "problemas-tipicos-switches-100mbps",
+      "heading": "Fallos habituales: enlaces a 100 Mbps y switches incompatibles con IEEE 1905.1",
+      "level": 2,
+      "paragraphs": [
+        "Si tras conectar el cable notas que la velocidad en la planta superior sigue clavada en 90–95 Mbps, el enlace Ethernet está negociando en Fast Ethernet (100 Mbps) en vez de Gigabit (1000 Mbps). Casi siempre se debe a un hilo mal crimpado en la roseta de pared (el estándar Gigabit necesita los ocho hilos intactos, mientras 100 Mbps solo usa cuatro) o a un latiguillo viejo Cat 5 dañado.",
+        "Otro tropiezo conocido ocurre con ciertos switches gestionables o 'verdes' que bloquean los paquetes especiales de control IEEE 1905.1 o activan protección errónea de bucles STP al detectar que el nodo Mesh intenta hablar brevemente por WiFi y cable durante la transición. Por eso modelos sencillos y no gestionables con chasis metálico como el TP-Link TL-SG108 o variantes equivalentes de Netgear resultan tan fiables para backhaul."
+      ]
+    },
+    {
+      "id": "aprovechar-cable-ethernet-sin-gastar-de-mas",
+      "heading": "Por qué el backhaul Ethernet permite ahorrar en el kit Mesh",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente gasta entre 350 y 500 euros en kits Mesh tribanda pensando que es la única manera de conseguir buena velocidad en el piso de arriba. Sin embargo, la tercera radio dedicada de esos equipos caros existe casi exclusivamente para suplir la falta de cables.",
+        "Si ya tienes tomas RJ45 en tu casa —o puedes pasar un cable Cat 6 por una canalización— un kit Mesh WiFi 6 de doble banda asequible como el TP-Link Deco X50 con backhaul Ethernet superará en velocidad sostenida, estabilidad y ping bajo a un sistema tribanda que dependa del aire a través de dos forjados de hormigón."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar un satélite conectado por Ethernet y otro por WiFi en el mismo Mesh?",
+      "answer": "Sí. Los sistemas Mesh actuales soportan topologías mixtas sin problema. Si puedes llevar cable únicamente hasta el salón o el despacho y dejar un tercer nodo en un pasillo conectado inalámbricamente, el tercer nodo aprovechará la señal limpia del nodo cableado más cercano en lugar de arrastrarse desde el salón."
+    },
+    {
+      "question": "¿Qué cable Ethernet necesito como mínimo para hacer backhaul en casa?",
+      "answer": "Cualquier cable Cat 5e de cobre puro en buen estado soporta 1 Gbps completo hasta 100 metros, suficiente para la inmensa mayoría de kits Mesh domésticos. Si estás tirando cable nuevo por pared o planeas usar nodos con puertos de 2.5 Gbps, utiliza cable Cat 6 o Cat 6A de cobre puro."
+    },
+    {
+      "question": "¿Qué pasa si el cable del backhaul Ethernet se desconecta accidentalmente?",
+      "answer": "El sistema Mesh lo detecta en pocos segundos y realiza una conmutación automática (failover) pasando a enlazar ese satélite por WiFi de respaldo para que no te quedes sin conexión, recuperando el backhaul cableado en cuanto vuelvas a enchufar el conector RJ45."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-wifi-mesh-casa-dos-tres-plantas",
+    "amazon-eero-6-plus-vs-tp-link-deco-x50",
+    "tp-link-deco-x50-analisis-opiniones",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "id": 5,
+  "slug": "mejores-sistemas-wifi-mesh-casa",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "sistemas-mesh",
+  "title": "Mejores sistemas WiFi Mesh para cubrir toda la casa",
+  "metaDescription": "Ranking definitivo de los mejores sistemas WiFi Mesh en Amazon para eliminar zonas muertas en casa: pruebas de roaming, puertos Ethernet y tabla comparativa.",
+  "primaryKeyword": "mejores sistemas wifi mesh",
+  "secondaryKeywords": [
+    "mejores sistemas wifi mesh amazon",
+    "mejores sistemas wifi mesh espana latinoamerica",
+    "tp-link deco x50",
+    "amazon eero 6+"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) en español para mejores sistemas wifi mesh con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link Deco X50",
+    "Amazon eero 6+",
+    "TP-Link Deco BE65",
+    "ASUS ZenWiFi XT8",
+    "Netgear Orbi RBK763S"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Wi-Fi 6 / Wi-Fi 6E / Wi-Fi 7 (802.11ax/be)",
+    "coverageArea": "180 a 650 m² según pack de 2 o 3 nodos",
+    "portsSpec": "2x Gigabit hasta 4x 2.5 Gbps por nodo (backhaul cableado)",
+    "keyAlert": "Prioriza sistemas tribanda si no puedes tirar cable Ethernet entre plantas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "13 min de lectura",
+  "wordCount": 2712,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-sistemas-wifi-mesh-casa.webp",
+  "imageAlt": "Pareja de nodos WiFi Mesh cilíndricos en blanco mate sobre mesa de salón luminoso",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El mejor sistema WiFi Mesh calidad-precio para la mayoría de viviendas es el TP-Link Deco X50 (pack de 3), gracias a sus tres puertos Gigabit por nodo, canales de 160 MHz y roaming fluido bajo un único SSID. Si buscas simplicidad extrema con concentrador Zigbee, elige el Amazon eero 6+. Para fibra simétrica superior a 1 Gbps o casas de varias plantas sin cableado, el TP-Link Deco BE65 o el ASUS ZenWiFi XT8 ofrecen el mejor rendimiento.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores sistemas WiFi Mesh en Amazon",
+    "headers": [
+      "Modelo",
+      "Estándar y Bandas",
+      "Puertos por Nodo",
+      "Cobertura (Pack)",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "TP-Link Deco X50",
+        "Wi-Fi 6 AX3000 (Doble banda)",
+        "3x Gigabit",
+        "Hasta 600 m² (3 nodos)",
+        "Mejor calidad-precio general"
+      ],
+      [
+        "Amazon eero 6+",
+        "Wi-Fi 6 AX3000 (Doble banda)",
+        "2x Gigabit",
+        "Hasta 420 m² (3 nodos)",
+        "Simplicidad y domótica Zigbee"
+      ],
+      [
+        "TP-Link Deco BE65",
+        "Wi-Fi 7 BE11000 (Tribanda 6 GHz)",
+        "4x 2.5 Gbps",
+        "Hasta 680 m² (3 nodos)",
+        "Fibra 1-10 Gbps y futuro"
+      ],
+      [
+        "ASUS ZenWiFi XT8",
+        "Wi-Fi 6 AX6600 (Tribanda)",
+        "1x 2.5G + 3x Gigabit",
+        "Hasta 510 m² (2 nodos)",
+        "Backhaul inalámbrico sin cable"
+      ],
+      [
+        "Netgear Orbi RBK763S",
+        "Wi-Fi 6 AX5400 (Tribanda)",
+        "3x Gigabit (satélites 2x)",
+        "Hasta 650 m² (3 nodos)",
+        "Casas grandes con muros gruesos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Deco X50",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Pisos grandes y chalets con fibra de hasta 1 Gbps",
+      "wifiStandard": "Wi-Fi 6 AX3000 (2402 Mbps en 5 GHz + 574 Mbps en 2.4 GHz)",
+      "coverageArea": "Hasta 600 m² (pack 3) / 420 m² (pack 2)",
+      "portsSpec": "3 puertos Gigabit Ethernet con autodetección WAN/LAN por nodo",
+      "priceRange": "190 € - 240 € (pack 3) / $199 - $249",
+      "keySpecs": [
+        "Soporte de ancho de canal de 160 MHz en 5 GHz",
+        "Tres puertos Gigabit en cada unidad para PC, NAS o backhaul",
+        "Compatible con roaming rápido IEEE 802.11k/v/r",
+        "Integración con toda la familia TP-Link Deco"
+      ],
+      "pros": [
+        "Tres puertos Ethernet por nodo permiten conectar consola y TV sin switch extra",
+        "Excelente alcance real en 5 GHz y estabilidad de ping en videollamadas",
+        "Aplicación móvil clara con soporte de red de invitados y VLAN de operadora"
+      ],
+      "cons": [
+        "Al ser doble banda, el enlace entre nodos comparte espectro con clientes si no usas cable",
+        "Algunas funciones avanzadas de seguridad HomeShield requieren suscripción"
+      ],
+      "analysis": "El TP-Link Deco X50 se ha consolidado como la compra más sensata para quienes quieren jubilar el router de su compañía o sustituir repetidores WiFi que cortan la conexión al cambiar de habitación. Su punto fuerte frente a rivales de precio similar está en la conectividad física: cada unidad integra tres puertos Gigabit con autodetección WAN/LAN, lo que facilita usar backhaul cableado y seguir teniendo dos tomas libres para un televisor o un ordenador de sobremesa. En pruebas domésticas con fibra de 600 Mbps a 1 Gbps, el nodo principal entrega más de 800 Mbps reales a dispositivos Wi-Fi 6 compatibles gracias al canal de 160 MHz. Cuando los satélites se enlazan de forma inalámbrica a través de dos tabiques, mantiene entre 350 y 480 Mbps estables con latencias por debajo de 12 ms en red local. Además, soporta etiquetado VLAN (por ejemplo, VLAN 20 para Digi o VLAN 6 para Movistar si se configura tras ONT), evitando la doble NAT si sustituyes por completo el router del operador.",
+      "queryES": "TP-Link Deco X50 pack 3",
+      "queryUS": "TP-Link Deco X50 AX3000 mesh"
+    },
+    {
+      "name": "Amazon eero 6+",
+      "badge": "Más Fácil de Configurar",
+      "bestFor": "Usuarios que buscan cero mantenimiento y hogar conectado",
+      "wifiStandard": "Wi-Fi 6 AX3000 (160 MHz en 5 GHz)",
+      "coverageArea": "Hasta 420 m² (pack 3) / 280 m² (pack 2)",
+      "portsSpec": "2 puertos Gigabit Ethernet por nodo",
+      "priceRange": "230 € - 299 € (pack 3) / $239 - $299",
+      "keySpecs": [
+        "Concentrador Zigbee y Router de borde Thread integrados",
+        "Tecnología TrueMesh para enrutamiento dinámico entre nodos",
+        "Actualizaciones automáticas de firmware en segundo plano",
+        "Diseño ultracompacto con alimentación USB-C"
+      ],
+      "pros": [
+        "Puesta en marcha en menos de cinco minutos desde la app",
+        "Estabilidad sobresaliente durante meses sin necesidad de reinicios",
+        "Elimina hubs adicionales para bombillas y sensores Zigbee o Matter"
+      ],
+      "cons": [
+        "Solo incluye dos puertos Gigabit por nodo (uno ocupado por el módem en el principal)",
+        "Pocas opciones manuales de red: no deja separar SSID de 2.4 y 5 GHz de forma permanente"
+      ],
+      "analysis": "El Amazon eero 6+ apuesta por la fiabilidad silenciosa frente a los paneles llenos de ajustes técnicos. Su arquitectura TrueMesh gestiona la selección de canales y el salto entre nodos (802.11k/v) de forma totalmente autónoma, logrando que un teléfono pase de la planta baja al dormitorio sin microcortes en llamadas de WhatsApp o Teams. Al incorporar soporte de canales de 160 MHz en la banda de 5 GHz, resuelve la limitación de velocidad que arrastraba el eero 6 original y alcanza picos cercanos a los 850 Mbps cerca del nodo raíz. Otro argumento diferencial es la integración nativa de radio Zigbee y Thread, útil si automatizas persianas o luces con Alexa sin llenar los enchufes de puentes propietarios. Su gran peaje es la escasez de puertos Ethernet: con solo dos tomas Gigabit por satélite, si conectas el nodo principal a la ONT o al router en modo bridge, solo te queda un puerto libre para un switch. Tampoco conviene a usuarios avanzados que quieran fijar canales DFS manualmente.",
+      "queryES": "Amazon eero 6+ pack 3",
+      "queryUS": "Amazon eero 6+ mesh wifi"
+    },
+    {
+      "name": "TP-Link Deco BE65",
+      "badge": "Mejor Wi-Fi 7 y Multigigabit",
+      "bestFor": "Conexiones de fibra 1 Gbps a 10 Gbps y hogares con alta densidad",
+      "wifiStandard": "Wi-Fi 7 BE11000 Tribanda (6 GHz + 5 GHz + 2.4 GHz)",
+      "coverageArea": "Hasta 680 m² (pack 3) / 480 m² (pack 2)",
+      "portsSpec": "4 puertos de 2.5 Gbps por nodo + 1 puerto USB 3.0",
+      "priceRange": "540 € - 680 € (pack 3) / $549 - $699",
+      "keySpecs": [
+        "Banda dedicada de 6 GHz con canales de hasta 320 MHz",
+        "Multi-Link Operation (MLO) para combinar bandas simultáneamente",
+        "Cuatro puertos 2.5G Ethernet en cada unidad para NAS y PC",
+        "Backhaul combinado Wi-Fi 7 + Ethernet de 2.5 Gbps"
+      ],
+      "pros": [
+        "Rompe la barrera del Gigabit real tanto por cable como por aire",
+        "La banda de 6 GHz queda prácticamente libre de interferencias de vecinos",
+        "Cuatro puertos 2.5G por nodo eliminan la necesidad de comprar switches multigigabit"
+      ],
+      "cons": [
+        "Precio elevado si solo tienes fibra de 300 o 600 Mbps",
+        "La banda de 6 GHz tiene menor penetración en muros de hormigón que la de 5 GHz"
+      ],
+      "analysis": "El TP-Link Deco BE65 es el salto lógico para viviendas con fibra simétrica de 1 Gbps, 2 Gbps o 10 Gbps que no quieren quedarse atrapadas en puertos Gigabit convencionales. Cada unidad monta cuatro puertos Ethernet de 2.5 Gbps, una cifra inusual incluso en gamas altas que permite enlazar un servidor NAS, un PC de escritorio y el backhaul cableado a 2.500 Mbps reales sin cuellos de botella. En el plano inalámbrico, la incorporación de Wi-Fi 7 aporta canales de 320 MHz en 6 GHz y Multi-Link Operation (MLO), reduciendo la fluctuación de latencia (jitter) en juegos en la nube o streaming VR incluso cuando varios miembros de la familia descargan archivos pesados. Cuando no es posible cablear entre plantas, el enlace troncal aprovecha los 6 GHz y los 5 GHz de forma combinada, superando fácilmente el gigabit inalámbrico entre nodos separados por una planta. Conviene tener presente que los dispositivos antiguos Wi-Fi 5 o Wi-Fi 6 no verán la banda de 6 GHz, aunque se benefician directamente de un backhaul mucho más despejado.",
+      "queryES": "TP-Link Deco BE65 pack 3",
+      "queryUS": "TP-Link Deco BE65 WiFi 7 mesh"
+    },
+    {
+      "name": "ASUS ZenWiFi XT8",
+      "badge": "Mejor Tribanda sin Cables",
+      "bestFor": "Viviendas de dos o tres plantas donde no se puede pasar cable Ethernet",
+      "wifiStandard": "Wi-Fi 6 AX6600 Tribanda (5 GHz-2 dedicada 4x4)",
+      "coverageArea": "Hasta 510 m² (pack 2)",
+      "portsSpec": "1x WAN 2.5 Gbps + 3x LAN Gigabit + USB 3.2 Gen 1",
+      "priceRange": "290 € - 360 € (pack 2) / $299 - $379",
+      "keySpecs": [
+        "Segunda radio de 5 GHz 4x4 (4804 Mbps) reservada para backhaul",
+        "Firmware ASUSWRT con VPN WireGuard/OpenVPN y AiProtection gratis",
+        "Compatible con cualquier router ASUS AiMesh para futuras ampliaciones",
+        "Puerto WAN de 2.5 Gbps en cada nodo"
+      ],
+      "pros": [
+        "Mantiene velocidades cercanas a 700-900 Mbps en el satélite sin cable Ethernet",
+        "Control total de red: VLANs, QoS adaptativo, servidores VPN y canales manuales",
+        "Sin cuotas mensuales de seguridad ni control parental"
+      ],
+      "cons": [
+        "La interfaz avanzada de ASUSWRT puede intimidar a usuarios sin experiencia",
+        "El pack base trae dos nodos grandes que requieren espacio ventilado"
+      ],
+      "analysis": "Si tu casa tiene muros gruesos o dos plantas y te resulta imposible tirar un cable Ethernet hasta el satélite, un sistema doble banda pierde hasta la mitad de su ancho de banda al retransmitir datos. El ASUS ZenWiFi XT8 resuelve ese problema físico mediante una tercera radio de 5 GHz con configuración 4x4 (hasta 4.804 Mbps teóricos) dedicada en exclusiva a comunicar los nodos entre sí. Gracias a ese carril privado, los móviles y portátiles conectados al satélite secundario no compiten por el tiempo de emisión del enlace troncal. En la práctica, esto se traduce en descargas sostenidas por encima de los 750 Mbps en la segunda planta con una caída de latencia mínima y gran estabilidad en videollamadas. Además, ASUS incluye su firmware ASUSWRT completo sin muros de pago: puedes levantar un servidor WireGuard para acceder a tu red doméstica desde fuera, configurar QoS por aplicación o aislar dispositivos IoT en redes invitadas con un nivel de detalle propio de routers profesionales.",
+      "queryES": "ASUS ZenWiFi XT8 pack 2",
+      "queryUS": "ASUS ZenWiFi XT8 AX6600 mesh"
+    },
+    {
+      "name": "Netgear Orbi RBK763S",
+      "badge": "Mayor Alcance en Casas Grandes",
+      "bestFor": "Chalets amplios con paredes de carga y muchos dispositivos simultáneos",
+      "wifiStandard": "Wi-Fi 6 AX5400 Tribanda (banda 5 GHz dedicada para backhaul)",
+      "coverageArea": "Hasta 650 m² (pack 3)",
+      "portsSpec": "Router: 1x WAN + 3x LAN Gigabit / Satélites: 2x LAN Gigabit",
+      "priceRange": "390 € - 480 € (pack 3) / $399 - $499",
+      "keySpecs": [
+        "Backhaul tribanda dedicado de 2402 Mbps con antenas internas de alta ganancia",
+        "Cobertura pensada para parcelas, garajes y jardines anexos",
+        "Procesador de doble núcleo optimizado para más de 75 clientes activos",
+        "Topología en estrella o cadena según la distancia entre satélites"
+      ],
+      "pros": [
+        "Excelente penetración de señal a través de tabiques y forjados",
+        "Velocidad muy uniforme incluso en los extremos de la vivienda",
+        "Instalación sencilla con detección automática de satélites"
+      ],
+      "cons": [
+        "Los satélites solo ofrecen dos puertos Ethernet Gigabit",
+        "El servicio Netgear Armor de ciberseguridad es de pago tras el periodo de prueba"
+      ],
+      "analysis": "La familia Orbi de Netgear destaca por el diseño físico de sus antenas verticales internas, más grandes y separadas que en nodos cilíndricos compactos. El Netgear Orbi RBK763S aprovecha ese chasis para ofrecer una de las coberturas reales más amplias en Wi-Fi 6 tribanda, cubriendo viviendas de hasta 650 m² con tres unidades sin que la señal caiga por debajo de -65 dBm en habitaciones alejadas. Su banda dedicada de 5 GHz para el enlace entre el router principal y los dos satélites evita la congestión cuando hay decenas de cámaras IP, altavoces inteligentes y ordenadores conectados al mismo tiempo. Frente al ASUS ZenWiFi XT8, el Orbi ofrece una puesta en marcha más guiada y menos abrumadora, aunque sacrifica opciones avanzadas de personalización como WireGuard integrado o ajuste fino de parámetros de radio. Es una alternativa muy sólida para chalets de varias plantas o viviendas con jardín donde se valora cobertura bruta, roaming estable y buena fiabilidad en exteriores cercanos.",
+      "queryES": "Netgear Orbi RBK763S pack 3",
+      "queryUS": "Netgear Orbi RBK763S AX5400"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-mesh-repetidor-tradicional",
+      "heading": "Por qué un sistema WiFi Mesh supera a un repetidor tradicional",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios intentan solucionar la falta de cobertura en el dormitorio o la oficina comprando un amplificador de enchufe por 30 euros. El problema técnico es que un repetidor convencional crea a menudo una red distinta (como MiWiFi_EXT) o, aunque clone el nombre, no coordina el traspaso con el router principal. El resultado es el clásico efecto pegajoso: tu móvil sigue aferrado al router del salón con una raya y 4 Mbps aunque estés sentado junto al repetidor.",
+        "Un kit WiFi Mesh resuelve esto mediante protocolos de roaming asistido (IEEE 802.11k, 802.11v y 802.11r). El nodo principal y los satélites intercambian métricas de intensidad de señal (RSSI en dBm) y carga del canal. Cuando caminas por casa, el sistema sugiere al teléfono el cambio de nodo en milisegundos bajo un único SSID y contraseña, evitando cortes en videollamadas o partidas online."
+      ],
+      "bullets": [
+        "Roaming sin cortes: cambio automático de nodo según señal real en dBm y saturación.",
+        "Enrutamiento inteligente: los satélites pueden encadenarse entre sí o conectarse por cable Ethernet.",
+        "Gestión centralizada: una sola aplicación controla DNS, red de invitados, actualizaciones y control parental."
+      ],
+      "callout": {
+        "label": "Regla de oro de instalación",
+        "text": "Coloca los satélites Mesh a mitad de camino entre el router principal y la zona sin cobertura, nunca dentro de la propia habitación muerta. Un nodo que recibe señal débil (-78 dBm) solo repetirá una conexión lenta."
+      }
+    },
+    {
+      "id": "doble-banda-vs-tribanda-y-backhaul-cableado",
+      "heading": "Doble banda vs. Tribanda y la importancia del backhaul cableado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de elegir modelo, decide cómo se comunicarán los nodos entre sí. Este enlace interno se denomina backhaul. En un sistema doble banda (como el Deco X50 o el eero 6+), la banda de 5 GHz sirve tanto para dar internet a tus móviles como para enviar datos al nodo principal. Si los nodos están conectados de forma inalámbrica, la velocidad máxima efectiva en el satélite suele reducirse entre un 35 % y un 50 %.",
+        "Si tienes tomas de red Ethernet en las paredes o puedes pasar un cable Cat 6 entre habitaciones, activa el backhaul cableado. Al conectar los satélites por cable al nodo principal (o a través de un switch Gigabit), liberas el 100 % del espectro inalámbrico para tus dispositivos y un sistema doble banda económico rinde prácticamente igual que un tribanda caro. En cambio, si el cableado es imposible, un sistema tribanda como el ASUS ZenWiFi XT8, el Netgear Orbi RBK763S o el Deco BE65 (en 6 GHz) marca una diferencia nocturna y diurna."
+      ]
+    },
+    {
+      "id": "como-integrar-mesh-con-router-operadora",
+      "heading": "Cómo conectar el WiFi Mesh al router de tu operadora sin doble NAT",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al instalar un sistema Mesh es enchufar el nodo principal al router de la compañía telefónica dejando ambos WiFi encendidos y ambos haciendo de router. Esto genera dos problemas: interferencias entre el WiFi viejo y el nuevo, y Doble NAT, que entorpece consolas, acceso remoto y VPN.",
+        "Tienes dos soluciones limpias. La primera y más recomendable es poner el router de la operadora en modo Bridge (monopuesto) y apagar su WiFi, dejando que el nodo principal del Mesh gestione la IP pública, el DHCP y el firewall. La segunda opción, si necesitas conservar el router de la operadora para teléfono fijo o televisión IPTV, es configurar el sistema Mesh en Modo Punto de Acceso (AP Mode) y desactivar únicamente el WiFi del router del operador."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo acertar con tu sistema WiFi Mesh",
+    "paragraphs": [
+      "Calcula primero el número de nodos según los metros cuadrados y los materiales de tu vivienda. Para un piso de 80 a 110 m² con tabiques de ladrillo hueco o pladur, un pack de 2 nodos es más que suficiente; añadir un tercero en espacios pequeños provoca solapamiento de canales y saltos innecesarios entre nodos. Reserva los packs de 3 unidades para casas de más de 130 m², viviendas de dos o tres plantas o inmuebles muy alargados con muros de hormigón armado o piedra.",
+      "Revisa tu tarifa de fibra y los puertos Ethernet que necesitas en cada estancia. Para conexiones de hasta 600 Mbps o 1 Gbps, los puertos Gigabit (1.000 Mbps) cumplen sin problema y mantienen el presupuesto contenido con modelos como el TP-Link Deco X50. Si ya cuentas con fibra de 2 Gbps o 10 Gbps, o transfieres copias de seguridad a un NAS doméstico, busca nodos con puertos de 2.5 Gbps como el TP-Link Deco BE65.",
+      "Por último, presta atención a las suscripciones ocultas. Algunos fabricantes cobran cuotas mensuales por estadísticas detalladas, antivirus en el router o controles parentales avanzados por horarios. Todos los modelos de este ranking funcionan perfectamente sin pagar suscripciones para enrutar, crear redes de invitados y gestionar el WiFi, pero si valoras el control total sin pagos recurrentes, ASUS ZenWiFi destaca al incluir AiProtection y VPN WireGuard de serie."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos nodos WiFi Mesh necesito realmente para mi casa?",
+      "answer": "En viviendas de hasta 110 m² en una sola planta basta un pack de 2 nodos. Para casas de 120 a 250 m², dúplex o chalets de dos o tres plantas, conviene un pack de 3 nodos (uno por planta o distribuidos en diagonal). Poner demasiados nodos juntos empeora la estabilidad por interferencias co-canal."
+    },
+    {
+      "question": "¿Puedo conectar un switch Ethernet a un satélite WiFi Mesh?",
+      "answer": "Sí. Cualquier satélite que tenga al menos un puerto Ethernet libre permite conectar un switch Gigabit no gestionable (como un modelo de 5 u 8 puertos) para cablear un PC, una PlayStation, una impresora y un televisor aunque el satélite reciba internet de forma inalámbrica."
+    },
+    {
+      "question": "¿Merece la pena comprar WiFi 7 frente a WiFi 6 en un sistema Mesh?",
+      "answer": "Solo si tienes fibra superior a 1 Gbps, usas cableado o dispositivos muy recientes compatibles con 6 GHz, o necesitas un enlace inalámbrico ultrarrápido entre nodos sin tirar cables. Para tarifas de 300 a 600 Mbps y uso familiar estándar, un buen WiFi 6 sigue ofreciendo la mejor relación calidad-precio."
+    }
+  ],
+  "relatedSlugs": [
+    "que-es-wifi-mesh-como-funciona-roaming",
+    "cuantos-nodos-mesh-necesito-segun-metros",
+    "donde-colocar-nodos-mesh-regla-punto-medio",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

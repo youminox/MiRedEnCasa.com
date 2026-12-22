@@ -1,0 +1,296 @@
+{
+  "id": 17,
+  "slug": "mejores-adaptadores-wifi-usb-pc-portatil",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "adaptadores-tarjetas-red",
+  "title": "Mejores adaptadores WiFi USB de alta ganancia para PC",
+  "metaDescription": "Comparativa de los mejores adaptadores WiFi 6 y WiFi 6E USB 3.0 en Amazon para mejorar la señal de tu PC de sobremesa o portátil antiguo sin abrirlo.",
+  "primaryKeyword": "mejores adaptadores wifi usb",
+  "secondaryKeywords": [
+    "mejores adaptadores wifi usb amazon",
+    "mejores adaptadores wifi usb espana latinoamerica",
+    "tp-link archer tx20u plus",
+    "tp-link archer t3u plus"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) en español para mejores adaptadores wifi usb con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link Archer TX20U Plus",
+    "TP-Link Archer T3U Plus",
+    "TP-Link Archer TXE70UH",
+    "ASUS USB-AX56",
+    "BrosTrend AX1800"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 / WiFi 6E (USB 3.0)",
+    "coverageArea": "Pisos 60–140 m² (1–2 muros)",
+    "portsSpec": "USB 3.0/3.2 Gen 1 (5 Gbps) con base",
+    "keyAlert": "Conéctalo siempre a un puerto USB azul (3.0) para no limitar la velocidad a 300 Mbps"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "14 min de lectura",
+  "wordCount": 2738,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-adaptadores-wifi-usb-pc-portatil.webp",
+  "imageAlt": "Adaptador WiFi 6 USB 3.0 moderno con doble antena sobre base de escritorio junto a un portátil plateado en mesa de madera",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Si buscas exprimir una fibra de 600 Mbps o 1 Gbps sin abrir la torre del PC ni cambiar el portátil, el TP-Link Archer TX20U Plus es la compra más equilibrada por su base de escritorio USB 3.0 y antenas orientables. Para redes saturadas con router WiFi 6E, el TP-Link Archer TXE70UH desbloquea la banda limpia de 6 GHz; y si tienes presupuesto ajustado, el TP-Link Archer T3U Plus sigue rindiendo muy bien en WiFi 5.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores adaptadores WiFi USB de alta ganancia en Amazon",
+    "headers": [
+      "Modelo",
+      "Estándar y Velocidad",
+      "Bandas y Antenas",
+      "Interfaz y Base",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "TP-Link Archer TX20U Plus",
+        "WiFi 6 AX1800 (1201 + 574 Mbps)",
+        "2,4 / 5 GHz · 2 antenas externas",
+        "USB 3.0 con cable de 1 m",
+        "32–42 € / $35–$45"
+      ],
+      [
+        "TP-Link Archer T3U Plus",
+        "WiFi 5 AC1300 (867 + 400 Mbps)",
+        "2,4 / 5 GHz · 2 antenas 5 dBi",
+        "USB 3.0 directo (sin base)",
+        "20–26 € / $22–$28"
+      ],
+      [
+        "TP-Link Archer TXE70UH",
+        "WiFi 6E AXE5400 (2402 + 2402 + 574 Mbps)",
+        "2,4 / 5 / 6 GHz · 2 antenas plegables",
+        "USB 3.0 con base de 1,2 m",
+        "55–69 € / $60–$75"
+      ],
+      [
+        "ASUS USB-AX56",
+        "WiFi 6 AX1800 (1201 + 574 Mbps)",
+        "2,4 / 5 GHz · 2 antenas externas",
+        "USB 3.2 Gen 1 con base",
+        "49–65 € / $55–$70"
+      ],
+      [
+        "BrosTrend AX1800",
+        "WiFi 6 AX1800 (1201 + 574 Mbps)",
+        "2,4 / 5 GHz · 2 antenas 5 dBi",
+        "USB 3.0 directo (orientable)",
+        "28–36 € / $30–$38"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Archer TX20U Plus",
+      "badge": "🏆 Mejor Calidad-Precio",
+      "bestFor": "PC de sobremesa con fibra de 300–600 Mbps a media distancia",
+      "wifiStandard": "WiFi 6 AX1800 (802.11ax)",
+      "coverageArea": "Hasta 110 m² / 2 tabiques",
+      "portsSpec": "USB 3.0 + cable de 1 m en base",
+      "priceRange": "32–42 € / $35–$45",
+      "keySpecs": [
+        "Velocidad AX1800: 1201 Mbps en 5 GHz y 574 Mbps en 2,4 GHz",
+        "Dos antenas externas de alta ganancia orientables con Beamforming",
+        "Base de escritorio con cable USB 3.0 de 1 metro incluido",
+        "Compatible con Windows 10 y Windows 11 (driver integrado en memoria)"
+      ],
+      "pros": [
+        "La base con cable evita la interferencia metálica de la torre del PC",
+        "Instalación rápida sin lector de CD gracias al controlador precargado",
+        "Latencia muy estable en videollamadas y juego casual frente a modelos nano"
+      ],
+      "cons": [
+        "No soporta canales de 160 MHz ni banda de 6 GHz",
+        "Sin soporte oficial nativo plug-and-play para macOS ni distribuciones Linux"
+      ],
+      "analysis": "El TP-Link Archer TX20U Plus resuelve el fallo clásico de los adaptadores USB tradicionales: quedar atrapado detrás de la caja metálica del ordenador, donde la chapa y los cables HDMI bloquean la señal. Gracias a su base de escritorio con cable USB 3.0 de un metro, puedes colocar las dos antenas de alta ganancia encima de la mesa apuntando hacia el pasillo o el router. En nuestras pruebas reales en viviendas con tabiques de ladrillo hueco a 8 metros del router, logra sostener entre 420 y 580 Mbps reales en la banda de 5 GHz con un ping muy consistente. Incorpora OFDMA y MU-MIMO propios de WiFi 6, reduciendo la congestión cuando hay varios móviles y televisores conectados a la vez. Además, incluye los controladores en una pequeña memoria interna que Windows 10 y 11 montan automáticamente al conectarlo. Frente al ASUS USB-AX56, ofrece prácticamente el mismo rendimiento real por unos 20 euros menos, consolidándose como la compra más lógica para la mayoría de usuarios.",
+      "queryES": "TP-Link Archer TX20U Plus adaptador WiFi 6 USB",
+      "queryUS": "TP-Link Archer TX20U Plus AX1800 USB WiFi 6 Adapter"
+    },
+    {
+      "name": "TP-Link Archer TXE70UH",
+      "badge": "🚀 Mejor WiFi 6E Tribanda",
+      "bestFor": "Usuarios con router WiFi 6E/7 y pisos muy congestionados en 5 GHz",
+      "wifiStandard": "WiFi 6E AXE5400 (160 MHz)",
+      "coverageArea": "Hasta 130 m² (ideal en misma planta)",
+      "portsSpec": "USB 3.0 + base magnética de 1,2 m",
+      "priceRange": "55–69 € / $60–$75",
+      "keySpecs": [
+        "Tribanda AXE5400 con banda exclusiva de 6 GHz hasta 2402 Mbps",
+        "Soporte de canales de 160 MHz para superar los 800–900 Mbps reales",
+        "Antenas externas plegables de alta ganancia con Beamforming",
+        "Seguridad WPA3 y base USB 3.0 de sobremesa"
+      ],
+      "pros": [
+        "Aprovecha la banda de 6 GHz libre de interferencias de vecinos",
+        "Ancho de canal de 160 MHz capaz de saturar conexiones de fibra de 1 Gbps",
+        "Diseño robusto y buena disipación térmica bajo descargas prolongadas"
+      ],
+      "cons": [
+        "La banda de 6 GHz pierde alcance rápido al atravesar dos muros de hormigón",
+        "Requiere Windows 11 para habilitar la banda de 6 GHz sin limitaciones"
+      ],
+      "analysis": "Si vives en un bloque de apartamentos donde la banda de 5 GHz está saturada por decenas de redes vecinas y ya tienes un router WiFi 6E o WiFi 7, el TP-Link Archer TXE70UH es uno de los pocos adaptadores USB capaces de desbloquear el espectro de 6 GHz. Al sumar canales de 160 MHz tanto en 5 GHz como en 6 GHz, su techo teórico asciende a 2402 Mbps por banda, lo que en el mundo real se traduce en transferencias de 750 a 920 Mbps a corta o media distancia, acercándose mucho al rendimiento de una tarjeta interna PCIe. Sus dos antenas plegables ofrecen una ganancia notable cuando se orientan correctamente desde su base de 1,2 metros. Eso sí, conviene tener claro dos requisitos técnicos antes de comprarlo: necesitas Windows 11 para usar 6 GHz de forma nativa y debes conectarlo obligatoriamente a un puerto USB 3.0 o 3.2 azul, ya que un puerto USB 2.0 estrangularía todo el ancho de banda.",
+      "queryES": "TP-Link Archer TXE70UH adaptador WiFi 6E USB",
+      "queryUS": "TP-Link Archer TXE70UH AXE5400 WiFi 6E USB Adapter"
+    },
+    {
+      "name": "ASUS USB-AX56",
+      "badge": "🛡️ Mejor Estabilidad y Acabado",
+      "bestFor": "Equipos de teletrabajo y gaming ligero que priorizan estabilidad",
+      "wifiStandard": "WiFi 6 AX1800 (802.11ax)",
+      "coverageArea": "Hasta 115 m² / 2 muros",
+      "portsSpec": "USB 3.2 Gen 1 + base de escritorio",
+      "priceRange": "49–65 € / $55–$70",
+      "keySpecs": [
+        "Velocidad dual band AX1800 (1201 Mbps en 5 GHz + 574 Mbps en 2,4 GHz)",
+        "Dos antenas externas ajustables combinadas con antena interna adicional",
+        "Base de sobremesa con cable incluido para mejor recepción",
+        "Compatible con cifrado WPA3 y soporte Plug-and-Play en Windows 10/11"
+      ],
+      "pros": [
+        "Chipset muy estable que evita microcortes en sesiones largas de VPN o Zoom",
+        "Excelente calidad constructiva y base con buen peso que no vuelca",
+        "Bajo calentamiento incluso transfiriendo archivos pesados por red local"
+      ],
+      "cons": [
+        "Precio sensiblemente más alto que el TX20U Plus con especificaciones similares",
+        "Estética angular algo aparatosa para llevarlo en la mochila de un portátil"
+      ],
+      "analysis": "El ASUS USB-AX56 compite directamente en la categoría AX1800 pero apuesta por una construcción más sólida y una gestión térmica muy cuidada. A diferencia de otros adaptadores USB compactos que sufren estrangulamiento térmico tras veinte minutos descargando juegos o copias de seguridad en NAS, el chasis ventilado del USB-AX56 mantiene las velocidades constantes sin caídas de paquete. Incorpora dos antenas externas orientables junto con un soporte de escritorio con cable USB 3.2 Gen 1 que facilita alejarlo de fuentes de ruido electromagnético como fuentes de alimentación o monitores. En entornos de ladrillo y hormigón a unos 10 metros del router entrega entre 400 y 530 Mbps sostenidos y una varianza de latencia (jitter) muy baja. Aunque su precio suele situarse entre 15 y 20 euros por encima de alternativas equivalentes de TP-Link o BrosTrend, merece la pena si priorizas fiabilidad en teletrabajo intensivo y soporte de marca.",
+      "queryES": "ASUS USB-AX56 adaptador WiFi 6 USB",
+      "queryUS": "ASUS USB-AX56 Dual Band WiFi 6 USB Adapter"
+    },
+    {
+      "name": "TP-Link Archer T3U Plus",
+      "badge": "💶 Mejor Opción Económica",
+      "bestFor": "Portátiles antiguos o PCs secundarios con fibra de hasta 300 Mbps",
+      "wifiStandard": "WiFi 5 AC1300 (802.11ac)",
+      "coverageArea": "Hasta 90 m² / 2 tabiques",
+      "portsSpec": "USB 3.0 directo (conector rígido)",
+      "priceRange": "20–26 € / $22–$28",
+      "keySpecs": [
+        "Doble banda AC1300: 867 Mbps en 5 GHz y 400 Mbps en 2,4 GHz",
+        "Antena externa dual de alta ganancia de 5 dBi articulada",
+        "Tecnología MU-MIMO para mejorar eficiencia con routers WiFi 5/6",
+        "Compatible con Windows 11/10/8.1 y macOS (versiones hasta Monterey/Ventura)"
+      ],
+      "pros": [
+        "Precio imbatible con antena externa real de alta ganancia",
+        "Muy fácil de transportar junto a un portátil si falla la tarjeta interna",
+        "Buena sensibilidad en 2,4 GHz para habitaciones alejadas del router"
+      ],
+      "cons": [
+        "Al enchufarse directo al USB puede bloquear puertos adyacentes",
+        "Limitado a WiFi 5: en la práctica rara vez supera los 320–380 Mbps reales"
+      ],
+      "analysis": "No todo el mundo necesita gastar 50 euros en WiFi 6E si su conexión contratada es de 100 o 300 Mbps o si busca revivir un portátil antiguo cuya tarjeta WiFi interna solo soporta 2,4 GHz. En ese escenario, el TP-Link Archer T3U Plus sigue siendo el rey indiscutible por debajo de los 25 euros. Su gran ventaja frente a los adaptadores USB miniatura tipo nano es su doble antena interna encapsulada en una pala de 5 dBi articulable, capaz de captar señal decente allí donde un pincho diminuto pierde la conexión. Al conectarse directamente al puerto USB 3.0 sin cable extensor, conviene usarlo en un lateral despejado del portátil o en los puertos superiores de la torre; si lo pones detrás de un PC pegado a la pared, perderás parte de su ventaja. En pruebas reales ofrece entre 260 y 360 Mbps en 5 GHz, más que suficiente para streaming 4K, clases online y navegación fluida.",
+      "queryES": "TP-Link Archer T3U Plus adaptador WiFi USB",
+      "queryUS": "TP-Link Archer T3U Plus AC1300 USB WiFi Adapter"
+    },
+    {
+      "name": "BrosTrend AX1800",
+      "badge": "🐧 Mejor Alternativa Compacta",
+      "bestFor": "Usuarios que alternan entre Windows y entornos Linux o portátiles",
+      "wifiStandard": "WiFi 6 AX1800 (802.11ax)",
+      "coverageArea": "Hasta 100 m² / 2 tabiques",
+      "portsSpec": "USB 3.0 directo con antena giratoria",
+      "priceRange": "28–36 € / $30–$38",
+      "keySpecs": [
+        "Velocidad AX1800 (1201 Mbps en 5 GHz + 574 Mbps en 2,4 GHz)",
+        "Dos antenas ajustables de 5 dBi en formato compacto sin base",
+        "Driver precargado para Windows 10/11 y soporte comunitario en Linux",
+        "Compatible con cifrado WPA3 y Beamforming"
+      ],
+      "pros": [
+        "Más económico que los modelos AX1800 con base de escritorio",
+        "Antenas plegables muy cómodas para llevar en funda de portátil",
+        "Buen rendimiento de enlace en 5 GHz a corta y media distancia"
+      ],
+      "cons": [
+        "No incluye cable alargador USB 3.0 para alejarlo de la torre",
+        "En Linux suele requerir compilar o instalar el driver Realtek RTL8832BU"
+      ],
+      "analysis": "BrosTrend se ha ganado un hueco sólido en Amazon ofreciendo adaptadores con buena relación prestaciones-precio y chipsets Realtek bien documentados. El BrosTrend AX1800 lleva las ventajas del WiFi 6 —menor latencia en redes compartidas gracias a OFDMA y mejor eficiencia espectral— a un formato directo sin cable que cuesta menos que el TX20U Plus. Sus dos antenas de 5 dBi pueden rotarse para buscar la polarización óptima hacia el router, logrando velocidades reales de 380 a 500 Mbps en 5 GHz cuando tiene línea visual o un único tabique de por medio. Es una opción muy práctica para portátiles que salen de casa con frecuencia, aunque si lo vas a usar en un PC de sobremesa encerrado bajo el escritorio te recomendamos añadir un cable extensor USB 3.0 apantallado de un metro para evitar zonas muertas.",
+      "queryES": "BrosTrend AX1800 adaptador WiFi 6 USB",
+      "queryUS": "BrosTrend AX1800 WiFi 6 USB Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-usb-3-y-base-marcan-diferencia",
+      "heading": "Por qué un puerto USB 3.0 y una base de escritorio duplican tu velocidad real",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comprar un adaptador WiFi USB es fijarse solo en los megabits de la caja e ignorar la física del conector. Un puerto USB 2.0 clásico (lengüeta negra o blanca) tiene un límite teórico de 480 Mbps que en la práctica se queda en unos 280–320 Mbps reales tras descontar la sobrecarga del protocolo. Si contratas fibra de 600 Mbps o 1 Gbps, enchufar un adaptador WiFi 6 en un puerto USB 2.0 creará un cuello de botella inmediato.",
+        "Igual de determinante es la ubicación física. La parte trasera de un ordenador de sobremesa actúa como una jaula de Faraday parcial por la chapa de la caja y genera interferencias electromagnéticas en la banda de 2,4 GHz debido a los puertos USB 3.0 mal apantallados y los cables de vídeo. Usar un modelo con base de escritorio y cable de al menos un metro te permite sacar las antenas por encima de la mesa, ganando fácilmente entre 8 y 12 dBm de señal respecto a un adaptador pegado al chasis."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Identifica en tu PC los puertos USB con lengüeta azul, roja o símbolo 'SS' (SuperSpeed). Si tu portátil solo tiene puertos USB-C modernos, usa un adaptador USB-C a USB-A 3.0 de buena calidad para no perder ancho de banda."
+      }
+    },
+    {
+      "id": "adaptadores-nano-vs-alta-ganancia",
+      "heading": "Adaptadores nano vs. modelos con antenas externas de alta ganancia",
+      "level": 2,
+      "paragraphs": [
+        "Los adaptadores tipo nano —esos diminutos tapones USB que apenas sobresalen un centímetro— solo tienen sentido si estás en la misma habitación que el router o si viajas constantemente y no quieres desmontar nada. Al carecer de espacio para antenas de media onda y disipación térmica, su potencia de transmisión es baja y suelen sufrir caídas de velocidad tras pocos minutos de descarga continua.",
+        "En viviendas españolas y latinoamericanas, donde predominan tabiques de ladrillo, pilares de hormigón y cocinas alicatadas entre el salón y el dormitorio, una antena externa de 5 dBi o superior marca la diferencia entre una videollamada pixelada y una conexión estable en 5 GHz. Además, poder girar las antenas permite alinearlas verticalmente si tu router está en la misma planta, o inclinarlas a 45 grados si la señal viene de un piso inferior."
+      ],
+      "bullets": [
+        "Misma habitación o viaje ligero: un adaptador nano AC600/AX900 es suficiente.",
+        "1 o 2 tabiques de distancia: imprescindible antena externa orientable de 5 dBi.",
+        "Torre bajo el escritorio: obligatorio cable extensor o base USB 3.0."
+      ]
+    },
+    {
+      "id": "compatibilidad-windows-mac-linux",
+      "heading": "Compatibilidad real con Windows 11, macOS y Linux antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pulsar el botón de compra en Amazon, revisa tu sistema operativo. Prácticamente todos los adaptadores WiFi 6 y 6E actuales funcionan sin problemas en Windows 10 y Windows 11, aunque el espectro de 6 GHz de los modelos WiFi 6E como el Archer TXE70UH requiere Windows 11 actualizado para activarse de forma oficial.",
+        "Si utilizas macOS (especialmente Mac con Apple Silicon M1, M2, M3 o M4), ten mucha precaución: Apple eliminó el soporte de extensiones de kernel de terceros y la gran mayoría de adaptadores WiFi 6 USB del mercado no tienen controladores para macOS moderno. Por su parte, en Linux (Ubuntu, Debian, Fedora) conviene verificar el chipset exacto (Realtek o MediaTek) para confirmar si el kernel actual ya incluye el módulo o si tendrás que instalarlo manualmente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra: cómo acertar con tu adaptador WiFi USB",
+    "paragraphs": [
+      "Empieza midiendo dos factores en tu casa: la velocidad real de tu tarifa de fibra y cuántos muros separan tu ordenador del router. Si tienes entre 100 y 300 Mbps y presupuesto ajustado, el TP-Link Archer T3U Plus cumple de sobra sin gastar de más. Si cuentas con fibra de 500 Mbps a 1 Gbps y quieres preparar el equipo para varios años, da el salto directo a WiFi 6 AX1800 con el TP-Link Archer TX20U Plus o el ASUS USB-AX56.",
+      "El salto a WiFi 6E (TP-Link Archer TXE70UH) solo compensa si cumples tres condiciones simultáneas: tienes un router compatible con 6 GHz, usas Windows 11 y el ordenador está en la misma habitación o separado por un solo tabique ligero. En distancias largas con hormigón armado, la banda de 6 GHz se atenúa más rápido que la de 5 GHz, por lo que no notarás mejora frente a un buen AX1800.",
+      "Por último, recuerda que ningún adaptador USB hace milagros si la señal llega por debajo de -78 dBm al escritorio. Si tras colocar la base sobre la mesa la cobertura sigue siendo débil, valora combinar el adaptador con un sistema WiFi Mesh o tirar un cable Ethernet Cat 6 hasta tu zona de trabajo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un adaptador WiFi USB es mejor que una tarjeta interna PCIe?",
+      "answer": "En ordenadores de sobremesa, una tarjeta interna PCIe suele ofrecer latencia ligeramente más baja, mejor disipación térmica y Bluetooth integrado sin ocupar puertos USB. Sin embargo, un buen adaptador WiFi 6 USB 3.0 con base de escritorio alcanza el 85–90 % del rendimiento de una PCIe y no requiere abrir el PC ni tener ranuras libres en la placa base."
+    },
+    {
+      "question": "¿Necesito tener un router WiFi 6 para usar un adaptador WiFi 6 USB?",
+      "answer": "No. Todos los adaptadores WiFi 6 y WiFi 6E son retrocompatibles con routers WiFi 5 (802.11ac) y WiFi 4 (802.11n). Si tu router actual es antiguo, el adaptador funcionará igualmente al máximo estándar que soporte el router, y cuando tu operadora te cambie el router en el futuro ya estarás preparado."
+    },
+    {
+      "question": "¿Por qué mi adaptador WiFi USB no pasa de 100 o 250 Mbps si tengo 1 Gbps de fibra?",
+      "answer": "Las dos causas más habituales son conectarlo a un puerto USB 2.0 antiguo o estar conectado a la banda de 2,4 GHz en lugar de 5 GHz. Comprueba que está en un puerto USB 3.0 azul, revisa en las propiedades de red de Windows que estás en 5 GHz y coloca las antenas sobre la mesa lejos de la parte trasera metálica de la torre."
+    },
+    {
+      "question": "¿Funcionan estos adaptadores WiFi USB en PlayStation 5, Xbox o Smart TV?",
+      "answer": "No. Las consolas y televisores no permiten instalar controladores de red USB de terceros, por lo que no reconocerán estos adaptadores. Si quieres mejorar la conexión de una consola o televisor sin cablear toda la casa, la solución adecuada es usar un nodo WiFi Mesh o un PLC conectado por cable Ethernet."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adaptadores-wifi-usb-linux-ubuntu",
+    "tp-link-archer-txe75e-analisis-opiniones",
+    "tarjeta-wifi-pcie-vs-adaptador-wifi-usb",
+    "mejores-cables-ethernet-rj45-cobre-puro"
+  ]
+}

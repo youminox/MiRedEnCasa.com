@@ -1,0 +1,259 @@
+{
+  "id": 227,
+  "slug": "xiaomi-wifi-range-extender-ac1200-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "repetidores-plc",
+  "title": "Xiaomi WiFi Range Extender AC1200: análisis y límites",
+  "metaDescription": "Probamos el económico repetidor Xiaomi AC1200: configuración en Mi Home, cobertura real, puerto 100M y diferencias frente a un extensor WiFi 6.",
+  "primaryKeyword": "xiaomi wifi range extender ac1200 opiniones",
+  "secondaryKeywords": [
+    "xiaomi wifi range extender ac1200 opiniones amazon",
+    "xiaomi wifi range extender ac1200 opiniones espana latinoamerica",
+    "xiaomi wifi range extender ac1200",
+    "tp-link re305"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para xiaomi wifi range extender ac1200 opiniones con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Xiaomi WiFi Range Extender AC1200",
+    "TP-Link RE305",
+    "TP-Link RE505X",
+    "Mercusys ME30"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 5 AC1200 (867 + 300 Mbps)",
+    "coverageArea": "Ampliación 25–45 m² (1–2 estancias)",
+    "portsSpec": "1× Fast Ethernet (10/100 Mbps)",
+    "keyAlert": "Puerto Ethernet capado a 100 Mbps; sin WiFi 6 ni EasyMesh"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1485,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Xiaomi WiFi Range Extender AC1200 cumple su cometido como repetidor barato de doble banda para rescatar un dormitorio sin señal, entregando entre 80 y 160 Mbps inalámbricos con respaldo automático SmartLink. Sin embargo, su puerto Ethernet limitado a 100 Mbps y la obligación de usar la app Mi Home lo frenan en fibras rápidas, donde conviene un extensor WiFi 6 Gigabit.",
+  "comparisonTable": {
+    "caption": "Xiaomi WiFi Range Extender AC1200 frente a otros repetidores populares",
+    "headers": [
+      "Modelo",
+      "WiFi",
+      "Puerto Ethernet",
+      "Mesh",
+      "Configuración",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Xiaomi Range Extender AC1200",
+        "WiFi 5 AC1200",
+        "1× 100 Mbps",
+        "No (SmartLink)",
+        "App Mi Home",
+        "18–26 € / $20–$28"
+      ],
+      [
+        "TP-Link RE305",
+        "WiFi 5 AC1200",
+        "1× 100 Mbps",
+        "OneMesh / EasyMesh",
+        "Tether, Web o WPS",
+        "25–34 € / $28–$38"
+      ],
+      [
+        "TP-Link RE505X",
+        "WiFi 6 AX1500",
+        "1× 1000 Mbps (GbE)",
+        "OneMesh / EasyMesh",
+        "Tether, Web o WPS",
+        "45–58 € / $50–$65"
+      ],
+      [
+        "Mercusys ME30",
+        "WiFi 5 AC1200",
+        "1× 100 Mbps",
+        "No",
+        "WPS o Web local",
+        "17–23 € / $19–$25"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi WiFi Range Extender AC1200",
+      "badge": "🏆 Modelo Analizado",
+      "bestFor": "Presupuestos bajos que buscan cobertura básica para streaming o teletrabajo ligero",
+      "wifiStandard": "WiFi 5 AC1200 (867 + 300 Mbps)",
+      "coverageArea": "25–45 m² adicionales",
+      "portsSpec": "1× Fast Ethernet 10/100 Mbps",
+      "priceRange": "18–26 € / $20–$28",
+      "keySpecs": [
+        "Doble banda con SmartLink (respaldo automático en 2.4 GHz)",
+        "Modo Punto de Acceso (AP) conectándolo por cable",
+        "LED tricolor indicador de ubicación óptima",
+        "64 MB de RAM y dos antenas orientables"
+      ],
+      "pros": [
+        "Precio muy competitivo para añadir banda de 5 GHz frente a modelos N300",
+        "Buena estabilidad térmica y reconexión automática tras cortes eléctricos",
+        "Acabado compacto en negro mate poco llamativo"
+      ],
+      "cons": [
+        "Puerto Ethernet limitado a 100 Mbps que frena el modo AP en fibra rápida",
+        "Exige cuenta y app Mi Home para configurarlo y carece de estándar Mesh"
+      ],
+      "analysis": "El Xiaomi WiFi Range Extender AC1200 (RA75) triunfa en Amazon porque incorpora banda de 5 GHz (867 Mbps teóricos) y puerto Ethernet a precio de saldo. Ubicado a mitad de camino entre el router y la zona muerta, entrega entre 85 y 170 Mbps inalámbricos reales, más que suficientes para vídeo en 4K o videollamadas. Su función SmartLink conmuta automáticamente el enlace hacia el router a 2.4 GHz si cae la banda de 5 GHz por interferencias. Eso sí, no soporta EasyMesh para unificar roaming y su puerto RJ45 de 100 Mbps impide superar los ~94 Mbps reales si lo conectas por cable.",
+      "queryES": "Xiaomi WiFi Range Extender AC1200",
+      "queryUS": "Xiaomi WiFi Range Extender AC1200"
+    },
+    {
+      "name": "TP-Link RE305",
+      "badge": "🔄 Alternativa Web y OneMesh",
+      "bestFor": "Quienes tienen router TP-Link OneMesh o rechazan instalar Mi Home",
+      "wifiStandard": "WiFi 5 AC1200 (867 + 300 Mbps)",
+      "coverageArea": "30–50 m² adicionales",
+      "portsSpec": "1× Fast Ethernet 10/100 Mbps",
+      "priceRange": "25–34 € / $28–$38",
+      "keySpecs": [
+        "Compatible con TP-Link OneMesh / EasyMesh",
+        "Configuración por botón WPS, navegador web o app Tether",
+        "Modo Punto de Acceso y apagado horario de LEDs",
+        "Indicador inteligente de intensidad de señal"
+      ],
+      "pros": [
+        "Permite configurarse en local sin crear cuentas en la nube",
+        "Unifica nombre de red con routers TP-Link OneMesh"
+      ],
+      "cons": [
+        "Mismo puerto Ethernet capado a 100 Mbps",
+        "Algo más caro que el Xiaomi con prestaciones de radio equivalentes"
+      ],
+      "analysis": "El TP-Link RE305 ofrece un rendimiento AC1200 casi idéntico al Xiaomi, pero gana en comodidad: dispone de web local accesible desde navegador, botón WPS físico y soporte OneMesh/EasyMesh para evitar redes duplicadas con routers TP-Link. Mantiene la misma limitación de puerto a 100 Mbps, por lo que tampoco sirve para exprimir fibra de 300+ Mbps por cable.",
+      "queryES": "TP-Link RE305 repetidor WiFi AC1200",
+      "queryUS": "TP-Link RE305 AC1200 WiFi Range Extender"
+    },
+    {
+      "name": "TP-Link RE505X",
+      "badge": "⚡ Salto a WiFi 6 y Gigabit",
+      "bestFor": "Fibras de 300 Mbps a 1 Gbps y uso como Punto de Acceso cableado",
+      "wifiStandard": "WiFi 6 AX1500 (1201 + 300 Mbps)",
+      "coverageArea": "40–65 m² adicionales",
+      "portsSpec": "1× Gigabit Ethernet (1000 Mbps)",
+      "priceRange": "45–58 € / $50–$65",
+      "keySpecs": [
+        "Radio de 5 GHz WiFi 6 con OFDMA",
+        "Puerto Gigabit Ethernet completo para consola, PC o cable de pared",
+        "Compatible con OneMesh / EasyMesh y modo AP",
+        "Menor latencia con múltiples dispositivos conectados"
+      ],
+      "pros": [
+        "Duplica o triplica el caudal real frente al Xiaomi en fibras rápidas",
+        "El puerto Gigabit permite usarlo como punto de acceso de alta velocidad"
+      ],
+      "cons": [
+        "Cuesta aproximadamente el doble que el Xiaomi AC1200",
+        "La banda de 2.4 GHz sigue siendo WiFi 4 (300 Mbps)"
+      ],
+      "analysis": "El TP-Link RE505X justifica pagar unos 50 euros cuando tienes fibra de 300 Mbps a 1 Gbps. Su radio WiFi 6 en 5 GHz y, sobre todo, su puerto Gigabit real eliminan la barrera de los 100 Mbps tanto para enchufar una consola como para aprovechar una toma Ethernet de pared en modo Punto de Acceso.",
+      "queryES": "TP-Link RE505X repetidor WiFi 6",
+      "queryUS": "TP-Link RE505X AX1500 Wi-Fi 6 Range Extender"
+    },
+    {
+      "name": "Mercusys ME30",
+      "badge": "💶 Opción Más Barata",
+      "bestFor": "Usuarios que buscan un repetidor AC1200 simple sin aplicaciones ni cuentas",
+      "wifiStandard": "WiFi 5 AC1200 (867 + 300 Mbps)",
+      "coverageArea": "25–40 m² adicionales",
+      "portsSpec": "1× Fast Ethernet 10/100 Mbps",
+      "priceRange": "17–23 € / $19–$25",
+      "keySpecs": [
+        "Emparejamiento rápido por WPS o web local",
+        "Antenas externas orientables",
+        "LED indicador de distancia óptima",
+        "Segunda marca económica de TP-Link"
+      ],
+      "pros": [
+        "Igual o más económico que el Xiaomi sin exigir app Mi Home",
+        "Configuración inmediata con botón WPS"
+      ],
+      "cons": [
+        "Plásticos sencillos y puerto Ethernet de 100 Mbps",
+        "Sin funciones Mesh ni control avanzado"
+      ],
+      "analysis": "El Mercusys ME30 replica las prestaciones AC1200 y el puerto 100M del Xiaomi en la misma franja de 20 euros, con la ventaja de configurarse mediante botón WPS o navegador web local sin apps obligatorias. Sirve perfectamente para llevar señal básica a una habitación lejana o conectar una tele secundaria.",
+      "queryES": "Mercusys ME30 repetidor WiFi AC1200",
+      "queryUS": "Mercusys ME30 AC1200 Wi-Fi Range Extender"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limites-tecnicos-xiaomi-ac1200",
+      "heading": "Tres límites técnicos del Xiaomi AC1200 que debes valorar",
+      "level": 2,
+      "paragraphs": [
+        "Por unos 20 euros no conviene dejarse engañar por la cifra «AC1200». El primer cuello de botella real del Xiaomi WiFi Range Extender AC1200 es su conector Fast Ethernet (10/100 Mbps): tanto en modo Punto de Acceso cableado como conectando un PC en tu habitación, el tope físico ronda los 94 Mbps reales.",
+        "El segundo límite es la falta de estándar Mesh (802.11k/v/r): si usas el mismo nombre de red que tu router, el móvil puede quedarse pegado a la señal débil del salón. El tercero es la necesidad de usar la app Xiaomi Home (Mi Home) y una cuenta para configurarlo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Enchufa el repetidor en una zona intermedia (pasillo) donde el LED permanezca en azul fijo; si lo pones dentro del cuarto sin señal, repetirá una conexión ya rota."
+      }
+    },
+    {
+      "id": "como-configurar-mi-home-smartlink",
+      "heading": "Configuración en Mi Home, SmartLink y modo Punto de Acceso",
+      "level": 2,
+      "paragraphs": [
+        "La vinculación toma tres minutos desde Xiaomi Home seleccionando correctamente tu región y activando Bluetooth y ubicación para detectar el repetidor con su LED naranja parpadeando.",
+        "Asegúrate de habilitar la función SmartLink: si la banda de 5 GHz desde el router cae momentáneamente por una puerta cerrada o interferencias, el extensor mantiene el enlace saltando a 2.4 GHz sin desconectarte."
+      ],
+      "bullets": [
+        "Modo AP cableado: si tienes toma RJ45 en la habitación, conéctalo para emitir WiFi sin pérdida por repetición (hasta ~94 Mbps).",
+        "Capacidad moderada: sus 64 MB de RAM rinden bien con 8–15 clientes ligeros.",
+        "Sin enchufe passthrough: ocupa por completo la toma de corriente de pared."
+      ]
+    },
+    {
+      "id": "cuando-compensa-frente-a-wifi-6-o-plc",
+      "heading": "Cuándo basta el Xiaomi AC1200 y cuándo subir a WiFi 6 o PLC",
+      "level": 2,
+      "paragraphs": [
+        "Es una compra acertada si quieres gastar lo mínimo para que la tele del dormitorio cargue streaming 4K sin cortes o cubrir un patio pequeño con 60 a 140 Mbps inalámbricos.",
+        "Si descargas juegos pesados, juegas online por cable o tienes fibra de 600 Mbps a 1 Gbps, invertir 25 euros más en un TP-Link RE505X Gigabit o usar adaptadores PLC en paredes de hormigón evitará frustraciones."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si un repetidor de enchufe resolverá tu problema de WiFi",
+    "paragraphs": [
+      "Un repetidor inalámbrico amplifica la señal que logra captar en su enchufe. Antes de pedir el Xiaomi AC1200, haz un test de velocidad con tu móvil a mitad de camino entre el router y la habitación problemática: si allí superas los 100 Mbps en 5 GHz, funcionará muy bien; si la señal ya muere en el pasillo por muros gruesos, necesitarás cable o PLC.",
+      "Evalúa también el tráfico real de esa estancia. Para redes sociales, clases online y streaming 4K (unos 25 Mbps), un AC1200 basta. Para copias hacia un NAS o exprimir fibra simétrica por Ethernet, su puerto de 100 Mbps supone un freno evidente.",
+      "Por último, comprueba si tu router actual soporta EasyMesh. En ese caso, elegir un repetidor compatible te permitirá caminar por casa con cambio automático de antena sin dividir la red en dos nombres distintos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Xiaomi WiFi Range Extender AC1200 reduce la velocidad a la mitad?",
+      "answer": "Sí, como todo repetidor inalámbrico de doble banda tradicional, suele entregar alrededor de la mitad del caudal que recibe desde el router porque utiliza parte de la radio para recibir y retransmitir. En fibras de 300–600 Mbps ofrece normalmente entre 80 y 160 Mbps reales."
+    },
+    {
+      "question": "¿Sirve para conectar una Smart TV o PC por cable Ethernet?",
+      "answer": "Sí, su puerto inferior da acceso por cable a televisores, consolas o PCs. Sin embargo, ese puerto es Fast Ethernet (100 Mbps máximo, unos 94 Mbps reales), por lo que no aprovechará conexiones Gigabit ni fibras rápidas por cable."
+    },
+    {
+      "question": "¿Se puede configurar el Xiaomi AC1200 sin usar la app Mi Home?",
+      "answer": "No de forma cómoda. A diferencia del TP-Link RE305 o el Mercusys ME30 que ofrecen botón WPS y panel web local directo, el Xiaomi AC1200 requiere configurarse a través de la aplicación Xiaomi Home (Mi Home) en el móvil."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

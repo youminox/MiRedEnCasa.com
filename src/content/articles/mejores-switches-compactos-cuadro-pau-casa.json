@@ -1,0 +1,262 @@
+{
+  "id": 117,
+  "slug": "mejores-switches-compactos-cuadro-pau-casa",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "switches-red-local",
+  "title": "Mejores switches compactos para cuadro de telecomunicaciones PAU",
+  "metaDescription": "Switches de tamaño reducido, baja temperatura y montaje mural que caben sin apretar dentro del registro ICT/PAU junto a la ONT y el router.",
+  "primaryKeyword": "switch compacto cuadro telecomunicaciones pau",
+  "secondaryKeywords": [
+    "switch compacto cuadro telecomunicaciones pau amazon",
+    "switch compacto cuadro telecomunicaciones pau espana latinoamerica",
+    "tp-link tl-sg108",
+    "tp-link tl-sg108e"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) en español para switch compacto cuadro telecomunicaciones pau con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG108",
+    "TP-Link TL-SG108E",
+    "Ubiquiti UniFi Flex Mini",
+    "Netgear GS308"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "No aplica (Ethernet Gigabit 1000 Mbps)",
+    "coverageArea": "Registros PAU / ICT con fondo de 60–90 mm",
+    "portsSpec": "5 a 8× Gigabit RJ45 con orificios murales",
+    "keyAlert": "Evita switches de plástico grueso sin ventilación y mide la profundidad del cuadro con los conectores RJ45 enchufados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "12 min de lectura",
+  "wordCount": 2429,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de un cuadro de telecomunicaciones PAU hay muy poco fondo útil y apenas circula aire, por lo que necesitas un switch compacto, metálico y con orificios traseros para atornillar en vertical. El TP-Link TL-SG108 es la apuesta más fiable y económica de 8 puertos gracias a su chasis de acero que disipa el calor sin ventiladores. Si además necesitas segmentar IPTV o VLANs en tu red doméstica, su hermano TL-SG108E añade gestión básica manteniendo exactamente las mismas medidas de 158 × 101 × 25 mm.",
+  "comparisonTable": {
+    "caption": "Comparativa de switches compactos compatibles con registro PAU e ICT",
+    "headers": [
+      "Modelo",
+      "Puertos",
+      "Gestión",
+      "Dimensiones (mm)",
+      "Chasis / Montaje",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "TP-Link TL-SG108",
+        "8× Gigabit RJ45",
+        "No gestionable (Plug & Play)",
+        "158 × 101 × 25 mm",
+        "Acero / Orificios murales",
+        "20–27 € / $22–$28"
+      ],
+      [
+        "TP-Link TL-SG108E",
+        "8× Gigabit RJ45",
+        "Easy Smart (VLAN, QoS, IGMP)",
+        "158 × 101 × 25 mm",
+        "Acero / Orificios murales",
+        "26–34 € / $28–$36"
+      ],
+      [
+        "Ubiquiti UniFi Flex Mini",
+        "5× Gigabit RJ45",
+        "UniFi Controller (VLANs)",
+        "107 × 70 × 21 mm",
+        "Policarbonato / PoE o USB-C",
+        "29–35 € / $29–$35"
+      ],
+      [
+        "Netgear GS308",
+        "8× Gigabit RJ45",
+        "No gestionable (Plug & Play)",
+        "158 × 101 × 29 mm",
+        "Metal / Orificios murales",
+        "24–32 € / $24–$30"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link TL-SG108",
+      "badge": "🏆 Estándar de Oro PAU",
+      "bestFor": "Activar todas las tomas Ethernet de la casa en un minuto sin complicaciones",
+      "wifiStandard": "Conmutación Ethernet Gigabit (capacidad 16 Gbps)",
+      "coverageArea": "Ideal para cuadros PAU estándar de 8–10 cm de fondo",
+      "portsSpec": "8× Gigabit RJ45 + entrada de alimentación trasera DC",
+      "priceRange": "20–27 € / $22–$28",
+      "keySpecs": [
+        "Chasis de acero robusto de solo 25 mm de grosor con disipación pasiva",
+        "Puertos frontales y toma de corriente trasera (atención a la orientación al montar)",
+        "Soporte QoS 802.1p/DSCP e IGMP Snooping automático para IPTV básica",
+        "Ranuras traseras integradas para colgar en tornillos o bridas sobre placa perforada"
+      ],
+      "pros": [
+        "La carcasa metálica evacua el calor mucho mejor que los switches baratos de plástico",
+        "Funcionamiento 100% silencioso y consumo eléctrico por debajo de 3.5 W",
+        "Fiabilidad contrastada 24/7 durante años dentro de registros cerrados"
+      ],
+      "cons": [
+        "El conector de corriente está en la cara opuesta a los puertos Ethernet",
+        "Sin interfaz web para configurar VLANs manuales o ver estadísticas de enlace"
+      ],
+      "analysis": "El TP-Link TL-SG108 es prácticamente el switch por defecto para instaladores y viviendas con registro ICT en España. Cuando el electricista deja cinco o seis cables Cat 6 sin conectar dentro del PAU y el router de la operadora solo trae tres o cuatro bocas libres, este pequeño bloque de acero de 158 × 101 × 25 mm resuelve el problema por poco más de veinte euros. Su gran baza frente a modelos plásticos como el TL-SG1008D es la disipación térmica: el metal reparte el calor por toda la superficie, evitando bloqueos en verano cuando el cuadro empotrado queda cerrado junto a la fuente de la ONT. Soporta tramas Jumbo, negociación automática MDI/MDIX y consumo eficiente IEEE 802.3az. El único detalle físico que debes prever al fijarlo con velcro industrial o tornillos es que el enchufe DC entra por detrás mientras los cables RJ45 salen por delante, así que conviene orientarlo con los puertos mirando hacia arriba o hacia abajo.",
+      "queryES": "TP-Link TL-SG108 switch 8 puertos",
+      "queryUS": "TP-Link TL-SG108 8 Port Gigabit Switch"
+    },
+    {
+      "name": "TP-Link TL-SG108E",
+      "badge": "🛠️ Mejor Gestionable Compacto",
+      "bestFor": "Usuarios con IPTV (Movistar/Orange), decodificadores o redes segmentadas por VLAN",
+      "wifiStandard": "Switch Easy Smart Gigabit 16 Gbps con gestión web",
+      "coverageArea": "Idénticas cotas que el SG108 (cabe en cualquier registro PAU)",
+      "portsSpec": "8× Gigabit RJ45 con diagnósticos de cable integrados",
+      "priceRange": "26–34 € / $28–$36",
+      "keySpecs": [
+        "Soporte de hasta 32 VLANs 802.1Q y VLAN basadas en puerto",
+        "IGMP Snooping configurable para evitar que el tráfico IPTV sature el WiFi",
+        "Prueba de diagnóstico de cables integrada para detectar pares rotos en la pared",
+        "Limitación de ancho de banda y detección automática de bucles"
+      ],
+      "pros": [
+        "Mismo tamaño compacto y chasis de acero que el TL-SG108 por apenas 6 € más",
+        "Permite llevar internet y señal de TV IPTV por un único cable de pared usando VLANs",
+        "La herramienta de test de cables ahorra horas buscando fallos en rosetas mal crimpadas"
+      ],
+      "cons": [
+        "Su interfaz web básica es algo anticuada y carece de soporte SSH o SNMP",
+        "No admite alimentación PoE ni entrega energía a puntos de acceso"
+      ],
+      "analysis": "Por una diferencia mínima de precio respecto al modelo estándar, el TP-Link TL-SG108E ofrece exactamente las mismas dimensiones milimétricas y carcasa metálica añadiendo una capa de gestión 'Easy Smart' muy valiosa en instalaciones domésticas complejas. Su función estrella en viviendas con fibra es el soporte de VLAN 802.1Q e IGMP Snooping configurable: si tienes un único cable Ethernet entre el cuadro PAU y el salón pero quieres conectar allí tanto un punto de acceso WiFi como el decodificador de televisión del operador, puedes etiquetar ambos tráficos sin que interfieran ni inunden la red de paquetes multicast. Además, incluye una utilidad de diagnóstico de cableado que mide si los cuatro pares de cada tirada empotrada están correctamente conectados a 1 Gbps o si algún hilo hace falso contacto en la roseta de la habitación.",
+      "queryES": "TP-Link TL-SG108E switch gestionable",
+      "queryUS": "TP-Link TL-SG108E 8-Port Easy Smart Switch"
+    },
+    {
+      "name": "Ubiquiti UniFi Flex Mini",
+      "badge": "📏 El Más Diminuto (Alimentable por PoE)",
+      "bestFor": "Cuadros PAU extremadamente saturados o usuarios que ya tienen ecosistema UniFi",
+      "wifiStandard": "Switch Gigabit Capa 2 gestionable por UniFi (10 Gbps no bloqueantes)",
+      "coverageArea": "Cabe hasta en cajas de registro minúsculas (107 × 70 × 21 mm)",
+      "portsSpec": "5× Gigabit RJ45 (Puerto 1 admite entrada PoE 802.3af/at o USB-C)",
+      "priceRange": "29–35 € / $29–$35",
+      "keySpecs": [
+        "Tamaño minúsculo equivalente a una baraja de cartas (solo 21 mm de grosor)",
+        "Puede alimentarse mediante PoE por el puerto 1, ahorrando un transformador en el cuadro",
+        "Incluye adaptador USB-C de 5V en la caja individual (no en packs de 3)",
+        "Gestión centralizada de VLANs y perfiles de puerto desde UniFi Network"
+      ],
+      "pros": [
+        "Elimina un enchufe dentro del cuadro si lo alimentas por PoE desde otro switch",
+        "Todos los puertos, incluida la toma USB-C, están accesibles cómodamente",
+        "Ocupa menos de la mitad de volumen que un switch metálico de 8 puertos"
+      ],
+      "cons": [
+        "Solo aporta 5 puertos (4 útiles descontando la entrada del router)",
+        "No incluye agregación de enlaces ni STP avanzado por hardware"
+      ],
+      "analysis": "Cuando abres el cuadro PAU de un piso moderno y ves que la ONT, el router y una regleta llena apenas dejan un hueco de diez centímetros, el Ubiquiti UniFi Flex Mini (USW-Flex-Mini) es un salvavidas físico. Con apenas 107 × 70 × 21 mm y un peso pluma, cabe pegado en un lateral de la puerta o en el hueco más angosto. Su característica técnica más inteligente para registros sin tomas eléctricas libres es que el puerto 1 admite entrada de energía PoE estándar (802.3af/at): si tienes un switch PoE en el despacho o un inyector en otra habitación, puedes alimentar el Flex Mini del cuadro directamente a través del cable de red sin ocupar ningún enchufe de 230 V. Si no usas PoE, trae su propia fuente USB-C. Aunque tiene 5 puertos y carcasa plástica, su consumo es tan bajo (~2.5 W) que apenas se templa.",
+      "queryES": "Ubiquiti UniFi Flex Mini switch",
+      "queryUS": "Ubiquiti UniFi Flex Mini 5-Port Switch"
+    },
+    {
+      "name": "Netgear GS308",
+      "badge": "🔩 Alternativa Robusta y Silenciosa",
+      "bestFor": "Quienes buscan garantía de marca clásica, montaje sencillo y cero configuración",
+      "wifiStandard": "Switch Gigabit Ethernet 10/100/1000 Mbps Plug & Play",
+      "coverageArea": "Compatible con armarios PAU y bases metálicas de registros ICT",
+      "portsSpec": "8× Gigabit RJ45 (toma de corriente en el lateral/trasera según revisión)",
+      "priceRange": "24–32 € / $24–$30",
+      "keySpecs": [
+        "Chasis metálico resistente de 158 × 101 × 29 mm con soporte pared integrado",
+        "LEDs discretos por puerto para verificar rápidamente enlace a 1000 Mbps o 100 Mbps",
+        "Auto-negociación y ahorro energético automático en bocas inactivas",
+        "Garantía de 3 años de fabricante con gran disponibilidad en Amazon"
+      ],
+      "pros": [
+        "Construcción muy sólida y temperatura contenida bajo tráfico continuo",
+        "Indicadores LED claros en naranja (100M) y verde (1000M) para detectar cables malos",
+        "Estabilidad total sin firmware complejo que pueda corromperse"
+      ],
+      "cons": [
+        "4 mm más grueso que el TP-Link TL-SG108 y ligeramente más caro",
+        "Sin funciones de gestión ni VLANs (para eso requiere el modelo GS308E)"
+      ],
+      "analysis": "El Netgear GS308 compite cara a cara con el TL-SG108 en el segmento de switches domésticos de 8 puertos y comparte prácticamente la misma huella en planta (158 × 101 mm), con apenas 29 mm de grosor. Frente al modelo de TP-Link, muchos instaladores valoran el código de colores claro en sus indicadores LED frontales —dos luces verdes o una ámbar según versión— que permite comprobar de un vistazo al abrir el armario si la tirada de cable hacia el dormitorio está negociando a 1000 Mbps o ha caído a 100 Mbps por un conector flojo. Su placa interna de baja emisión térmica prescinde de ventiladores y funciona de forma continua sin pérdidas de paquetes aunque conectes varios equipos descargando a máxima velocidad. Es una alternativa excelente cuando el TL-SG108 sube de precio o buscas la garantía directa de Netgear en Amazon.",
+      "queryES": "Netgear GS308 switch 8 puertos",
+      "queryUS": "Netgear GS308 8-Port Gigabit Switch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-y-ventilacion-cuadro-pau",
+      "heading": "El problema real de los cuadros PAU: profundidad, conectores y calor",
+      "level": 2,
+      "paragraphs": [
+        "La normativa ICT en España y muchos registros residenciales modernos dejan cajas empotradas de entre 7 y 10 centímetros de profundidad útil. El fallo clásico al comprar un switch no está en sus dimensiones de catálogo, sino en olvidar que los conectores RJ45 y las botas rígidas de los latiguillos añaden otros 4 o 5 centímetros si colocas el aparato plano mirando hacia la puerta.",
+        "Por eso, dentro de un PAU el switch debe instalarse siempre en vertical —aprovechando los orificios traseros para tornillos o cinta adhesiva de doble cara 3M de alta resistencia— de modo que los cables Ethernet entren por arriba o por abajo paralelos a la pared. Además, al cerrar la tapa metálica o plástica del armario se crea un pequeño horno junto a la fuente de alimentación del router: un chasis de acero como el del TL-SG108 o GS308 disipa mucho mejor ese calor estancado que una caja de ABS cerrada."
+      ],
+      "bullets": [
+        "Deja los puertos mirando hacia abajo si hay polvo de obra o hacia el lateral si los cables suben por un tubo superior.",
+        "Usa latiguillos flexibles cortos (15–30 cm) de cobre puro en lugar de cables gruesos rígidos que fuerzan las pestañas RJ45.",
+        "Si el router del operador ocupa todo el cuadro, sácalo al salón mediante una toma Ethernet y deja en el PAU solo la ONT y el switch."
+      ]
+    },
+    {
+      "id": "cuantos-puertos-necesitas-y-cable-entrada",
+      "heading": "Por qué 5 puertos casi siempre se quedan cortos frente a 8 puertos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque tu vivienda solo tenga cuatro habitaciones con roseta Ethernet en la pared, comprar un switch de 5 puertos suele ser un error de cálculo. Ten en cuenta que uno de los puertos queda ocupado obligatoriamente por el cable de enlace que viene desde el router principal o la ONT, dejándote solo cuatro salidas útiles.",
+        "Si mañana decides añadir un timbre conectado por PoE, conectar un puente domótico (Zigbee/Hue) dentro del armario o activar una toma doble en el salón, te quedarás sin bocas libres y tendrás que cambiar el aparato entero. Un modelo de 8 puertos cuesta apenas 5 o 7 euros más, mide casi lo mismo y te deja margen de crecimiento para toda la vida útil de la vivienda."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si tu router de operadora está en el salón y tienes dos tomas de pared juntas allí, puedes dejar la ONT en el PAU, enviar la señal WAN al router del salón por una toma, y devolver la LAN al switch del PAU por la segunda toma para alimentar el resto de habitaciones."
+      }
+    },
+    {
+      "id": "gestionable-vs-no-gestionable-en-pau",
+      "heading": "¿Necesitas un switch gestionable dentro del cuadro de comunicaciones?",
+      "level": 2,
+      "paragraphs": [
+        "Para el 80% de hogares, un switch no gestionable como el TP-Link TL-SG108 o el Netgear GS308 es la mejor elección: lo enchufas, conectas los cables en cualquier orden y funciona durante años sin contraseñas ni actualizaciones que puedan fallar. No introduce latencia perceptible —apenas microsegundos— y mantiene el tráfico local a 1 Gbps entre todas las estancias.",
+        "Solo conviene dar el salto al TL-SG108E o al UniFi Flex Mini en tres casos concretos: cuando necesitas pasar dos redes distintas (por ejemplo internet y decodificador IPTV) por un solo cable empotrado usando VLANs; cuando quieres aislar cámaras IP o domótica del ordenador del trabajo; o cuando sospechas que algún cable de pared está mal crimpado y quieres comprobar su integridad desde la interfaz del switch."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de comprar tu switch para el registro PAU",
+    "paragraphs": [
+      "Lo primero es abrir la tapa del registro de comunicaciones con un metro en la mano y verificar dos cosas: cuántas tomas de corriente libres quedan en el enchufe interno (y si cabe un transformador ancho sin tapar otra toma) y la altura libre disponible entre los mazos de cables de antena TV y fibra. Si solo te queda un enchufe ocupado por la ONT, necesitarás añadir un ladrón plano o una pequeña regleta vertical antes de colocar el switch.",
+      "El segundo paso es contar tus cables Ethernet actuales y sumar dos de reserva. Para la inmensa mayoría de viviendas españolas y latinoamericanas con cableado estructurado hacia tres o cuatro estancias, el TP-Link TL-SG108 sigue siendo el estándar imbatible por su chasis de acero ultrafino de 25 mm y su precio cercano a los 22 euros. Si trabajas con televisión por fibra multicast o quieres diagnosticar tomas defectuosas, paga la pequeña diferencia por el TL-SG108E.",
+      "Finalmente, no descuides el cableado interno del propio cuadro. Muchos instaladores dejan los cables que suben a las habitaciones terminados en conectores RJ45 macho algo rígidos; si están muy cortos, no los dobles en ángulo recto forzado al enchufarlos en el switch. Mejor remata en un pequeño soporte o usa latiguillos cortos flexibles Cat 6 para que la puerta del registro cierre suave y sin tensiones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar el switch directamente a la ONT de fibra sin pasar por el router?",
+      "answer": "No. La ONT convierte la luz de la fibra en señal Ethernet, pero no asigna direcciones IP locales ni hace de firewall (salvo que sea una ONT-router integrada o HGU). Si enchufas el switch directo a una ONT pura, solo funcionará un dispositivo y quedarás expuesto sin router. La secuencia obligatoria es: ONT -> puerto WAN del Router -> puerto LAN del Router -> Switch del PAU."
+    },
+    {
+      "question": "¿Hace falta configurar algo en el TP-Link TL-SG108 o el Netgear GS308?",
+      "answer": "Absolutamente nada. Ambos modelos son Plug & Play de Capa 2: conectas el cable de corriente, enchufas un latiguillo desde cualquier puerto LAN de tu router a cualquiera de las 8 bocas del switch, y repartes el resto de cables hacia las habitaciones. No importa en qué puerto conectes la entrada del router."
+    },
+    {
+      "question": "¿Un switch Gigabit dentro del cuadro PAU reduce la velocidad de mi fibra de 1 Gbps?",
+      "answer": "No, un switch Gigabit moderno conmuta paquetes por hardware a velocidad de cable completa (16 Gbps de capacidad interna en modelos de 8 puertos), por lo que entrega unos 940 Mbps reales por boca exactamente igual que el puerto LAN del propio router. Solo te limitará si contratas fibra de 2.5 Gbps o superior, en cuyo caso necesitarías un switch 2.5GbE."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

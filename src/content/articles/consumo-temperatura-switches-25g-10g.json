@@ -1,0 +1,168 @@
+{
+  "id": 221,
+  "slug": "consumo-temperatura-switches-25g-10g",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "switches-red-local",
+  "title": "Temperatura y consumo eléctrico en switches 2.5G y 10G domésticos",
+  "metaDescription": "Diferencia térmica entre los chips Realtek RTL8372 modernos de bajo consumo (< 4W) y los switches 10GBASE-T antiguos que requieren ventilación.",
+  "primaryKeyword": "temperatura consumo switch 2.5g 10g",
+  "secondaryKeywords": [
+    "temperatura consumo switch 2.5g 10g amazon",
+    "temperatura consumo switch 2.5g 10g espana latinoamerica",
+    "tp-link tl-sg105-m2",
+    "qnap qsw-1105-5t"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver temperatura consumo switch 2.5g 10g paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG105-M2",
+    "QNAP QSW-1105-5T"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "2.5GBASE-T / 10GBASE-T / SFP+",
+    "coverageArea": "Escritorios, PAU y racks",
+    "portsSpec": "Chips 28 nm/12 nm vs PHY antiguos",
+    "keyAlert": "Un puerto 10GBASE-T por cobre (RJ45) consume hasta 3 veces más energía que uno SFP+ por fibra/DAC."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1209,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El salto de Gigabit a 2.5G o 10G cambia radicalmente el comportamiento térmico de tu red local. Mientras los switches 2.5G modernos con chip Realtek RTL8372 o RTL8373 rondan los 2,5 a 5 W reales sin ventiladores y se mantienen templados al tacto, los switches 10GBASE-T por cable RJ45 disipan entre 2 y 4 W adicionales por cada puerto activo, superando fácilmente los 55–65 °C en chasis pasivos o requiriendo ventiladores audibles.",
+  "sections": [
+    {
+      "id": "por-que-se-calientan-mas-switches-multigigabit",
+      "heading": "Por qué los switches 2.5G y 10G generan más calor que un Gigabit clásico",
+      "level": 2,
+      "paragraphs": [
+        "Un switch Gigabit doméstico lleva más de una década fabricándose en nodos de silicio maduros y opera a una frecuencia de símbolo moderada (125 MHz por par). Su consumo en reposo apenas alcanza 1,5 W y rara vez supera los 35 °C dentro de un cuadro de telecomunicaciones cerrado.",
+        "Al analizar la temperatura consumo switch 2.5g 10g, el escenario cambia por completo debido al procesado digital de señal (DSP) que exige la modulación PAM16 para enviar 2,5 o 10 Gbps sobre cables de cobre Cat 5e/6. La cancelación de eco y diafonía entre pares multiplica la densidad energética del transceptor físico (PHY)."
+      ],
+      "bullets": [
+        "Distancia de cableado: en 10GBASE-T, los tirados largos de 50 a 100 metros obligan al PHY a subir la potencia de transmisión y el calor generado.",
+        "Efecto del chasis: las carcasas metálicas sin perforaciones dependen de la conducción pasiva; si las apilas sobre el router o el NAS, la temperatura interna sube entre 8 y 12 °C.",
+        "Estado del enlace: muchos puertos multigigabit apenas bajan el consumo cuando el PC está en suspensión si la tarjeta de red mantiene activo el Wake-on-LAN a 2.5G."
+      ]
+    },
+    {
+      "id": "chips-modernos-25g-vs-10gbase-t-consumo-real",
+      "heading": "Chips 2.5G modernos (RTL8372) frente a 10GBASE-T y puertos SFP+",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del estándar 2.5GBASE-T ha habido dos generaciones muy distintas. Los primeros modelos compactos de 5 puertos, como el QNAP QSW-1105-5T o el TP-Link TL-SG105-M2 basados en controladores Realtek RTL8251B anteriores o diseños discretos de mayor disipación, consumían entre 7 y 12 W a plena carga y alcanzaban con facilidad los 48–54 °C en verano.",
+        "La nueva hornada basada en los chips integrados Realtek RTL8372 (5 puertos) y RTL8373 (8 puertos + 1 SFP+) reduce el consumo en reposo por debajo de 2,2 W y se queda alrededor de 3,8–4,5 W con cinco cables conectados, funcionando completamente en silencio y fríos incluso dentro de armarios sin extracción."
+      ],
+      "table": {
+        "caption": "Consumo eléctrico real y rango térmico aproximado según tecnología de switch doméstico",
+        "headers": [
+          "Tecnología / Chip",
+          "Puertos habituales",
+          "Consumo en reposo / carga",
+          "Temperatura de chasis",
+          "Refrigeración"
+        ],
+        "rows": [
+          [
+            "Gigabit clásico (RTL8367)",
+            "5–8 puertos 1G RJ45",
+            "1,2 W / 3 W",
+            "30–36 °C",
+            "Pasiva (fanless)"
+          ],
+          [
+            "2.5G moderno (RTL8372)",
+            "5 puertos 2.5G RJ45",
+            "1,8 W / 4,2 W",
+            "34–42 °C",
+            "Pasiva (fanless)"
+          ],
+          [
+            "2.5G primera gen (TL-SG105-M2 / QSW-1105-5T)",
+            "5 puertos 2.5G RJ45",
+            "4,5 W / 10–12 W",
+            "44–54 °C",
+            "Pasiva (templado/caliente)"
+          ],
+          [
+            "10G híbrido (2.5G + SFP+)",
+            "4–8× 2.5G + 1–2× 10G SFP+",
+            "3,5 W / 9–14 W",
+            "38–48 °C",
+            "Pasiva (con transceptor DAC)"
+          ],
+          [
+            "10GBASE-T completo (cobre)",
+            "5–8 puertos 10G RJ45",
+            "12 W / 28–45 W",
+            "52–68 °C",
+            "Ventilador activo o chasis grande"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cobre-rj45-10g-vs-fibra-sfp-dac-ahorro-energetico",
+      "heading": "Por qué un puerto SFP+ con cable DAC consume mucho menos que 10G RJ45",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a conectar un NAS o un servidor doméstico a 10 Gbps en la misma habitación o dentro del mismo rack, elegir puertos SFP+ en lugar de RJ45 10GBASE-T marca la mayor diferencia térmica de toda la instalación. Un cable DAC (Direct Attach Copper) pasivo de 1 a 3 metros apenas añade 0,3 W por extremo.",
+        "Por el contrario, insertar un módulo transceptor SFP+ a RJ45 10GBASE-T en un switch sin ventilador dispara la temperatura local del puerto por encima de los 70 °C, llegando a activar protecciones térmicas que provocan microcortes o caídas de enlace a 1 Gbps cuando transfieres terabytes seguidos."
+      ],
+      "callout": {
+        "label": "Advertencia con módulos SFP+ a RJ45",
+        "text": "Si necesitas usar un transceptor SFP+ a cobre 10G en un switch fanless, deja al menos un puerto vacío al lado y nunca instales dos módulos 10GBASE-T contiguos sin flujo de aire."
+      }
+    },
+    {
+      "id": "impacto-factura-electrica-espana-latinoamerica",
+      "heading": "Cuánto cuesta en la factura de la luz tenerlo encendido 24/7",
+      "level": 2,
+      "paragraphs": [
+        "Un switch funciona las 8.760 horas del año, por lo que cada vatio adicional de consumo continuo supone casi 8,8 kWh anuales. Pasar de un switch Gigabit de 2 W a un modelo 2.5G eficiente de 4 W añade unos 17,5 kWh al año: apenas entre 2,5 y 4 euros anuales en España (o un coste equivalente mínimo en México, Colombia o Chile).",
+        "El salto presupuestario aparece con switches 10GBASE-T antiguos o modelos empresariales de 24 puertos con fuente redundante y cuatro ventiladores de 40 mm. Consumir 40 W constantes equivale a 350 kWh al año, superando los 55–75 euros anuales solo por mantener encendido el enlace cableado del despacho."
+      ]
+    },
+    {
+      "id": "como-mejorar-refrigeracion-cuadro-pau-escritorio",
+      "heading": "Cómo ubicar y ventilar un switch 2.5G o 10G sin ruido",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de incidencias por sobrecalentamiento en casas no vienen de un chip defectuoso, sino de encerrar el switch dentro de un cuadro PAU metálico empotrado junto al ONT, el router de la operadora y tres transformadores de corriente apilados.",
+        "Aplicando cuatro ajustes físicos sencillos reduces entre 10 y 15 °C la temperatura de operación sin instalar ventiladores ruidosos."
+      ],
+      "bullets": [
+        "No apiles dispositivos: deja al menos 3 centímetros de aire libre por encima y por los laterales del switch metálico.",
+        "Colócalo en vertical si va dentro del PAU: aprovechar la convección natural por las rejillas laterales mejora la disipación pasiva frente a dejarlo plano en una balda.",
+        "Añade patitas de goma o disipadores adhesivos de aluminio si lo tienes sobre madera o plástico aislante.",
+        "Para switches 10G con ventilador estridente de 40 mm, sustituye el ventilador de fábrica por un modelo silencioso PWM o de bajas RPM compatible con el pinout de 3 o 4 pines del fabricante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que un switch 2.5G como el TP-Link TL-SG105-M2 o el QNAP QSW-1105-5T esté caliente al tacto?",
+      "answer": "Sí, en modelos 2.5G sin ventilador la carcasa metálica actúa literalmente como disipador térmico para extraer el calor de los chips PHY. Que el chasis alcance entre 42 y 50 °C al tacto en pleno verano entra dentro de las especificaciones del fabricante (normalmente hasta 40–45 °C de temperatura ambiente), siempre que tenga ventilación alrededor y no presente pérdidas de paquetes."
+    },
+    {
+      "question": "¿Se puede meter un switch 10GBASE-T dentro del cuadro eléctrico o PAU de casa?",
+      "answer": "No es recomendable salvo que el PAU tenga rejillas amplias de ventilación o extracción activa. Un switch de cobre de 5 u 8 puertos a 10 Gbps disipa entre 20 y 40 W constantes en un espacio hermético de pocos litros, lo que elevará la temperatura por encima de los 60 °C y acortará la vida útil tanto del propio switch como del router de fibra vecino."
+    },
+    {
+      "question": "¿Cuánto consume de menos un enlace 2.5G frente a 10G para un NAS doméstico?",
+      "answer": "Un enlace 2.5GBASE-T completo en un switch moderno de 5 puertos consume en torno a 3,5–4,5 W en total y no necesita ventiladores. En cambio, un switch equivalente de 5 puertos 10GBASE-T por cobre consume entre 18 y 30 W continuos. Si un caudal real de 280 MB/s te basta para copias y edición ligera, el 2.5G ofrece mucha mejor eficiencia térmica y acústica."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

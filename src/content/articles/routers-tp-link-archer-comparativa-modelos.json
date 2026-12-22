@@ -1,0 +1,265 @@
+{
+  "id": 97,
+  "slug": "routers-tp-link-archer-comparativa-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "routers-wifi",
+  "title": "Routers TP-Link Archer: comparativa de gamas AX y WiFi 7",
+  "metaDescription": "Guía completa de la gama TP-Link Archer en Amazon: diferencias reales entre AX23, AX55, AX73, BE230 y BE550 para elegir exactamente el modelo ideal.",
+  "primaryKeyword": "routers tp-link archer comparativa",
+  "secondaryKeywords": [
+    "routers tp-link archer comparativa amazon",
+    "routers tp-link archer comparativa espana latinoamerica",
+    "tp-link archer ax23",
+    "tp-link archer ax55"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) en español para routers tp-link archer comparativa con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link Archer AX23",
+    "TP-Link Archer AX55",
+    "TP-Link Archer AX73",
+    "TP-Link Archer BE230",
+    "TP-Link Archer BE550"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 (AX1800–AX5400) y WiFi 7 (BE3600–BE9300)",
+    "coverageArea": "Pisos 70 m² hasta casas de 200 m²",
+    "portsSpec": "Gigabit (AX) hasta 5× 2.5GbE (BE550)",
+    "keyAlert": "El Archer BE230 es WiFi 7 doble banda (sin 6 GHz); para banda de 6 GHz real necesitas el BE550."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1614,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo TP-Link Archer, el Archer AX55 sigue siendo el punto dulce calidad-precio para pisos y hogares con fibra de hasta 1 Gbps gracias a sus canales de 160 MHz y puerto USB 3.0. Si buscas presupuesto mínimo, elige el AX23; si tienes muchos dispositivos simultáneos o muros gruesos, el AX73 aporta 6 antenas y flujo 4×4 en 5 GHz. Para dar el salto a fibra superior a 1 Gbps y puertos 2.5G, el BE230 ofrece WiFi 7 económico y el BE550 añade la banda de 6 GHz.",
+  "comparisonTable": {
+    "caption": "Comparativa de los principales routers TP-Link Archer AX (WiFi 6) y BE (WiFi 7)",
+    "headers": [
+      "Modelo Archer",
+      "Estándar y Bandas",
+      "Ancho máx. canal",
+      "Puertos Ethernet",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "TP-Link Archer AX23",
+        "WiFi 6 AX1800 (2,4 + 5 GHz)",
+        "80 MHz",
+        "1 WAN + 4 LAN 1G",
+        "Pisos pequeños y fibra ≤ 500 Mbps"
+      ],
+      [
+        "TP-Link Archer AX55",
+        "WiFi 6 AX3000 (2,4 + 5 GHz)",
+        "160 MHz",
+        "1 WAN + 4 LAN 1G + USB 3.0",
+        "Fibra 600–1000 Mbps calidad-precio"
+      ],
+      [
+        "TP-Link Archer AX73",
+        "WiFi 6 AX5400 (2,4 + 5 GHz)",
+        "160 MHz (4×4)",
+        "1 WAN + 4 LAN 1G + USB 3.0",
+        "Familias grandes y muchos equipos"
+      ],
+      [
+        "TP-Link Archer BE230",
+        "WiFi 7 BE3600 (sin 6 GHz)",
+        "160 MHz + MLO",
+        "1 WAN 2.5G + 1 LAN 2.5G + 3 LAN 1G",
+        "Fibra > 1 Gbps económica con NAS 2.5G"
+      ],
+      [
+        "TP-Link Archer BE550",
+        "WiFi 7 BE9300 (Tri-banda 6 GHz)",
+        "320 MHz + MLO",
+        "1 WAN 2.5G + 4 LAN 2.5G + USB 3.0",
+        "Fibra multi-Gigabit y banda limpia 6 GHz"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Archer AX55",
+      "badge": "🏆 Mejor Calidad-Precio",
+      "bestFor": "Pisos medios y casas con fibra de 600–1000 Mbps sin gastar de más",
+      "wifiStandard": "WiFi 6 AX3000 (2402 + 574 Mbps)",
+      "coverageArea": "80–130 m² (1 planta o dúplex ligero)",
+      "portsSpec": "1 WAN + 4 LAN Gigabit + USB 3.0",
+      "priceRange": "75–95 € / $80–$100",
+      "keySpecs": [
+        "Canales de 160 MHz en 5 GHz",
+        "Procesador Qualcomm dual-core con buena disipación",
+        "Soporte EasyMesh y cliente/servidor VPN",
+        "Puerto USB 3.0 para disco en red"
+      ],
+      "pros": [
+        "Alcanza 800–900 Mbps WiFi en móviles compatibles",
+        "Estabilidad térmica muy superior a modelos básicos",
+        "Compatible con EasyMesh para ampliarlo luego"
+      ],
+      "cons": [
+        "Todos sus puertos RJ45 son de 1 Gbps",
+        "Sin banda de 6 GHz ni Multi-Link Operation"
+      ],
+      "analysis": "El TP-Link Archer AX55 equilibra precio y velocidad para fibra de 1 Gbps. Su soporte de canales de 160 MHz en 5 GHz permite alcanzar 800–900 Mbps reales en móviles modernos cerca del router y mantiene buena señal tras dos tabiques. Frente al AX23 aporta mejor CPU, disipación pasiva amplia, VPN WireGuard/OpenVPN y puerto USB 3.0.",
+      "queryES": "TP-Link Archer AX55 router WiFi 6 AX3000",
+      "queryUS": "TP-Link Archer AX55 AX3000 Dual Band WiFi 6 Router"
+    },
+    {
+      "name": "TP-Link Archer AX23",
+      "badge": "💶 Mejor Opción Económica",
+      "bestFor": "Apartamentos de 50–85 m² y conexiones de 100 a 500 Mbps",
+      "wifiStandard": "WiFi 6 AX1800 (1201 + 574 Mbps)",
+      "coverageArea": "60–90 m²",
+      "portsSpec": "1 WAN + 4 LAN Gigabit (sin USB)",
+      "priceRange": "45–60 € / $50–$65",
+      "keySpecs": [
+        "WiFi 6 AX1800 en 80 MHz",
+        "4 antenas externas con Beamforming",
+        "Compatible con EasyMesh",
+        "Consumo eléctrico contenido"
+      ],
+      "pros": [
+        "Supera claramente al router básico de operadora",
+        "Precio accesible en Amazon",
+        "Configuración rápida desde app Tether"
+      ],
+      "cons": [
+        "Limitado a 80 MHz (~500–600 Mbps WiFi)",
+        "Sin puerto USB ni bocas 2.5G"
+      ],
+      "analysis": "El TP-Link Archer AX23 es la puerta de entrada lógica para jubilar routers WiFi 5 antiguos que se ahogan con veinte dispositivos. Su radio AX1800 de 80 MHz entrega 450–600 Mbps reales con baja latencia OFDMA. No exprime fibra de 1 Gbps por WiFi ni incluye USB, pero en pisos de una planta con 300–500 Mbps cumple con total solvencia.",
+      "queryES": "TP-Link Archer AX23 router WiFi 6 AX1800",
+      "queryUS": "TP-Link Archer AX23 AX1800 WiFi 6 Router"
+    },
+    {
+      "name": "TP-Link Archer BE230",
+      "badge": "⚡ WiFi 7 y 2.5GbE Económico",
+      "bestFor": "Fibra de 1–2 Gbps o NAS 2.5G con presupuesto ajustado",
+      "wifiStandard": "WiFi 7 BE3600 (2882 + 688 Mbps, sin 6 GHz)",
+      "coverageArea": "90–140 m²",
+      "portsSpec": "1 WAN 2.5G + 1 LAN 2.5G + 3 LAN 1G + USB 3.0",
+      "priceRange": "95–120 € / $99–$129",
+      "keySpecs": [
+        "Doble puerto 2.5 Gbps (WAN + LAN)",
+        "Modulación 4K-QAM y MLO",
+        "Compatible con EasyMesh",
+        "Diseño vertical compacto"
+      ],
+      "pros": [
+        "Puertos 2.5GbE a precio de gama media",
+        "MLO reduce latencia en móviles WiFi 7",
+        "Incluye puerto USB 3.0"
+      ],
+      "cons": [
+        "Sin banda de 6 GHz ni 320 MHz",
+        "Solo un puerto LAN de 2.5 Gbps"
+      ],
+      "analysis": "El TP-Link Archer BE230 acerca WiFi 7 y puertos 2.5G a precios contenidos, aunque conviene saber qué recorta: opera en doble banda (2,4 y 5 GHz) y prescinde de 6 GHz y 320 MHz. Frente al AX55 su gran aporte son sus bocas WAN y LAN de 2,5 Gbps para fibra multi-Gigabit o un NAS rápido junto a MLO y 4K-QAM.",
+      "queryES": "TP-Link Archer BE230 router WiFi 7 BE3600 2.5G",
+      "queryUS": "TP-Link Archer BE230 BE3600 Dual-Band Wi-Fi 7 Router"
+    },
+    {
+      "name": "TP-Link Archer BE550",
+      "badge": "🚀 Mejor WiFi 7 Tri-Banda 2.5G",
+      "bestFor": "Fibra multi-Gigabit, edificios densos y clientes WiFi 6E/7",
+      "wifiStandard": "WiFi 7 BE9300 Tri-Banda (6 + 5 + 2,4 GHz)",
+      "coverageArea": "130–200 m²",
+      "portsSpec": "1 WAN 2.5G + 4 LAN 2.5G + USB 3.0",
+      "priceRange": "210–255 € / $220–$270",
+      "keySpecs": [
+        "Banda de 6 GHz con 320 MHz",
+        "5 puertos totales de 2.5 Gbps",
+        "Antenas internas en torre limpia",
+        "MLO tri-banda real"
+      ],
+      "pros": [
+        "Todos sus puertos Ethernet son 2.5GbE",
+        "Banda de 6 GHz libre de vecinos",
+        "Supera 1,5 Gbps inalámbricos en WiFi 7"
+      ],
+      "cons": [
+        "El alcance en 6 GHz cae tras dos muros",
+        "Precio muy superior a la serie AX"
+      ],
+      "analysis": "El TP-Link Archer BE550 representa el salto completo a WiFi 7 dentro de la familia Archer. A diferencia del BE230, integra radio de 6 GHz con canales de 320 MHz, MLO tri-banda y cinco puertos de 2,5 Gbps (uno WAN y cuatro LAN). En edificios saturados, mover portátiles WiFi 6E/7 a 6 GHz supera 1,5 Gbps reales con latencia mínima. Si prefieres priorizar alcance 5 GHz 4×4 en WiFi 6 sin 2.5G, el Archer AX73 sigue siendo alternativa válida.",
+      "queryES": "TP-Link Archer BE550 router WiFi 7 BE9300",
+      "queryUS": "TP-Link Archer BE550 BE9300 Tri-Band Wi-Fi 7 Router"
+    }
+  ],
+  "sections": [
+    {
+      "id": "significado-letras-ax-be-tp-link",
+      "heading": "Cómo leer las siglas AX y BE de TP-Link sin caer en cifras comerciales",
+      "level": 2,
+      "paragraphs": [
+        "En la nomenclatura Archer, las letras indican la generación WiFi y el número refleja la gama relativa dentro del catálogo. Los modelos AX pertenecen a WiFi 6 (802.11ax) y operan en 2,4 y 5 GHz; los modelos BE corresponden a WiFi 7 (802.11be), aunque un código bajo como BE230 no incluye automáticamente la banda de 6 GHz.",
+        "La cifra combinada tipo AX3000 o BE9300 suma los máximos teóricos de todas las radios a la vez. Ningún móvil ni portátil recibe ese total de golpe: lo que realmente marca tu velocidad diaria son el ancho de canal (160 o 320 MHz), los flujos de tu cliente (casi siempre 2×2) y la velocidad de los puertos traseros."
+      ],
+      "callout": {
+        "label": "Regla rápida por tipo de fibra",
+        "text": "Con fibra de hasta 1 Gbps, el límite Gigabit de los puertos del AX55 y AX73 no te frena; solo necesitas saltar al BE230 o BE550 si contratas 1,5–2,5 Gbps o tienes un NAS con red 2.5GbE."
+      }
+    },
+    {
+      "id": "diferencias-hardware-antenas-y-puertos",
+      "heading": "Diferencias críticas entre gamas: 80 vs 160 MHz y Gigabit vs 2.5GbE",
+      "level": 2,
+      "paragraphs": [
+        "El mayor salto de velocidad real en WiFi 6 ocurre al pasar de los 80 MHz del Archer AX23 a los 160 MHz del Archer AX55, permitiendo alcanzar hasta ~850–900 Mbps reales en portátiles y móviles modernos.",
+        "En la serie BE, el salto clave son los puertos Ethernet de 2,5 Gbps: el BE230 incorpora dos bocas (WAN + una LAN) y el BE550 equipa las cinco a 2,5 Gbps para fibra multi-Gigabit y NAS."
+      ],
+      "bullets": [
+        "EasyMesh en toda la serie para enlazar nodos por cable Ethernet.",
+        "VPN WireGuard y OpenVPN integrada en AX55, AX73, BE230 y BE550.",
+        "Soporte VLAN y PPPoE para sustituir el router de operadora tras la ONT."
+      ]
+    },
+    {
+      "id": "cuando-subir-a-mesh-en-lugar-de-router-potente",
+      "heading": "Cuándo elegir un router Archer potente y cuándo pasar a un sistema Mesh",
+      "level": 2,
+      "paragraphs": [
+        "Ningún router individual —ni siquiera un AX73 o BE550— atraviesa dos forjados de hormigón armado sin perder señal. Si vives en un piso alargado de más de 120 m² o varias plantas, un solo router potente rendirá peor que dos nodos bien ubicados.",
+        "En viviendas de una planta centradas, un Archer AX55 o BE550 rinde más velocidad bruta por menos dinero que un kit Mesh; en casas de varias alturas conviene un sistema Mesh Deco o enlazar dos Archer por cable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar exactamente con tu modelo TP-Link Archer",
+    "paragraphs": [
+      "Empieza por tu tarifa y superficie: para pisos de 50–85 m² con fibra de hasta 500 Mbps, el TP-Link Archer AX23 basta para eliminar cortes. Con fibra de 600–1000 Mbps en pisos medios, el Archer AX55 es la compra más equilibrada gracias a sus 160 MHz y USB 3.0.",
+      "Reserva el Archer AX73 para viviendas amplias de una planta con muchos clientes simultáneos en 5 GHz, recordando que mantiene puertos Gigabit. Si contratas fibra superior a 1 Gbps o usas un NAS rápido, elige el Archer BE230 como entrada económica con dos puertos 2.5G.",
+      "Da el salto al Archer BE550 únicamente si necesitas la banda limpia de 6 GHz frente a redes vecinas saturadas y cinco puertos Ethernet de 2,5 Gbps para exprimir conexiones multi-Gigabit sin switches externos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo sustituir directamente el router de Movistar, Orange o Digi por un TP-Link Archer?",
+      "answer": "Sí. Todos los modelos Archer comparados incluyen perfiles de VLAN y PPPoE en su asistente inicial para conectarse directo a la ONT en España y gran parte de Latinoamérica, o bien pueden colocarse detrás del router de la operadora en modo Bridge. Si tienes teléfono fijo VoIP de la operadora, conviene verificar si debes mantener su router en paralelo."
+    },
+    {
+      "question": "¿Merece la pena comprar el Archer BE230 frente al AX55 si no tengo ningún móvil WiFi 7?",
+      "answer": "Solo merece la pena si vas a aprovechar su puerto WAN y LAN de 2,5 Gbps con fibra superior a 1 Gbps o con un NAS rápido en red local. Si tu conexión es de 600 Mbps o 1 Gbps y tus equipos son WiFi 6, el Archer AX55 ofrece prácticamente la misma velocidad inalámbrica por menos dinero."
+    },
+    {
+      "question": "¿Los routers Archer son compatibles con el sistema Mesh TP-Link Deco?",
+      "answer": "No de forma nativa bajo la misma red unificada. Los Archer utilizan el estándar EasyMesh (compatible con extensores OneMesh/EasyMesh y otros routers Archer recientes), mientras que la línea Deco utiliza su propio protocolo Deco Mesh gestionado desde otra aplicación. No mezcles ambas familias esperando roaming único."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

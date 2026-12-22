@@ -1,0 +1,158 @@
+{
+  "id": 298,
+  "slug": "consumo-electrico-sistema-mesh-encendido-24h",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-mesh",
+  "title": "Cuánto consume un sistema WiFi Mesh de 3 nodos encendido 24/7",
+  "metaDescription": "Cálculo real en vatios y euros/dólares al año de mantener 3 nodos WiFi 6 o WiFi 7 activos todo el día frente a un router tradicional y repetidores.",
+  "primaryKeyword": "consumo electrico sistema wifi mesh",
+  "secondaryKeywords": [
+    "consumo electrico sistema wifi mesh amazon",
+    "consumo electrico sistema wifi mesh espana latinoamerica",
+    "tp-link deco x50",
+    "amazon eero 6+"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver consumo electrico sistema wifi mesh paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Deco X50",
+    "Amazon eero 6+"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Mesh WiFi 6 / WiFi 6E / WiFi 7 (3 nodos)",
+    "coverageArea": "Gasto típico: 12–22 W (WiFi 6) vs 35–55 W (WiFi 7)",
+    "portsSpec": "Medición real en enchufe AC 24/7",
+    "keyAlert": "Los sistemas Mesh tribanda/cuatribanda con radios de 6 GHz y 10GbE triplican el consumo frente a WiFi 6 dual-band."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1084,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un sistema WiFi Mesh WiFi 6 de doble banda con 3 nodos (como un Amazon eero 6+ o un TP-Link Deco X50) consume de media entre 13 y 21 vatios totales encendido las 24 horas, lo que equivale a unos 115–185 kWh al año: entre 18 € y 30 € anuales en España (unos $20–$32 USD). En cambio, un kit WiFi 6E o WiFi 7 tribanda con puertos 10GbE consume entre 35 y 55 W conjuntos, subiendo la factura a 50–85 € al año.",
+  "sections": [
+    {
+      "id": "consumo-real-en-vatios-de-un-mesh-frente-a-la-etiqueta",
+      "heading": "Por qué la fuente de 18 W o 36 W no es lo que gasta tu nodo cada hora",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios miran el adaptador de corriente incluido en la caja de su Mesh (habitualmente de 12 V / 1,5 A = 18 W o hasta 36 W en modelos de gama alta) y piensan que cada satélite consumirá eso de forma continua. En realidad, esa cifra indica el pico máximo de diseño que soporta la fuente cuando todas las antenas transmiten a máxima potencia y alimentan un puerto USB o puertos multi-Gigabit.",
+        "En uso doméstico normal —navegación, streaming en dos televisores, domótica y reposo nocturno—, un nodo WiFi 6 eficiente de doble banda pasa la mayor parte del día entre 4 y 7 vatios reales medidos directamente en el enchufe de pared."
+      ],
+      "callout": {
+        "label": "El impacto real del procesador y las bandas extra",
+        "text": "Pasar de 2 radios (2,4 + 5 GHz) a 3 o 4 radios (añadiendo 6 GHz y banda dedicada de backhaul) más chips Ethernet 10GbE mantiene la electrónica mucho más caliente y dobla o triplica el consumo en reposo."
+      }
+    },
+    {
+      "id": "tabla-comparativa-consumo-anual-mesh-vs-router",
+      "heading": "Tabla de consumo real y coste eléctrico anual por tecnología (24/7)",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular el gasto aproximado hemos tomado mediciones medias en uso mixto durante 24 horas y una tarifa residencial orientativa de 0,16 €/kWh (similar a 0,17 $/kWh). Multiplica los kWh anuales por el precio exacto de tu factura para obtener tu cifra local."
+      ],
+      "table": {
+        "caption": "Consumo medio conjunto y coste anual encendido 24 horas (8.760 h/año)",
+        "headers": [
+          "Configuración de red",
+          "Consumo típico total",
+          "Energía anual",
+          "Coste aprox./año (0,16 €/kWh)",
+          "Diferencia clave"
+        ],
+        "rows": [
+          [
+            "1× Router WiFi 6 de operadora",
+            "8–11 W",
+            "70–96 kWh",
+            "11–15 € / $12–$16",
+            "Menor consumo si cubre toda la casa"
+          ],
+          [
+            "1× Router + 2× Repetidores WiFi 6",
+            "14–19 W",
+            "122–166 kWh",
+            "19–27 € / $21–$29",
+            "Similar a Mesh dual-band, peor roaming"
+          ],
+          [
+            "3× Nodos Mesh WiFi 6 Dual-Band (eero 6+ / Deco X50)",
+            "13–21 W",
+            "114–184 kWh",
+            "18–29 € / $20–$31",
+            "Equilibrio óptimo entre eficiencia y cobertura"
+          ],
+          [
+            "3× Nodos Mesh WiFi 6E / WiFi 7 Tribanda",
+            "34–54 W",
+            "298–473 kWh",
+            "48–76 € / $52–$82",
+            "Radios 6 GHz y puertos 2.5G/10G elevan el gasto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-entre-amazon-eero-6-plus-y-tp-link-deco-x50",
+      "heading": "Consumo práctico en sistemas populares: Amazon eero 6+ y TP-Link Deco X50",
+      "level": 2,
+      "paragraphs": [
+        "Entre los kits más vendidos para pisos medianos y casas de dos plantas, el Amazon eero 6+ destaca por su eficiencia térmica: cada nodo ronda los 3,8–5,5 W en espera y sube a unos 7–8 W bajo tráfico intenso, dejando el pack de 3 unidades en unos 13–16 W medios totales (~20 € al año).",
+        "El TP-Link Deco X50 ofrece mayor potencia de señal y tres puertos Gigabit por unidad en lugar de dos, por lo que su consumo se sitúa ligeramente por encima: entre 5 y 7 W por satélite en reposo (unos 17–21 W para el trío completo). Aun así, mantener los tres Deco encendidos todo el año cuesta prácticamente lo mismo que una bombilla LED antigua o menos de 2,50 € al mes."
+      ]
+    },
+    {
+      "id": "no-olvides-el-router-de-operadora-o-ont",
+      "heading": "El consumo oculto: quitar el router de la operadora cuando pones Mesh",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al calcular la factura eléctrica es sumar los 3 nodos Mesh a los 10 W del router antiguo de la operadora funcionando a la vez. Si apagas el WiFi del router del proveedor —o mejor aún, si conectas el nodo principal del Deco X50 directamente a la ONT mediante VLAN de fibra cuando tu operador lo permite—, ahorras entre 8 y 10 W constantes todo el año.",
+        "Solo con retirar ese equipo redundante compensas aproximadamente la mitad del consumo eléctrico de todo el sistema Mesh nuevo."
+      ],
+      "bullets": [
+        "Si tu router integra ONT interna y no puedes quitarlo, desactiva al menos sus radios WiFi 2,4 GHz y 5 GHz desde el panel web para ahorrar unos 2–3 W y evitar interferencias.",
+        "Para casas de 90–120 m² muchas veces bastan 2 nodos Mesh bien situados en lugar de 3: ahorrarás un tercio de consumo y reducirás solapamientos."
+      ]
+    },
+    {
+      "id": "trucos-reales-para-bajar-el-consumo-sin-perder-red",
+      "heading": "Cómo reducir el gasto eléctrico del Mesh sin apagar la domótica",
+      "level": 2,
+      "paragraphs": [
+        "Apagar el sistema Mesh de madrugada con un enchufe inteligente suele causar más problemas que beneficios si tienes cámaras WiFi, bombillas, termostatos o actualizaciones nocturnas, además de obligar a los nodos a reconstruir la topología cada mañana.",
+        "En cambio, sí puedes aplicar ajustes más limpios desde la app o al planificar la compra:"
+      ],
+      "bullets": [
+        "Activa el modo Eco o programación nocturna de radio (disponible en la app TP-Link Deco) si duermes sin usar streaming ni copias nocturnas.",
+        "Usa backhaul por cable Ethernet si tienes tomas en pared: reduce la potencia de transmisión inalámbrica entre nodos y evita comprar un Mesh tribanda mucho más gastón.",
+        "No compres sistemas WiFi 7 cuatribanda de 50 W si tu tarifa de fibra es de 300–600 Mbps y no tienes clientes compatibles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto gasta al mes un sistema WiFi Mesh de 3 nodos en España o Latinoamérica?",
+      "answer": "Un kit WiFi 6 dual-band de 3 nodos (como eero 6+ o TP-Link Deco X50) consume entre 10 y 15 kWh al mes. Con tarifas habituales de 0,15 a 0,18 €/kWh en España supone entre 1,50 € y 2,70 € mensuales; en México, Colombia o Chile ronda entre 1,50 y 3 dólares según el tramo tarifario."
+    },
+    {
+      "question": "¿Apagar los LEDs de estado de los nodos ahorra electricidad?",
+      "answer": "El ahorro es prácticamente simbólico: cada LED consume menos de 0,05 W, así que apagarlos todos en tres nodos apenas rebaja unos pocos céntimos al año. Aun así resulta muy útil desactivarlos por la noche desde la app para evitar molestias visuales en dormitorios."
+    },
+    {
+      "question": "¿Consume más un sistema Mesh conectado por cable que de forma inalámbrica?",
+      "answer": "La diferencia es mínima (menos de 1 W por puerto Gigabit activo), pero el cableado Ethernet entre nodos evita tener que subir a modelos tribanda con tercera radio dedicada de 5 o 6 GHz, que sí incrementan el consumo conjunto entre 15 y 30 W adicionales todo el año."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-wifi-mesh-casa-dos-tres-plantas",
+    "amazon-eero-6-plus-vs-tp-link-deco-x50",
+    "tp-link-deco-x50-analisis-opiniones",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

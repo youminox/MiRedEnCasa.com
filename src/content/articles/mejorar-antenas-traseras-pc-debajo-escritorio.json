@@ -1,0 +1,160 @@
+{
+  "id": 222,
+  "slug": "mejorar-antenas-traseras-pc-debajo-escritorio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "adaptadores-tarjetas-red",
+  "title": "PC debajo del escritorio: cómo rescatar la señal con base RP-SMA",
+  "metaDescription": "Por qué las antenas atornilladas detrás de la torre pierden hasta 15 dB contra la pared y cómo una base magnética externa sobre la mesa lo soluciona.",
+  "primaryKeyword": "mejorar senal antenas traseras pc escritorio",
+  "secondaryKeywords": [
+    "mejorar senal antenas traseras pc escritorio amazon",
+    "mejorar senal antenas traseras pc escritorio espana latinoamerica",
+    "tp-link archer txe75e",
+    "tp-link archer tx20u plus"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver mejorar senal antenas traseras pc escritorio paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer TXE75E",
+    "TP-Link Archer TX20U Plus"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Conectores RP-SMA / WiFi 6E",
+    "coverageArea": "Sobremesa y torres bajo mesa",
+    "portsSpec": "Cable coaxial LMR-195 / USB 3.0",
+    "keyAlert": "No compres alargadores SMA estándar sin pin central: las tarjetas WiFi de PC usan casi siempre RP-SMA."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1293,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Atornillar las antenas WiFi directamente a la parte trasera de una torre colocada bajo el escritorio las encierra en una jaula metálica entre el chasis del PC, los cables de alimentación y la pared, provocando pérdidas de 10 a 15 dB y picos de ping en juegos. La solución definitiva es sacar las antenas encima de la mesa usando una base magnética externa con conector RP-SMA y cable coaxial corto (1,2–1,5 m) o un adaptador USB con base de sobremesa.",
+  "sections": [
+    {
+      "id": "por-que-muere-la-senal-detras-de-la-torre",
+      "heading": "Por qué las antenas detrás del PC pierden hasta 15 dB",
+      "level": 2,
+      "paragraphs": [
+        "Cuando montas un ordenador de sobremesa bajo la mesa, el chasis metálico actúa como un escudo de Faraday frente a las ondas de 5 GHz y 6 GHz que llegan desde el router situado en el salón o el pasillo. Además, el mazo de cables DisplayPort, HDMI y corriente que cuelga justo al lado genera ruido electromagnético cercano y refleja la señal de forma impredecible.",
+        "Para quienes buscan cómo mejorar senal antenas traseras pc escritorio, basta medir el RSSI con una herramienta de diagnóstico en Windows: pasar de tener la torre pegada al zócalo de la pared a elevar las antenas 80 centímetros sobre el tablero suele transformar un enlace débil de -76 dBm en una recepción limpia de -60 dBm, duplicando o triplicando la velocidad real."
+      ],
+      "bullets": [
+        "Efecto cuerpo y mesa: incluso la propia madera maciza o los bastidores metálicos de escritorios elevables atenúan entre 3 y 6 dB adicionales en 5 y 6 GHz.",
+        "Interferencia USB 3.0: si usas un pincho USB compacto enchufado detrás junto a discos externos USB 3.0, la emisión de ruido en 2.4 GHz destruye el enlace y desconecta el Bluetooth.",
+        "Orientación fija: las antenas directas al conector PCIe suelen quedar tapadas por los tornillos de las ranuras vecinas y no permiten separarlas entre sí para mejorar la diversidad MIMO."
+      ]
+    },
+    {
+      "id": "base-magnetica-rp-sma-vs-adaptador-usb-escritorio",
+      "heading": "Base magnética RP-SMA frente a adaptador USB con base externa",
+      "level": 2,
+      "paragraphs": [
+        "Existen dos caminos fiables para sacar el punto de recepción fuera de esa zona muerta bajo la mesa. Si ya tienes una tarjeta PCIe interna o una placa base con WiFi integrado en el panel trasero, comprar una base magnética con doble cable coaxial RP-SMA o elegir tarjetas que ya la incluyen de serie —como la TP-Link Archer TXE75E— ofrece la menor latencia posible.",
+        "Si prefieres no abrir el ordenador o tienes un equipo compacto sin ranura PCIe libre, un adaptador USB 3.0 de sobremesa con antenas de alta ganancia y cable integrado, como el TP-Link Archer TX20U Plus, cumple el mismo objetivo con una instalación inmediata."
+      ],
+      "table": {
+        "caption": "Comparativa de soluciones para rescatar la cobertura WiFi en un PC bajo el escritorio",
+        "headers": [
+          "Solución",
+          "Ganancia típica en señal",
+          "Longitud de cable recomendada",
+          "Ventaja principal",
+          "Inconveniente a vigilar"
+        ],
+        "rows": [
+          [
+            "Antenas directas atrás (estado base)",
+            "Referencia (-75 dBm aprox.)",
+            "0 metros",
+            "No ocupa espacio en la mesa",
+            "Atenuación severa por chapa y cables"
+          ],
+          [
+            "Base magnética externa RP-SMA",
+            "+8 a +15 dB (+100% caudal)",
+            "1,2 a 1,5 m (baja pérdida)",
+            "Mantiene latencia PCIe mínima y Bluetooth limpio",
+            "Cables largos (>3 m) pierden señal en 5/6 GHz"
+          ],
+          [
+            "Adaptador USB con cable (TX20U Plus)",
+            "+7 a +13 dB",
+            "1 a 1,5 m USB 3.0",
+            "Cero instalación interna, portátil",
+            "Sin soporte 6 GHz en modelos WiFi 6 básicos"
+          ],
+          [
+            "Cable Ethernet directo o MoCA",
+            "Enlace perfecto (<1 ms)",
+            "Hasta 100 m Cat 6",
+            "Estabilidad absoluta y cero interferencias",
+            "Requiere pasar cable por rodapié o tubo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-sma-vs-rp-sma-y-atenuacion-cable",
+      "heading": "Cuidado con el conector: SMA vs RP-SMA y pérdida del cable coaxial",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir cables sueltos o bases de terceros, revisa físicamente el conector dorado de tu tarjeta WiFi o placa base. La inmensa mayoría de tarjetas para PC utilizan rosca RP-SMA (Reverse Polarity SMA): el conector de la tarjeta tiene rosca exterior y un pin macho en el centro, mientras que la antena o la base tiene tuerca hembra con orificio central.",
+        "Igual de determinante es no excederse con la longitud del cable coaxial. En frecuencias altas de 5 GHz y 6 GHz, un cable delgado RG174 o RG316 pierde alrededor de 1,5 a 2 dB por cada metro recorrido. Un cable de 5 metros anularía casi toda la ventaja de sacar la antena encima del escritorio."
+      ],
+      "callout": {
+        "label": "Regla de longitud coaxial",
+        "text": "Quédate en bases magnéticas de 1,2 a 1,5 metros con cable RG174/LMR-195. Si necesitas llegar a 3 o 5 metros de distancia, es mucho mejor alargar mediante cable USB 3.0 activo hasta un adaptador como el Archer TX20U Plus o tirar un cable de red Ethernet."
+      }
+    },
+    {
+      "id": "como-colocar-orientar-antenas-sobre-la-mesa",
+      "heading": "Dónde situar y cómo orientar las antenas sobre el escritorio",
+      "level": 2,
+      "paragraphs": [
+        "Una vez subida la base magnética a la mesa o adherida a la parte superior de la caja metálica del PC (si la torre queda parcialmente despejada), la posición exacta determina si la banda de 5 GHz o 6 GHz logra modular al máximo nivel (1024-QAM).",
+        "Las antenas dipolo omnidireccionales irradian en forma de rosquilla perpendicular al eje de la varilla, no desde la punta. Apuntar las antenas directamente hacia el router es un error habitual que debilita el enlace."
+      ],
+      "bullets": [
+        "Posición vertical o en V ligera: mantén ambas antenas verticales (90°) si el router está en la misma planta, o ábrelas unos 30° en V si el router está en un piso superior o inferior.",
+        "Aléjalas del monitor y altavoces: separa la base al menos 25 cm del transformador de la pantalla, del cargador inalámbrico del móvil y de receptores USB inalámbricos de ratón.",
+        "Aprovecha el magnetismo: fíjala en el lateral metálico superior del brazo del monitor o en una esquina despejada del escritorio mirando hacia el pasillo por donde entra la señal."
+      ]
+    },
+    {
+      "id": "cuando-cambiar-tarjeta-antigua-por-wifi-6e",
+      "heading": "Cuándo una base externa no basta y conviene actualizar tarjeta",
+      "level": 2,
+      "paragraphs": [
+        "Colocar las antenas encima de la mesa soluciona cualquier bloqueo físico por el chasis, pero no puede compensar una tarjeta WiFi 5 antigua de 1×1 que carece de canales limpios o sufre cuellos de botella por drivers obsoletos.",
+        "Si tu router ya es WiFi 6 o WiFi 6E y tu ordenador sigue desconectándose o limitado a 150 Mbps tras elevar las antenas, actualizar a una tarjeta PCIe como la TP-Link Archer TXE75E (que ya incluye base imantada de serie con cable de 1,2 m y banda de 6 GHz) o a un adaptador USB con base como el TX20U Plus resolverá de golpe tanto la ubicación física como la eficiencia de modulación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar la base magnética de una placa base antigua en una tarjeta WiFi PCIe nueva?",
+      "answer": "Sí, siempre que ambas utilicen el estándar RP-SMA habitual en PC y la base antigua soporte frecuencias de doble o tribanda (2.4, 5 y 6 GHz). No obstante, muchas placas base modernas con WiFi 6E o WiFi 7 han sustituido la rosca RP-SMA por conectores propietarios a presión de enganche rápido (tipo Q-Antenna o EZ-Plug), que no son compatibles con tarjetas PCIe roscadas."
+    },
+    {
+      "question": "¿Mejora también el alcance del Bluetooth al subir la base magnética a la mesa?",
+      "answer": "Sí, de forma notable. En las tarjetas WiFi PCIe (como la Archer TXE75E) y en placas base integradas, la radio Bluetooth comparte exactamente las mismas antenas externas RP-SMA que el WiFi de 2.4 GHz. Sacarlas de detrás del PC elimina el clásico problema de cortes en auriculares Bluetooth o retraso en mandos de consola cuando estás jugando."
+    },
+    {
+      "question": "¿Es mejor una base RP-SMA magnética o un adaptador USB con cable largo?",
+      "answer": "Si tu ordenador de sobremesa permite instalar una tarjeta PCIe interna, la base magnética RP-SMA conectada por bus PCIe ofrece menor uso de CPU, mejor estabilidad térmica y latencia más constante que el USB. El adaptador USB de sobremesa (como el TP-Link Archer TX20U Plus) es la mejor alternativa cuando no quieres abrir el equipo o necesitas moverlo entre varios ordenadores."
+    }
+  ],
+  "relatedSlugs": [
+    "tarjeta-wifi-pcie-vs-adaptador-wifi-usb",
+    "por-que-pc-wifi-va-mas-lento-que-movil",
+    "saber-si-tarjeta-red-pc-es-gigabit-o-25g",
+    "mejores-cables-ethernet-rj45-cobre-puro"
+  ]
+}

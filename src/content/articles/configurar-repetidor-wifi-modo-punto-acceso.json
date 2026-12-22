@@ -1,0 +1,149 @@
+{
+  "id": 123,
+  "slug": "configurar-repetidor-wifi-modo-punto-acceso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "Cómo usar un repetidor WiFi en modo Punto de Acceso por cable",
+  "metaDescription": "Convierte tu repetidor con puerto RJ45 en un Punto de Acceso de máxima velocidad conectándolo por Ethernet a una toma de pared o a un PLC.",
+  "primaryKeyword": "repetidor wifi modo punto de acceso cable",
+  "secondaryKeywords": [
+    "repetidor wifi modo punto de acceso cable amazon",
+    "repetidor wifi modo punto de acceso cable espana latinoamerica",
+    "tp-link re700x",
+    "tp-link re505x"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver repetidor wifi modo punto de acceso cable paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link RE700X",
+    "TP-Link RE505X"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 AX1500–AX3000 en modo AP",
+    "coverageArea": "Habitaciones alejadas con roseta RJ45",
+    "portsSpec": "Requiere 1× Gigabit RJ45 en repetidor",
+    "keyAlert": "Nunca uses el puerto Ethernet como salida mientras el modo Punto de Acceso esté desactivado o limitarás la velocidad por puente WiFi."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1151,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu repetidor tiene un puerto Ethernet Gigabit (como el TP-Link RE700X o el RE505X) y dispones de una toma de red en la pared o un adaptador PLC, cambiarlo a modo Punto de Acceso (AP) multiplica hasta por dos la velocidad real respecto al modo extensor inalámbrico. Al recibir los datos por cable en lugar de repetir por radio, elimina la pérdida semidúplex del salto WiFi y reduce el ping.",
+  "sections": [
+    {
+      "id": "por-que-modo-ap-cableado-destroza-al-repetidor-inalambrico",
+      "heading": "Por qué un repetidor en modo Punto de Acceso duplica el rendimiento real",
+      "level": 2,
+      "paragraphs": [
+        "En el modo clásico de extensor o repetidor inalámbrico, el aparato debe hacer dos trabajos con la misma radio: escuchar al router principal por el aire en una habitación lejana (donde la señal ya llega debilitada) y retransmitir esos paquetes hacia tu móvil o portátil. Como una antena WiFi no transmite y recibe simultáneamente en el mismo canal, el ancho de banda útil cae al menos un 50 % desde el primer instante.",
+        "Cuando activas el modo Punto de Acceso (AP), desconectas la recepción inalámbrica desde el router. El tráfico viaja íntegro por cable Ethernet Cat 5e o Cat 6 desde tu router principal —o desde un PLC conectado al cuadro eléctrico— hasta el puerto RJ45 del repetidor. De este modo, el equipo dedica el 100 % de sus antenas WiFi 6 a hablar con tus dispositivos finales, entregando fácilmente entre 600 y 900 Mbps reales junto al enchufe."
+      ]
+    },
+    {
+      "id": "requisitos-previos-cable-puerto-gigabit",
+      "heading": "Qué necesitas antes de empezar: el puerto Gigabit marca la diferencia",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tirar cables o comprar latiguillos, revisa la ficha técnica de la toma inferior o lateral de tu extensor. Muchos repetidores baratos antiguos solo montan un puerto Fast Ethernet de 100 Mbps, lo que estrangulará cualquier tarifa de fibra moderna aunque los conectes por cable.",
+        "Equipos WiFi 6 como el TP-Link RE700X (AX3000 con canal de 160 MHz) o el TP-Link RE505X (AX1500) sí integran puerto Gigabit RJ45 completo, capaz de negociar 1000 Mbps full-duplex por cable. También sirve conectar ese puerto Gigabit a la salida de un adaptador PLC moderno AV1000 o AV2000 cuando la vivienda no tiene cableado estructurado por los tubos de pared."
+      ],
+      "callout": {
+        "label": "Comprueba el enlace a 1000 Mbps",
+        "text": "Usa cable Cat 5e o Cat 6 de 8 hilos completos. Si un hilo está mal crimpado en la roseta de pared, el repetidor negociará a 100 Mbps y no pasarás de 94 Mbps en el test de velocidad."
+      }
+    },
+    {
+      "id": "comparativa-modos-repetidor-ap-plc",
+      "heading": "Diferencias técnicas según cómo conectes tu repetidor",
+      "level": 2,
+      "paragraphs": [
+        "Un mismo hardware puede rendir como una conexión lenta para salir del paso o comportarse casi como un punto de acceso profesional de techo. Esta tabla resume el comportamiento medido sobre una fibra de 1 Gbps a dos habitaciones de distancia."
+      ],
+      "table": {
+        "caption": "Rendimiento esperado de un repetidor Gigabit según modo de funcionamiento",
+        "headers": [
+          "Modo de operación",
+          "Medio de entrada (Backhaul)",
+          "Velocidad real típica (fibra 1G)",
+          "Estabilidad / Ping",
+          "¿Usa el puerto Ethernet?"
+        ],
+        "rows": [
+          [
+            "Modo Repetidor clásico",
+            "WiFi desde el router principal",
+            "140 – 320 Mbps",
+            "Media (saltos de jitter)",
+            "Solo como salida para PC/TV"
+          ],
+          [
+            "Modo AP con cable Ethernet",
+            "Cable Cat 5e/6 directo al router",
+            "550 – 880 Mbps (con AX3000)",
+            "Óptima (igual que el router)",
+            "Sí, como entrada de red (WAN/LAN)"
+          ],
+          [
+            "Modo AP conectado a un PLC",
+            "Cable Ethernet desde adaptador PLC",
+            "120 – 380 Mbps (según cableado)",
+            "Muy estable frente a muros",
+            "Sí, conectado al PLC receptor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-configurar-modo-punto-acceso-re700x-re505x",
+      "heading": "Guía paso a paso para pasar un repetidor a modo Punto de Acceso",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada fabricante organiza los menús con ligeras variaciones, el procedimiento en modelos populares como los TP-Link RE700X o RE505X lleva menos de cinco minutos desde la app Tether o entrando por navegador a tplinkrepeater.net.",
+        "Durante el proceso es fundamental que el propio repetidor apague su servidor DHCP interno: así será tu router principal quien asigne las direcciones IP a todos los móviles y no crearás una doble subred ni problemas al imprimir en red local o jugar online."
+      ],
+      "bullets": [
+        "Paso 1: Enchufa el repetidor cerca de la toma Ethernet y conéctate a su red WiFi inicial o entra a su panel web.",
+        "Paso 2: Busca el apartado 'Modo de funcionamiento' (Operation Mode) en la esquina superior o en Ajustes del sistema y selecciona 'Punto de Acceso (Access Point)'.",
+        "Paso 3: Conecta el cable Ethernet desde la roseta de pared (o PLC) al puerto RJ45 del repetidor y reinicia si lo solicita.",
+        "Paso 4: Configura los nombres WiFi (SSID) y contraseñas para 2,4 GHz y 5 GHz (con seguridad WPA2-AES o WPA2/WPA3 según tus dispositivos).",
+        "Paso 5: Fija canales que no choquen con el router principal; por ejemplo, si el router usa canal 1 en 2,4 GHz y 36 en 5 GHz, pon el repetidor en canal 6 u 11 y canal 100."
+      ]
+    },
+    {
+      "id": "mismo-ssid-o-nombre-distinto-en-modo-ap",
+      "heading": "¿Conviene poner el mismo nombre WiFi que el router o uno distinto?",
+      "level": 2,
+      "paragraphs": [
+        "Al convertir un repetidor en Punto de Acceso independiente por cable, desaparece la coordinación automática Mesh que tendría con un router compatible, salvo que ambos compartan EasyMesh cableado. Si pones exactamente el mismo SSID y contraseña que en el router principal, el cambio de habitación funcionará, pero algunos teléfonos tardarán en soltar la señal débil del salón.",
+        "Si notas que tu móvil sigue aferrado al router lejano cuando entras al despacho, tienes dos remedios prácticos: bajar la potencia de transmisión en 2,4 GHz del repetidor y del router al nivel Medio para reducir el solapamiento, o asignar un nombre ligeramente distinto (como Casa_Despacho) para forzar manualmente la conexión rápida cuando trabajes en esa estancia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un repetidor como punto de acceso por cable y además conectar un PC por cable al mismo tiempo?",
+      "answer": "Si el repetidor solo trae un puerto RJ45, como ocurre en el TP-Link RE700X o el RE505X, ese único puerto queda ocupado recibiendo la señal del cable de pared. Para conectar también un ordenador o televisor por cable en esa habitación, coloca antes un pequeño switch Gigabit de 5 puertos: el cable de pared entra al switch y de ahí sacas un cable al PC y otro al repetidor en modo AP."
+    },
+    {
+      "question": "¿Se pierde la compatibilidad OneMesh al activar el modo Punto de Acceso por cable?",
+      "answer": "Sí, en la mayoría de extensores OneMesh antiguos, cambiar al modo Punto de Acceso desactiva el enlace OneMesh inalámbrico porque ahora la entrada es física por cable. En firmwares modernos compatibles con EasyMesh cableado sí puedes integrarlos en la malla según la versión de hardware del router."
+    },
+    {
+      "question": "¿Por qué no supero los 95 Mbps tras conectar mi repetidor por cable a la roseta de pared?",
+      "answer": "Hay dos causas habituales: o bien tu repetidor es un modelo económico antiguo con puerto Fast Ethernet de 100 Mbps en lugar de Gigabit, o el cable de pared/latiguillo tiene alguno de los 8 hilos suelto o mal crimpado y ha negociado el enlace a 100 Mbps en vez de 1000 Mbps."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

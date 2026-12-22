@@ -1,0 +1,260 @@
+{
+  "id": 232,
+  "slug": "apc-back-ups-bx750mi-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "gaming-streaming-sai",
+  "title": "APC Back-UPS BX750MI: análisis del SAI silencioso con AVR",
+  "metaDescription": "Análisis del APC Back-UPS BX750MI-GR: 4 tomas Schuko con protección contra sobretensión, autonomía real con router + PC y compatibilidad PowerChute.",
+  "primaryKeyword": "apc back-ups bx750mi opiniones",
+  "secondaryKeywords": [
+    "apc back-ups bx750mi opiniones amazon",
+    "apc back-ups bx750mi opiniones espana latinoamerica",
+    "apc back-ups bx750mi",
+    "salicru sps soho+"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para apc back-ups bx750mi opiniones con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "APC Back-UPS BX750MI",
+    "Salicru SPS SOHO+",
+    "Eaton Ellipse ECO 650"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "SAI Line-Interactive 750 VA / 410 W con AVR",
+    "coverageArea": "Router + ONT + NAS o PC doméstico (10–60 min)",
+    "portsSpec": "4 tomas Schuko (BX750MI-GR) + USB-B + RJ45 1G",
+    "keyAlert": "Onda sinusoidal aproximada: incompatible con fuentes PC con PFC activo muy sensibles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1463,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El APC Back-UPS BX750MI (versión BX750MI-GR con tomas Schuko europeas) es uno de los SAI más equilibrados para proteger router de fibra, NAS y un ordenador de escritorio moderado. Su topología Line-Interactive con regulador AVR, el silencio absoluto sin ventilador en red eléctrica y la compatibilidad directa con Synology DSM y PowerChute lo convierten en una compra muy fiable.",
+  "comparisonTable": {
+    "caption": "Comparativa del APC Back-UPS BX750MI frente a otros SAI domésticos en Amazon",
+    "headers": [
+      "Modelo",
+      "Potencia",
+      "Topología",
+      "Tomas (EU)",
+      "USB / NAS",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "APC Back-UPS BX750MI",
+        "750 VA / 410 W",
+        "Line-Interactive (AVR)",
+        "4 Schuko batería",
+        "USB-B (PowerChute / HID)",
+        "95–120 € / $105–$130"
+      ],
+      [
+        "Salicru SPS SOHO+ 850",
+        "850 VA / 480 W",
+        "Line-Interactive (AVR)",
+        "4 Schuko (o IEC)",
+        "USB HID + carga USB",
+        "85–110 € / N/D"
+      ],
+      [
+        "Eaton Ellipse ECO 650",
+        "650 VA / 400 W",
+        "Off-Line (EcoControl)",
+        "4 Schuko (3+1)",
+        "USB HID sin software",
+        "105–130 € / $115–$140"
+      ],
+      [
+        "CyberPower UT850EG",
+        "850 VA / 425 W",
+        "Line-Interactive (AVR)",
+        "4 Schuko batería",
+        "USB-B (PowerPanel)",
+        "78–95 € / $85–$105"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "APC Back-UPS BX750MI",
+      "badge": "🏆 Análisis Principal",
+      "bestFor": "Router ONT + NAS + PC de oficina sin picos elevados",
+      "wifiStandard": "Line-Interactive con AVR (750 VA / 410 W)",
+      "coverageArea": "50–70 min red/NAS; 10–15 min con PC oficina",
+      "portsSpec": "4 Schuko respaldo+picos, USB-B y RJ45 1 Gbps",
+      "priceRange": "95–120 € / $105–$130",
+      "keySpecs": [
+        "0 dB reales sin ventilador en red normal",
+        "Protección Ethernet RJ45 Gigabit",
+        "Compatible con PowerChute y Synology/NUT",
+        "Alarma sonora silenciable por botón o software"
+      ],
+      "pros": [
+        "Silencio total en habitaciones o salones",
+        "Detección directa vía USB en NAS Synology y QNAP",
+        "Todas las tomas Schuko cuentan con batería y supresión"
+      ],
+      "cons": [
+        "Sin pantalla LCD de voltaje",
+        "Onda aproximada no apta para PCs gaming con alto consumo"
+      ],
+      "analysis": "El APC Back-UPS BX750MI-GR cumple exactamente con lo que pide una red doméstica exigente: protección estable y cero ruido. Sin ventiladores internos, en funcionamiento normal trabaja a 0 dB reales y solo emite un clic mecánico breve cuando el AVR corrige variaciones de voltaje. Sus 410 W efectivos mantienen encendidos un router, la ONT, un switch y un NAS de cuatro bahías cerca de una hora, o permiten guardar trabajo y apagar un PC de oficina en 10–15 minutos. Por USB se integra al instante con PowerChute y Synology DSM para apagados automáticos desatendidos.",
+      "queryES": "APC Back-UPS BX750MI-GR Schuko",
+      "queryUS": "APC Back-UPS BX750M 750VA"
+    },
+    {
+      "name": "Salicru SPS SOHO+ 850",
+      "badge": "📺 Con Pantalla LCD",
+      "bestFor": "Usuarios que quieren monitorizar voltaje y carga en pantalla",
+      "wifiStandard": "Line-Interactive AVR (850 VA / 480 W)",
+      "coverageArea": "55–80 min electrónica de red; 10–18 min PC",
+      "portsSpec": "4 Schuko, USB HID y 2 USB carga frontal",
+      "priceRange": "85–110 € / N/D",
+      "keySpecs": [
+        "Pantalla LCD con voltaje y porcentaje de carga",
+        "Doble cargador USB frontal 5V/2A",
+        "USB HID nativo en Windows, macOS y Linux",
+        "Arranque en frío"
+      ],
+      "pros": [
+        "Más margen de potencia (480 W) con pantalla útil",
+        "Puertos USB frontales prácticos en apagones",
+        "Reconocimiento nativo sin drivers adicionales"
+      ],
+      "cons": [
+        "La luz de la pantalla puede molestar de noche",
+        "Disponibilidad centrada en Europa"
+      ],
+      "analysis": "El Salicru SPS SOHO+ 850 es el competidor directo del BX750MI en España. Ofrece 480 W de capacidad, pantalla LCD para ver tensión y carga de un vistazo y dos USB frontales para recargar móviles durante cortes largos. Su protocolo USB HID funciona de serie en casi cualquier sistema operativo o NAS sin software propietario. La retroiluminación de la pantalla lo hace menos discreto para dormitorios que el APC, y fuera del mercado europeo resulta difícil encontrarlo.",
+      "queryES": "Salicru SPS 850 SOHO+ Schuko",
+      "queryUS": "APC Back-UPS 850VA"
+    },
+    {
+      "name": "Eaton Ellipse ECO 650",
+      "badge": "📏 Diseño Ultraplano",
+      "bestFor": "Montaje bajo escritorio o detrás del mueble del televisor",
+      "wifiStandard": "Off-Line EcoControl (650 VA / 400 W)",
+      "coverageArea": "40–60 min router/NAS; 8–12 min PC ligero",
+      "portsSpec": "4 Schuko (3 batería + 1 picos), USB HID y RJ45",
+      "priceRange": "105–130 € / $115–$140",
+      "keySpecs": [
+        "Chasis plano de 81 mm de grosor",
+        "Función EcoControl de ahorro energético",
+        "Disyuntor rearmable frontal",
+        "Compatible con Windows, Linux y Synology"
+      ],
+      "pros": [
+        "Formato plano muy fácil de ocultar bajo la mesa",
+        "Cero clics de relés AVR en zonas con buena red",
+        "Construcción sólida de gama profesional básica"
+      ],
+      "cons": [
+        "Topología Off-Line sin regulador AVR",
+        "Una de las 4 tomas no lleva respaldo de batería"
+      ],
+      "analysis": "El Eaton Ellipse ECO 650 sustituye la regulación AVR por un cuerpo extraplano atornillable bajo el escritorio. En ciudades con red eléctrica estable resulta aún más silencioso que un Line-Interactive y su modo EcoControl apaga periféricos secundarios automáticamente al apagar el PC. En cambio, en viviendas antiguas con caídas frecuentes de tensión al arrancar electrodomésticos, el APC Back-UPS BX750MI protege mejor la batería al estabilizar sin descargarla.",
+      "queryES": "Eaton Ellipse ECO 650 DIN Schuko",
+      "queryUS": "Eaton Ellipse ECO 650"
+    },
+    {
+      "name": "CyberPower UT850EG",
+      "badge": "💶 Mejor Precio",
+      "bestFor": "Presupuestos contenidos que buscan AVR y 4 Schuko",
+      "wifiStandard": "Line-Interactive AVR (850 VA / 425 W)",
+      "coverageArea": "45–70 min en red; 8–14 min en PC medio",
+      "portsSpec": "4 Schuko batería y puerto USB trasero",
+      "priceRange": "78–95 € / $85–$105",
+      "keySpecs": [
+        "Circuito bypass GreenPower UPS",
+        "Estabilizador AVR integrado",
+        "Software PowerPanel Personal",
+        "Alarma silenciable"
+      ],
+      "pros": [
+        "Entre 15 y 25 euros más barato que APC",
+        "Bajo consumo propio en espera",
+        "Cuatro tomas Schuko bien espaciadas"
+      ],
+      "cons": [
+        "Acabados plásticos más sencillos",
+        "Sin protección RJ45 integrada para Ethernet"
+      ],
+      "analysis": "El CyberPower UT850EG ofrece 425 W con AVR a un precio muy contenido y bajo consumo en reposo gracias a su circuito GreenPower. Cumple bien en cortes breves para apagar un PC de oficina y mantener el router en marcha. Frente al APC Back-UPS BX750MI recorta en acabados y prescinde de protección RJ45 para la línea Ethernet, por lo que si la diferencia ronda los 15 euros, el modelo de APC sigue siendo una inversión más redonda.",
+      "queryES": "CyberPower UT850EG SAI",
+      "queryUS": "CyberPower UT850G"
+    }
+  ],
+  "sections": [
+    {
+      "id": "avr-ruido-y-tomas-schuko",
+      "heading": "Regulación AVR, silencio real y 4 tomas Schuko directas",
+      "level": 2,
+      "paragraphs": [
+        "La versión BX750MI-GR incorpora 4 tomas Schuko europeas con respaldo de batería y protección contra picos, evitando cables adaptadores IEC para enchufar transformadores de router, ONT o monitor. Además, incluye entrada y salida RJ45 Gigabit para proteger la línea de datos.",
+        "Gracias a su refrigeración totalmente pasiva, emite 0 dB mientras llega electricidad normal. Si la tensión fluctúa, el estabilizador AVR corrige el voltaje con un leve clic de relé sin consumir ciclos de la batería."
+      ],
+      "bullets": [
+        "Verifica siempre comprar la variante regional correcta: BX750MI-GR (230 V Schuko) en España.",
+        "No conectes impresoras láser ni estufas a un SAI de 410 W."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si vives en México, Colombia o EE. UU. (120 V), busca los modelos NEMA equivalentes de APC de 120 V y nunca enchufes una versión europea de 230 V mediante adaptadores."
+      }
+    },
+    {
+      "id": "autonomia-real-router-nas-pc",
+      "heading": "Autonomía real con router de fibra, NAS y PC de trabajo",
+      "level": 2,
+      "paragraphs": [
+        "Con un conjunto típico de red doméstica —router WiFi 6, ONT y un NAS de dos bahías sumando unos 40 W reales—, el BX750MI mantiene el servicio entre 55 y 70 minutos continuos.",
+        "Si además conectas un PC de oficina y un monitor de 27 pulgadas (140–180 W en uso), dispondrás de entre 10 y 16 minutos para guardar documentos y apagar el equipo ordenadamente."
+      ]
+    },
+    {
+      "id": "powerchute-synology-y-bateria",
+      "heading": "PowerChute, Synology DSM y sustitución de batería",
+      "level": 2,
+      "paragraphs": [
+        "Conectado por USB Tipo B, Windows gestiona el apagado automático mediante PowerChute Serial Shutdown y permite programar horarios sin pitidos nocturnos. En NAS Synology, QNAP o Linux con `apcupsd` y NUT se reconoce al instante para desmontar discos RAID antes de agotarse la batería.",
+        "Tras 3 a 5 años de vida útil, la batería interna sellada de 12 V se reemplaza fácilmente retirando la tapa inferior de acceso rápido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir el APC Back-UPS BX750MI",
+    "paragraphs": [
+      "Antes de elegir potencia, suma los vatios reales de tus equipos dejando un 30 % de margen libre. Si únicamente quieres mantener el router y la ONT encendidos durante horas, un mini-UPS DC de 12 V resulta más compacto y eficiente.",
+      "El APC Back-UPS BX750MI destaca cuando combinas router, switch, NAS y ordenador doméstico en corriente alterna dentro de un mismo despacho silencioso. Su AVR cuida las baterías en edificios con tensión irregular y su integración con Synology es impecable.",
+      "Ten presente la limitación de su onda sinusoidal aproximada: si proteges un PC gaming con fuente PFC activa de 750 W o más y gráfica de gama alta jugando a plena carga, el SAI puede cortarse por sobrecarga o rechazo de onda; en ese perfil conviene un modelo de onda pura de 1200–1500 VA."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El APC Back-UPS BX750MI hace ruido estando enchufado?",
+      "answer": "No. Al carecer de ventiladores, trabaja a 0 dB mientras haya suministro eléctrico normal. Solo oirás un clic breve si el regulador AVR ajusta el voltaje, y un zumbido suave junto a los pitidos silenciables cuando entra la batería tras un corte."
+    },
+    {
+      "question": "¿Cuánta autonomía ofrece solo con el router y un NAS?",
+      "answer": "Con un consumo conjunto habitual de 35 a 45 W (router de fibra, ONT y NAS de 2 bahías) supera los 50–70 minutos con la batería al 100 %. Conectando únicamente router y ONT puede sobrepasar las dos horas."
+    },
+    {
+      "question": "¿Sirve para un PC gaming con fuente de 850 W?",
+      "answer": "Únicamente si el consumo real en ese instante no supera los 410 W y la fuente con PFC activo tolera onda escalonada. En plena partida por encima de 420 W el SAI se apagará por sobrecarga; para gaming exigente elige un modelo de onda pura de al menos 1200 VA."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

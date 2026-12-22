@@ -1,0 +1,153 @@
+{
+  "id": 233,
+  "slug": "configurar-servidor-vpn-wireguard-router-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "routers-wifi",
+  "title": "Cómo montar un servidor VPN WireGuard en tu router doméstico",
+  "metaDescription": "Tutorial paso a paso para acceder a tu red local, NAS o IP de casa desde hoteles y cafeterías usando WireGuard en routers ASUS, GL.iNet y TP-Link.",
+  "primaryKeyword": "configurar vpn wireguard router casa",
+  "secondaryKeywords": [
+    "configurar vpn wireguard router casa amazon",
+    "configurar vpn wireguard router casa espana latinoamerica",
+    "gl.inet gl-mt6000 flint 2",
+    "asus rt-ax86u pro"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver configurar vpn wireguard router casa paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "GL.iNet GL-MT6000 Flint 2",
+    "ASUS RT-AX86U Pro"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WireGuard UDP (puerto 51820) sobre router ARM",
+    "coverageArea": "Acceso remoto seguro desde datos móviles o hoteles",
+    "portsSpec": "Requiere IP pública (no CG-NAT) + DDNS",
+    "keyAlert": "Si tu operadora aplica CG-NAT, el servidor WireGuard del router no recibirá conexiones entrantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1147,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Montar un servidor VPN WireGuard directamente en tu router te permite cifrar el tráfico desde redes WiFi públicas de hoteles o cafeterías, entrar en tu NAS local y navegar con la IP de tu domicilio sin pagar suscripciones mensuales. Solo necesitas un router compatible (como GL.iNet GL-MT6000 Flint 2 o ASUS RT-AX86U Pro), verificar que no estás bajo CG-NAT, activar un dominio DDNS y escanear el código QR generado en la app oficial de WireGuard.",
+  "sections": [
+    {
+      "id": "ventajas-wireguard-sobre-openvpn",
+      "heading": "Por qué WireGuard ha sustituido a OpenVPN en routers domésticos",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, activar un servidor OpenVPN en un router doméstico implicaba conformarse con velocidades de 25 a 60 Mbps debido al enorme gasto de procesador necesario para el cifrado en chips ARM modestos. WireGuard cambia radicalmente esa ecuación gracias a una base de código minimalista ejecutada directamente en el kernel Linux y a algoritmos criptográficos modernos como ChaCha20-Poly1305.",
+        "En routers actuales como el GL.iNet GL-MT6000 Flint 2 o el ASUS RT-AX86U Pro, un túnel WireGuard supera fácilmente los 400 a 900 Mbps de caudal real, conecta en menos de un segundo al pasar del WiFi de una cafetería a datos 5G y apenas consume batería en el teléfono móvil porque no mantiene conexiones persistentes ruidosas cuando no transmites datos."
+      ],
+      "bullets": [
+        "Latencia casi idéntica a la conexión directa sin túnel.",
+        "Roaming instantáneo: si cambias de red WiFi a 4G/5G, la sesión continúa sin cortarse.",
+        "Configuración mediante intercambio de claves pública/privada y código QR en 30 segundos."
+      ]
+    },
+    {
+      "id": "requisitos-ip-publica-cgnat-ddns",
+      "heading": "Requisitos previos: IP pública sin CG-NAT y dominio DDNS",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar la interfaz del router debes comprobar un requisito crítico: tu conexión de fibra necesita una IPv4 pública accesible desde el exterior. Muchas operadoras en España y Latinoamérica asignan por defecto direcciones compartidas mediante CG-NAT (Carrier-Grade NAT). Para comprobarlo, entra en la pestaña WAN del router y compara la IP que aparece ahí con la que te muestra cualquier web de consulta de IP; si empiezan por 100.64.x.x o no coinciden, estás bajo CG-NAT.",
+        "Si tienes CG-NAT, llama a tu operadora para pedir IP pública dinámica gratuita (la mayoría de compañías en España la activan bajo petición para teletrabajo o cámaras) o bien coloca el router de la operadora en modo bridge hacia tu router propio. Además, como las IP domésticas suelen cambiar al reiniciar, activa un servicio DDNS gratuito (como el incluido en ASUS `.asuscomm.com`, GL.iNet `.glddns.com` o DuckDNS) para que tus clientes siempre encuentren tu casa mediante un nombre fijo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si tu operador no ofrece salida de CG-NAT ni pagando un extra, no podrás alojar un servidor WireGuard directo escuchando en el puerto UDP 51820. En ese escenario concreto, la alternativa sin puertos abiertos es utilizar Tailscale o ZeroTier."
+      }
+    },
+    {
+      "id": "paso-a-paso-asus-glinet-tplink",
+      "heading": "Configuración paso a paso en GL.iNet, ASUS y TP-Link",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada fabricante diseña sus menús a su manera, el flujo de alta de un servidor WireGuard en un router neutro es prácticamente idéntico. Si tu router principal es el de la operadora y no soporta WireGuard, conecta tu router propio detrás abriendo el puerto UDP 51820 hacia su IP WAN estática o activando DMZ."
+      ],
+      "bullets": [
+        "1. Activa el servidor: entra en VPN > VPN Server > WireGuard (ASUS/GL.iNet) y enciende el interruptor principal.",
+        "2. Define el puerto y la subred del túnel: deja el puerto UDP 51820 (o cámbialo si alguna red hotelera lo bloquea) y usa una subred distinta a la de tu casa, por ejemplo 10.66.66.0/24.",
+        "3. Configura el DNS interno: indica la IP de tu router (p. ej. 192.168.1.1) o de tu Pi-hole/AdGuard Home para bloquear anuncios también fuera de casa.",
+        "4. Crea un cliente por dispositivo: pulsa en añadir perfil (ej. Movil_Personal y Portatil_Trabajo); nunca reutilices las mismas claves en dos aparatos a la vez.",
+        "5. Importa el perfil: descarga la app oficial de WireGuard en iOS, Android, Windows o macOS y escanea el código QR o importa el archivo .conf."
+      ]
+    },
+    {
+      "id": "comparativa-protocolos-vpn-hogar",
+      "heading": "Comparativa: WireGuard vs OpenVPN vs Tailscale en casa",
+      "level": 2,
+      "paragraphs": [
+        "No todas las VPN domésticas sirven para el mismo perfil de usuario. La siguiente tabla resume cuándo conviene montar WireGuard nativo en el router frente a alternativas clásicas o redes en malla."
+      ],
+      "table": {
+        "caption": "Comparativa práctica de soluciones VPN para acceder a tu red local doméstica",
+        "headers": [
+          "Protocolo / Herramienta",
+          "Velocidad típica en router",
+          "¿Funciona bajo CG-NAT?",
+          "Consumo batería móvil",
+          "Hardware ideal"
+        ],
+        "rows": [
+          [
+            "WireGuard (Servidor Router)",
+            "400–900 Mbps",
+            "No (requiere IP pública)",
+            "Muy bajo",
+            "GL.iNet Flint 2 / ASUS RT-AX86U Pro"
+          ],
+          [
+            "OpenVPN (Servidor Router)",
+            "30–80 Mbps",
+            "No (requiere IP pública)",
+            "Alto",
+            "Routers antiguos o firewalls x86"
+          ],
+          [
+            "Tailscale (Exit Node)",
+            "150–450 Mbps",
+            "Sí (atraviesa CG-NAT)",
+            "Moderado",
+            "NAS Synology, Raspberry Pi o GL.iNet"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "seguridad-split-tunnel-y-pruebas",
+      "heading": "Split Tunnel vs Full Tunnel y comprobación desde datos móviles",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del archivo de configuración del cliente verás un parámetro decisivo llamado `AllowedIPs`. Si aparece como `0.0.0.0/0, ::/0`, estarás usando Full Tunnel: absolutamente todo el tráfico de tu móvil o portátil viajará cifrado hasta tu router de casa antes de salir a internet. Es la opción obligatoria en cafeterías, aeropuertos y hoteles abiertos para blindar contraseñas y simular que estás conectado desde tu IP residencial.",
+        "En cambio, si cambias `AllowedIPs` a únicamente la subred de tu casa (por ejemplo `192.168.1.0/24`), activarás Split Tunnel: podrás entrar en tu NAS o en las cámaras IP locales, pero la navegación normal por YouTube o redes sociales saldrá directa por tu 5G sin saturar la subida de tu fibra doméstica. Para comprobar que todo funciona correctamente, desconecta el WiFi del móvil, activa los datos celulares, enciende el túnel en WireGuard y comprueba tanto que puedes abrir la interfaz local de tu NAS como que una web de geolocalización de IP muestra la de tu domicilio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar el mismo código QR de WireGuard en el móvil y en el portátil?",
+      "answer": "No debes hacerlo. WireGuard identifica cada dispositivo por su clave pública e IP interna fija dentro del túnel. Si dos aparatos se conectan simultáneamente con la misma configuración, el servidor empezará a desconectar uno y otro cada pocos segundos. Crea siempre un perfil independiente para cada dispositivo."
+    },
+    {
+      "question": "¿Qué velocidad necesito de fibra en casa para que la VPN vaya fluida?",
+      "answer": "La velocidad máxima de descarga que tendrás fuera de casa estará limitada por la velocidad de subida de la fibra de tu vivienda y la cobertura del lugar donde te encuentres. Con una fibra simétrica de 300 Mbps o superior, un router como el GL.iNet GL-MT6000 Flint 2 o el ASUS RT-AX86U Pro ofrece una navegación tan fluida como estar en el sofá."
+    },
+    {
+      "question": "¿Es seguro abrir el puerto 51820 UDP en el router de casa?",
+      "answer": "Sí, a diferencia de servicios antiguos o paneles web de administración, WireGuard es silencioso ante escaneos: si un paquete entrante en el puerto 51820 no contiene la firma criptográfica exacta de una clave pública autorizada, el router lo descarta sin enviar respuesta alguna, volviendo el puerto invisible para atacantes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

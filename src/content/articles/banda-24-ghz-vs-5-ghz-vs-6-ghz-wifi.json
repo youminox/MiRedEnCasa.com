@@ -1,0 +1,147 @@
+{
+  "id": 24,
+  "slug": "banda-24-ghz-vs-5-ghz-vs-6-ghz-wifi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "routers-wifi",
+  "title": "2.4 GHz vs 5 GHz vs 6 GHz: cuándo separar redes WiFi",
+  "metaDescription": "Aprende el alcance real, penetración de muros y velocidad de cada banda WiFi y descubre cuándo activar Band Steering o separar los nombres SSID.",
+  "primaryKeyword": "2.4 ghz vs 5 ghz vs 6 ghz wifi",
+  "secondaryKeywords": [
+    "2.4 ghz vs 5 ghz vs 6 ghz wifi amazon",
+    "2.4 ghz vs 5 ghz vs 6 ghz wifi espana latinoamerica",
+    "tp-link archer be550",
+    "asus rt-ax58u v2"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver 2.4 ghz vs 5 ghz vs 6 ghz wifi paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer BE550",
+    "ASUS RT-AX58U V2"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "2.4 GHz / 5 GHz / 6 GHz",
+    "coverageArea": "Alcance largo (2.4) a corto (6 GHz)",
+    "portsSpec": "Canales 20/40, 80/160 y 320 MHz",
+    "keyAlert": "La domótica barata suele fallar si 2.4 y 5 GHz comparten SSID."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1194,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La banda de 2,4 GHz ofrece el mayor alcance y atraviesa mejor los muros, pero rara vez supera los 70–120 Mbps reales y sufre mucha saturación. La de 5 GHz equilibra velocidad (400–900 Mbps) y cobertura media para portátiles y Smart TV. La de 6 GHz entrega máxima velocidad sin interferencias en la misma habitación o tras un tabique ligero. Mantén un único SSID con Band Steering en sistemas Mesh o routers modernos, y separa las bandas solo si tu domótica falla al emparejar o tus dispositivos se quedan pegados a 2,4 GHz.",
+  "sections": [
+    {
+      "id": "fisica-de-las-tres-bandas",
+      "heading": "Alcance, penetración de muros y velocidad de cada frecuencia",
+      "level": 2,
+      "paragraphs": [
+        "En radiofrecuencia doméstica existe un intercambio inevitable entre longitud de onda y capacidad de transporte. La banda de 2,4 GHz utiliza ondas más largas que rodean obstáculos y penetran paredes de ladrillo, azulejos de cocina o puertas de madera con menor pérdida de señal. Su gran defecto es que solo dispone de tres canales que no se solapan entre sí (1, 6 y 11) en bloques de 20 MHz, y los comparte con dispositivos Bluetooth, hornos microondas y docenas de redes vecinas.",
+        "La banda de 5 GHz soluciona esa congestión ofreciendo muchos más canales no solapados y anchos de 80 MHz o 160 MHz. En un router equilibrado como el ASUS RT-AX58U V2, es la banda de trabajo principal para ordenadores, consolas y streaming 4K. Por último, la banda de 6 GHz —disponible en modelos WiFi 6E y WiFi 7 como el TP-Link Archer BE550— multiplica el espacio libre y elimina el ruido de routers antiguos, pero su señal se atenúa con rapidez en cuanto hay dos tabiques o un forjado entre el router y el cliente."
+      ],
+      "table": {
+        "caption": "Comportamiento real de las bandas WiFi en viviendas de ladrillo y hormigón",
+        "headers": [
+          "Característica",
+          "Banda 2,4 GHz",
+          "Banda 5 GHz",
+          "Banda 6 GHz (WiFi 6E/7)"
+        ],
+        "rows": [
+          [
+            "Velocidad real típica (cliente 2×2)",
+            "40 – 120 Mbps",
+            "350 – 950 Mbps",
+            "900 – 2.500 Mbps"
+          ],
+          [
+            "Penetración en muros de ladrillo",
+            "Alta (atraviesa 3–4 tabiques)",
+            "Media (atraviesa 1–2 tabiques)",
+            "Baja (ideal en la misma sala o 1 tabique)"
+          ],
+          [
+            "Canales recomendados",
+            "Solo 1, 6 u 11 (a 20 MHz)",
+            "36–48 o 100–128 (cuidado con DFS)",
+            "Canales PSC de 160 o 320 MHz"
+          ],
+          [
+            "Saturación en edificios",
+            "Muy alta",
+            "Media",
+            "Muy baja / casi nula"
+          ],
+          [
+            "Uso ideal en el hogar",
+            "Domótica, impresoras, jardín, terraza",
+            "Teletrabajo, Smart TV, móviles, consolas",
+            "PCVR, transferencias NAS, fibra > 1 Gbps"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "band-steering-un-solo-ssid-o-separado",
+      "heading": "Band Steering vs SSID separados: qué conviene configurar",
+      "level": 2,
+      "paragraphs": [
+        "El Band Steering (o Smart Connect en ASUS y TP-Link) unifica las bandas bajo un único nombre de red (SSID) y contraseña. De este modo, el router intenta empujar a los móviles y portátiles hacia 5 GHz o 6 GHz cuando están cerca, y los baja a 2,4 GHz cuando sales al balcón o a la planta inferior para que no pierdas conexión.",
+        "En routers modernos con WiFi 6 y WiFi 7, o en redes WiFi Mesh, el unificado suele funcionar bien porque el router utiliza los estándares 802.11k/v para sugerir el cambio de banda de forma limpia. Sin embargo, los routers antiguos de operadora o los algoritmos demasiado agresivos provocan el efecto contrario: el teléfono se queda anclado a 2,4 GHz al volver del dormitorio al salón y navegas a 50 Mbps teniendo 600 Mbps de fibra disponibles."
+      ],
+      "bullets": [
+        "Usa un único SSID (Band Steering activo) si tienes un sistema Mesh, un router WiFi 7 con MLO (donde el cliente necesita ver un SSID común para agregar 5 y 6 GHz) o usuarios poco técnicos en casa.",
+        "Separa los SSID (por ejemplo MiCasa_2G y MiCasa_5G) si notas que tu portátil cae a 2,4 GHz sin motivo, si trabajas con videollamadas críticas en el despacho o si necesitas forzar un televisor a 5 GHz.",
+        "Nunca uses 40 MHz de ancho de canal en 2,4 GHz en un piso con vecinos: ocuparás casi todo el espectro disponible, multiplicarás las interferencias y lograrás menos estabilidad que fijando 20 MHz."
+      ]
+    },
+    {
+      "id": "domotica-iot-y-problemas-frecuentes",
+      "heading": "El problema clásico de los enchufes, bombillas y robots aspiradores",
+      "level": 2,
+      "paragraphs": [
+        "Casi toda la domótica económica (enchufes inteligentes, cámaras Tuya, robots aspiradores, bombillas Zigbee/WiFi) solo lleva radio de 2,4 GHz. Durante la configuración inicial, la aplicación del móvil intenta enviar el nombre y la clave WiFi al aparato. Si tu teléfono está conectado a 5 GHz bajo un SSID unificado, muchas aplicaciones mal diseñadas rechazan el emparejamiento o dan error de tiempo agotado.",
+        "La solución más limpia sin renunciar al Band Steering en tu red principal es activar una red de invitados exclusiva en 2,4 GHz (o una red IoT dedicada, función incluida en ASUS RT-AX58U V2 y TP-Link Archer BE550). Ahí conectas toda la domótica en 2,4 GHz con cifrado WPA2-PSK, aislada de tus ordenadores personales por seguridad, y mantienes tu red principal libre de tráfico lento."
+      ],
+      "callout": {
+        "label": "Seguridad y compatibilidad WPA3",
+        "text": "La banda de 6 GHz exige obligatoriamente cifrado WPA3 por normativa. Si creas un SSID unificado para 2,4, 5 y 6 GHz con WPA3 puro, los dispositivos antiguos de 2,4 GHz no podrán conectarse. Usa el modo mixto WPA2/WPA3 en 2,4 y 5 GHz o deja 6 GHz en su propio perfil WPA3."
+      }
+    },
+    {
+      "id": "pasos-para-optimizar-tus-bandas",
+      "heading": "Guía rápida para ajustar los canales tras revisar tu red",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cambiar de router por lentitud, entra en la interfaz de administración (192.168.1.1 o 192.168.50.1) y revisa en qué banda y canal está operando cada equipo. En 2,4 GHz, fija el ancho en 20 MHz y elige manualmente entre los canales 1, 6 u 11 tras escanear qué usan tus vecinos con una app de análisis WiFi.",
+        "En 5 GHz, los canales bajos (36 al 48) son los más estables porque no están sujetos a detección de radares (DFS). Si vives lejos de aeropuertos y necesitas 160 MHz de ancho de canal para alcanzar más de 800 Mbps, el router usará obligatoriamente parte del bloque DFS (52–128); si ves desconexiones puntuales cada cierto tiempo, vuelve a 80 MHz en el canal 36 o 44 para priorizar estabilidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si separo la red en 2,4 GHz y 5 GHz tendré que cambiar de WiFi a mano al moverme?",
+      "answer": "Sí, si la señal de 5 GHz llega muy débil a una habitación lejana y tu dispositivo solo tiene guardada la red de 5 GHz, aguantará conectado a baja velocidad o se desconectará. Si guardas ambas redes, el sistema operativo del móvil decidirá cuándo saltar, aunque suele tardar más que un buen Band Steering."
+    },
+    {
+      "question": "¿Puedo activar WiFi 7 MLO si separo las bandas en nombres distintos?",
+      "answer": "No. La función Multi-Link Operation (MLO) de WiFi 7 requiere que las bandas participantes (por ejemplo 5 GHz y 6 GHz) compartan un mismo perfil de red MLO para que el dispositivo cliente pueda transmitir y recibir paquetes por ambos enlaces simultáneamente."
+    },
+    {
+      "question": "¿Por qué mi banda de 5 GHz desaparece a veces durante unos minutos?",
+      "answer": "Suele ocurrir cuando el router está configurado en automático y salta a un canal DFS (canales 52 a 140). Si detecta un radar meteorológico o aeronáutico cercano, la normativa le obliga a dejar de emitir en ese canal durante 1 a 10 minutos para cambiar de frecuencia."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-archer-ax55-analisis-opiniones",
+    "asus-rt-ax86u-pro-analisis-opiniones",
+    "mejores-routers-4g-5g-sim-casa",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

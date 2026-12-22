@@ -1,0 +1,166 @@
+{
+  "id": 249,
+  "slug": "que-significa-ax1800-ax3000-ax5400-be9300",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "routers-wifi",
+  "title": "Qué significan AX1800, AX3000, AX5400 y BE9300 en un router",
+  "metaDescription": "Desmontamos las cifras de marketing de las cajas de routers: aprende a calcular la velocidad real máxima que recibirá tu móvil o portátil 2x2 MIMO.",
+  "primaryKeyword": "que significa ax3000 ax5400 be9300",
+  "secondaryKeywords": [
+    "que significa ax3000 ax5400 be9300 amazon",
+    "que significa ax3000 ax5400 be9300 espana latinoamerica",
+    "tp-link archer ax55",
+    "tp-link archer be550"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver que significa ax3000 ax5400 be9300 paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer AX55",
+    "TP-Link Archer BE550"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 (AX) / WiFi 6E (AXE) / WiFi 7 (BE)",
+    "coverageArea": "Guía para interpretar cajas de routers",
+    "portsSpec": "Cálculo real en clientes 2×2 MIMO",
+    "keyAlert": "Ningún móvil suma todas las bandas a la vez (salvo MLO limitado en WiFi 7)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 973,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las siglas AX1800, AX3000, AX5400 o BE9300 indican el estándar del router (AX para WiFi 6, AXE para WiFi 6E y BE para WiFi 7) seguido de la suma teórica máxima de todas sus bandas inalámbricas juntas en Mbps. Como tu móvil o portátil es casi siempre 2×2 MIMO y usa una sola banda cada vez, un router AX5400 no envía datos el triple de rápido que un AX1800 a un único aparato.",
+  "sections": [
+    {
+      "id": "letras-ac-ax-axe-be-estandar-wifi",
+      "heading": "Qué indican las letras AC, AX, AXE y BE antes del número",
+      "level": 2,
+      "paragraphs": [
+        "Antes de mirar los miles de megabits de la caja, fíjate en el prefijo alfabético que marca la generación técnica IEEE del router y qué bandas de frecuencia incluye:"
+      ],
+      "bullets": [
+        "AC (802.11ac = WiFi 5): generación previa en 2,4 y 5 GHz, válida hasta ~400 Mbps pero menos eficiente con muchos dispositivos conectados.",
+        "AX (802.11ax = WiFi 6): estándar dominante en 2,4 y 5 GHz con OFDMA y menor latencia en hogares saturados.",
+        "AXE (802.11ax = WiFi 6E): añade una tercera banda limpia de 6 GHz libre de interferencias vecinales.",
+        "BE (802.11be = WiFi 7): última generación con canales de 320 MHz, 4096-QAM y agregación multibanda MLO."
+      ]
+    },
+    {
+      "id": "como-se-calculan-los-numeros-1800-3000-5400-9300",
+      "heading": "De dónde salen cifras como 1800, 3000, 5400 o 9300 Mbps",
+      "level": 2,
+      "paragraphs": [
+        "Los fabricantes redondean la suma de la velocidad teórica (PHY rate) que alcanzarían todas las bandas del router a la vez en laboratorio usando la máxima modulación posible. El salto de AX1800 a AX3000 duplica el ancho de canal en 5 GHz de 80 a 160 MHz; en cambio, pasar de AX3000 a AX5400 añade dos antenas extra (4×4) en esa misma banda para repartir tráfico entre varios equipos o nodos Mesh, no para acelerar un único móvil."
+      ],
+      "table": {
+        "caption": "Desglose técnico y velocidad real en un móvil o portátil 2×2 MIMO",
+        "headers": [
+          "Etiqueta",
+          "Estándar y bandas",
+          "MIMO y canal máx.",
+          "Suma teórica (Mbps)",
+          "Velocidad real en cliente 2×2"
+        ],
+        "rows": [
+          [
+            "AX1800",
+            "WiFi 6 (2,4 + 5 GHz)",
+            "2×2 + 2×2 (80 MHz)",
+            "574 + 1201",
+            "550–720 Mbps cerca"
+          ],
+          [
+            "AX3000",
+            "WiFi 6 (2,4 + 5 GHz)",
+            "2×2 + 2×2 (160 MHz)",
+            "574 + 2402",
+            "850–940 Mbps (tope 1G)"
+          ],
+          [
+            "AX5400",
+            "WiFi 6 (2,4 + 5 GHz)",
+            "2×2 + 4×4 (160 MHz)",
+            "574 + 4804",
+            "850–940 Mbps (más alcance)"
+          ],
+          [
+            "AXE5400",
+            "WiFi 6E (2,4 + 5 + 6 GHz)",
+            "2×2 × 3 (160 MHz)",
+            "574 + 2402 + 2402",
+            "1.200–1.500 Mbps (con 2.5G)"
+          ],
+          [
+            "BE9300",
+            "WiFi 7 (2,4 + 5 + 6 GHz)",
+            "2×2 × 3 (320 MHz)",
+            "574 + 2882 + 5764",
+            "1.800–2.300 Mbps en 6 GHz"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-tu-movil-o-portatil-2x2-es-el-limite",
+      "heading": "Por qué un cliente 2×2 MIMO marca tu techo de velocidad",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los teléfonos modernos y portátiles montan tarjetas WiFi 2×2 MIMO con dos antenas internas. Aunque el router sea AX5400 o AX6000 (4×4), tu dispositivo solo negocia dos flujos simultáneos. Por eso, en la misma habitación, un portátil logra exactamente la misma velocidad pico con un TP-Link Archer AX55 (AX3000) que con un router AX5400 mucho más caro.",
+        "Además, el protocolo WiFi pierde entre un 30 % y un 45 % en cabeceras y tiempos de espera: un enlace teórico de 1.201 Mbps rinde en la práctica unos 650–750 Mbps netos."
+      ],
+      "callout": {
+        "label": "El cuello de botella del puerto Gigabit",
+        "text": "Muchos routers AX3000 y AX5400 solo tienen puertos Ethernet de 1 Gbps (940 Mbps reales). Aunque el WiFi sincronice a 2.402 Mbps teóricos, ninguna descarga desde fibra superará esos 940 Mbps sin puertos 2.5G."
+      }
+    },
+    {
+      "id": "cuando-compensa-ax3000-ax5400-o-be9300",
+      "heading": "Qué categoría elegir según tu fibra y vivienda",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes fibra de 600 Mbps a 1 Gbps en un piso medio, un AX3000 equilibrado como el TP-Link Archer AX55 aprovecha al máximo cualquier cliente 2×2 sin pagar por flujos que tus dispositivos no aprovechan. Solo compensa subir a un tribanda BE9300 como el TP-Link Archer BE550 si contratas fibra de 2 Gbps+, buscas puertos Ethernet 2.5G para ordenador o NAS y ya dispones de portátiles o móviles compatibles con la banda de 6 GHz."
+      ],
+      "bullets": [
+        "AX1800: apartamentos pequeños o tarifas de hasta 400–500 Mbps.",
+        "AX3000: mejor relación calidad-precio para pisos de 70–110 m² y fibra 1 Gbps.",
+        "AX5400 / AX6000: viviendas grandes con varios muros donde el 4×4 en 5 GHz da mayor estabilidad a distancia.",
+        "BE9300 (WiFi 7): ideal para conexiones multigigabit y bloques de pisos muy saturados."
+      ]
+    },
+    {
+      "id": "el-truco-de-los-160-mhz-y-canales-dfs",
+      "heading": "El detalle oculto de los 160 MHz y los canales DFS",
+      "level": 2,
+      "paragraphs": [
+        "Para alcanzar los 2.402 Mbps teóricos en 5 GHz, los routers AX3000 y AX5400 deben unir espectro contiguo ocupando canales DFS de 160 MHz compartidos con radares meteorológicos o de aviación.",
+        "Si vives cerca de un aeropuerto o estación radar, el router detectará la señal prioritaria y bajará automáticamente a 80 MHz recortando la velocidad WiFi a la mitad (1.201 Mbps de enlace) tras una pausa de hasta 60 segundos mientras escanea canal libre. En esas zonas, solo la banda limpia de 6 GHz en routers WiFi 6E o WiFi 7 permite canales anchos estables sin restricciones DFS ni cortes repentinos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un router AX5400 tiene más alcance físico que un AX3000?",
+      "answer": "La potencia máxima emitida está regulada por ley en ambos, así que no duplica la distancia. Sin embargo, sus cuatro antenas (4×4) en 5 GHz aplican mejor Beamforming y mantienen velocidades más estables tras varios muros."
+    },
+    {
+      "question": "¿Merece la pena comprar un router BE9300 WiFi 7 si mis móviles son WiFi 6?",
+      "answer": "Tus móviles WiFi 6 no usarán la banda de 6 GHz ni las mejoras de WiFi 7. Solo compensa comprarlo ahora si vas a renovar dispositivos pronto o necesitas sus puertos Ethernet 2.5G para PCs y NAS."
+    },
+    {
+      "question": "¿Puedo conectar dispositivos antiguos 2,4 GHz a un router AX o BE?",
+      "answer": "Sí, todos los routers WiFi 6, 6E y 7 mantienen compatibilidad con WiFi 4 y WiFi 5. Para bombillas o enchufes domóticos antiguos, asegúrate de dejar la seguridad de 2,4 GHz en modo mixto WPA2/WPA3."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

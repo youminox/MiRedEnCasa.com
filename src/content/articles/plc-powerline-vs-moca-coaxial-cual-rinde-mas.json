@@ -1,0 +1,161 @@
+{
+  "id": 283,
+  "slug": "plc-powerline-vs-moca-coaxial-cual-rinde-mas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "PLC Powerline vs MoCA 2.5 coaxial: cuál rinde mejor sin obras",
+  "metaDescription": "Comparativa técnica de velocidad, ping, ruido y precio entre aprovechar los enchufes eléctricos (PLC) o las tomas de antena de televisión (MoCA 2.5).",
+  "primaryKeyword": "plc powerline vs moca coaxial",
+  "secondaryKeywords": [
+    "plc powerline vs moca coaxial amazon",
+    "plc powerline vs moca coaxial espana latinoamerica",
+    "screenbeam moca 2.5",
+    "tp-link pg2400p"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver plc powerline vs moca coaxial paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "ScreenBeam MoCA 2.5",
+    "TP-Link PG2400P"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "G.hn 2400 Mbps (PLC) vs MoCA 2.5 (2.5 Gbps)",
+    "coverageArea": "Viviendas sin cableado Ethernet en habitaciones",
+    "portsSpec": "2× Gigabit o 2.5GbE según adaptador",
+    "keyAlert": "MoCA rinde casi como un cable Ethernet, pero exige filtro PoE y repartidores compatibles."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1201,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En rendimiento puro, estabilidad y latencia, MoCA 2.5 sobre cable coaxial aplasta al PLC Powerline: entrega entre 940 Mbps y 2,3 Gbps reales con apenas 2–4 ms de latencia extra y cero sensibilidad a electrodomésticos. Un buen PLC moderno con estándar G.hn (como el TP-Link PG2400P) suele quedarse entre 250 y 650 Mbps reales según el estado de la instalación eléctrica, aunque sigue siendo la opción más rápida y barata cuando no hay tomas de antena en las habitaciones.",
+  "sections": [
+    {
+      "id": "como-funciona-cada-tecnologia-en-casa",
+      "heading": "Cable eléctrico frente a cable de antena: la diferencia física",
+      "level": 2,
+      "paragraphs": [
+        "El PLC (Powerline Communications) modula los datos sobre los cables de cobre de 230V/110V que ya alimentan tus enchufes. El problema de origen es que la red eléctrica de una casa jamás se diseñó para transportar altas frecuencias: los cables carecen de apantallamiento y comparten línea con motores de neveras, cargadores conmutados, secadores de pelo y regletas con filtros.",
+        "MoCA 2.5 (Multimedia over Coax Alliance) utiliza un medio completamente distinto: el cable coaxial RG6 de antena de televisión que recorre la mayoría de pisos y chalets desde el salón hasta los dormitorios. Es un cable apantallado pensado desde fábrica para transportar radiofrecuencia con mínimas pérdidas y aislamiento frente al ruido eléctrico."
+      ],
+      "table": {
+        "caption": "Comparativa técnica real: PLC Powerline G.hn vs MoCA 2.5 vs Ethernet Cat 6",
+        "headers": [
+          "Parámetro",
+          "PLC G.hn (ej. TP-Link PG2400P)",
+          "MoCA 2.5 (ej. ScreenBeam)",
+          "Cable Ethernet Cat 6"
+        ],
+        "rows": [
+          [
+            "Velocidad real habitual",
+            "200–650 Mbps (muy variable)",
+            "940–2.300 Mbps sostenidos",
+            "1.000–10.000 Mbps"
+          ],
+          [
+            "Latencia añadida (ping)",
+            "4–15 ms (con fluctuación)",
+            "2–4 ms (estable como cable)",
+            "< 0,5 ms"
+          ],
+          [
+            "Sensibilidad a interferencias",
+            "Alta (regletas, electrodomésticos, fases)",
+            "Muy baja (cable coaxial blindado)",
+            "Nula"
+          ],
+          [
+            "Requisitos de instalación",
+            "Enchufar directo a la pared",
+            "Splitters 5–1675 MHz + filtro PoE en entrada",
+            "Pasar cable o usar tubos corrugados"
+          ],
+          [
+            "Precio aproximado del kit (2 uds.)",
+            "95–130 € / $90–$120",
+            "120–165 € / $110–$150",
+            "15–40 € (latiguillos)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "velocidad-y-estabilidad-en-pruebas-reales",
+      "heading": "Velocidad real, ping y comportamiento en gaming o teletrabajo",
+      "level": 2,
+      "paragraphs": [
+        "Con kits de nueva generación basados en G.hn como el TP-Link PG2400P (que anuncia 2400 Mbps teóricos y dos puertos Gigabit con enchufe passthrough), un piso moderno con cables nuevos en el mismo circuito puede alcanzar entre 400 y 650 Mbps reales. Sin embargo, si el router está en el circuito de fuerza del salón y el despacho en otro magnetotérmico o fase distinta (trifásica), la velocidad cae fácilmente a 120–250 Mbps.",
+        "En cambio, un kit como el ScreenBeam MoCA 2.5 (ECB6250 o ECB7250 con puerto 2.5GbE) ofrece comportamiento casi indistinguible de un cable Ethernet directo. Sostiene el máximo del puerto (940 Mbps en Gigabit o más de 2 Gbps en su versión 2.5G) de forma constante durante horas, sin tirones cuando alguien enciende el microondas o el aire acondicionado."
+      ],
+      "callout": {
+        "label": "Regla innegociable en PLC",
+        "text": "Si eliges PLC Powerline, enchúfalos siempre directo al enchufe de pared. Conectarlos a una regleta con protección contra sobretensiones suele destruir entre el 50% y el 80% de la velocidad o impedir que los adaptadores se sincronicen."
+      }
+    },
+    {
+      "id": "requisitos-previos-para-que-moca-funcione-en-tu-pais",
+      "heading": "Lo que debes comprobar antes de comprar MoCA 2.5 en España o Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Aunque MoCA 2.5 es técnicamente superior, no basta con enchufarlo sin mirar cómo está montada la antena de casa. La señal MoCA opera entre 1125 y 1675 MHz, una frecuencia más alta que la TDT tradicional (470–694 MHz), por lo que convive sin interferir con la televisión abierta pero exige revisar dos componentes pasivos.",
+        "Además, si tu operador de internet usa cable coaxial DOCSIS 3.1 (por ejemplo Vodafone/Ono antiguo, Izzi, Megacable o Xfinity) en lugar de fibra óptica hasta casa, algunas frecuencias altas de DOCSIS 3.1 pueden solaparse con MoCA si no se instala un filtro adecuado o se separan los ramales."
+      ],
+      "bullets": [
+        "Repartidor (splitter) compatible: muchos distribuidores antiguos de antena cortan la señal a 1000 MHz y bloquean MoCA. Necesitas cambiar el splitter principal por uno de 5–1675 MHz o 5–2500 MHz (cuesta unos 10 €).",
+        "Filtro PoE (Point of Entry) obligatorio: en pisos comunitarios debes colocar un filtro MoCA PoE justo en el cable de entrada de la comunidad antes del splitter de tu casa para que tu red no se escape hacia los vecinos ni pierda potencia.",
+        "Televisión por satélite (Parabólica): las frecuencias de satélite (950–2150 MHz) chocan directamente con MoCA 2.5. Si tienes antena parabólica en el mismo cable, MoCA no es compatible."
+      ]
+    },
+    {
+      "id": "cuando-gana-el-plc-powerline",
+      "heading": "Por qué mucha gente sigue eligiendo PLC G.hn frente a MoCA",
+      "level": 2,
+      "paragraphs": [
+        "La ventaja aplastante del PLC Powerline frente a MoCA es la ubicuidad y la sencillez: hay enchufes eléctricos en absolutamente todas las estancias, incluso en pasillos, buhardillas o garajes donde jamás llegó una toma de antena TV.",
+        "Si necesitas llevar red estable a un despacho donde hay enchufe pero ninguna toma coaxial —o si vives de alquiler y no quieres abrir la caja de registro de antena para cambiar splitters y poner filtros PoE—, un par de adaptadores TP-Link PG2400P se emparejan en dos minutos pulsando un botón y suelen dar potencia de sobra para teletrabajo 4K y consolas."
+      ]
+    },
+    {
+      "id": "guia-rapida-de-decision",
+      "heading": "Veredicto rápido según el cableado de tu vivienda",
+      "level": 2,
+      "paragraphs": [
+        "Para acertar a la primera sin gastar dinero dos veces, revisa primero las paredes de las dos habitaciones que quieres unir: la del router y la del ordenador, consola o punto de acceso Mesh.",
+        "Recuerda que puedes combinar cualquiera de los dos sistemas con un switch Gigabit barato al final del recorrido si en la habitación destino necesitas conectar a la vez PC, consola y televisor."
+      ],
+      "bullets": [
+        "Elige MoCA 2.5 (ScreenBeam MoCA 2.5) si tienes toma de antena TV junto al router y junto al PC, buscas 1–2,5 Gbps reales con ping mínimo y usas fibra óptica (sin parabólica).",
+        "Elige PLC G.hn (TP-Link PG2400P) si no tienes tomas coaxiales cerca del router o el escritorio, tienes enchufes libres en pared y te bastan 250–500 Mbps estables sin tocar cajas de antena.",
+        "Descarta ambos si tienes tubería libre con cable de red o puedes pasar un único cable Cat 6 por rodapié o tubo corrugado: siempre será más barato, frío y duradero."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los adaptadores MoCA 2.5 dejan sin señal de TDT al televisor?",
+      "answer": "No. La televisión TDT viaja por debajo de 700 MHz y MoCA 2.5 trabaja por encima de 1125 MHz, por lo que comparten el mismo cable coaxial simultáneamente sin interferencias. Además, modelos como el ScreenBeam MoCA 2.5 incorporan una salida coaxial pasante ('TV Out') para conectar tu televisor en la misma toma."
+    },
+    {
+      "question": "¿Puedo usar un PLC Powerline si la habitación está en otro interruptor diferencial o automático?",
+      "answer": "Si los dos enchufes están bajo distintos magnetotérmicos pero comparten la misma fase eléctrica monofásica (lo habitual en la mayoría de pisos), el PLC suele funcionar perdiendo algo de velocidad. Si la vivienda es trifásica y los enchufes caen en fases distintas, el rendimiento cae drásticamente o ni siquiera enlazan."
+    },
+    {
+      "question": "¿Es mejor un PLC G.hn como el TP-Link PG2400P que un PLC HomePlug AV2 antiguo?",
+      "answer": "Sí, notablemente. Los PLC G.hn de nueva generación gestionan mucho mejor el ruido de cargadores modernos y suelen rendir entre un 30% y un 60% más en líneas complicadas que los antiguos AV1000 o AV1200. Eso sí, ten en cuenta que los adaptadores G.hn no son compatibles entre sí con adaptadores HomePlug AV2 antiguos."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

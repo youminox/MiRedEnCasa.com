@@ -1,0 +1,150 @@
+{
+  "id": 176,
+  "slug": "como-hacer-test-velocidad-internet-fiable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "Cómo hacer un test de velocidad de internet fiable sin errores",
+  "metaDescription": "Por qué medir desde el navegador por WiFi con VPN o extensiones activas falsea resultados y cómo comprobar si tu operadora entrega lo contratado.",
+  "primaryKeyword": "como hacer test velocidad internet fiable",
+  "secondaryKeywords": [
+    "como hacer test velocidad internet fiable amazon",
+    "como hacer test velocidad internet fiable espana latinoamerica",
+    "cable matters cat 6a s/ftp",
+    "tp-link tl-sg105-m2"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver como hacer test velocidad internet fiable paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Cable Matters Cat 6A S/FTP",
+    "TP-Link TL-SG105-M2"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Auditoría de enlace Gigabit / 2.5GbE / WiFi",
+    "coverageArea": "Medición directa al router principal",
+    "portsSpec": "Puerto LAN 1G o 2.5GbE (Cat 6/6A)",
+    "keyAlert": "Una tarjeta Gigabit estándar nunca superará ~940 Mbps reales aunque tengas fibra de 1 Gbps o 2 Gbps."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "5 min de lectura",
+  "wordCount": 964,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un test de velocidad de internet fiable, conecta un ordenador directamente al router principal mediante un cable Ethernet Cat 6 o Cat 6A, desactiva VPN, descargas y copias en la nube, y ejecuta la app nativa de Speedtest o Speedtest CLI en lugar del navegador. Así aíslas la línea de tu operadora frente a pérdidas del WiFi o tarjetas limitadas a 100 Mbps.",
+  "sections": [
+    {
+      "id": "por-que-falla-test-por-wifi-y-navegador",
+      "heading": "Por qué medir por WiFi y desde el navegador falsea tu velocidad real",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al comprobar si tu fibra rinde bien es lanzar un test desde el navegador del móvil o portátil por WiFi. En inalámbrico influyen paredes, interferencias vecinas, el ancho de canal y las antenas del dispositivo, factores ajenos al caudal que llega hasta tu router.",
+        "Incluso con cable, medir dentro de Chrome, Edge o Firefox añade sobrecarga de CPU a partir de 600 Mbps. Extensiones bloqueadoras, antivirus que filtran HTTPS o planes de ahorro energético generan caídas falsas y picos de latencia que no existen en tu línea."
+      ],
+      "bullets": [
+        "Desactiva clientes VPN (WireGuard, OpenVPN o proxys del navegador) antes de medir.",
+        "Pausa copias en OneDrive, Google Drive, iCloud y descargas de consolas en la red.",
+        "Evita reproducir vídeo 4K en otros equipos durante los 30 segundos del test."
+      ]
+    },
+    {
+      "id": "cuellos-de-botella-cable-tarjeta-red",
+      "heading": "Cuellos de botella físicos: cable Ethernet, puerto y sobrecarga TCP",
+      "level": 2,
+      "paragraphs": [
+        "Antes de reclamar a tu operadora, comprueba a qué velocidad ha negociado la tarjeta de red de tu PC. Un latiguillo Cat 5 viejo o con un hilo dañado limita el puerto a 100 Mbps exactos, impidiendo pasar de 94–95 Mbps en cualquier prueba.",
+        "Con fibra de 1 Gbps simétrico, la sobrecarga de cabeceras Ethernet, IP y TCP sitúa el máximo real de un puerto 1GbE en torno a 920–945 Mbps. Para tarifas de 2 Gbps o 2.5 Gbps necesitas que router, switch (como el TP-Link TL-SG105-M2 de cinco bocas 2.5G) y tarjeta de red sean Multi-Gigabit sobre cable certificado como un Cable Matters Cat 6A S/FTP."
+      ],
+      "table": {
+        "caption": "Techo real esperado en test de velocidad según enlace físico",
+        "headers": [
+          "Escenario de medición",
+          "Enlace negociado",
+          "Máximo real esperado",
+          "Validez para auditar fibra"
+        ],
+        "rows": [
+          [
+            "Cable dañado o puerto 100M",
+            "100 Mbps",
+            "90 – 95 Mbps",
+            "Nula (fallo local)"
+          ],
+          [
+            "Cat 6/6A en puerto Gigabit",
+            "1000 Mbps (1GbE)",
+            "920 – 945 Mbps",
+            "Óptima hasta 1 Gbps"
+          ],
+          [
+            "Cat 6A en puerto 2.5G",
+            "2500 Mbps (2.5GbE)",
+            "2300 – 2380 Mbps",
+            "Obligatoria para >1 Gbps"
+          ],
+          [
+            "WiFi 5 / WiFi 6 (80 MHz)",
+            "866 – 1201 Mbps PHY",
+            "450 – 780 Mbps cerca",
+            "Baja (mide entorno WiFi)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparar-entorno-paso-a-paso",
+      "heading": "Protocolo paso a paso para una auditoría limpia de tu línea",
+      "level": 2,
+      "paragraphs": [
+        "Conecta tu portátil o PC directamente a un puerto LAN del router principal con un latiguillo Cat 6 o Cat 6A de 1 a 3 metros, sin pasar por PLC ni repetidores. En Windows o macOS verifica en el estado de red que el vínculo marca 1000/1000 Mbps (o 2500/2500 Mbps).",
+        "Apaga el WiFi del ordenador para evitar rutas dobles y, si quieres aislar toda la casa durante un minuto, desactiva brevemente el WiFi del router. En portátiles conectados a la corriente, selecciona el perfil de máximo rendimiento para que la CPU no frene los paquetes de red."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si usas un adaptador USB-C a Ethernet, conéctalo a un puerto USB 3.0/3.2 directo del equipo; un concentrador USB 2.0 antiguo estrangula el test por debajo de 300 Mbps."
+      }
+    },
+    {
+      "id": "herramientas-cli-y-servidores-fiables",
+      "heading": "Aplicaciones recomendadas: Speedtest CLI, nPerf y elección de servidor",
+      "level": 2,
+      "paragraphs": [
+        "Sustituye las pruebas en navegador por la app nativa de Speedtest para escritorio o su versión Speedtest CLI en terminal. Al ejecutarse de forma nativa, evita el peso de JavaScript, mide con exactitud descargas Multi-Gigabit y detalla la latencia bajo carga.",
+        "Revisa siempre el servidor de destino elegido. Un servidor saturado o lejano hunde el resultado por problemas de interconexión externos a tu línea. Selecciona manualmente al menos dos servidores cercanos de tu propia operadora o del punto neutro nacional y repite el test por la mañana y en hora punta nocturna."
+      ]
+    },
+    {
+      "id": "interpretar-resultados-ping-y-latencia-carga",
+      "heading": "Más allá de los megas: ping en reposo, jitter y latencia bajo carga",
+      "level": 2,
+      "paragraphs": [
+        "Una medición fiable también evalúa la calidad de respuesta: en fibra óptica FTTH nacional el ping en reposo debe oscilar entre 3 y 18 ms con un jitter inferior a 3 ms y cero pérdida de paquetes.",
+        "Fíjate en la latencia bajo carga (Loaded Latency). Si tu ping sube de 8 ms a más de 80 ms al descargar o subir archivos, tu router padece bufferbloat y necesita activar QoS/SQM. En cambio, si por cable directo con Speedtest CLI obtienes menos del 75–80 % contratado frente a servidores de tu operadora, ya tienes evidencia técnica para abrir avería."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi fibra de 1 Gbps solo marca 940 Mbps en el test por cable?",
+      "answer": "Es completamente normal e indica que tu línea entrega el 100 % real. Un puerto Gigabit transmite a 1000 Mbps brutos, pero cerca de un 6 % se consume en cabeceras Ethernet, IP y TCP. El techo útil medible sobre 1GbE siempre ronda entre 920 y 945 Mbps."
+    },
+    {
+      "question": "¿Sirve Fast.com para comprobar la velocidad real de mi operadora?",
+      "answer": "Fast.com es útil para detectar si tu operadora limita el tráfico hacia los servidores de Netflix, pero utiliza menos flujos por defecto y no detalla la latencia bajo carga como Speedtest CLI o nPerf. Úsalo como contraste, nunca como prueba única."
+    },
+    {
+      "question": "¿Por qué el test de velocidad en el móvil da menos que en el ordenador?",
+      "answer": "Porque el teléfono mide a través del WiFi y suele limitarse a antenas 2×2 MIMO. Incluso junto al router en 5 GHz a 80 MHz, muchos móviles rondan 500–750 Mbps reales. Para auditar el contrato de internet debes medir siempre por cable Ethernet."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

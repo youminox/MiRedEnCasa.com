@@ -1,0 +1,259 @@
+{
+  "id": 229,
+  "slug": "tp-link-tl-sg105-m2-analisis-switch-25g",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "switches-red-local",
+  "title": "TP-Link TL-SG105-M2: análisis del switch 2.5G Multi-Gigabit",
+  "metaDescription": "Probamos el TP-Link TL-SG105-M2: 5 puertos 2.5G, velocidad real de transferencia SMB a 280 MB/s sobre cables Cat 5e/Cat 6 existentes y temperatura.",
+  "primaryKeyword": "tp-link tl-sg105-m2 analisis",
+  "secondaryKeywords": [
+    "tp-link tl-sg105-m2 analisis amazon",
+    "tp-link tl-sg105-m2 analisis espana latinoamerica",
+    "tp-link tl-sg105-m2",
+    "tp-link tl-sg108-m2"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para tp-link tl-sg105-m2 analisis con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG105-M2",
+    "TP-Link TL-SG108-M2",
+    "QNAP QSW-1105-5T",
+    "Ubiquiti Flex Mini 2.5G"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Switch cableado 2.5GBASE-T (802.3bz)",
+    "coverageArea": "Tiradas de cable hasta 100 m",
+    "portsSpec": "5× RJ45 Multi-Gigabit 100M / 1G / 2.5G",
+    "keyAlert": "No gestionable (sin VLANs ni LACP) y sin puertos PoE"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1416,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TP-Link TL-SG105-M2 es la forma más sencilla, silenciosa y fiable de actualizar tu red cableada a 2.5 Gbps sin cambiar los cables Cat 5e o Cat 6 existentes. Sus cinco puertos conmutan hasta 25 Gbps sin ventiladores, pasando de los 112 MB/s del Gigabit a ~280 MB/s reales hacia un NAS o PC. No es gestionable ni PoE, pero en Plug & Play es una apuesta segura.",
+  "comparisonTable": {
+    "caption": "TP-Link TL-SG105-M2 frente a los mejores switches 2.5G domésticos",
+    "headers": [
+      "Modelo",
+      "Puertos 2.5G",
+      "Gestión / VLANs",
+      "Chasis / Ruido",
+      "Alimentación",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "TP-Link TL-SG105-M2",
+        "5× 2.5GbE",
+        "No gestionable",
+        "Metálico / 0 dB",
+        "DC 12V externa",
+        "75–95 € / $80–$105"
+      ],
+      [
+        "TP-Link TL-SG108-M2",
+        "8× 2.5GbE",
+        "No gestionable",
+        "Metálico / 0 dB",
+        "DC 12V externa",
+        "120–145 € / $130–$160"
+      ],
+      [
+        "QNAP QSW-1105-5T",
+        "5× 2.5GbE",
+        "No gestionable",
+        "Plástico / 0 dB",
+        "DC 12V externa",
+        "95–115 € / $105–$125"
+      ],
+      [
+        "Ubiquiti Flex Mini 2.5G",
+        "5× 2.5GbE",
+        "Gestionable L2 (UniFi)",
+        "Policarbonato / 0 dB",
+        "USB-C o PoE-in",
+        "52–65 € / $49–$65"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link TL-SG105-M2",
+      "badge": "🏆 Modelo Analizado",
+      "bestFor": "Escritorios con PC, NAS y router 2.5G que buscan cero ruido y enchufar y listo",
+      "wifiStandard": "IEEE 802.3bz (2.5GBASE-T)",
+      "coverageArea": "Hasta 100 m por cable",
+      "portsSpec": "5× RJ45 100M / 1G / 2.5G",
+      "priceRange": "75–95 € / $80–$105",
+      "keySpecs": [
+        "Capacidad de conmutación de 25 Gbps sin bloqueos",
+        "Chasis metálico pasivo totalmente sin ventiladores",
+        "LEDs de enlace diferenciados para 2.5G vs 1G/100M",
+        "Funciona sobre cableado Cat 5e de cobre puro"
+      ],
+      "pros": [
+        "Transferencias SMB sostenidas de ~280 MB/s sin picar paredes",
+        "Silencio absoluto (0 dB) y carcasa metálica con soporte de pared",
+        "IGMP Snooping y QoS 802.1p automáticos para IPTV y prioridad de tráfico"
+      ],
+      "cons": [
+        "Sin VLANs, estadísticas web ni agregación de enlaces LACP",
+        "Con 5 puertos, tras conectar router, NAS y PC quedan pocas bocas libres"
+      ],
+      "analysis": "El TP-Link TL-SG105-M2 elimina el cuello de botella de los switches Gigabit tradicionales de forma directa. Su carcasa metálica actúa como disipador pasivo sin ventiladores —ideal sobre el escritorio—, alcanzando unos 40–45 °C al tacto bajo carga sostenida en varios puertos. En transferencias SMB hacia un NAS equipado con SSD NVMe o discos en RAID rápido, multiplica por 2,5 el rendimiento del Gigabit clásico, pasando de ~112 MB/s a rozar los 275–285 MB/s constantes. Al cumplir el estándar 802.3bz negocia 2.5 Gbps sobre cable Cat 5e existente de cobre puro, evitando obras en la vivienda.",
+      "queryES": "TP-Link TL-SG105-M2 switch 2.5G",
+      "queryUS": "TP-Link TL-SG105-M2 5-Port 2.5G Switch"
+    },
+    {
+      "name": "TP-Link TL-SG108-M2",
+      "badge": "🔌 Mejor Para Crecer (8 Puertos)",
+      "bestFor": "Estudios con varios PCs, NAS, servidor casero y puntos de acceso 2.5G",
+      "wifiStandard": "2.5GBASE-T",
+      "coverageArea": "Hasta 100 m por puerto",
+      "portsSpec": "8× RJ45 100M / 1G / 2.5G",
+      "priceRange": "120–145 € / $130–$160",
+      "keySpecs": [
+        "Capacidad de conmutación de 40 Gbps",
+        "Chasis metálico sin ventiladores y anclaje de pared",
+        "Soporte de tramas Jumbo hasta 10 KB",
+        "LEDs frontales por color según velocidad"
+      ],
+      "pros": [
+        "Margen cómodo de puertos tras conectar router, NAS y ordenador",
+        "Mismo silencio absoluto de 0 dB que el modelo de 5 puertos"
+      ],
+      "cons": [
+        "Cuesta unos 45–50 euros más que el SG105-M2",
+        "Tampoco ofrece gestión VLAN ni PoE"
+      ],
+      "analysis": "El TP-Link TL-SG108-M2 traslada exactamente la misma arquitectura silenciosa y fiable del SG105-M2 a ocho puertos (40 Gbps internos). Conviene elegirlo desde el inicio si ya ocupas cuatro bocas hoy: en un switch de 5 puertos siempre pierdes una para el cable hacia el router, quedando muy justo ante futuras ampliaciones.",
+      "queryES": "TP-Link TL-SG108-M2 switch 8 puertos 2.5G",
+      "queryUS": "TP-Link TL-SG108-M2 8-Port 2.5G Switch"
+    },
+    {
+      "name": "QNAP QSW-1105-5T",
+      "badge": "💾 Clásico Para NAS",
+      "bestFor": "Usuarios de NAS QNAP o Synology que valoran detección de bucles",
+      "wifiStandard": "2.5GBASE-T",
+      "coverageArea": "Hasta 100 m por puerto",
+      "portsSpec": "5× RJ45 100M / 1G / 2.5G",
+      "priceRange": "95–115 € / $105–$125",
+      "keySpecs": [
+        "Conmutación de 25 Gbps sin ventiladores",
+        "Detección y bloqueo automático de bucles de red",
+        "Puertos traseros con indicadores LED frontales",
+        "Diseño compacto en color claro"
+      ],
+      "pros": [
+        "Protege la red frente a cables conectados en bucle accidentalmente",
+        "Cables ocultos en la parte trasera para escritorios limpios"
+      ],
+      "cons": [
+        "Carcasa plástica frente al metal del TP-Link y precio superior",
+        "Peor disipación térmica pasiva que un chasis metálico"
+      ],
+      "analysis": "El QNAP QSW-1105-5T clava los ~280 MB/s del TL-SG105-M2 y añade detección automática de bucles para evitar caídas de red por errores de cableado. Sin embargo, su cuerpo plástico disipa menos calor y suele costar entre 15 y 25 euros más que la propuesta metálica de TP-Link.",
+      "queryES": "QNAP QSW-1105-5T switch 2.5G",
+      "queryUS": "QNAP QSW-1105-5T 5-Port 2.5GbE Switch"
+    },
+    {
+      "name": "Ubiquiti Flex Mini 2.5G",
+      "badge": "🎛️ Gestionable y Barato",
+      "bestFor": "Redes UniFi que necesitan VLANs o alimentación USB-C / PoE",
+      "wifiStandard": "Switch Layer 2 2.5GbE",
+      "coverageArea": "Hasta 100 m por puerto",
+      "portsSpec": "5× RJ45 2.5G (Puerto 1 PoE-in)",
+      "priceRange": "52–65 € / $49–$65",
+      "keySpecs": [
+        "Gestión completa de VLANs y aislamiento en UniFi Network",
+        "Alimentación por USB-C o PoE-in sin transformador",
+        "Tamaño minúsculo y sin ventiladores",
+        "Capacidad de conmutación 25 Gbps"
+      ],
+      "pros": [
+        "Más económico que el TP-Link e incluye gestión L2 por puerto",
+        "Puede alimentarse por cable Ethernet desde un switch PoE"
+      ],
+      "cons": [
+        "Necesita controlador UniFi para configurar VLANs",
+        "Sin agregación de enlaces LACP ni chasis metálico"
+      ],
+      "analysis": "El Ubiquiti Flex Mini 2.5G destaca por precio y versatilidad si ya usas UniFi Network o quieres segmentar tráfico con VLANs. Admite alimentación por PoE-in o USB-C y cuesta menos que el TL-SG105-M2, aunque si no tienes ecosistema UniFi ni quieres gestionar nada, el TP-Link metálico sigue siendo más directo y robusto.",
+      "queryES": "Ubiquiti Flex Mini 2.5G switch",
+      "queryUS": "Ubiquiti UniFi Flex Mini 2.5G Switch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "velocidad-real-25g-smb-cables",
+      "heading": "Transferencias a 280 MB/s y compatibilidad con cables Cat 5e",
+      "level": 2,
+      "paragraphs": [
+        "Al mover archivos grandes por red local mediante SMB, pasar de 1 Gbps a 2.5 Gbps rompe el techo histórico de los ~112 MB/s y alcanza unos 275–285 MB/s constantes. Para lograrlo, tanto el ordenador (tarjeta PCIe o adaptador USB-C 2.5G) como el NAS (puerto 2.5G y SSD o RAID) deben acompañar.",
+        "El estándar 2.5GBASE-T del TL-SG105-M2 funciona perfectamente sobre cableado Cat 5e de cobre puro ya instalado en pared hasta 100 metros. Solo los cables baratos de aluminio bañado en cobre (CCA) o conectores mal crimpados caen a 1 Gbps."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Fíjate en los LEDs sobre cada puerto del TL-SG105-M2: verde sólido confirma enlace a 2.5 Gbps reales; ámbar advierte que un cable o tarjeta ha negociado a 1 Gbps o 100 Mbps."
+      }
+    },
+    {
+      "id": "diseno-termico-temperatura-consumo",
+      "heading": "Chasis metálico, temperatura de trabajo y consumo",
+      "level": 2,
+      "paragraphs": [
+        "Los transceptores 2.5G consumen algo más que los antiguos chips Gigabit (hasta ~12 W máximos y 4–6 W en uso mixto), haciendo que la carcasa metálica se sienta tibia bajo tráfico intenso.",
+        "Al carecer de ventiladores genera cero ruido, pero conviene dejar libres sus rejillas laterales y no encerrarlo pegado a transformadores calientes."
+      ],
+      "bullets": [
+        "Anclaje versátil: patas de goma para mesa y ranuras traseras para colgar en pared o cuadro PAU.",
+        "Tramas Jumbo de 10 KB: optimiza copias pesadas si las activas en PC y NAS.",
+        "IGMP Snooping integrado: evita que la IPTV multicast sature los demás puertos."
+      ]
+    },
+    {
+      "id": "cuando-necesitas-8-puertos-o-gestionable",
+      "heading": "Cuándo basta el SG105-M2 y cuándo subir al SG108-M2 o gestionable",
+      "level": 2,
+      "paragraphs": [
+        "El TL-SG105-M2 encaja perfecto en un estudio donde llega un cable del router y conectas PC, NAS y una consola o punto de acceso.",
+        "Si ya cuentas cuatro dispositivos cableados o prevés ampliar con un servidor casero, compra directamente el TL-SG108-M2 de 8 puertos; y si aíslas redes mediante VLANs, elige el Ubiquiti Flex Mini 2.5G."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de actualizar tu red local a 2.5 Gbps con el TL-SG105-M2",
+    "paragraphs": [
+      "El error más habitual es esperar que el switch acelere equipos que siguen teniendo tarjetas Gigabit. Aunque el switch los interconecta sin problemas, solo alcanzarás 280 MB/s entre dispositivos que monten adaptador 2.5G (los adaptadores USB-C o PCIe 2.5G cuestan apenas 15–25 €).",
+      "Revisa también los discos de tu NAS: un solo disco duro mecánico suele limitarse a 140–170 MB/s secuenciales, mientras que dos o más discos en RAID o una caché SSD NVMe saturan por completo el enlace de 2.5 Gbps.",
+      "Por último, si tienes fibra de 2 Gbps o 2.5 Gbps, conecta el puerto LAN 2.5G del router de tu operador directamente a una boca del TL-SG105-M2 para repartir toda la velocidad hacia tu PC y tus puntos de acceso compatibles."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Debo cambiar mis cables Cat 5e de pared por Cat 6 o Cat 6A para usar el TL-SG105-M2?",
+      "answer": "En la mayoría de casas no hace falta. El estándar 2.5GBASE-T alcanza 2.5 Gbps hasta 100 metros sobre cable Cat 5e de cobre puro bien crimpado. Solo necesitarás cambiar un latiguillo o tramo si tiene 4 hilos, está dañado o es de aluminio CCA."
+    },
+    {
+      "question": "¿Puedo mezclar dispositivos de 1 Gbps o 100 Mbps en los otros puertos?",
+      "answer": "Sí, sin problema. Cada puerto negocia su velocidad de forma independiente (100M, 1G o 2.5G). Si enchufas una Smart TV a 100 Mbps en un puerto, tu PC y tu NAS en otros puertos seguirán comunicándose entre sí a 2.5 Gbps."
+    },
+    {
+      "question": "¿El TP-Link TL-SG105-M2 incluye alimentación PoE para cámaras o APs?",
+      "answer": "No. Este modelo es solo de datos sin salidas PoE. Si deseas alimentar un punto de acceso WiFi 6E/7 o cámaras por el mismo cable manteniendo 2.5 Gbps, necesitarás inyectores PoE+ externos 2.5G o un switch PoE Multi-Gigabit."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

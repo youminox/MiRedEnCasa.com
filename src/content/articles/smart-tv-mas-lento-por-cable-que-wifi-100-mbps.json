@@ -1,0 +1,150 @@
+{
+  "id": 96,
+  "slug": "smart-tv-mas-lento-por-cable-que-wifi-100-mbps",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "Por qué tu Smart TV va más rápido por WiFi 5 GHz que por cable",
+  "metaDescription": "Casi todos los televisores LG, Samsung y Sony montan puertos Ethernet de solo 100 Mbps: descubre cómo superarlo con WiFi 5 GHz o adaptador USB Gigabit.",
+  "primaryKeyword": "smart tv mas lento por cable que wifi",
+  "secondaryKeywords": [
+    "smart tv mas lento por cable que wifi amazon",
+    "smart tv mas lento por cable que wifi espana latinoamerica",
+    "cable matters usb 3.0 gigabit tv",
+    "tp-link archer ax55"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver smart tv mas lento por cable que wifi paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Cable Matters USB 3.0 Gigabit TV",
+    "TP-Link Archer AX55"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 5 GHz (AC/AX) vs Fast Ethernet 100 Mbps",
+    "coverageArea": "TV cerca del router o adaptador USB 3.0 RJ45",
+    "portsSpec": "Puerto integrado 10/100 Mbps vs USB-Gigabit",
+    "keyAlert": "El límite suele ser el propio puerto RJ45 de la tele (100 Mbps), no tu fibra ni el cable Cat 6."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1183,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Casi todos los televisores Smart TV de LG, Samsung, Sony, TCL e Hisense —incluidos modelos OLED y QLED de gama alta— integran una tarjeta de red cableada Fast Ethernet limitada a 100 Mbps (unos 94 Mbps reales). En cambio, su módulo WiFi 5 o WiFi 6 en la banda de 5 GHz alcanza fácilmente entre 250 y 550 Mbps si el router está cerca. Para superar esa barrera puedes usar WiFi 5 GHz bien configurado o conectar un adaptador USB a Ethernet Gigabit compatible.",
+  "sections": [
+    {
+      "id": "cuello-botella-puerto-100-mbps-tv",
+      "heading": "El culpable silencioso: por qué casi todas las Smart TV llevan puerto de 100 Mbps",
+      "level": 2,
+      "paragraphs": [
+        "Cuando contratas fibra óptica de 600 Mbps o 1 Gbps, conectas un cable Cat 6 nuevo desde el router hasta el televisor y haces un test de velocidad en el navegador de la tele, el resultado se clava sistemáticamente entre 90 y 95 Mbps. No está roto el cable ni el router te está limitando: casi todos los fabricantes montan controladores Ethernet 10/100 Mbps directamente en la placa base del televisor.",
+        "La razón es estrictamente comercial. Las plataformas de streaming como Netflix, Prime Video, Disney+ o Apple TV+ consumen entre 15 y 35 Mbps en 4K HDR comprimido, así que ahorrar unos céntimos por unidad en el puerto RJ45 les permite cumplir con el 99 % del uso habitual. Sin embargo, el módulo inalámbrico WiFi 5 (802.11ac) o WiFi 6 (802.11ax) que acompaña al procesador sí es mucho más rápido en la banda de 5 GHz."
+      ],
+      "table": {
+        "caption": "Velocidad real en Smart TV según el método de conexión",
+        "headers": [
+          "Método de conexión",
+          "Límite físico del interfaz",
+          "Velocidad real típica en TV",
+          "Estabilidad y latencia"
+        ],
+        "rows": [
+          [
+            "Cable al puerto RJ45 de la TV",
+            "100 Mbps (Fast Ethernet)",
+            "90–95 Mbps máximo",
+            "Excelente; cero interferencias"
+          ],
+          [
+            "WiFi 5 GHz (router AC/AX cerca)",
+            "433–1200 Mbps brutos",
+            "250–550 Mbps reales",
+            "Muy buena si no hay muros gruesos"
+          ],
+          [
+            "Adaptador USB 2.0 a Gigabit",
+            "480 Mbps (bus USB 2.0)",
+            "260–340 Mbps reales",
+            "Excelente por cable (en TV compatibles)"
+          ],
+          [
+            "Adaptador USB 3.0 a Gigabit",
+            "5 Gbps (bus USB 3.0)",
+            "400–850 Mbps reales",
+            "Máxima estabilidad (LG/Sony compatibles)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-importa-superar-100-mbps",
+      "heading": "Cuándo se queda corto el cable de 100 Mbps y cuándo es mejor dejarlo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cambiar tu instalación conviene aclarar un punto técnico importante: para ver YouTube, Movistar+, Netflix o DAZN en 4K no notarás ninguna mejora pasando de 94 Mbps a 400 Mbps. De hecho, si tu televisor está lejos del router y la señal de 5 GHz llega débil, esos 94 Mbps estables por cable evitarán tirones mejor que un WiFi inestable.",
+        "El cuello de botella de los 100 Mbps sí aparece en escenarios exigentes: reproducción local de copias 4K UHD Remux desde Plex, Jellyfin o un NAS doméstico (cuyos picos de bitrate con audio TrueHD superan los 110–140 Mbps), películas con Pure Stream en Sony Pictures Core (hasta 80 Mbps constantes) o retransmisión de juegos en local mediante Moonlight y Steam Link."
+      ],
+      "callout": {
+        "label": "Señal inequívoca de saturación",
+        "text": "Si una película 4K HDR desde tu servidor Plex o NAS se pausa cada pocos minutos justo en escenas de acción con mucho grano o explosiones, estás saturando el puerto de 100 Mbps."
+      }
+    },
+    {
+      "id": "solucion-wifi-5-ghz-estable",
+      "heading": "Solución 1: exprimir el WiFi de 5 GHz sin microcortes",
+      "level": 2,
+      "paragraphs": [
+        "Si el router está en el salón o tras un tabique ligero, desconectar el cable y pasar el televisor a 5 GHz suele triplicar la velocidad. Separa los nombres SSID en el router para evitar que la TV salte sola a 2,4 GHz.",
+        "Fija el ancho de canal de 5 GHz en 80 MHz y un canal limpio (36–48). Si tu router de operadora pierde señal con facilidad, un modelo WiFi 6 como el TP-Link Archer AX55 garantiza 300–500 Mbps estables en el salón."
+      ]
+    },
+    {
+      "id": "adaptador-usb-a-gigabit-compatibilidad",
+      "heading": "Solución 2: adaptador USB a Ethernet Gigabit (compatibilidad real por marca)",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres la inmunidad absoluta del cable pero necesitas superar la barrera de los 100 Mbps para Plex 4K o gaming local, la solución más efectiva es conectar un adaptador USB a Ethernet Gigabit basado en el chipset Realtek RTL8153, como el Cable Matters USB 3.0 Gigabit TV. Al enchufarlo en un puerto USB libre del televisor y desconectar el RJ45 integrado, la TV asume la nueva interfaz cableada automáticamente en modelos compatibles.",
+        "Incluso en televisores cuyos puertos laterales son USB 2.0 (480 Mbps teóricos), un adaptador Gigabit ofrece entre 260 y 340 Mbps reales constantes, más del triple que el puerto de red de serie. Eso sí, ten presente la compatibilidad de drivers según el sistema operativo de tu tele antes de comprarlo:"
+      ],
+      "bullets": [
+        "Sony Bravia (Google TV / Android TV) y muchas TCL/Hisense con Android: suelen incluir puertos USB 3.0 azules y soporte nativo para adaptadores RTL8153, rozando los 600–850 Mbps.",
+        "LG (webOS): la mayoría de OLED y QNED recientes reconocen el adaptador USB Gigabit inmediatamente (a menudo a 280–340 Mbps por bus USB 2.0), aunque en el menú de red aparezca como desconectado mientras ya navega por USB.",
+        "Samsung (Tizen): es el sistema más restrictivo porque elimina la mayoría de drivers Ethernet USB del kernel; en muchos modelos recientes el adaptador no funciona y conviene usar WiFi 5 GHz o un reproductor externo como Apple TV 4K o Nvidia Shield TV."
+      ]
+    },
+    {
+      "id": "comprobar-que-no-sea-cable-o-switch",
+      "heading": "Descartar antes fallos en tu cableado o PLC antes de culpar al televisor",
+      "level": 2,
+      "paragraphs": [
+        "Antes de culpar al televisor, prueba otro equipo (como un portátil) en el mismo cable de pared o puerto del switch. Si el portátil también negocia a 100 Mbps en lugar de 1000 Mbps, el fallo está en un latiguillo dañado, una roseta mal crimpada o un PLC Fast Ethernet.",
+        "Algunas Smart TV recientes con chipset MediaTek Pentonic ya incorporan Gigabit nativo, pero siguen siendo minoría. Revisar los LED del puerto en el router confirma al instante si negocia a 100 o 1000 Mbps."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué los televisores caros de más de 1.500 € siguen trayendo Ethernet de 100 Mbps?",
+      "answer": "Los fabricantes diseñan la electrónica pensando en servicios comerciales de streaming como Netflix o Disney+, cuyo flujo 4K HDR rara vez supera los 25–30 Mbps. Integrar un controlador PHY Fast Ethernet reduce costes de licencia y hardware, y para quien exige más ancho de banda confían en el chip WiFi 5 GHz integrado."
+    },
+    {
+      "question": "¿Es mejor dejar el cable de 100 Mbps o cambiar al WiFi de 5 GHz en el salón?",
+      "answer": "Si solo ves televisión en directo y plataformas como Netflix, Prime Video o YouTube, el cable de 100 Mbps ofrece menor latencia y cero interferencias de vecinos. Pásate al WiFi 5 GHz o a un adaptador USB Gigabit únicamente si reproduces archivos 4K Remux locales desde Plex/NAS o descargas juegos pesados."
+    },
+    {
+      "question": "¿Un adaptador USB 3.0 a Gigabit funciona si mi Smart TV solo tiene puertos USB 2.0?",
+      "answer": "Sí, siempre que el sistema operativo del televisor (como LG webOS o Google TV) incluya el controlador adecuado como el Realtek RTL8153. Aunque el bus USB 2.0 limita la velocidad máxima teórica a 480 Mbps, en la práctica conseguirás unos 280–340 Mbps reales estables, triplicando al puerto integrado."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

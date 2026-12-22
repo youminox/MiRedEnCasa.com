@@ -1,0 +1,161 @@
+{
+  "id": 310,
+  "slug": "bluetooth-corta-wifi-24-ghz-coexistencia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "adaptadores-tarjetas-red",
+  "title": "Por qué tus auriculares Bluetooth cortan el WiFi 2.4 GHz y solución",
+  "metaDescription": "Ambas tecnologías comparten los 2.4 GHz: cómo activar Bluetooth Collaboration en tarjetas combo o migrar el portátil a 5 GHz para eliminar tirones.",
+  "primaryKeyword": "bluetooth interfiere corta wifi 2.4 ghz",
+  "secondaryKeywords": [
+    "bluetooth interfiere corta wifi 2.4 ghz amazon",
+    "bluetooth interfiere corta wifi 2.4 ghz espana latinoamerica",
+    "tp-link archer txe75e",
+    "tp-link archer ax55"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver bluetooth interfiere corta wifi 2.4 ghz paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer TXE75E",
+    "TP-Link Archer AX55"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "2.4 GHz / 5 GHz / 6 GHz + BT 5.3",
+    "coverageArea": "Portátiles, PCs y routers dual/tribanda",
+    "portsSpec": "Bluetooth Collaboration + Band Steering",
+    "keyAlert": "Bluetooth salta por 79 canales de 2.4 GHz y pisa tu WiFi."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1240,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando conectas auriculares o un mando inalámbrico y notas que el bluetooth interfiere corta wifi 2.4 ghz, la causa es física: ambas tecnologías compiten por el mismo espectro de 2.400 a 2.483 MHz y suelen compartir la misma antena dentro del portátil. La solución definitiva es separar la red WiFi a 5 GHz o 6 GHz; si dependes de 2.4 GHz, activa Bluetooth Collaboration en el driver y fija el ancho de canal WiFi a 20 MHz.",
+  "sections": [
+    {
+      "id": "por-que-bluetooth-y-wifi-24-ghz-chocan-fisicamente",
+      "heading": "Por qué Bluetooth y WiFi de 2.4 GHz chocan en la misma banda",
+      "level": 2,
+      "paragraphs": [
+        "El espectro ISM de 2.4 GHz es una autopista estrecha de apenas 83 MHz de ancho útil. Mientras que tu router WiFi ocupa un bloque fijo de 20 MHz (por ejemplo, el canal 6), Bluetooth emplea AFH (Adaptive Frequency Hopping) y realiza hasta 1.600 saltos por segundo por 79 canales de 1 MHz.",
+        "Cuando reproduces audio con códecs como AAC, aptX o LDAC, usas el micrófono Bluetooth (perfil HFP) o conectas varios periféricos a la vez, el margen temporal se agota. Además, muchas tarjetas M.2 de portátiles integran WiFi y Bluetooth en un único chip combo con solo dos antenas físicas, obligando a repartir turnos de transmisión entre ambos radios."
+      ],
+      "table": {
+        "caption": "Diagnóstico de interferencia entre Bluetooth y WiFi según hardware y banda usada",
+        "headers": [
+          "Escenario de uso",
+          "Causa principal del corte",
+          "Impacto en la conexión",
+          "Solución técnica directa"
+        ],
+        "rows": [
+          [
+            "Portátil en WiFi 2.4 GHz + auriculares BT",
+            "Multiplexación temporal en antena compartida",
+            "Caída de velocidad del 50-80 % y ping >150 ms",
+            "Migrar el SSID a 5 GHz o 6 GHz"
+          ],
+          [
+            "PC sobremesa con dongle USB BT junto a antena WiFi",
+            "Saturación de receptor por proximidad (<10 cm)",
+            "Microcortes de audio y pérdida de paquetes",
+            "Separar adaptadores con cable USB o PCIe externo"
+          ],
+          [
+            "Móvil en 2.4 GHz con altavoz BT + microondas",
+            "Ruido de banda ancha y canales solapados (40 MHz)",
+            "Desconexiones intermitentes de la red",
+            "Fijar 20 MHz en canal 1, 6 u 11 en el router"
+          ],
+          [
+            "Tarjeta combo en 5 GHz con BT activo",
+            "Aislamiento de frecuencia entre 5 GHz y 2.4 GHz",
+            "Cero colisiones de radiofrecuencia",
+            "Mantener drivers limpios y antena bien orientada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "activar-bluetooth-collaboration-en-windows",
+      "heading": "Cómo activar Bluetooth Collaboration en tarjetas combo de Windows",
+      "level": 2,
+      "paragraphs": [
+        "Si tu portátil es antiguo o el router combina ambas bandas bajo un único nombre y te empuja a 2.4 GHz, puedes mitigar el problema desde el Administrador de dispositivos de Windows. Los chips combinados actuales incluyen arbitraje interno (PTA, Packet Traffic Arbitration) para coordinar cuándo transmite el WiFi y cuándo el Bluetooth.",
+        "En muchos equipos este ajuste viene desactivado o en modo conservador de fábrica. Habilitarlo mejora la sincronización dentro del mismo silicio y reduce drásticamente los tirones en llamadas."
+      ],
+      "bullets": [
+        "Pulsa Win + X, abre «Administrador de dispositivos» y despliega «Adaptadores de red».",
+        "Haz clic derecho sobre tu tarjeta inalámbrica (Intel Wi-Fi, Realtek o Qualcomm) y entra en «Propiedades» > pestaña «Opciones avanzadas».",
+        "Busca el parámetro «Bluetooth Collaboration» (o «Coexistencia Bluetooth») y cámbialo a «Enabled» (Habilitado).",
+        "En la misma pestaña, verifica «Ancho de canal para 2.4 GHz» y ajústalo a «Solo 20 MHz» para evitar colisiones innecesarias.",
+        "Aplica los cambios y reinicia el adaptador deshabilitándolo y volviéndolo a habilitar."
+      ],
+      "callout": {
+        "label": "Nota sobre puertos USB 3.0",
+        "text": "Si usas un adaptador Bluetooth USB junto a un pendrive o disco duro USB 3.0, recuerda que el blindaje deficiente de algunos puertos USB 3.0 emite ruido electromagnético justo a 2.4 GHz. Conecta el dongle Bluetooth en un puerto USB 2.0 negro o usa un alargador corto."
+      }
+    },
+    {
+      "id": "separar-ssid-y-migrar-a-5-ghz-o-6-ghz",
+      "heading": "La solución definitiva: separar bandas y pasar el equipo a 5 GHz",
+      "level": 2,
+      "paragraphs": [
+        "Por muy bien que funcione el arbitraje de paquetes, seguir en 2.4 GHz mientras usas Bluetooth implica turnarse en el mismo espectro. La forma definitiva de eliminar el cuello de botella es mover el ordenador a la banda de 5 GHz o a la de 6 GHz (WiFi 6E/7), completamente aisladas del Bluetooth.",
+        "Muchos usuarios creen estar en 5 GHz porque su router es doble banda, pero «Smart Connect» unifica ambos nombres WiFi y devuelve el portátil a 2.4 GHz al cruzar dos tabiques. Desactivar esa unificación —o crear un SSID específico como «MiCasa_5G»— impide que el equipo caiga a la banda saturada."
+      ],
+      "bullets": [
+        "En routers modernos como el TP-Link Archer AX55 puedes mantener una red IoT en 2.4 GHz para bombillas y enchufes, y una red principal exclusiva en 5 GHz para ordenadores y móviles.",
+        "Si tu tarjeta de red antigua solo ve redes de 2.4 GHz (802.11n de gama básica), ningún ajuste de software la hará operar en 5 GHz; necesitarás renovar el adaptador."
+      ]
+    },
+    {
+      "id": "cuando-actualizar-la-tarjeta-wifi-pcie-o-usb",
+      "heading": "Cuándo conviene cambiar el adaptador de red del PC o portátil",
+      "level": 2,
+      "paragraphs": [
+        "En ordenadores de sobremesa, un error habitual es comprar un dongle USB WiFi diminuto sin antena externa y conectarlo detrás de la torre metálica, justo al lado de un receptor USB Bluetooth de ratón o auriculares. La caja de acero atenúa la señal del router y el dongle Bluetooth satura por cercanía al receptor WiFi.",
+        "Para torres de escritorio, instalar una tarjeta PCIe dedicada como la TP-Link Archer TXE75E (con chip Intel AX210 tribanda, Bluetooth 5.3 y base magnética de antenas) resuelve dos problemas de golpe: aleja las antenas de los puertos traseros mediante cable coaxial y traslada tu PC a 5 GHz o 6 GHz sin interferencias. En portátiles con tarjeta M.2 soldada o bloqueada por BIOS, un adaptador USB WiFi 6 de doble banda con antena externa colocado en el lateral opuesto al receptor Bluetooth logra el mismo efecto."
+      ]
+    },
+    {
+      "id": "checklist-para-comprobar-que-el-corte-desaparecio",
+      "heading": "Checklist rápido para validar la coexistencia sin microcortes",
+      "level": 2,
+      "paragraphs": [
+        "Una vez aplicados los cambios en Windows y en el router, comprueba que el tráfico WiFi y el audio Bluetooth dejan de pisarse bajo carga simultánea."
+      ],
+      "bullets": [
+        "Verifica en Windows (Propiedades WiFi) que «Banda de red» indica 5 GHz o 6 GHz.",
+        "Inicia un test de velocidad mientras mantienes el micrófono Bluetooth activo en una llamada de prueba.",
+        "Ejecuta «ping -t 192.168.1.1» durante 30 segundos: la latencia al router debe quedar entre 1 y 4 ms sin picos >20 ms.",
+        "Si en 2.4 GHz obligatorio sigues sufriendo cortes, fija 20 MHz y prueba los canales 1, 6 u 11."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mis auriculares Bluetooth solo cortan el WiFi cuando uso el micrófono?",
+      "answer": "Al reproducir solo música (perfil A2DP), el flujo va casi siempre en un sentido con pausas previsibles. Al activar el micrófono para videollamadas o juegos (perfil HFP/HSP), el Bluetooth pasa a comunicación bidireccional de baja latencia con paquetes constantes e ininterrumpidos, ocupando muchísimos más intervalos de tiempo en 2.4 GHz e impidiendo que la antena WiFi reciba con normalidad."
+    },
+    {
+      "question": "¿El WiFi de 5 GHz o 6 GHz puede interferir con el Bluetooth 5.3?",
+      "answer": "No. Todas las versiones de Bluetooth clásico y Bluetooth Low Energy (incluidas 5.0, 5.2, 5.3 y 5.4) operan exclusivamente en la banda de 2.4 GHz. Si conectas tu portátil o teléfono a una red WiFi de 5 GHz o 6 GHz, las frecuencias no se tocan en absoluto y desaparece cualquier interferencia radioeléctrica."
+    },
+    {
+      "question": "¿Sirve cambiar de canal en 2.4 GHz para que no choque con Bluetooth?",
+      "answer": "Ayuda solo de forma parcial. Bluetooth salta por todo el espectro de 2.4 GHz, aunque su algoritmo adaptativo intenta evitar el canal ocupado por el WiFi. Fijar 20 MHz en el canal 1, 6 u 11 deja libre más margen para que el Bluetooth salte sin colisionar, pero no iguala la estabilidad de usar 5 GHz."
+    }
+  ],
+  "relatedSlugs": [
+    "tarjeta-wifi-pcie-vs-adaptador-wifi-usb",
+    "por-que-pc-wifi-va-mas-lento-que-movil",
+    "saber-si-tarjeta-red-pc-es-gigabit-o-25g",
+    "mejores-cables-ethernet-rj45-cobre-puro"
+  ]
+}

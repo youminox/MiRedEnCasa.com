@@ -1,0 +1,154 @@
+{
+  "id": 266,
+  "slug": "red-mesh-casas-en-l-patios-interiores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-mesh",
+  "title": "Cómo colocar nodos Mesh en casas en L o con patios interiores",
+  "metaDescription": "El secreto geométrico de la esquina pivote: cómo sortear patios interiores y pasillos largos sin que el segundo salto degrade la señal.",
+  "primaryKeyword": "wifi mesh casa en forma de l",
+  "secondaryKeywords": [
+    "wifi mesh casa en forma de l amazon",
+    "wifi mesh casa en forma de l espana latinoamerica",
+    "tp-link deco xe75",
+    "asus zenwifi xt8"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver wifi mesh casa en forma de l paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Deco XE75",
+    "ASUS ZenWiFi XT8"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi Mesh Tribanda (5 GHz / 6 GHz)",
+    "coverageArea": "Viviendas en L, U y patios de luces",
+    "portsSpec": "Backhaul dedicado o Ethernet RJ45",
+    "keyAlert": "Nunca pongas un satélite detrás del patio sin un nodo previo en la esquina del pasillo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1221,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En una casa en forma de L o rodeando un patio interior, el error más común es colocar el router en un extremo y el segundo nodo directamente en la otra ala. La señal intenta cruzar en diagonal por el exterior o choca contra los muros dobles del patio. La solución es situar un nodo en el vértice o esquina interior (esquina pivote) para que tenga línea de visión directa hacia ambos brazos de la L.",
+  "sections": [
+    {
+      "id": "por-que-casas-en-l-y-patios-destruyen-el-wifi",
+      "heading": "Por qué las casas en L y los patios interiores destruyen la señal",
+      "level": 2,
+      "paragraphs": [
+        "Las ondas WiFi viajan en línea recta desde el nodo emisor hasta el receptor. En un piso rectangular tradicional, la señal atraviesa dos o tres tabiques interiores finos; en cambio, una vivienda en forma de L o en U alrededor de un patio obliga a la señal en diagonal a salir por una fachada exterior, cruzar el vacío y volver a entrar por otro muro maestro o ventanal.",
+        "Los muros exteriores y los ventanales con doble acristalamiento bajo emisivo atenúan entre 15 y 30 dB en 5 GHz y 6 GHz. Aunque en plano parezcan estar a 10 metros, en diagonal la señal llega muerta."
+      ],
+      "callout": {
+        "label": "El engaño de la distancia en línea recta",
+        "text": "Es preferible que la onda recorra 14 metros por un pasillo interior con visibilidad limpia entre nodos que intentar atajar 8 metros en diagonal atravesando dos muros de fachada que miran a un patio."
+      }
+    },
+    {
+      "id": "regla-esquina-pivote-como-alinear-nodos",
+      "heading": "La regla de la esquina pivote: cómo rodear el patio sin perder velocidad",
+      "level": 2,
+      "paragraphs": [
+        "Para cubrir una vivienda en L con dos o tres nodos Mesh sin tirar cable por toda la casa, aplica la geometría de esquina pivote. Imagina la L dividida en tres tramos: ala A (donde suele entrar la fibra, por ejemplo el salón), el codo central que une las dos alas y el ala B (los dormitorios o el despacho).",
+        "Si el router entra en el fondo del ala A, nunca pongas el segundo nodo directamente en el ala B. Coloca el satélite justo en el codo de la L (distribuidor o pasillo) para que tenga línea de visión directa hacia ambos brazos."
+      ],
+      "bullets": [
+        "Pack de 2 nodos: Si el router está cerca del codo de la L, basta un satélite a mitad del ala más larga.",
+        "Pack de 3 nodos: Nodo 1 en el salón (ala A), Nodo 2 en la esquina pivote central y Nodo 3 a mitad del ala B.",
+        "Altura: Sitúa el nodo pivote a 1,2–1,6 metros del suelo, fuera de armarios cerrados o pilares metálicos."
+      ]
+    },
+    {
+      "id": "backhaul-dedicado-y-comparativa-escenarios",
+      "heading": "Backhaul tribanda frente a doble banda en geometrías en L y U",
+      "level": 2,
+      "paragraphs": [
+        "Cuando encadenas dos saltos inalámbricos (del Nodo 1 al Nodo 2 en la esquina, y del Nodo 2 al Nodo 3 al fondo del pasillo), un sistema Mesh barato de doble banda (2,4 + 5 GHz) pierde la mitad de su ancho de banda en cada salto porque usa la misma radio de 5 GHz para hablar con el nodo anterior y atender a tus móviles.",
+        "Por eso, en viviendas en L con más de un salto inalámbrico conviene elegir un sistema tribanda con canal de enlace dedicado (backhaul), como el TP-Link Deco XE75 (que dedica la banda limpia de 6 GHz a unir los nodos) o el ASUS ZenWiFi XT8 (con una segunda radio exclusiva de 5 GHz de alta potencia). La siguiente tabla muestra la distribución óptima según la forma de tu casa."
+      ],
+      "table": {
+        "caption": "Estrategia de colocación Mesh según geometría y presencia de cable Ethernet",
+        "headers": [
+          "Tipo de vivienda",
+          "Número de nodos",
+          "Ubicación óptima",
+          "Tipo de enlace recomendado"
+        ],
+        "rows": [
+          [
+            "Casa en L pequeña (90–120 m²)",
+            "2 nodos",
+            "Nodo 1 en codo/salón central; Nodo 2 a mitad del ala larga",
+            "Doble banda o Tribanda (5 GHz limpio)"
+          ],
+          [
+            "Casa en L grande (140–220 m²)",
+            "3 nodos",
+            "Nodo 1 en extremo A; Nodo 2 en esquina pivote; Nodo 3 en ala B",
+            "Tribanda obligatorio (Deco XE75 / ZenWiFi XT8)"
+          ],
+          [
+            "Casa en U rodeando patio central",
+            "3 nodos",
+            "Nodo 1 en base de la U; Nodos 2 y 3 en las dos esquinas interiores",
+            "Topología en estrella desde el nodo central"
+          ],
+          [
+            "Casa en L con tomas RJ45 en extremos",
+            "2 nodos",
+            "Nodo 1 en ala A; Nodo 2 cableado directo al extremo del ala B",
+            "Backhaul Ethernet Gigabit (cero pérdidas por patio)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-colocar-nodos-en-patios",
+      "heading": "Errores habituales que provocan bucles y caídas en el segundo salto",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es dejar el router antiguo de la operadora emitiendo con el mismo nombre de WiFi mientras instalas un sistema Mesh como el Deco XE75. El móvil quedará atrapado en el router viejo al asomarse al patio y no saltará hacia la esquina pivote.",
+        "El segundo fallo ocurre en casas en U cuando dos satélites quedan muy cerca entre sí por detrás y forman un enlace en cadena innecesario de dos saltos. En las apps ASUS Router o TP-Link Deco puedes fijar manualmente el nodo padre de cada satélite."
+      ],
+      "callout": {
+        "label": "Aprovecha el backhaul Ethernet si tienes rosetas",
+        "text": "Si tu casa en L tiene tomas de red en dos estancias o puedes pasar un cable Cat 6 por el rodapié hasta el otro ala, conecta los nodos por cable. Con backhaul cableado te ahorras el nodo pivote de la esquina y obtienes velocidad plena de fibra en ambos extremos."
+      }
+    },
+    {
+      "id": "como-validar-el-enlace-entre-nodos",
+      "heading": "Cómo comprobar si el nodo pivote recibe buena señal antes de fijarlo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de ocultar cables o fijar soportes en la pared, realiza una prueba de intensidad de backhaul desde la aplicación móvil de tu sistema Mesh. Tanto TP-Link Deco como ASUS ZenWiFi muestran con un icono verde, naranja o rojo la calidad exacta del puente entre el nodo principal y el satélite.",
+        "Si la app marca enlace débil (naranja o rojo) o menos de 400 Mbps entre el Nodo 1 y el Nodo 2, acerca el nodo pivote hacia el pasillo hasta superar los 600 Mbps estables para que los dormitorios finales no sufran cortes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un nodo Mesh al aire libre bajo un porche para cruzar el patio?",
+      "answer": "Los nodos domésticos estándar como el TP-Link Deco XE75 o el ASUS ZenWiFi XT8 no están sellados contra humedad ni temperaturas extremas. Puedes colocarlos junto a una ventana interior que mire al patio para mejorar la línea de visión, pero nunca a la intemperie. Si necesitas cubrir un jardín o patio abierto, usa un punto de acceso de exterior IP65/IP67."
+    },
+    {
+      "question": "¿Qué es mejor para una casa en L de 150 m²: Deco XE75 o ZenWiFi XT8?",
+      "answer": "Ambos resuelven muy bien casas en L sin cableado gracias a su tercera banda dedicada. El TP-Link Deco XE75 destaca por su banda de 6 GHz libre de interferencias vecinales y una app muy guiada, mientras que el ASUS ZenWiFi XT8 ofrece mejor penetración en backhaul de 5 GHz a través de varios tabiques y ajustes avanzados para fijar manualmente la topología."
+    },
+    {
+      "question": "¿Cuántos nodos Mesh hacen falta como máximo en una vivienda de una sola planta en L?",
+      "answer": "En una planta de entre 100 y 220 m² casi siempre bastan 2 o 3 nodos bien colocados en el vértice de la L. Añadir 4 o 5 nodos en un espacio pequeño empeora la red porque genera interferencias cocanal y provoca que el móvil dude constantemente a qué satélite conectarse al caminar por el pasillo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-wifi-mesh-casa-dos-tres-plantas",
+    "amazon-eero-6-plus-vs-tp-link-deco-x50",
+    "tp-link-deco-x50-analisis-opiniones",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

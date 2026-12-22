@@ -1,0 +1,176 @@
+{
+  "id": 128,
+  "slug": "cuantos-mbps-necesito-teletrabajo-4k-gaming",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "Cuántos Mbps reales necesitas para teletrabajo, 4K y gaming",
+  "metaDescription": "Tabla real de consumo en descarga y subida (Zoom, Teams, Netflix 4K HDR, GeForce NOW y cámaras IP) para no pagar tarifas gigantes cuando falla tu WiFi.",
+  "primaryKeyword": "cuantos mbps necesito teletrabajo netflix gaming",
+  "secondaryKeywords": [
+    "cuantos mbps necesito teletrabajo netflix gaming amazon",
+    "cuantos mbps necesito teletrabajo netflix gaming espana latinoamerica",
+    "tp-link archer ax55",
+    "tp-link deco x50"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver cuantos mbps necesito teletrabajo netflix gaming paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer AX55",
+    "TP-Link Deco X50"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Caudal útil simétrico (Descarga + Subida)",
+    "coverageArea": "Hogares de 1 a 5+ usuarios simultáneos",
+    "portsSpec": "Latencia estable (< 20 ms) y QoS/SQM",
+    "keyAlert": "Los cortes en Zoom con fibra de 600 Mbps casi nunca son falta de megas, sino cobertura WiFi pobre o bufferbloat."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1220,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un hogar promedio con dos personas teletrabajando, dos televisores en 4K HDR y una consola jugando online consume picos de apenas 60 a 90 Mbps combinados, por lo que una tarifa simétrica de 300 Mbps cubre con holgura al 90 % de las familias. Subir de 300 Mbps a 1 Gbps no reducirá tu ping ni curará los cortes en videollamadas si el problema real es un router básico saturado o una mala cobertura WiFi.",
+  "sections": [
+    {
+      "id": "mitos-megabits-operadoras-vs-consumo-real",
+      "heading": "Por qué contratar 1 Gbps no arregla el lag ni las videollamadas pixeladas",
+      "level": 2,
+      "paragraphs": [
+        "Las campañas comerciales de las operadoras asocian automáticamente más megabits con mayor fluidez, pero el ancho de banda funciona como el número de carriles de una autopista y no como la velocidad máxima del coche. Si tu televisor necesita 25 Mbps para reproducir una serie en 4K y tu portátil consume 4 Mbps en una reunión de Teams, ampliar la autopista de 300 Mbps a 1000 Mbps no hace que los paquetes lleguen antes.",
+        "Cuando alguien sufre cortes de audio en mitad de una presentación teniendo contratados 600 Mbps de fibra, el culpable suele ser la atenuación de la señal WiFi tras dos tabiques de ladrillo o el fenómeno conocido como bufferbloat: la cola interna del router se llena durante una descarga en segundo plano y dispara la latencia de 12 ms a 400 ms durante segundos."
+      ],
+      "callout": {
+        "label": "Dato real de tráfico doméstico",
+        "text": "Salvo cuando descargas un juego de 120 GB en Steam o PlayStation, el tráfico constante de una familia conectada rara vez supera los 75 Mbps sostenidos."
+      }
+    },
+    {
+      "id": "tabla-consumo-real-streaming-teletrabajo-gaming",
+      "heading": "Tabla real de consumo en descarga, subida y latencia por aplicación",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular qué tarifa necesitas sin pagar de más cada mes, conviene medir tanto la descarga como la subida y distinguir qué servicios exigen estabilidad en tiempo real. Netflix o YouTube almacenan varios segundos por adelantado en un búfer, de modo que toleran microcortes breves sin que lo notes.",
+        "En cambio, las reuniones corporativas, el juego en la nube como GeForce NOW y el juego competitivo no admiten búfer: dependen de una pérdida de paquetes del 0 % y una variación de latencia (jitter) mínima tanto en el tramo WiFi como en el enlace con tu proveedor."
+      ],
+      "table": {
+        "caption": "Consumo real de ancho de banda y requisitos críticos por servicio",
+        "headers": [
+          "Servicio o actividad",
+          "Descarga necesaria",
+          "Subida necesaria",
+          "Métrica crítica",
+          "Impacto si falta estabilidad"
+        ],
+        "rows": [
+          [
+            "Zoom / Microsoft Teams (HD grupal + pantalla)",
+            "3,5 – 4,5 Mbps",
+            "3,5 – 4,5 Mbps",
+            "Jitter < 15 ms",
+            "Voz robótica y congelación de vídeo"
+          ],
+          [
+            "Netflix / Disney+ 4K HDR Dolby Vision",
+            "15 – 25 Mbps",
+            "< 0,5 Mbps",
+            "Caudal constante",
+            "Bajada automática a 1080p o pausas"
+          ],
+          [
+            "YouTube / Twitch 4K 60 fps",
+            "20 – 35 Mbps",
+            "< 0,5 Mbps",
+            "Búfer estable",
+            "Tirones si otro descarga a tope"
+          ],
+          [
+            "Gaming competitivo (Valorant, FC, CoD)",
+            "1 – 3 Mbps",
+            "0,5 – 1 Mbps",
+            "Ping < 30 ms / 0 % pérdida",
+            "Teletransporte y desincronización"
+          ],
+          [
+            "Cloud Gaming (GeForce NOW 4K / Xbox Cloud)",
+            "35 – 45 Mbps",
+            "2 – 5 Mbps",
+            "Latencia + 5 GHz limpio",
+            "Artefactos de compresión y retardo"
+          ],
+          [
+            "2 Cámaras IP 2K grabando en nube",
+            "< 0,5 Mbps",
+            "4 – 8 Mbps continuos",
+            "Subida sostenida 24/7",
+            "Clips corruptos o alertas tardías"
+          ],
+          [
+            "Descarga de juegos (Steam / PS5 / Xbox)",
+            "Todo el disponible",
+            "1 – 5 Mbps",
+            "Gestión de colas QoS",
+            "Asfixia el ping del resto de la casa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "importancia-subida-simetrica-teletrabajo-camaras",
+      "heading": "El cuello de botella oculto: la subida en conexiones asimétricas",
+      "level": 2,
+      "paragraphs": [
+        "En muchas zonas de Latinoamérica y en accesos por cable coaxial HFC o radioenlace 4G/5G todavía abundan tarifas asimétricas con 100 o 300 Mbps de bajada pero apenas 10 a 20 Mbps de subida. Ese techo en la subida es la primera causa de colapso al teletrabajar.",
+        "Cuando envías vídeo a 1080p en Teams, compartes archivos pesados por Google Drive o OneDrive y mantienes dos cámaras de vigilancia subiendo clips a la nube, consumes esos 15 Mbps al instante. Al saturarse el canal de subida, los paquetes de confirmación TCP de descarga tampoco pueden salir a tiempo y toda la navegación de la casa se congela aunque te sobren megas de bajada."
+      ]
+    },
+    {
+      "id": "escenarios-hogar-cuantos-mbps-contratar",
+      "heading": "Cuántos megabits contratar según las personas y dispositivos de tu casa",
+      "level": 2,
+      "paragraphs": [
+        "Si vives solo o en pareja y ambos teletrabajáis alternando con streaming 4K nocturno, una conexión simétrica de 100 a 300 Mbps cubre cada escenario sin despeinarse. Incluso añadiendo juego en la nube en 4K, el consumo conjunto rara vez roza los 100 Mbps.",
+        "Para familias de cuatro o cinco personas con dos televisores 4K simultáneos, consolas descargando actualizaciones de 50 GB y copias de seguridad automáticas de móviles, el punto dulce económico actual está en 300 a 600 Mbps simétricos. Solo tiene sentido pagar por 1 Gbps o 2.5 Gbps si descargas archivos masivos de trabajo cada día o compartes vivienda con varios creadores de contenido."
+      ],
+      "bullets": [
+        "1–2 personas (teletrabajo + 4K + gaming): 100–300 Mbps simétricos son suficientes.",
+        "3–5 personas (múltiples streams 4K + descargas frecuentes): 300–600 Mbps simétricos ofrecen margen cómodo.",
+        "Creadores, copias NAS remotas o descargas continuas: 1 Gbps simétrico ahorra tiempo real de espera."
+      ]
+    },
+    {
+      "id": "cuando-invertir-en-router-o-mesh-en-lugar-de-tarifa",
+      "heading": "Cuándo cambiar el router o instalar Mesh en vez de subir la tarifa",
+      "level": 2,
+      "paragraphs": [
+        "Antes de llamar a tu operador para ampliar megas, haz una prueba de velocidad conectado con un cable Ethernet directamente al router. Si por cable recibes los 300 o 600 Mbps contratados pero en el despacho el portátil apenas marca 25 Mbps con cortes, pagar una tarifa superior es tirar el dinero.",
+        "En pisos de hasta 100 m², sustituir el equipo básico de la operadora o ponerlo en modo bridge tras un router WiFi 6 sólido como el TP-Link Archer AX55 mejora drásticamente la gestión de múltiples clientes y el control de prioridades QoS. Si vives en un piso alargado o dúplex con paredes gruesas, un kit Mesh como el TP-Link Deco X50 extiende la señal útil de 5 GHz a todas las habitaciones para aprovechar cada mega que ya pagas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos Mbps hacen falta para jugar online sin lag en PS5, Xbox o PC?",
+      "answer": "El juego online competitivo consume poquísimo ancho de banda: entre 1 y 3 Mbps de bajada y menos de 1 Mbps de subida. Lo que determina que juegues sin lag es tener una latencia (ping) estable por debajo de 30–40 ms y cero pérdida de paquetes, algo que se consigue conectando la consola por cable Ethernet y activando QoS en el router."
+    },
+    {
+      "question": "¿Es suficiente una fibra de 300 Mbps para dos personas teletrabajando a la vez?",
+      "answer": "Sí, sobra ampliamente. Dos videollamadas simultáneas en alta definición con pantalla compartida consumen unos 9 Mbps de bajada y 9 Mbps de subida en total, menos del 4 % de una fibra simétrica de 300 Mbps. Solo notarás lentitud si trabajas lejos del router en una banda WiFi de 2,4 GHz saturada."
+    },
+    {
+      "question": "¿Qué velocidad necesito para usar GeForce NOW o Xbox Cloud Gaming en 4K?",
+      "answer": "Para jugar en la nube a 4K y 60 o 120 fps necesitas al menos 45 Mbps reales estables en el propio dispositivo donde juegas. Como los servidores envían vídeo comprimido en tiempo real sin búfer, conviene usar cable Ethernet o estar conectado muy cerca de un router WiFi 6 en la banda de 5 GHz sin interferencias."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

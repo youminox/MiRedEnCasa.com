@@ -1,0 +1,143 @@
+{
+  "id": 203,
+  "slug": "repetidor-mismo-nombre-ssid-vs-nombre-distinto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "Repetidor con mismo SSID vs nombre distinto (_EXT): cuál conviene",
+  "metaDescription": "Ventajas y fallos de clonar el nombre de WiFi en repetidores sin roaming 802.11k/v frente a mantener un SSID separado para elegir banda manualmente.",
+  "primaryKeyword": "repetidor mismo ssid o nombre distinto",
+  "secondaryKeywords": [
+    "repetidor mismo ssid o nombre distinto amazon",
+    "repetidor mismo ssid o nombre distinto espana latinoamerica",
+    "tp-link re700x",
+    "tp-link deco x50"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver repetidor mismo ssid o nombre distinto paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link RE700X",
+    "TP-Link Deco X50"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Roaming 802.11k/v/r vs SSID separado",
+    "coverageArea": "Repetidores clásicos y EasyMesh",
+    "portsSpec": "Control de clientes pegajosos (Sticky Client)",
+    "keyAlert": "Sin 802.11k/v ni Mesh, clonar el SSID suele dejar el móvil enganchado al router lejano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 1029,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Solo conviene configurar el repetidor con el mismo nombre WiFi (SSID) que el router si ambos equipos forman una red Mesh o soportan estándares de roaming asistido 802.11k/v. En repetidores convencionales o de marca distinta al router de tu operadora, usar un nombre distinto con sufijo _EXT evita el molesto efecto de cliente pegajoso y te permite elegir manualmente el punto de acceso más cercano y rápido.",
+  "sections": [
+    {
+      "id": "quien-decide-el-cambio-de-antena-cliente-pegajoso",
+      "heading": "Por qué tu móvil no cambia al repetidor aunque tengas el mismo SSID",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido al instalar un amplificador WiFi es pensar que al clonar el nombre de red el router y el repetidor traspasan automáticamente tu teléfono de uno a otro cuando caminas por la casa. En el estándar WiFi clásico, quien toma la decisión de desconectarse y buscar otro punto de acceso es exclusivamente el dispositivo cliente (tu móvil o portátil), no el router.",
+        "La mayoría de teléfonos Android y iPhone esperan a que la señal caiga por debajo de un umbral muy bajo —habitualmente entre -72 dBm y -78 dBm— antes de buscar un BSSID alternativo. Si el repetidor y el router comparten SSID pero no hablan ningún protocolo de coordinación, tu móvil seguirá aferrado al router principal del salón desde el dormitorio con una raya de cobertura y a 4 Mbps en lugar de saltar al repetidor que tienes a dos metros."
+      ]
+    },
+    {
+      "id": "cuando-si-conviene-usar-el-mismo-ssid",
+      "heading": "Cuándo funciona bien clonar el mismo nombre de red WiFi",
+      "level": 2,
+      "paragraphs": [
+        "Para que un único SSID funcione con fluidez al moverte entre plantas o habitaciones hace falta que los nodos intercambien listas de vecinos y envíen sugerencias de salto mediante los estándares 802.11k (medición de vecinos), 802.11v (gestión de transición BSS) y, en menor medida, 802.11r (roaming rápido).",
+        "Eso ocurre de forma fiable en sistemas Mesh dedicados como el TP-Link Deco X50 o cuando emparejas un repetidor compatible con EasyMesh/OneMesh, como el TP-Link RE700X, junto a un router de la misma familia compatible. En ambos casos, si el nodo principal detecta que te alejas con una señal débil, invita de manera ordenada al teléfono a saltar al nodo más cercano en apenas unas decenas de milisegundos."
+      ],
+      "callout": {
+        "label": "Nota sobre compatibilidad OneMesh / EasyMesh",
+        "text": "Un repetidor OneMesh o EasyMesh conectado a un router básico de operadora sin ese protocolo actúa como repetidor genérico y no realizará roaming coordinado."
+      }
+    },
+    {
+      "id": "ventajas-de-mantener-nombre-distinto-ext",
+      "heading": "Por qué un nombre distinto (_EXT) suele rendir mejor en repetidores clásicos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando combinas un repetidor estándar con el router de tu compañía de fibra, mantener un SSID distinto (por ejemplo, MiCasa_EXT o MiCasa_5G_EXT) te devuelve el control absoluto sobre a qué antena y banda te conectas:",
+        "Aunque obligue a guardar dos contraseñas la primera vez, en viviendas con repetidores económicos suele traducirse en menos cortes de videollamadas y velocidades mucho más predecibles."
+      ],
+      "bullets": [
+        "Eliminas la incertidumbre: sabes al instante si tu portátil está usando el repetidor cercano o si se quedó atrapado en el router lejano.",
+        "Evitas caídas en dispositivos fijos: televisores, consolas y cámaras IP de una habitación alejada quedan fijados al SSID del repetidor sin saltar nunca atrás al router.",
+        "Facilitas la separación de bandas 2.4 GHz y 5 GHz para conectar bombillas y enchufes domóticos solo a 2.4 GHz sin interferir con tu banda rápida."
+      ]
+    },
+    {
+      "id": "comparativa-mismo-ssid-vs-nombre-distinto",
+      "heading": "Comparativa práctica: mismo SSID vs SSID distinto (_EXT)",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre clonar el nombre o separarlo depende directamente del hardware que tienes en casa y de si priorizas comodidad al caminar o estabilidad en estancias fijas."
+      ],
+      "table": {
+        "caption": "Comportamiento real según configuración de nombre WiFi en repetidores y sistemas Mesh",
+        "headers": [
+          "Escenario de configuración",
+          "Comportamiento de roaming",
+          "Riesgo de cliente pegajoso",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Mismo SSID en repetidor genérico + router operadora",
+            "Nulo; el móvil decide tarde y mal",
+            "Muy alto (se queda en -75 dBm lento)",
+            "Solo si el repetidor cubre una zona donde el router no llega nada"
+          ],
+          [
+            "SSID distinto (_EXT) en repetidor clásico",
+            "Manual o por pérdida total de señal",
+            "Cero (tú eliges a qué red conectarte)",
+            "Smart TV, PC de estudio, consolas y repetidores sin 802.11k/v"
+          ],
+          [
+            "Mismo SSID con EasyMesh / Mesh real (ej. Deco X50)",
+            "Asistido por 802.11k/v/r (salto fluido)",
+            "Muy bajo (umbral optimizado)",
+            "Viviendas completas con movimiento constante de móviles"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-potencia-y-cuando-pasar-a-mesh",
+      "heading": "Truco de ajuste fino y cuándo jubilar el repetidor",
+      "level": 2,
+      "paragraphs": [
+        "Si aun usando un repetidor genérico quieres probar el mismo SSID, entra en la configuración avanzada del router y del repetidor y evita tener ambos al 100% de potencia si el piso es mediano. Reducir la potencia de transmisión al 75% o 50% en habitaciones contiguas evita que el router principal pise la zona del repetidor y ayuda a que el teléfono cambie antes de punto de acceso.",
+        "No obstante, ten presente la física de un repetidor por radio: al recibir y retransmitir datos por la misma antena WiFi, reduce a la mitad el caudal disponible y añade latencia extra. Si necesitas teletrabajar con estabilidad o mover más de 300 Mbps en varias habitaciones con un único nombre de red, el salto lógico es sustituir el conjunto por un sistema Mesh de dos o tres nodos o conectar un repetidor como el TP-Link RE700X en modo Punto de Acceso mediante cable Ethernet."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si pongo el mismo nombre y contraseña al repetidor se duplica la velocidad?",
+      "answer": "No. Un repetidor inalámbrico clásico no suma la velocidad del router; al contrario, si trabaja sin cable Ethernet ni banda de retorno dedicada, divide aproximadamente a la mitad el ancho de banda útil de la radio WiFi que comparte con el router principal."
+    },
+    {
+      "question": "¿Por qué mi teléfono se desconecta un segundo al cambiar entre router y repetidor?",
+      "answer": "Porque en repetidores sin roaming rápido 802.11k/v/r, el móvil debe soltar por completo el BSSID antiguo, escanear canales, autenticarse de nuevo mediante handshake WPA2/WPA3 y renovar la petición DHCP. Todo ese proceso tarda entre 1 y 4 segundos, suficientes para congelar una llamada de WhatsApp o Teams."
+    },
+    {
+      "question": "¿Qué nombre conviene poner si decido usar un SSID separado?",
+      "answer": "Utiliza un sufijo claro y corto, como MiRed_Estudio o MiRed_5G_EXT, manteniendo si quieres la misma contraseña para recordarla fácil. Evita caracteres especiales raros o emojis en el SSID porque muchos dispositivos domóticos IoT y consolas antiguas fallan al conectarse."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

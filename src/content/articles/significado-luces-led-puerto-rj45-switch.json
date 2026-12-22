@@ -1,0 +1,150 @@
+{
+  "id": 173,
+  "slug": "significado-luces-led-puerto-rj45-switch",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "switches-red-local",
+  "title": "Qué significan las luces LED verdes y naranjas de un switch RJ45",
+  "metaDescription": "Aprende a diagnosticar al instante si un cable ha negociado a 100 Mbps, 1000 Mbps o 2.5 Gbps mirando el patrón de colores del puerto del switch.",
+  "primaryKeyword": "significado luces led puerto ethernet switch",
+  "secondaryKeywords": [
+    "significado luces led puerto ethernet switch amazon",
+    "significado luces led puerto ethernet switch espana latinoamerica",
+    "tp-link tl-sg108",
+    "tp-link tl-sg105-m2"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver significado luces led puerto ethernet switch paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG108",
+    "TP-Link TL-SG105-M2"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Fast Ethernet (100M) / Gigabit (1G) / Multi-Gig (2.5G)",
+    "coverageArea": "Switches domésticos RJ45 y puertos LAN de routers",
+    "portsSpec": "Indicadores Link (Enlace) y Activity (Tráfico)",
+    "keyAlert": "Una luz naranja fija en un switch Gigabit suele delatar un cable dañado que solo usa 4 hilos y limita la red a 100 Mbps."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1235,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los LEDs de un puerto RJ45 indican la velocidad negociada del enlace y la actividad de datos, aunque el código de colores cambia según el fabricante. En switches Gigabit clásicos como el TP-Link TL-SG108, el verde suele indicar 1000 Mbps y el ámbar o naranja 10/100 Mbps. En modelos Multi-Gig como el TP-Link TL-SG105-M2, el verde indica 2,5 Gbps y el ámbar 1 Gbps o inferior.",
+  "sections": [
+    {
+      "id": "link-frente-a-act-en-conectores-rj45",
+      "heading": "Diferencia entre el LED de Enlace (Link) y el LED de Actividad (ACT)",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los conectores RJ45 de un switch, router o placa base disponen de dos pequeños diodos en las esquinas superiores —o bien un LED combinado encima del puerto y otro en el panel frontal—. El primero es el indicador Link (Enlace), que permanece fijo en un color concreto cuando ambos extremos han completado la autonegociación eléctrica y establecen comunicación válida.",
+        "El segundo diodo o el parpadeo del mismo LED corresponde a Activity (Actividad o ACT). Cada vez que se transmiten o reciben tramas Ethernet, esa luz destella de forma irregular. Un parpadeo muy rápido indica transferencia intensa de archivos o streaming; un parpadeo lento cada pocos segundos es normal en reposo debido al tráfico de mantenimiento (ARP, DHCP o descubrimientos de red). Si ambos LEDs están completamente apagados con el cable enchufado, no hay enlace físico."
+      ],
+      "callout": {
+        "label": "No existe un estándar universal de colores",
+        "text": "Antes de asumir que un LED naranja significa fallo, mira la serigrafía impresa en el chasis del switch o consulta el manual: un mismo color ámbar significa 100 Mbps en un switch Gigabit y 1 Gbps en un switch de 2,5 Gbps."
+      }
+    },
+    {
+      "id": "tabla-codigos-led-por-fabricante-y-velocidad",
+      "heading": "Código de colores verde, naranja y apagado según la gama del switch",
+      "level": 2,
+      "paragraphs": [
+        "Los fabricantes aprovechan el mismo encapsulado bicolor verde/ámbar para representar tres velocidades distintas en función de la capacidad máxima del switch. Es fundamental comprobar si estás mirando un switch Gigabit estándar (10/100/1000 Mbps) como el popular TP-Link TL-SG108 o un switch Multi-Gigabit (100M/1G/2.5G) como el TP-Link TL-SG105-M2.",
+        "La siguiente tabla resume la interpretación más habitual en los equipos más vendidos en España y Latinoamérica, incluyendo las gamas de TP-Link, Netgear y Ubiquiti."
+      ],
+      "table": {
+        "caption": "Significado habitual de los LEDs RJ45 en switches domésticos y routers",
+        "headers": [
+          "Equipo / Familia",
+          "LED Verde fijo/parpadeante",
+          "LED Naranja o Ámbar",
+          "LED Apagado (con cable puesto)"
+        ],
+        "rows": [
+          [
+            "TP-Link Gigabit (ej. TL-SG108)",
+            "Enlace a 1000 Mbps (1 Gbps)",
+            "Enlace degradado a 10/100 Mbps",
+            "Sin enlace físico o puerto caído"
+          ],
+          [
+            "TP-Link 2.5G (ej. TL-SG105-M2)",
+            "Enlace Multi-Gig a 2,5 Gbps",
+            "Enlace a 1000 Mbps o 100 Mbps",
+            "Sin enlace o incompatibilidad de autonegociación"
+          ],
+          [
+            "Netgear GS105 / GS108 (2 LEDs)",
+            "Ambos LEDs verdes: 1000 Mbps",
+            "1 LED verde o ámbar: 100 / 10 Mbps",
+            "Sin conexión eléctrica en el par"
+          ],
+          [
+            "Ubiquiti UniFi Switch",
+            "Blanco/Azul o Verde: 1 Gbps+",
+            "Ámbar: 10/100 Mbps (o puerto PoE activo en LED izquierdo)",
+            "Puerto deshabilitado o sin cable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-se-queda-en-naranja-100-mbps",
+      "heading": "Por qué un switch Gigabit muestra luz naranja (100 Mbps) y cómo diagnosticarlo",
+      "level": 2,
+      "paragraphs": [
+        "Si conectas un ordenador moderno con fibra de 600 Mbps o 1 Gbps a un switch como el TP-Link TL-SG108 y el LED de ese puerto enciende en color naranja o ámbar, acabas de encontrar un cuello de botella físico. Mientras Fast Ethernet (100 Mbps) solo utiliza 4 de los 8 hilos del cable (pines 1, 2, 3 y 6), Gigabit Ethernet (1000 Mbps) y 2.5GBASE-T exigen obligatoriamente que los 8 hilos (los 4 pares trenzados) estén íntegros de extremo a extremo.",
+        "Cuando uno solo de los hilos correspondientes a los pines 4, 5, 7 u 8 se parte por un tirón, queda mal crimpado en la roseta de la pared o hace mal contacto por suciedad, ambos dispositivos negocian automáticamente a la baja hasta 100 Mbps para mantener la conexión viva. También ocurre al reutilizar cables antiguos Cat 5 de solo 4 hilos que venían en la caja de routers o decodificadores viejos."
+      ],
+      "bullets": [
+        "Revisa el propio latiguillo comprobando si ves ocho hilos de cobre dentro del conector transparente RJ45.",
+        "Desenchufa y vuelve a conectar el latiguillo o prueba el mismo PC en otro puerto del switch con un cable Cat 6 nuevo.",
+        "Comprueba en Windows que la propiedad Velocidad y dúplex de la tarjeta de red está en Negociación automática y no forzada a 100 Mbps."
+      ]
+    },
+    {
+      "id": "parpadeo-simultaneo-bucle-de-red-o-poe",
+      "heading": "Qué significa cuando todos los LEDs parpadean al unísono o muestran PoE",
+      "level": 2,
+      "paragraphs": [
+        "Otro síntoma muy revelador frente al armario de comunicaciones es ver que todos los puertos conectados de un switch parpadean exactamente al mismo ritmo frenético y la red entera deja de responder. Esto delata casi siempre una tormenta de broadcast provocada por un bucle de red: alguien ha conectado los dos extremos de un cable al mismo switch, o ha unido dos switches entre sí con dos cables simultáneos sin soporte de LACP ni Spanning Tree (STP).",
+        "En switches con alimentación PoE (Power over Ethernet), recuerda que suele existir un LED independiente marcado como PoE Max o un icono de rayo sobre cada puerto. En esos modelos, una luz naranja fija puede indicar precisamente que el switch está entregando electricidad PoE al punto de acceso o cámara IP, mientras que el LED verde paralelo marca la velocidad Gigabit del enlace de datos."
+      ]
+    },
+    {
+      "id": "comprobacion-final-cable-y-ahorro-energia",
+      "heading": "El papel del modo ahorro de energía (EEE) cuando una luz parece apagada",
+      "level": 2,
+      "paragraphs": [
+        "Por último, no te alarmes si ves que el LED del puerto vinculado a un ordenador apagado sigue encendido en naranja o parpadea despacio: muchas placas base mantienen activo el chip Ethernet a 10 Mbps para la función Wake-on-LAN aunque el PC esté apagado. A la inversa, los switches modernos cumplen el estándar IEEE 802.3az (Energy-Efficient Ethernet), que apaga la iluminación o reduce el consumo cuando un dispositivo entra en reposo.",
+        "Si necesitas certificar al 100% un cableado empotrado en pared que negocia en naranja en un TP-Link TL-SG108 o que cae de 2,5G a 1G en un TP-Link TL-SG105-M2, utiliza un tester RJ45 sencillo para verificar la continuidad de los 8 pines del 1 al 8 en orden exacto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una luz naranja en mi switch Ethernet siempre significa que la red va mal?",
+      "answer": "No necesariamente. Primero verifica el manual del fabricante: en un switch Gigabit como el TP-Link TL-SG108, la luz naranja sí advierte de un enlace lento a 10/100 Mbps, o bien que el equipo conectado (como una Smart TV o impresora antigua) solo tiene tarjeta de 100 Mbps. En un switch de 2,5 Gbps como el TP-Link TL-SG105-M2, el LED naranja es completamente normal cuando conectas un equipo Gigabit estándar a 1000 Mbps."
+    },
+    {
+      "question": "¿Por qué mi Smart TV nueva enciende el puerto del switch en color ámbar?",
+      "answer": "La gran mayoría de televisores Smart TV de gama media e incluso alta siguen integrando de fábrica una tarjeta Ethernet Fast Ethernet limitada a 100 Mbps por ahorro de costes. Por eso el switch negocia a 100 Mbps y muestra luz ámbar o naranja, aunque el cable Cat 6 y el switch estén en perfecto estado."
+    },
+    {
+      "question": "¿Por qué el LED parpadea muy rápido incluso cuando no estoy descargando nada?",
+      "answer": "El tráfico continuo de dispositivos inteligentes, copias en segundo plano de móviles, actualizaciones de Windows o paquetes de descubrimiento en la red local genera actividad constante. Mientras el parpadeo sea irregular es tráfico legítimo; solo preocupa si todos los LEDs del switch parpadean sincronizados al máximo y pierdes internet por un bucle de red."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

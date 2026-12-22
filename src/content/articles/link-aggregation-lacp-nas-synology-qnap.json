@@ -1,0 +1,159 @@
+{
+  "id": 157,
+  "slug": "link-aggregation-lacp-nas-synology-qnap",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "switches-red-local",
+  "title": "Link Aggregation (LACP 802.3ad) para NAS: qué acelera y qué no",
+  "metaDescription": "Aclara el mito más común sobre LACP: por qué unir dos cables Gigabit NO da 2 Gbps a un solo PC y cuándo conviene saltar directamente a 2.5GbE.",
+  "primaryKeyword": "link aggregation lacp nas switch",
+  "secondaryKeywords": [
+    "link aggregation lacp nas switch amazon",
+    "link aggregation lacp nas switch espana latinoamerica",
+    "tp-link tl-sg108e",
+    "tp-link tl-sg105-m2"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver link aggregation lacp nas switch paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG108E",
+    "TP-Link TL-SG105-M2"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "IEEE 802.3ad (LACP) / 2.5GbE",
+    "coverageArea": "NAS Synology / QNAP + Switch",
+    "portsSpec": "2× 1GbE agregado vs 1× 2.5GbE",
+    "keyAlert": "LACP no suma 2 Gbps a un solo ordenador; cada flujo sigue limitado a 1 Gbps."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1142,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Configurar Link Aggregation (LACP 802.3ad) uniendo dos cables Ethernet de 1 Gbps entre un NAS Synology o QNAP y un switch NO duplica la velocidad de transferencia hacia un único ordenador. El protocolo reparte flujos completos mediante un algoritmo hash, por lo que una copia desde tu PC seguirá topando en ~112 MB/s. LACP aporta tolerancia a fallos y 2 Gbps agregados solo cuando varios usuarios o servicios acceden simultáneamente; para acelerar un solo PC, es mucho más eficaz saltar a un switch 2.5GbE.",
+  "sections": [
+    {
+      "id": "como-funciona-lacp-y-por-que-no-da-2-gbps-a-un-pc",
+      "heading": "Cómo funciona LACP 802.3ad y por qué sigue topando en 112 MB/s",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido al configurar link aggregation lacp nas switch consiste en imaginar que dos cables de 1 Gbps forman una única tubería de 2 Gbps, como si fueran dos carriles libres. En realidad, el estándar IEEE 802.3ad debe evitar a toda costa que los paquetes TCP de una misma sesión lleguen desordenados al destino.",
+        "Para garantizar el orden, el switch y el NAS aplican una función hash sobre la dirección MAC o la pareja IP y puerto de cada conexión. Como resultado, todo el tráfico de una transferencia de archivos entre tu ordenador y el NAS se asigna íntegramente a uno de los dos cables físicos. Ese ordenador verá un techo real de unos 112–118 MB/s, exactamente igual que con un solo cable."
+      ],
+      "bullets": [
+        "Flujo único (1 PC copiando vídeo al NAS): velocidad máxima de 1 Gbps (~112 MB/s).",
+        "Flujos múltiples (PC A copiando archivos + PC B haciendo backup + TV reproduciendo Plex): ambos cables trabajan en paralelo sumando hasta ~225 MB/s totales.",
+        "Redundancia automática: si un cable se desconecta o falla un puerto del switch, el NAS sigue accesible sin perder la conexión."
+      ]
+    },
+    {
+      "id": "comparativa-lacp-vs-smb-multichannel-vs-25gbe",
+      "heading": "LACP 1GbE vs SMB Multichannel vs salto a 2.5GbE",
+      "level": 2,
+      "paragraphs": [
+        "Antes de invertir en hardware o perder tiempo peleando con configuraciones de trunking en tu switch, conviene comparar las alternativas reales para acelerar un NAS Synology o QNAP en red local.",
+        "Hoy en día, los switches multigigabit domésticos y los adaptadores USB 2.5GbE han caído tanto de precio que montar un enlace nativo a 2.5 Gbps suele resultar más barato y sencillo que comprar un switch gestionable con soporte LACP dinámico completo."
+      ],
+      "table": {
+        "caption": "Rendimiento real hacia un NAS según tecnología de enlace",
+        "headers": [
+          "Configuración",
+          "Velocidad máx. a 1 PC",
+          "Velocidad multiusuario",
+          "Requisito de switch",
+          "Complejidad"
+        ],
+        "rows": [
+          [
+            "1× Cable 1GbE estándar",
+            "~112 MB/s",
+            "~112 MB/s compartidos",
+            "Cualquier switch Gigabit",
+            "Nula (Plug & Play)"
+          ],
+          [
+            "2× 1GbE LACP (802.3ad)",
+            "~112 MB/s",
+            "~225 MB/s agregados",
+            "Switch Smart con LACP 802.3ad",
+            "Media (configurar ambos lados)"
+          ],
+          [
+            "2× 1GbE SMB Multichannel",
+            "~220 MB/s (requiere 2 NIC en PC)",
+            "~225 MB/s agregados",
+            "Switch Gigabit no gestionable",
+            "Media (SMB3 y 2 IPs)"
+          ],
+          [
+            "1× Cable 2.5GbE nativo",
+            "~280 MB/s",
+            "~280 MB/s compartidos",
+            "Switch 2.5GbE (ej. TL-SG105-M2)",
+            "Muy baja (Plug & Play)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-entre-trunk-estatico-y-lacp-dinamico-en-switches",
+      "heading": "Cuidado con el switch: trunk estático vs LACP dinámico 802.3ad",
+      "level": 2,
+      "paragraphs": [
+        "No todos los switches catalogados como 'gestionables' o 'Easy Smart' soportan negociación dinámica LACP (802.3ad). Es un detalle técnico que frustra a muchos usuarios cuando activan el enlace agregado en Synology DSM o QNAP QTS y el switch bloquea los puertos o genera bucles.",
+        "Modelos económicos muy populares como el TP-Link TL-SG108E implementan Link Aggregation estático (Static Trunking), que agrupa dos puertos de forma manual sin intercambio de tramas LACPDU. Si usas un switch de ese tipo, en el NAS deberás seleccionar el modo 'Balance XOR' (o trunk estático) en lugar de 'IEEE 802.3ad Dynamic Link Aggregation', o bien elegir un switch Smart superior con LACP 802.3ad real si buscas negociación automática."
+      ],
+      "callout": {
+        "label": "Alternativa sin switch especial en Synology",
+        "text": "Si tu switch es básico no gestionable, Synology permite activar 'Adaptive Load Balancing (ALB)' desde DSM sin tocar el switch: reparte tráfico saliente y aporta tolerancia a fallos."
+      }
+    },
+    {
+      "id": "smb-multichannel-acelera-un-pc-con-dos-cables",
+      "heading": "SMB Multichannel: el truco que sí acelera un solo PC sin LACP",
+      "level": 2,
+      "paragraphs": [
+        "Si tu objetivo es superar los 112 MB/s desde un único PC con Windows o macOS y tanto tu ordenador como tu NAS tienen dos puertos Gigabit disponibles, la respuesta no es LACP, sino SMB Multichannel (disponible nativamente en Synology DSM 7.2+ y QNAP QTS modernos).",
+        "A diferencia de LACP, SMB Multichannel abre múltiples sesiones TCP paralelas a través de dos tarjetas de red independientes (sin unirlas en un bond LACP), permitiendo alcanzar unos 215–225 MB/s hacia un mismo ordenador usando un switch Gigabit normal. El único requisito es contar con dos puertos conectados en ambos extremos y desactivar el enlace agregado previo en el NAS."
+      ],
+      "bullets": [
+        "El PC necesita dos interfaces de red cableadas (por ejemplo, la placa base + un adaptador USB-C a Gigabit) o una tarjeta superior.",
+        "Los discos duros mecánicos del NAS en RAID 1 suelen leer entre 150 y 220 MB/s: verifica que tus HDD o caché NVMe puedan sostener esa velocidad."
+      ]
+    },
+    {
+      "id": "por-que-saltar-a-25gbe-suele-ser-la-mejor-decision",
+      "heading": "Por qué saltar directamente a un switch 2.5GbE resuelve el cuello de botella",
+      "level": 2,
+      "paragraphs": [
+        "Para editar vídeo directamente desde el NAS, mover copias de seguridad de 500 GB o acelerar transferencias de un único puesto de trabajo, el camino limpio hoy es 2.5GbE. Un switch compacto no gestionable como el TP-Link TL-SG105-M2 ofrece cinco puertos a 2,5 Gbps reales sobre el cableado Cat 5e o Cat 6 que ya tengas tirado por casa.",
+        "Si tu NAS solo equipa puertos de 1 Gbps, muchos modelos QNAP y Synology aceptan un adaptador USB 3.0 a 2.5GbE (basado en chip Realtek RTL8156B) o una tarjeta PCIe de expansión. Con un solo cable alcanzarás unos 280 MB/s sostenidos en un flujo único, sin reglas de hashing, sin switches gestionables complejos y saturando cómodamente la velocidad secuencial de un RAID de dos discos mecánicos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi NAS Synology sigue copiando a 112 MB/s tras activar LACP?",
+      "answer": "Es el comportamiento normal del protocolo IEEE 802.3ad. LACP asigna cada flujo TCP completo a un único puerto físico mediante un cálculo hash para evitar paquetes desordenados. Por eso una sola copia desde tu PC queda limitada a 1 Gbps (~112 MB/s), mientras que un segundo usuario podrá descargar simultáneamente a otros ~112 MB/s por el segundo cable."
+    },
+    {
+      "question": "¿El switch TP-Link TL-SG108E soporta LACP 802.3ad con Synology o QNAP?",
+      "answer": "El TP-Link TL-SG108E soporta Link Aggregation estático (Static Trunking), no LACP dinámico (802.3ad). Para que funcione correctamente con tu NAS debes configurar el grupo de puertos en el switch y elegir el modo 'Balance XOR' (en Synology) o 'Balance-xor / Static' (en QNAP), evitando el modo dinámico 802.3ad."
+    },
+    {
+      "question": "¿Qué conviene más para un NAS doméstico: LACP o un switch 2.5GbE como el TL-SG105-M2?",
+      "answer": "Para la inmensa mayoría de hogares y estudios pequeños conviene saltar a 2.5GbE con un switch como el TP-Link TL-SG105-M2. Un enlace 2.5GbE entrega ~280 MB/s reales a un solo ordenador usando un único cable Cat 5e/Cat 6, sin configuración de puertos ni limitaciones de hashing."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

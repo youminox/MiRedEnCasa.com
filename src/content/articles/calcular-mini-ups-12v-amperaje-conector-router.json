@@ -1,0 +1,160 @@
+{
+  "id": 144,
+  "slug": "calcular-mini-ups-12v-amperaje-conector-router",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "Cómo elegir el Mini UPS exacto: voltaje (12V/9V), amperios y clavija",
+  "metaDescription": "Aprende a leer la pegatina trasera de tu router y ONT (12V 2A, polaridad centro positivo 5.5×2.1 mm) para comprar un Mini UPS 100% compatible.",
+  "primaryKeyword": "elegir mini ups router voltaje amperaje 12v",
+  "secondaryKeywords": [
+    "elegir mini ups router voltaje amperaje 12v amazon",
+    "elegir mini ups router voltaje amperaje 12v espana latinoamerica",
+    "marsriva kp3 mini ups",
+    "shanqiu mini ups 12v"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver elegir mini ups router voltaje amperaje 12v paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Marsriva KP3 Mini UPS",
+    "Shanqiu Mini UPS 12V"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "SAI DC para Router + ONT",
+    "coverageArea": "Salidas 5V / 9V / 12V / PoE",
+    "portsSpec": "Clavija 5.5×2.1 mm · Centro (+)",
+    "keyAlert": "El voltaje debe ser idéntico y la potencia en vatios superior a la suma."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1139,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir un Mini UPS de corriente continua sin dañar tu router ni la ONT de fibra, el voltaje de salida (generalmente 12V o 9V) debe coincidir exactamente con la etiqueta trasera del equipo, mientras que el amperaje (A) y los vatios totales (W) del Mini UPS deben ser iguales o superiores al consumo combinado de los aparatos conectados. Confirma también que la clavija DC sea de 5.5×2.1 mm con polaridad centro positivo (+), estándar en la gran mayoría de routers.",
+  "sections": [
+    {
+      "id": "leer-pegatina-router-y-ont",
+      "heading": "Cómo leer la pegatina trasera del router, la ONT y su transformador",
+      "level": 2,
+      "paragraphs": [
+        "Antes de elegir mini ups router voltaje amperaje 12v, da la vuelta al router y a su transformador de pared. Verás dos líneas: INPUT (entrada alterna de casa, 100-240V ~ 50/60Hz) y OUTPUT (salida continua hacia el router, por ejemplo 12V ⎓ 2.0A). El dato clave es siempre el OUTPUT o el valor DC IN junto al conector redondo.",
+        "Junto a los voltios suele aparecer un diagrama con un arco y un punto interior. Si el signo + apunta al centro y el - al exterior, tu equipo usa polaridad centro positivo, que es la norma de routers ASUS, TP-Link, Movistar, Digi, Telmex o Claro y de los Mini UPS domésticos."
+      ],
+      "bullets": [
+        "Voltaje (V): debe ser idéntico. Conectar un router de 12V a 9V provoca reinicios; enchufar un switch de 5V o 9V en 12V quema su placa al instante.",
+        "Amperaje (A): funciona bajo demanda. Si el router pide 12V 1.5A, una salida de 12V 2A o 3A es segura porque solo tomará la corriente necesaria.",
+        "Fuente interna AC: si tu router lleva cable directo de 220V/120V sin transformador externo, un Mini UPS DC no sirve y necesitas un SAI tradicional."
+      ]
+    },
+    {
+      "id": "calcular-vatios-totales-router-mas-ont",
+      "heading": "Cómo sumar amperios y vatios si conectas router + ONT al mismo tiempo",
+      "level": 2,
+      "paragraphs": [
+        "En conexiones de fibra con ONT separada del router, no sirve respaldar solo el router si la ONT se apaga. Por eso muchos Mini UPS incluyen un cable divisor en Y o varios puertos, donde el fallo habitual es mirar solo los voltios e ignorar el límite total de vatios (W).",
+        "Aplica la fórmula W = V × A. Una ONT de 12V 1A (12 W) más un router de 12V 1.5A (18 W) suman 30 W nominales. Aunque en reposo gasten 10–14 W reales, en el arranque simultáneo rozan 22–26 W; si los conectas a un Mini UPS limitado a 18 W totales, saltará la protección contra sobrecarga y se apagarán."
+      ],
+      "table": {
+        "caption": "Ejemplos de cálculo de potencia y Mini UPS recomendado según equipos",
+        "headers": [
+          "Equipos conectados",
+          "Voltaje y amperaje de etiquetas",
+          "Potencia pico combinada",
+          "Límite mínimo del Mini UPS",
+          "Ejemplo compatible"
+        ],
+        "rows": [
+          [
+            "Router fibra integrado (ONT + WiFi en 1 caja)",
+            "12V ⎓ 2.0A",
+            "24 W",
+            "Salida 12V ≥ 2A (≥ 24 W)",
+            "Marsriva KP3 / Shanqiu 30W"
+          ],
+          [
+            "ONT compacta + Router WiFi 6 estándar",
+            "12V 0.5A + 12V 1.5A",
+            "24 W",
+            "Salida total ≥ 24–30 W",
+            "Marsriva KP3 (hasta 18W/puerto) o modelo 36W"
+          ],
+          [
+            "ONT + Router gaming potente o Mesh",
+            "12V 1A + 12V 2.5A",
+            "42 W",
+            "Salida total ≥ 45–60 W",
+            "Mini UPS alta potencia 60W (ej. Shanqiu/Marsriva Pro)"
+          ],
+          [
+            "Switch pequeño + Cámara IP / Raspberry",
+            "9V 0.6A + 5V 2A",
+            "15,4 W",
+            "Puertos separados 9V + 5V USB",
+            "Marsriva KP3 (salidas 5V/9V/12V)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tamano-clavija-dc-y-cables-divisores",
+      "heading": "Clavijas DC (5.5×2.1 mm vs 5.5×2.5 mm) y qué adaptadores revisar",
+      "level": 2,
+      "paragraphs": [
+        "Incluso acertando con voltios y vatios, el problema más común aparece con el tamaño físico de la clavija. Modelos como el Marsriva KP3 Mini UPS o el Shanqiu Mini UPS 12V traen cables de barril estándar de 5.5 mm exteriores y 2.1 mm interiores (5.5×2.1 mm).",
+        "Esa medida encaja en casi todos los routers y ONTs, pero algunos routers ASUS potentes o switches usan clavija de 5.5×2.5 mm (el pin central es más grueso y no entra el conector 2.1 mm) o puntas finas de 4.0×1.7 mm. Verifica que el Mini UPS incluya puntas adaptadoras en la caja."
+      ],
+      "callout": {
+        "label": "Evita adaptadores flojos",
+        "text": "Si enchufas una punta 5.5×2.5 mm en un router de 5.5×2.1 mm, quedará suelta y cualquier roce en la mesa reiniciará el router. Usa siempre la boquilla exacta que encaje firme sin forzar."
+      }
+    },
+    {
+      "id": "calcular-autonomia-real-mah-vs-wh",
+      "heading": "Cómo calcular las horas reales de batería: por qué los mAh engañan",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios se sorprenden al ver que un Mini UPS de «10.000 mAh» no dura diez horas con un router de 12V 1A. El motivo es que los fabricantes miden los mAh de las celdas internas a 3,7V nominales, no a 12V.",
+        "Para saber las horas reales, convierte a vatios-hora: multiplica los Ah por 3,7 V. Una batería de 10.000 mAh equivale a 37 Wh brutos; descontando un ~15% de conversión DC-DC quedan unos 31,5 Wh útiles. Con un consumo real de 10 W entre router y ONT, tendrás unas 3 horas de respaldo."
+      ],
+      "bullets": [
+        "Batería de 6.000 mAh (~22 Wh): ~1,8 a 2,2 horas para un router + ONT estándar.",
+        "Batería de 10.000 mAh (~37 Wh): ~3 a 3,5 horas de autonomía real.",
+        "Batería de 20.000 mAh (~74 Wh): ~6 a 7 horas continuas durante apagones largos."
+      ]
+    },
+    {
+      "id": "modelos-recomendados-marsriva-y-shanqiu",
+      "heading": "Marsriva KP3 vs Shanqiu Mini UPS 12V: qué vigilar al elegir",
+      "level": 2,
+      "paragraphs": [
+        "Entre los modelos más vendidos en Amazon destacan el Marsriva KP3 y el Shanqiu Mini UPS 12V. El Marsriva KP3 brilla si combinas equipos de distinto voltaje, pues ofrece salidas de 5V, 9V, 12V y PoE pasivo (15V/24V) con un techo global de 18–30 W según revisión.",
+        "Las variantes dedicadas tipo Shanqiu Mini UPS 12V (36W o 60W) son preferibles para alimentar una pareja exigente de ONT + router WiFi 6/7 con puertos 12V de hasta 3A o 5A. Revisa siempre la potencia continua máxima en vatios y deja al menos un 20% de margen."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un router de 12V 2.5A a un Mini UPS de 12V 2A?",
+      "answer": "No es recomendable. Aunque coincidan los 12V, el router puede pedir picos superiores a 24 W al encender sus radios WiFi o alimentar un disco USB. Superar los 2A del Mini UPS disparará la protección contra sobrecorriente y apagará el router en seco."
+    },
+    {
+      "question": "¿Un Mini UPS de 12V funciona con un router de 9V si pongo un adaptador?",
+      "answer": "Un adaptador físico de clavija NO cambia el voltaje. Si enchufas un aparato de 9V en una salida fija de 12V, sobrealimentarás sus reguladores internos y puedes quemarlo. Para equipos de 9V elige un Mini UPS multivoltaje como el Marsriva KP3 con salida de 9V."
+    },
+    {
+      "question": "¿Se pierde la conexión WiFi un segundo cuando se va la luz?",
+      "answer": "En un Mini UPS de corriente continua de buena calidad la conmutación a batería es instantánea (0 ms), ya que alimenta continuamente desde el bus interno sin relés mecánicos. Ni el router ni la ONT se reinician ni pierden la sesión de fibra ante un apagón."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

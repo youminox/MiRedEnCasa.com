@@ -1,0 +1,252 @@
+{
+  "id": 68,
+  "slug": "mejores-inyectores-poe-8023at-puntos-acceso",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "puntos-acceso-poe",
+  "title": "Mejores inyectores PoE+ (802.3af/at) para APs y cámaras IP",
+  "metaDescription": "Guía de compra de inyectores PoE+ Gigabit y 2.5G en Amazon para alimentar un punto de acceso de techo o exterior cuando no tienes un switch PoE.",
+  "primaryKeyword": "mejores inyectores poe 802.3at",
+  "secondaryKeywords": [
+    "mejores inyectores poe 802.3at amazon",
+    "mejores inyectores poe 802.3at espana latinoamerica",
+    "ubiquiti u-poe-at",
+    "tp-link tl-poe160s"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) en español para mejores inyectores poe 802.3at con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Ubiquiti U-POE-at",
+    "TP-Link TL-POE160S",
+    "TP-Link TL-POE170S",
+    "TRENDnet TPE-115GI"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "IEEE 802.3af/at/bt (PoE+ / PoE++)",
+    "coverageArea": "Tiradas Ethernet hasta 100 m",
+    "portsSpec": "Gigabit 1G (30W / 60W)",
+    "keyAlert": "Evita PoE pasivo de 24V: usa siempre PoE activo 802.3af/at."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1332,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TP-Link TL-POE160S es el mejor inyector PoE+ (802.3af/at) para casi cualquier vivienda gracias a sus 30 W de potencia, fuente interna sin ladrillo colgante y autonegociación segura Plug & Play. Si instalas un punto de acceso UniFi Gigabit como el U6 Pro, el Ubiquiti U-POE-at oficial encaja al milímetro. Para cámaras PTZ o switches alimentados por PoE de hasta 60 W, elige el TP-Link TL-POE170S (802.3bt).",
+  "comparisonTable": {
+    "caption": "Comparativa de inyectores PoE+ y PoE++ para puntos de acceso y cámaras IP",
+    "headers": [
+      "Modelo",
+      "Estándar PoE",
+      "Potencia máx.",
+      "Velocidad",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "TP-Link TL-POE160S",
+        "IEEE 802.3af / 802.3at (PoE+)",
+        "30 W",
+        "10/100/1000 Mbps",
+        "Fuente interna (cable AC)"
+      ],
+      [
+        "Ubiquiti U-POE-at",
+        "IEEE 802.3at (PoE+)",
+        "30 W (48V DC)",
+        "10/100/1000 Mbps",
+        "Fuente interna (cable AC)"
+      ],
+      [
+        "TP-Link TL-POE170S",
+        "IEEE 802.3af / at / bt (PoE++)",
+        "60 W",
+        "10/100/1000 Mbps",
+        "Fuente interna (cable AC)"
+      ],
+      [
+        "TRENDnet TPE-115GI",
+        "IEEE 802.3af / 802.3at (PoE+)",
+        "30 W",
+        "10/100/1000 Mbps",
+        "Transformador externo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link TL-POE160S",
+      "badge": "🏆 Mejor Inyector PoE+ Universal",
+      "bestFor": "Cualquier AP WiFi 6 estándar (Omada, UniFi, Aruba) y cámaras IP",
+      "wifiStandard": "IEEE 802.3af / 802.3at PoE+ activo",
+      "coverageArea": "Hasta 100 m en Cat 5e / Cat 6",
+      "portsSpec": "1× Data In + 1× PoE Out Gigabit",
+      "priceRange": "18–25 € / $18–$24",
+      "keySpecs": [
+        "Entrega automática hasta 30 W bajo demanda",
+        "Fuente interna con cable AC desmontable",
+        "Orificios traseros para montaje en pared",
+        "Protección automática frente a equipos no PoE"
+      ],
+      "pros": [
+        "Sin adaptador voluminoso bloqueando la regleta",
+        "Compatible con cualquier marca estándar 802.3af/at",
+        "Precio bajo y gran fiabilidad 24/7"
+      ],
+      "cons": [
+        "Limitado a Gigabit (no 2.5G)",
+        "Sin botón de reset remoto"
+      ],
+      "analysis": "El TP-Link TL-POE160S es la referencia para alimentar un punto de acceso de techo o cámara exterior sin gastar en un switch PoE completo. Al seguir la norma activa IEEE 802.3af/at, negocia antes de aplicar tensión: si conectas un portátil por descuido no envía electricidad. Su fuente integrada evita cargadores pesados en el cuadro de comunicaciones y soporta tiradas de hasta 100 metros de cable Cat 6 entregando hasta 30 W reales.",
+      "queryES": "TP-Link TL-POE160S inyector PoE",
+      "queryUS": "TP-Link TL-POE160S PoE+ injector"
+    },
+    {
+      "name": "Ubiquiti U-POE-at",
+      "badge": "📡 Ideal para UniFi U6 Pro / U6-LR",
+      "bestFor": "Puntos de acceso Ubiquiti UniFi y antenas de 48V",
+      "wifiStandard": "IEEE 802.3at PoE+ activo (48V DC)",
+      "coverageArea": "Hasta 100 m por Ethernet apantallado",
+      "portsSpec": "1× Data In + 1× PoE Out Gigabit",
+      "priceRange": "18–26 € / $15–$22",
+      "keySpecs": [
+        "Salida de 30 W a 48V DC para gama UniFi PoE+",
+        "Protección contra picos eléctricos y ESD",
+        "Chasis blanco compacto con LED frontal",
+        "Puesta a tierra mediante cable AC"
+      ],
+      "pros": [
+        "Complemento oficial de Ubiquiti al mismo precio que genéricos",
+        "Protección contra sobretensiones útil hacia exterior",
+        "Muy compacto y ligero"
+      ],
+      "cons": [
+        "Comprueba en Amazon si incluye clavija EU o US",
+        "Para UniFi U7 Pro con puerto 2.5G conviene el modelo 2.5G"
+      ],
+      "analysis": "Modelos como el UniFi U6 Pro o U6 Long-Range no traen inyector en la caja. El Ubiquiti U-POE-at oficial entrega 30 W bajo estándar 802.3at e incorpora protección frente a descargas electrostáticas, útil cuando el cable sale hacia fachada o jardín. Vigila únicamente el tipo de cable de corriente que envía el vendedor de Amazon y recuerda que sus puertos son Gigabit 1G, no 2.5G.",
+      "queryES": "Ubiquiti U-POE-at inyector PoE",
+      "queryUS": "Ubiquiti U-POE-at PoE+ injector"
+    },
+    {
+      "name": "TP-Link TL-POE170S",
+      "badge": "⚡ Máxima Potencia PoE++ (60 W)",
+      "bestFor": "Cámaras PTZ calefactadas, APs exigentes o switches alimentados por PoE",
+      "wifiStandard": "IEEE 802.3af / 802.3at / 802.3bt PoE++",
+      "coverageArea": "Hasta 100 m en Cat 6 de cobre puro",
+      "portsSpec": "1× Data In + 1× PoE++ Out Gigabit",
+      "priceRange": "34–45 € / $34–$42",
+      "keySpecs": [
+        "Hasta 60 W continuos (PoE++ Tipo 3)",
+        "Retrocompatible con equipos de 15 W y 30 W",
+        "Carcasa metálica compacta sin ventilador",
+        "Fuente de alimentación interna"
+      ],
+      "pros": [
+        "Margen holgado para switches UniFi Flex o cámaras PTZ",
+        "Chasis metálico con mejor disipación térmica",
+        "Retrocompatible con cualquier dispositivo 802.3af/at"
+      ],
+      "cons": [
+        "Puertos limitados a 1 Gbps",
+        "Algo más pesado que el TL-POE160S"
+      ],
+      "analysis": "Cuando un inyector de 30 W se queda corto —por ejemplo en cámaras motorizadas con infrarrojos potentes o switches remotos alimentados por PoE que reparten energía a varios equipos—, el TP-Link TL-POE170S sube a 60 W bajo norma IEEE 802.3bt (PoE++). Su chasis metálico disipa bien el calor en uso continuo y negocia a la baja sin peligro con equipos de 15 o 30 W.",
+      "queryES": "TP-Link TL-POE170S inyector PoE 60W",
+      "queryUS": "TP-Link TL-POE170S PoE++ injector"
+    },
+    {
+      "name": "TRENDnet TPE-115GI",
+      "badge": "🧱 Compacto para Cajas Eléctricas",
+      "bestFor": "Cajas de registro y montajes atornillados en pared",
+      "wifiStandard": "IEEE 802.3af / 802.3at PoE+ activo",
+      "coverageArea": "Hasta 100 m por cable Ethernet",
+      "portsSpec": "1× Data In + 1× PoE Out Gigabit",
+      "priceRange": "24–32 € / $22–$29",
+      "keySpecs": [
+        "Potencia PoE+ hasta 30 W",
+        "Pestañas laterales para atornillar en tablero",
+        "Indicadores LED de estado y PoE",
+        "Apto para cámaras IP, VoIP y APs"
+      ],
+      "pros": [
+        "Módulo de red diminuto con pestañas de fijación",
+        "Fiabilidad contrastada en videovigilancia IP",
+        "Permite alejar el módulo de la toma mediante su cable DC"
+      ],
+      "cons": [
+        "Lleva transformador externo tipo ladrillo en el enchufe",
+        "Algo más caro que el TL-POE160S"
+      ],
+      "analysis": "El TRENDnet TPE-115GI es un clásico en instalaciones de cámaras IP y puntos de acceso. Cumple IEEE 802.3at hasta 30 W a velocidad Gigabit dentro de un bloque diminuto con pestañas para atornillar en pared o caja de registro. A diferencia del TL-POE160S, usa transformador externo DC en el enchufe, práctico si quieres separar el módulo de red de la toma eléctrica aunque ocupe más hueco en la regleta.",
+      "queryES": "TRENDnet TPE-115GI inyector PoE",
+      "queryUS": "TRENDnet TPE-115GI PoE+ injector"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-poe-8023af-at-bt-y-pasivo",
+      "heading": "Diferencia entre 802.3af, 802.3at, 802.3bt y el peligro del PoE pasivo",
+      "level": 2,
+      "paragraphs": [
+        "El estándar PoE clásico (802.3af) entrega 15,4 W, insuficiente para puntos de acceso WiFi 6/7 modernos que piden entre 16 y 25 W en carga. PoE+ (802.3at) sube hasta 30 W en origen (25,5 W útiles en destino) y PoE++ (802.3bt) alcanza 60–90 W.",
+        "Todos ellos son PoE activo: negocian primero la potencia antes de aplicar 48V. En cambio, los adaptadores PoE pasivos de 24V envían tensión constante y pueden averiar equipos estándar."
+      ],
+      "callout": {
+        "label": "Advertencia clave",
+        "text": "Verifica siempre que especifique IEEE 802.3af o 802.3at (PoE activo) y evita inyectores pasivos de 12V/24V salvo indicación expresa del fabricante."
+      }
+    },
+    {
+      "id": "inyectores-gigabit-vs-25g-para-wifi-7",
+      "heading": "Cuándo necesitas un inyector PoE+ de 2,5 Gbps en lugar de uno Gigabit",
+      "level": 2,
+      "paragraphs": [
+        "Para cámaras IP y puntos de acceso WiFi 5 o WiFi 6 estándar (EAP610, UniFi U6+), un inyector Gigabit sobra al no saturar 1 Gbps.",
+        "Si montas un AP WiFi 6E o WiFi 7 con puerto de 2,5 Gbps (UniFi U7 Pro, TP-Link EAP773) conectado a un router 2.5G, necesitarás un inyector PoE+ 2.5G como el TP-Link TL-POE260S o Ubiquiti UACC-PoE+-2.5G para evitar cuellos de botella."
+      ]
+    },
+    {
+      "id": "cableado-y-reglas-instalacion-limpia",
+      "heading": "Cable de cobre puro vs CCA y distancia máxima de instalación",
+      "level": 2,
+      "paragraphs": [
+        "La suma de cable entre router, inyector y punto de acceso puede alcanzar hasta 100 metros dejando el inyector oculto dentro del cuadro de comunicaciones junto al router.",
+        "Usa siempre cable Cat 5e o Cat 6 de cobre 100% puro (CU) y descarta cables CCA (aluminio bañado en cobre), ya que su resistencia dispara caídas de tensión y reinicios del AP."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el inyector PoE adecuado sin gastar en un switch caro",
+    "paragraphs": [
+      "Si solo vas a instalar uno o dos puntos de acceso o cámaras IP en casa, un inyector individual cuesta menos de un tercio que un switch PoE y no genera ruido ni calor extra en el cuadro.",
+      "Para el 85% de casos, el TP-Link TL-POE160S ofrece la solución más limpia con 30 W, fuente interna y detección automática. Si tu red es Ubiquiti UniFi con modelos U6 Pro o U6-LR, el Ubiquiti U-POE-at mantiene la compatibilidad oficial al mismo precio.",
+      "Elige el TP-Link TL-POE170S de 60 W únicamente si alimentas un switch PoE en cascada o dispositivos PoE++ 802.3bt, y opta por variantes 2.5G si tu punto de acceso ya es WiFi 7 multi-gigabit."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar cualquier router o punto de acceso a un inyector PoE+ sin quemarlo?",
+      "answer": "Sí, si es PoE activo IEEE 802.3af/at/bt como los de esta guía. Comprueban eléctricamente el extremo conectado antes de liberar los 48V; en dispositivos sin soporte PoE solo transmiten datos Ethernet."
+    },
+    {
+      "question": "¿Dónde se coloca el inyector PoE: junto al router o junto al punto de acceso?",
+      "answer": "Lo ideal es colocarlo junto al router donde ya tienes corriente: conectas un cable corto del router al puerto Data In y llevas un único cable Ethernet desde PoE Out hasta el techo."
+    },
+    {
+      "question": "¿Un inyector PoE+ de 30 W sirve para alimentar un equipo que solo pide 802.3af (15 W)?",
+      "answer": "Sí, por completo. El estándar 802.3at es retrocompatible con 802.3af y el dispositivo conectado únicamente consume la potencia que necesita en cada momento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

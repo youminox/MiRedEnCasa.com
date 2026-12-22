@@ -1,0 +1,258 @@
+{
+  "id": 82,
+  "slug": "mejores-sistemas-mesh-backhaul-ethernet-cableado",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "sistemas-mesh",
+  "title": "Mejores sistemas WiFi Mesh con backhaul Ethernet cableado",
+  "metaDescription": "Qué sistemas Mesh incluyen más puertos Gigabit o 2.5G por nodo para aprovechar las tomas RJ45 de tu casa y conseguir velocidad plena en cada piso.",
+  "primaryKeyword": "sistemas mesh backhaul ethernet cableado",
+  "secondaryKeywords": [
+    "sistemas mesh backhaul ethernet cableado amazon",
+    "sistemas mesh backhaul ethernet cableado espana latinoamerica",
+    "tp-link deco x50",
+    "tp-link deco x50-poe"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) en español para sistemas mesh backhaul ethernet cableado con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link Deco X50",
+    "TP-Link Deco X50-PoE",
+    "ASUS ZenWiFi XD5",
+    "TP-Link Deco BE65",
+    "Amazon eero Pro 6E"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 AX3000 / WiFi 7 BE11000",
+    "coverageArea": "Casas 180–550 m² (2-3 pisos)",
+    "portsSpec": "2× a 4× puertos 1G / 2.5G por nodo",
+    "keyAlert": "Con backhaul cableado los sistemas doble banda rinden igual que un tribanda sin perder velocidad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1553,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu casa tiene rosetas RJ45, elegir un sistema Mesh con suficientes puertos Ethernet convierte cada nodo en un punto de acceso a máxima velocidad sin pagar por un tribanda caro. El TP-Link Deco X50 destaca por ofrecer 3 puertos Gigabit por satélite. Para montaje en techo sin enchufe gana el Deco X50-PoE (2.5G), el ASUS ZenWiFi XD5 lidera en funciones gratis sin cuotas y el Deco BE65 domina redes Multi-Gig.",
+  "comparisonTable": {
+    "caption": "Comparativa de sistemas Mesh preparados para backhaul Ethernet",
+    "headers": [
+      "Sistema Mesh",
+      "Estándar WiFi",
+      "Puertos por nodo",
+      "Montaje / Alimentación",
+      "Cuotas",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "TP-Link Deco X50",
+        "WiFi 6 AX3000",
+        "3× Gigabit RJ45",
+        "Mesa / DC",
+        "Básico gratis",
+        "Casas cableadas que necesitan puertos libres"
+      ],
+      [
+        "TP-Link Deco X50-PoE",
+        "WiFi 6 AX3000",
+        "1× 2.5G PoE+ + 1× 1G",
+        "Techo/pared / PoE+ o DC",
+        "Básico gratis",
+        "Techos o pasillos sin enchufe eléctrico"
+      ],
+      [
+        "ASUS ZenWiFi XD5",
+        "WiFi 6 AX3000",
+        "2× Gigabit RJ45",
+        "Mesa/pared / DC",
+        "100% gratis",
+        "Control web avanzado, VLANs y WireGuard"
+      ],
+      [
+        "TP-Link Deco BE65",
+        "WiFi 7 BE11000",
+        "4× 2.5GbE + USB 3.0",
+        "Mesa / DC",
+        "Básico gratis",
+        "Fibra >1 Gbps y NAS 2.5G Multi-Gig"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Deco X50",
+      "badge": "🏆 Mejor para Casa Cableada",
+      "bestFor": "Viviendas con tomas RJ45 que necesitan puertos sobrantes para PC o consola",
+      "wifiStandard": "WiFi 6 AX3000 (160 MHz)",
+      "coverageArea": "Hasta 420 m² (pack 2) / 600 m² (pack 3)",
+      "portsSpec": "3× Gigabit auto-sensibles por nodo",
+      "priceRange": "155–190 € / $165–$205 (pack 2)",
+      "keySpecs": [
+        "3 puertos Gigabit en cada satélite",
+        "Topología en estrella detrás de switch",
+        "Roaming fluido 802.11k/v/r",
+        "Modo Router o Punto de Acceso"
+      ],
+      "pros": [
+        "Tres puertos por nodo evitan switches pequeños en escritorio",
+        "Entrega 900+ Mbps por planta con cable Cat 5e/6",
+        "Permite combinar nodos cableados e inalámbricos"
+      ],
+      "cons": [
+        "HomeShield Pro avanzado requiere suscripción",
+        "Sin puertos 2.5GbE"
+      ],
+      "analysis": "El TP-Link Deco X50 es el sistema Mesh más práctico cuando ya tienes Ethernet en las habitaciones. Mientras rivales directos como el eero 6+ o el ZenWiFi XD5 se quedan en dos puertos por satélite, el Deco X50 monta tres bocas Gigabit auto-adaptativas en cada unidad. Así, en el satélite del despacho entra el cable desde la pared y aún te quedan dos puertos libres para ordenador y consola sin añadir switches externos. Con backhaul Ethernet activo, toda la banda de 5 GHz (160 MHz) queda dedicada a móviles y portátiles, entregando entre 850 y 930 Mbps reales en cualquier planta con roaming 802.11k/v/r.",
+      "queryES": "TP-Link Deco X50 pack 2 pack 3",
+      "queryUS": "TP-Link Deco X50 AX3000 pack"
+    },
+    {
+      "name": "TP-Link Deco X50-PoE",
+      "badge": "🔌 Mejor con PoE y 2.5GbE",
+      "bestFor": "Techos o paredes con cable de red pero sin enchufe eléctrico",
+      "wifiStandard": "WiFi 6 AX3000 (160 MHz)",
+      "coverageArea": "Hasta 420 m² (pack 2) / 600 m² (pack 3)",
+      "portsSpec": "1× 2.5GbE PoE+ + 1× 1GbE por nodo",
+      "priceRange": "190–240 € / $210–$260 (pack 2)",
+      "keySpecs": [
+        "Alimentación PoE+ 802.3at o adaptador DC",
+        "Puerto troncal 2.5GbE Multi-Gig",
+        "Anclajes de techo y pared incluidos",
+        "Compatible con toda la familia Deco"
+      ],
+      "pros": [
+        "Un solo cable Cat 6 lleva datos 2.5G y electricidad",
+        "Evita cables eléctricos colgando en pasillos",
+        "Mezclable con Deco X50 de sobremesa en el salón"
+      ],
+      "cons": [
+        "Solo 2 puertos por unidad",
+        "Exige switch PoE+ o inyector aparte si no usas corriente DC"
+      ],
+      "analysis": "El TP-Link Deco X50-PoE resuelve reformas donde llega cable de red al techo o a la caja superior de la escalera sin toma de corriente cerca. Gracias al estándar PoE+ (802.3at), un único cable Cat 6 desde un switch PoE+ o inyector suministra datos a 2,5 Gbps y energía eléctrica al mismo tiempo. Su chasis tipo plato incluye soportes de techo y pared (además de fuente DC tradicional por si lo apoyas en un mueble). Mantiene el motor radio AX3000 de 160 MHz del X50 normal, añadiendo el puerto 2.5GbE ideal para redes troncales rápidas.",
+      "queryES": "TP-Link Deco X50-PoE pack 2",
+      "queryUS": "TP-Link Deco X50-PoE AX3000"
+    },
+    {
+      "name": "ASUS ZenWiFi XD5",
+      "badge": "🛡️ Sin Cuotas y con VPN",
+      "bestFor": "Usuarios técnicos que exigen AiMesh cableado y WireGuard gratis",
+      "wifiStandard": "WiFi 6 AX3000 (160 MHz)",
+      "coverageArea": "Hasta 370 m² (pack 2) / 510 m² (pack 3)",
+      "portsSpec": "2× Gigabit RJ45 por nodo",
+      "priceRange": "165–205 € / $175–$220 (pack 2)",
+      "keySpecs": [
+        "ASUSWRT con modo Ethernet Backhaul forzado",
+        "AiProtection Classic gratis de por vida",
+        "WireGuard, OpenVPN e IPSec integrados",
+        "Anclaje trasero para pared"
+      ],
+      "pros": [
+        "Cero suscripciones mensuales ni apps capadas",
+        "Permite fijar enlace Ethernet para evitar saltos a WiFi",
+        "Control web completo con VLANs y VPN rápida"
+      ],
+      "cons": [
+        "Solo 2 puertos por cubo (queda 1 libre tras cablear)",
+        "Alcance algo menor que torres grandes"
+      ],
+      "analysis": "Si rechazas pagar cuotas por controles parentales o quieres configurar tu red desde el navegador, el ASUS ZenWiFi XD5 es la alternativa más completa. Integra el firmware ASUSWRT y AiMesh con opción dedicada de 'Modo Backhaul Ethernet', asegurando que los cubos utilicen siempre el cable de pared y jamás bajen a enlace inalámbrico. Ofrece servidor y cliente WireGuard nativo, redes de invitados aisladas y protección AiProtection de Trend Micro gratuita para siempre. Su única limitación frente al Deco X50 es contar con dos puertos Gigabit por nodo, obligando a usar un mini switch si conectas varios equipos cableados en la misma sala.",
+      "queryES": "ASUS ZenWiFi XD5 AX3000 pack",
+      "queryUS": "ASUS ZenWiFi XD5 AX3000 pack"
+    },
+    {
+      "name": "TP-Link Deco BE65",
+      "badge": "🚀 Mejor Multi-Gig 2.5G",
+      "bestFor": "Fibra 2–10 Gbps, switches 2.5GbE y NAS rápido",
+      "wifiStandard": "WiFi 7 BE11000 Tri-banda (320 MHz)",
+      "coverageArea": "Hasta 500 m² (pack 2) / 720 m² (pack 3)",
+      "portsSpec": "4× 2.5GbE RJ45 + 1× USB 3.0 por nodo",
+      "priceRange": "460–540 € / $470–$550 (pack 2)",
+      "keySpecs": [
+        "Cuatro bocas 2,5 Gbps en cada unidad",
+        "Banda 6 GHz de 320 MHz y WiFi 7 MLO",
+        "Más de 2 Gbps inalámbricos en clientes WiFi 7",
+        "Puerto USB 3.0 en cada satélite"
+      ],
+      "pros": [
+        "Cuatro puertos 2.5GbE por nodo sin cuellos de botella",
+        "Combina backhaul Ethernet 2.5G y WiFi 7 si falta toma",
+        "Preparado para fibras Multi-Gig y servidores locales"
+      ],
+      "cons": [
+        "Inversión alta para fibras de 300–600 Mbps",
+        "Unidades voluminosas en mesa"
+      ],
+      "analysis": "En hogares con fibra superior a 1 Gbps o copias pesadas hacia un NAS, los puertos Gigabit limitan todo el sistema. El TP-Link Deco BE65 resuelve ese techo integrando cuatro puertos 2.5GbE y un USB 3.0 en cada satélite. Al cablear los nodos mediante Cat 6 y un switch 2.5G, dispones de un troncal de 2.500 Mbps entre plantas y tres puertos Multi-Gig libres en cada habitación para estaciones de trabajo o consolas. Suma banda de 6 GHz a 320 MHz y operación multienlace (MLO) WiFi 7, superando los 2 Gbps reales por aire en portátiles compatibles.",
+      "queryES": "TP-Link Deco BE65 WiFi 7 pack 2",
+      "queryUS": "TP-Link Deco BE65 WiFi 7 pack 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-backhaul-ethernet-cambia-todo",
+      "heading": "Por qué el backhaul Ethernet hace innecesario gastar en un Mesh tribanda",
+      "level": 2,
+      "paragraphs": [
+        "En enlaces inalámbricos entre pisos, cada salto consume parte de la banda compartida salvo que pagues kits tribanda muy costosos. Aun así, dos forjados de hormigón siguen degradando la señal entre nodos.",
+        "Al unir los satélites por cable Cat 5e o Cat 6, el tráfico troncal viaja a 1 o 2,5 Gbps sin interferencias ni latencia añadida. Así, un kit WiFi 6 doble banda como el Deco X50 o ZenWiFi XD5 rinde al 100 % en la última planta."
+      ]
+    },
+    {
+      "id": "topologias-correctas-switch-y-pau",
+      "heading": "Cómo cablear el Mesh sin errores: en estrella con switch vs en cadena",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas con registro PAU donde convergen los cables de cada cuarto, conectar allí en paralelo tanto el nodo maestro como los satélites estando el Mesh en modo Router suele causar bucles o desconexiones.",
+        "Si el Mesh hace de router (con la operadora en Bridge), el cable debe entrar primero al nodo Mesh principal y salir hacia el switch que reparte a los satélites. Si mantienes el router de la operadora y pones el Mesh en modo Punto de Acceso (AP), sí puedes colgar todos los nodos del mismo switch."
+      ],
+      "callout": {
+        "label": "Advertencia PAU",
+        "text": "Evita switches antiguos de 100 Mbps o incompatibles con tramas IEEE 1905.1; usa siempre switches Gigabit o 2.5G modernos."
+      }
+    },
+    {
+      "id": "numero-puertos-y-switches-complementarios",
+      "heading": "Cuántos puertos Ethernet necesitas realmente por satélite",
+      "level": 2,
+      "paragraphs": [
+        "Descuenta siempre una toma RJ45 para el cable que entra desde la pared. Un nodo de dos puertos (como el ZenWiFi XD5) deja solo una boca libre para PC o televisor.",
+        "Contar con tres puertos en el Deco X50 o cuatro 2.5G en el Deco BE65 evita colocar regletas y mini switches adicionales en dormitorios y escritorios."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu sistema Mesh cableado ideal",
+    "paragraphs": [
+      "Revisa primero tu cableado en pared y tu tarifa de fibra. Con cable Cat 5e o Cat 6 en buen estado y fibra de hasta 1 Gbps, un kit WiFi 6 AX3000 de 160 MHz entrega el máximo de tu conexión en toda la casa sin gastar de más en WiFi 7.",
+      "Para la mayoría de viviendas cableadas, el TP-Link Deco X50 ofrece la mejor combinación gracias a sus tres puertos Gigabit por unidad y modo Punto de Acceso sencillo. Quienes prefieran gestión web profunda, WireGuard y cero suscripciones tienen en el ASUS ZenWiFi XD5 su mejor aliado.",
+      "En pasillos o techos sin enchufe cercano apuesta por el Deco X50-PoE con un switch PoE+, y reserva el TP-Link Deco BE65 si contratas fibra de 2 a 10 Gbps o trabajas en red local con NAS Multi-Gig."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo cablear unos nodos Mesh y dejar otro conectado por WiFi?",
+      "answer": "Sí. Tanto TP-Link Deco como ASUS AiMesh admiten backhaul mixto sin configuraciones complicadas. Puedes conectar por Ethernet los nodos de plantas principales y enlazar inalámbricamente un satélite extra en una buhardilla o terraza sin toma de red."
+    },
+    {
+      "question": "¿Hay que activar algo especial para que funcione el backhaul Ethernet?",
+      "answer": "En TP-Link Deco se conmuta automáticamente al enchufar el cable Ethernet entre nodos. En ASUS AiMesh también es automático, aunque conviene entrar en la web de configuración y activar 'Modo Backhaul Ethernet' para fijarlo permanentemente."
+    },
+    {
+      "question": "¿Sirven cables Cat 5e antiguos en las paredes para backhaul Gigabit?",
+      "answer": "Un cable Cat 5e de cobre puro bien crimpado soporta 1 Gbps sin problemas e incluso 2,5 Gbps en distancias domésticas cortas. Solo fallan cables defectuosos, mal terminados en la roseta o cables baratos de aluminio CCA."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-wifi-mesh-casa-dos-tres-plantas",
+    "amazon-eero-6-plus-vs-tp-link-deco-x50",
+    "tp-link-deco-x50-analisis-opiniones",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

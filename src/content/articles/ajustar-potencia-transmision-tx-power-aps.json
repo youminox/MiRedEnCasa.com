@@ -1,0 +1,154 @@
+{
+  "id": 188,
+  "slug": "ajustar-potencia-transmision-tx-power-aps",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Cómo ajustar la potencia Tx Power en varios APs para roaming fino",
+  "metaDescription": "Por qué dejar todos los puntos de acceso al máximo (Auto/Alta) arruina el roaming y cómo equilibrar 2.4 GHz (Baja) y 5 GHz (Media) en viviendas.",
+  "primaryKeyword": "ajustar potencia tx power puntos acceso",
+  "secondaryKeywords": [
+    "ajustar potencia tx power puntos acceso amazon",
+    "ajustar potencia tx power puntos acceso espana latinoamerica",
+    "ubiquiti unifi u6 pro",
+    "tp-link omada eap650"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver ajustar potencia tx power puntos acceso paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Ubiquiti UniFi U6 Pro",
+    "TP-Link Omada EAP650"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Ajuste Tx Power / Roaming 802.11k/v",
+    "coverageArea": "Viviendas con 2+ puntos de acceso",
+    "portsSpec": "2.4 GHz Baja / 5 GHz Media-Alta",
+    "keyAlert": "Nunca dejes 2.4 GHz al máximo o tu móvil no cambiará de AP."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1235,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar la potencia Tx Power en varios puntos de acceso y lograr un roaming suave, nunca dejes las radios en «Auto» o «Alta», ya que ambas bandas gritan demasiado y provocan que el móvil se quede pegado a un AP lejano (sticky client). Configura la banda de 2.4 GHz en potencia «Baja» (alrededor de 10–13 dBm EIRP) y la banda de 5 GHz en «Media» (16–19 dBm) para que las celdas se solapen apenas un 15–20 % y el teléfono salte de forma natural alrededor de -67 dBm.",
+  "sections": [
+    {
+      "id": "por-que-potencia-maxima-arruina-el-roaming-domestico",
+      "heading": "Por qué dejar los puntos de acceso al máximo estropea el roaming",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más extendidos al instalar dos o tres puntos de acceso PoE como el Ubiquiti UniFi U6 Pro o el TP-Link Omada EAP650 es pensar que más potencia equivale a mejor WiFi. En realidad ocurre lo contrario: el enlace inalámbrico es bidireccional, y tu teléfono móvil transmite con apenas 14–18 dBm de potencia fija para ahorrar batería.",
+        "Si un punto de acceso emite a 23–26 dBm en modo «High» o «Auto» (que suele equivaler al máximo), tu móvil oirá sus tramas desde dos plantas más abajo con una señal engañosa de -74 dBm y no buscará un AP cercano. El resultado es el efecto «cliente pegajoso»: ves dos rayas de WiFi en pantalla, pero la voz de tu móvil no logra regresar con claridad hasta el AP lejano y las videollamadas se congelan."
+      ],
+      "callout": {
+        "label": "Quién decide el cambio de punto de acceso",
+        "text": "El roaming no lo ordena el router: lo decide el propio teléfono o portátil (especialmente iOS y Android) cuando la señal actual cae por debajo de su umbral de disparo (-67 a -70 dBm)."
+      }
+    },
+    {
+      "id": "valores-recomendados-de-tx-power-en-24-y-5-ghz",
+      "heading": "Valores recomendados de Tx Power para equilibrar 2.4 GHz y 5 GHz",
+      "level": 2,
+      "paragraphs": [
+        "Como la banda de 2.4 GHz atraviesa tabiques y forjados de hormigón con mucha menos pérdida que la de 5 GHz, poner la misma potencia en ambas frecuencias genera una célula gigante de 2.4 GHz y una célula mucho más pequeña en 5 GHz. Por eso los dispositivos caen a 2.4 GHz demasiado pronto o se aferran a un AP lejano.",
+        "La regla profesional consiste en mantener entre 6 y 7 dB menos de potencia en 2.4 GHz que en 5 GHz para igualar el radio físico de cobertura de ambos puntos de acceso."
+      ],
+      "table": {
+        "caption": "Configuración base de potencia Tx Power recomendada por tamaño de vivienda",
+        "headers": [
+          "Escenario de vivienda",
+          "Tx Power 2.4 GHz",
+          "Tx Power 5 GHz",
+          "Solapamiento objetivo en frontera"
+        ],
+        "rows": [
+          [
+            "Piso 90–140 m² (2 APs en extremos)",
+            "Baja (9–12 dBm)",
+            "Media (15–17 dBm)",
+            "-65 a -68 dBm de solapamiento suave"
+          ],
+          [
+            "Chalet 2–3 plantas (1 AP por planta)",
+            "Baja (10–13 dBm)",
+            "Media / Custom (16–18 dBm)",
+            "Cambia al subir o bajar de escalera"
+          ],
+          [
+            "Casa amplia tabiques gruesos (ladrillo/piedra)",
+            "Media-Baja (13–15 dBm)",
+            "Media-Alta (18–20 dBm)",
+            "Compensa mayor atenuación del muro"
+          ],
+          [
+            "AP aislado cubriendo jardín exterior",
+            "Media (14–16 dBm)",
+            "Alta (20–23 dBm según país)",
+            "Sin otro AP compitiendo en el exterior"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-ajustar-tx-power-y-canales-en-unifi-y-omada",
+      "heading": "Cómo configurarlo paso a paso en UniFi, Omada y otros APs",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar potencias, asegúrate de que cada punto de acceso emite en canales que no se pisen entre sí. En 2.4 GHz usa siempre 20 MHz alternando los canales 1, 6 y 11; en 5 GHz usa 80 MHz en bloques distintos (por ejemplo canal 36 en la planta baja y canal 52 o 100 en la superior si tu entorno no tiene interferencia radar).",
+        "Después entra al controlador de red (UniFi Network para el Ubiquiti UniFi U6 Pro o Omada SDN para el TP-Link Omada EAP650) y aplica el ajuste radio por radio."
+      ],
+      "bullets": [
+        "En UniFi Network: entra en Devices > selecciona tu AP > Settings > Radios. Cambia «Transmit Power» de Auto a «Low» en 2.4 GHz y a «Medium» en 5 GHz (o selecciona «Custom» para afinar dBm exactos).",
+        "En TP-Link Omada: ve a Devices > AP > Config > Radios. Desactiva Auto y fija Tx Power en «Low» para 2.4 GHz y «Medium» para 5 GHz, manteniendo habilitado «802.11k/v» en el SSID.",
+        "Comprueba en qué unidades mide tu controlador: algunos firmwares muestran potencia de radio base (Tx Power sin antena) y otros potencia radiada total (EIRP incluyendo la ganancia de 3–5 dBi de la antena)."
+      ]
+    },
+    {
+      "id": "como-medir-el-solapamiento-en-casa-con-el-movil",
+      "heading": "Cómo comprobar el solapamiento caminando por la vivienda",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un analizador profesional de varios miles de euros para validar si has dejado la potencia correcta. Basta con instalar en un portátil o teléfono Android una herramienta como WiFiman (gratuita de Ubiquiti) o WiFi Analyzer, caminar lentamente entre dos puntos de acceso y observar el nivel en dBm mientras haces un ping continuo al router.",
+        "En el punto exacto donde estás a mitad de camino entre el AP del salón y el AP del dormitorio, deberías recibir ambos puntos de acceso alrededor de -65 a -68 dBm en 5 GHz. Si en esa zona de transición el AP lejano todavía marca -55 dBm, baja un escalón más su potencia; si cae por debajo de -74 dBm antes de ver al segundo AP, súbela 2 dBm."
+      ],
+      "callout": {
+        "label": "Cuidado con el Min RSSI agresivo",
+        "text": "Evita fijar cortes forzosos (Minimum RSSI) por debajo de -75 dBm salvo en casos extremos. Si echas al cliente a la fuerza cuando no tiene otro AP listo, sufrirá cortes de 2 a 3 segundos en llamadas WhatsApp o Teams."
+      }
+    },
+    {
+      "id": "errores-tipicos-al-combinar-tx-power-con-band-steering",
+      "heading": "Errores comunes con Band Steering y muros de ladrillo o pladur",
+      "level": 2,
+      "paragraphs": [
+        "Muchos administradores domésticos activan «Band Steering» agresivo junto con potencia de 2.4 GHz al máximo. El resultado es paradójico: la señal 2.4 GHz llega con -52 dBm al otro extremo de la casa, mientras el AP intenta rechazar conexiones en 2.4 GHz para empujar al móvil a una banda de 5 GHz que apenas llega a -78 dBm.",
+        "Si equilibras primero las potencias dejando 2.4 GHz en Baja y 5 GHz en Media, casi no necesitarás trucos agresivos de Band Steering. Tanto en viviendas españolas de ladrillo doble como en construcciones latinoamericanas de bloque o concreto armado, medir después de bajar la potencia de 2.4 GHz suele revelar una mejora inmediata en la suavidad con la que iPhone y Android saltan de planta sin perder paquetes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no sirve dejar la potencia de los APs en Auto?",
+      "answer": "En la gran mayoría de puntos de acceso domésticos y semi-profesionales, la opción «Auto» equivale casi siempre a emitir a máxima potencia todo el tiempo o hacer pequeños ajustes poco coordinados sin conocer la arquitectura de la casa. Ajustar 2.4 GHz en Baja y 5 GHz en Media de forma manual da resultados infinitamente más predecibles."
+    },
+    {
+      "question": "¿Cuántos dBm son exactamente Baja, Media y Alta en un AP?",
+      "answer": "Depende del fabricante y la normativa regional (ETSI en Europa limita la potencia EIRP total más estrictamente que la FCC en América). De forma orientativa, «Low» suele rondar entre 6 y 12 dBm de radio, «Medium» entre 14 y 17 dBm, y «High» entre 20 y 24 dBm más la ganancia de la antena interna."
+    },
+    {
+      "question": "¿Necesito activar 802.11r (Fast Roaming) junto al ajuste de Tx Power?",
+      "answer": "En redes domésticas con contraseña WPA2/WPA3-Personal, activar 802.11k y 802.11v ayuda mucho al teléfono a descubrir rápido el siguiente AP sin apenas incompatibilidades. En cambio, 802.11r solo marca una gran diferencia en redes empresariales con servidor RADIUS y puede causar desconexiones en algunos sensores IoT antiguos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

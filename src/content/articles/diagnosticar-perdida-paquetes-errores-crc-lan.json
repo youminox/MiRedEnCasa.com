@@ -1,0 +1,159 @@
+{
+  "id": 301,
+  "slug": "diagnosticar-perdida-paquetes-errores-crc-lan",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "switches-red-local",
+  "title": "Cómo detectar errores CRC y cables defectuosos en tu red local",
+  "metaDescription": "Usa las estadísticas de puerto de un switch Smart o comandos de Windows/Linux para descubrir un conector flojo que arruina tus partidas y copias de red.",
+  "primaryKeyword": "errores crc perdida paquetes red local",
+  "secondaryKeywords": [
+    "errores crc perdida paquetes red local amazon",
+    "errores crc perdida paquetes red local espana latinoamerica",
+    "tp-link tl-sg108e",
+    "noyafa nf-8209"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver errores crc perdida paquetes red local paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG108E",
+    "Noyafa NF-8209"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Diagnóstico Capa 1/2 Ethernet",
+    "coverageArea": "Redes LAN cableadas domésticas",
+    "portsSpec": "Contadores Rx/Tx y CRC por puerto",
+    "keyAlert": "Un error CRC en cableado sano debe ser siempre cero."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1228,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los errores CRC (Cyclic Redundancy Check) y la pérdida intermitente de paquetes en una red local cableada indican casi siempre un problema físico: un conector RJ45 mal crimpado, una pestaña rota que deja el cable flojo, un cable CCA de aluminio bañado en cobre o interferencia electromagnética junto a cables eléctricos. Puedes localizarlos en minutos revisando los contadores de puerto en un switch gestionable básico como el TP-Link TL-SG108E, consultando las estadísticas del sistema operativo y midiendo el tendido con un comprobador como el Noyafa NF-8209.",
+  "sections": [
+    {
+      "id": "que-son-los-errores-crc-y-como-afectan-a-tu-conexion",
+      "heading": "Qué es un error CRC y por qué provoca tirones aunque el test de velocidad dé 1 Gbps",
+      "level": 2,
+      "paragraphs": [
+        "Cada trama Ethernet incluye una suma de comprobación llamada FCS/CRC al final. Cuando la tarjeta de red o el switch recibe la trama, recalcula ese valor; si algún bit llegó corrupto por ruido o mal contacto, descarta la trama y suma un error CRC en el contador.",
+        "Lo engañoso es que un test de velocidad puede marcar 940 Mbps mientras notas tirones en juegos, cortes en videollamadas o copias lentas al NAS. Esto pasa porque TCP retransmite los paquetes perdidos ocultando la pérdida, pero disparando el jitter en aplicaciones en tiempo real."
+      ],
+      "callout": {
+        "label": "Regla de oro en enlaces Ethernet",
+        "text": "En un enlace cableado doméstico sano a 1 Gbps o 2,5 Gbps, el contador de errores CRC/FCS y paquetes RxBad debe permanecer en 0 incluso tras transferir cientos de gigabytes."
+      }
+    },
+    {
+      "id": "leer-estadisticas-puerto-switch-smart-tp-link-tl-sg108e",
+      "heading": "Cómo localizar el puerto culpable desde un switch Smart",
+      "level": 2,
+      "paragraphs": [
+        "Los switches no gestionables básicos no guardan métricas visibles, de modo que nunca sabes qué tramo de cable está perdiendo tramas. En cambio, un switch Easy Smart económico como el TP-Link TL-SG108E registra por separado los paquetes válidos y los erróneos en cada uno de sus ocho puertos Gigabit.",
+        "Entrando en la interfaz web del TP-Link TL-SG108E en el apartado Monitoring > Port Statistics, puedes dejar el contador en marcha mientras copias un archivo grande o juegas durante quince minutos y ver al instante qué boca acumula errores."
+      ],
+      "table": {
+        "caption": "Interpretación rápida de contadores en un switch gestionable o tarjeta de red",
+        "headers": [
+          "Métrica / Contador",
+          "Qué indica exactamente",
+          "Causa habitual en casa",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "RxBadPkt / FCS-CRC Errors",
+            "Tramas recibidas con datos corruptos en el puerto",
+            "Conector RJ45 flojo, cable CCA barato o tirada paralela a cables de 230 V",
+            "Cambiar latiguillo o recrimpar el extremo conectado a ese puerto"
+          ],
+          [
+            "TxDrop / RxDrop",
+            "Paquetes descartados por saturación de búfer",
+            "Micro-ráfagas de tráfico o salto de velocidad 1G hacia dispositivo a 100M",
+            "Activar Flow Control o revisar si un enlace negoció a 100 Mbps"
+          ],
+          [
+            "Link Down / Flap",
+            "Caídas y renegociaciones breves del enlace físico",
+            "Pestaña del RJ45 rota, falso contacto en roseta o Energy Efficient Ethernet agresivo",
+            "Sustituir conector dañado y desactivar EEE en el adaptador"
+          ],
+          [
+            "Negotiated 100M Full",
+            "El cable Gigabit bajó automáticamente a 100 Mbps",
+            "Uno de los pares azul o marrón (pines 4, 5, 7 u 8) está cortado o mal pinchado",
+            "Comprobar continuidad de los 8 hilos y re-terminar roseta Keystone"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "comandos-windows-linux-comprobar-perdida-paquetes-lan",
+      "heading": "Comandos en Windows y Linux para verificar errores sin comprar hardware",
+      "level": 2,
+      "paragraphs": [
+        "Si todavía no tienes un switch gestionable, puedes inspeccionar los contadores internos de tu propio ordenador y realizar pruebas de ping local hacia la puerta de enlace para aislar si el problema vive en el cableado de casa o en el proveedor de internet.",
+        "Un ping continuo hacia la IP de tu router (normalmente 192.168.1.1) debe responder siempre por debajo de 1 ms por cable y con 0 % de pérdida. Si ves picos de 15 ms o paquetes perdidos dentro de tu propia casa, el fallo está en tu red local."
+      ],
+      "bullets": [
+        "En Windows (PowerShell como administrador): ejecuta Get-NetAdapterStatistics para ver los campos ReceivedPacketErrors y OutboundPacketErrors en tiempo real.",
+        "En Windows (Símbolo del sistema): lanza netstat -e para revisar la línea de «Errores» y «Descartados» en recepción y transmisión, junto con ping -n 200 192.168.1.1 para detectar microcortes locales.",
+        "En Linux o macOS: ejecuta ip -s link show eth0 (o netstat -i) y revisa las columnas RX errors, dropped y frame; cualquier incremento progresivo señala un problema de capa física."
+      ]
+    },
+    {
+      "id": "pruebas-fisicas-comprobador-cables-noyafa-nf-8209",
+      "heading": "Diagnóstico físico del cableado empotrado con un tester de red",
+      "level": 2,
+      "paragraphs": [
+        "Un comprobador elemental de luces LED solo confirma si la corriente continua atraviesa los ocho hilos, pero no detecta pares divididos (split pairs), atenuación por cable CCA ni la distancia exacta donde un tornillo o doblez dañó el cable dentro de la pared.",
+        "Para instalaciones con tomas empotradas o tiradas largas de más de 15 metros, una herramienta como el Noyafa NF-8209 resulta determinante: además del mapeo de hilos, mide la longitud de cada par mediante reflectometría (TDR) y detecta dónde existe un corte o cortocircuito en metros."
+      ],
+      "bullets": [
+        "Ejecuta primero el test de mapa de cables (Wiremap) entre la roseta de la habitación y el cuadro PAU para confirmar orden 1-a-1 sin pares cruzados.",
+        "Lanza la medición de longitud: si tres pares marcan 18 metros y el cuarto par marca 6 metros, sabes al centímetro en qué punto de la pared o canaleta está partido el conductor.",
+        "Comprueba la función de parpadeo de puerto (Port Flash) del Noyafa NF-8209 para identificar sin dudas a qué boca del switch llega cada latiguillo del armario."
+      ]
+    },
+    {
+      "id": "causas-ocultas-como-corregirlas-definitivamente",
+      "heading": "Causas ocultas más frecuentes y cómo solucionarlas de raíz",
+      "level": 2,
+      "paragraphs": [
+        "Muchas incidencias intermitentes no vienen del cable de la pared, sino del latiguillo barato que une la roseta con el PC. Doblar un cable rígido detrás del escritorio o pisarlo con la silla fractura los hilos provocando errores CRC al moverlo.",
+        "Conviene revisar también la calidad del conductor: los cables CCA (aluminio bañado en cobre) sufren alta resistencia y fallos de crimpado. Cambiar latiguillos dudosos por cables 100 % cobre puro Cat 6 y re-terminar las rosetas Keystone devuelve los errores a cero."
+      ],
+      "callout": {
+        "label": "Prueba rápida de intercambio",
+        "text": "Antes de abrir cajas de registro, cambia el puerto del switch donde enchufas el PC y sustituye los dos latiguillos exteriores por otros nuevos. Si los errores desaparecen, acabas de ahorrarte horas de búsqueda."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos errores CRC se consideran normales en una red local doméstica?",
+      "answer": "En condiciones normales el valor aceptable es cero. Un único error aislado tras desenchufar y volver a conectar un cable es irrelevante, pero si el contador de errores CRC/FCS sube de forma constante mientras navegas o transfieres archivos, existe un defecto físico en el cable, el conector RJ45, la roseta o la propia tarjeta de red."
+    },
+    {
+      "question": "¿Puede un switch no gestionable causar errores CRC si no tiene estadísticas?",
+      "answer": "Sí puede sufrirlos o recibir tramas corruptas de un cable defectuoso, aunque al no tener interfaz de gestión ni contadores visibles no te enterarás por su panel. Un switch Easy Smart como el TP-Link TL-SG108E no añade errores por sí mismo, sino que te permite auditar cada puerto para ver exactamente en qué cable se producen."
+    },
+    {
+      "question": "¿Qué diferencia hay entre pérdida de paquetes en la LAN y en el ISP?",
+      "answer": "Si haces ping a la IP local de tu router (por ejemplo 192.168.1.1) y pierdes paquetes o ves picos de latencia altos estando conectado por cable, el fallo está dentro de tu casa (cable, switch o tarjeta de red). Si el ping al router es estable a menos de 1 ms sin pérdidas, pero fallan los saltos hacia servidores externos, el problema viene de la operadora."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

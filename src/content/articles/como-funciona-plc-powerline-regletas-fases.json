@@ -1,0 +1,161 @@
+{
+  "id": 33,
+  "slug": "como-funciona-plc-powerline-regletas-fases",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "Cómo funciona un PLC y por qué falla en regletas o fases distintas",
+  "metaDescription": "Todo sobre la física eléctrica de los PLC: cómo afectan los diferenciales, circuitos separados, instalaciones trifásicas y regletas con filtro.",
+  "primaryKeyword": "como funciona plc powerline regletas fases",
+  "secondaryKeywords": [
+    "como funciona plc powerline regletas fases amazon",
+    "como funciona plc powerline regletas fases espana latinoamerica",
+    "tp-link tl-wpa8631p",
+    "tp-link tl-pa7017p"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver como funciona plc powerline regletas fases paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-WPA8631P",
+    "TP-Link TL-PA7017P"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "HomePlug AV2 / G.hn",
+    "coverageArea": "Hasta 300 m de cableado eléctrico",
+    "portsSpec": "1–3× Gigabit Ethernet + Passthrough",
+    "keyAlert": "Nunca conectes un PLC tras una regleta con filtro de sobretensión."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1054,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un adaptador PLC (Power Line Communications) inyecta señales de datos de alta frecuencia (2 a 86 MHz) sobre los cables de cobre que transportan corriente alterna de 50 o 60 Hz. Cuando conectas un PLC a una regleta con filtro antiparasitario o entre enchufes de fases distintas, esos elementos atenúan drásticamente las altas frecuencias, provocando caídas de velocidad superiores al 70 % o pérdida total de sincronización.",
+  "sections": [
+    {
+      "id": "fisica-modulacion-ofdm-cableado",
+      "heading": "Física del PLC: cómo viajan los datos por los cables de corriente",
+      "level": 2,
+      "paragraphs": [
+        "La red eléctrica doméstica transporta energía a baja frecuencia: 50 Hz en España y Europa, o 60 Hz en gran parte de Latinoamérica. Un adaptador Powerline aprovecha esa separación espectral para superponer una portadora de radiofrecuencia modulada mediante OFDM entre los 2 MHz y los 86 MHz en estándares como HomePlug AV2 MIMO.",
+        "Mientras los electrodomésticos leen la onda de 50/60 Hz, los chips del PLC filtran esa corriente y decodifican solo los pulsos de datos. Los modelos básicos SISO, como el TP-Link TL-PA7017P, transmiten únicamente entre fase y neutro. En cambio, los kits MIMO 2×2 como el TP-Link TL-WPA8631P utilizan también el conductor de tierra para crear un segundo canal simultáneo y duplicar el caudal efectivo."
+      ],
+      "callout": {
+        "label": "Dato de cableado",
+        "text": "Si tu vivienda carece de toma de tierra en el enchufe destino, un PLC MIMO funcionará en modo SISO sobre fase y neutro, perdiendo hasta la mitad de su caudal máximo."
+      }
+    },
+    {
+      "id": "por-que-regletas-filtros-matan-senal",
+      "heading": "Por qué una regleta con filtro destruye la velocidad de un PLC",
+      "level": 2,
+      "paragraphs": [
+        "El peor enemigo de cualquier enlace Powerline es la regleta con protección contra sobretensiones o filtro EMI/RFI. Estas bases incorporan varistores, condensadores en paralelo y ferritas diseñados para derivar o amortiguar cualquier señal de alta frecuencia, porque la regleta interpreta esas frecuencias como ruido eléctrico dañino.",
+        "Para un PLC, la señal de datos de 2 a 86 MHz equivale exactamente a ese ruido. Al cruzar un filtro EMI o un SAI (UPS), la atenuación supera los 30–40 dB, hundiendo un enlace de 400 Mbps hasta 15 Mbps o rompiendo el emparejamiento. Por ello conviene usar adaptadores con enchufe integrado (Passthrough) como el TP-Link TL-WPA8631P: el PLC va directo a la pared y la regleta se enchufa en su frontal filtrado."
+      ],
+      "bullets": [
+        "Regletas simples sin varistores ni piloto luminoso: degradan un 15–25 %, aceptables solo en pruebas.",
+        "Regletas con filtro EMI o antipicos: atenúan un 60–95 % y rompen el enlace.",
+        "Cargadores USB-C baratos y fuentes conmutadas: inyectan ruido de banda ancha si no hay filtro Passthrough."
+      ]
+    },
+    {
+      "id": "cuadro-electrico-diferenciales-magnetotermicos",
+      "heading": "Qué ocurre en el cuadro eléctrico: diferenciales y magnetotérmicos",
+      "level": 2,
+      "paragraphs": [
+        "En una vivienda monofásica, el cuadro eléctrico divide la casa en circuitos independientes protegidos por interruptores magnetotérmicos (PIA): tomas generales, iluminación, cocina o climatización. Todos convergen en el embarrado tras el interruptor diferencial general.",
+        "Cuando el emisor está en el salón y el receptor en otro magnetotérmico, la señal sube al cuadro, cruza la bobina inductiva del primer PIA, salta por el embarrado y baja por el segundo PIA. Cada bobina introduce impedancia a las altas frecuencias, reduciendo la velocidad entre un 20 % y un 40 %. Cruzar un diferencial adicional añade aún más pérdida."
+      ],
+      "table": {
+        "caption": "Impacto eléctrico real según topología del cableado",
+        "headers": [
+          "Escenario eléctrico",
+          "Atenuación",
+          "Velocidad real (AV1000/1300)",
+          "Viabilidad"
+        ],
+        "rows": [
+          [
+            "Mismo circuito (mismo PIA, toma pared)",
+            "5 – 15 dB",
+            "220 – 420 Mbps",
+            "Excelente"
+          ],
+          [
+            "Distinto PIA, mismo diferencial monofásico",
+            "15 – 30 dB",
+            "100 – 240 Mbps",
+            "Buena para 4K y teletrabajo"
+          ],
+          [
+            "Distinto diferencial o subcuadro",
+            "30 – 45 dB",
+            "35 – 95 Mbps",
+            "Aceptable con MIMO Passthrough"
+          ],
+          [
+            "Regleta con filtro EMI intercalada",
+            "35 – 55 dB",
+            "0 – 30 Mbps",
+            "No viable; usar pared"
+          ],
+          [
+            "Fases distintas en trifásica",
+            "> 50 dB",
+            "0 – 15 Mbps",
+            "Requiere acoplador de fase"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "instalaciones-trifasicas-soluciones-diafonia",
+      "heading": "Fases distintas en casas grandes y chalets trifásicos",
+      "level": 2,
+      "paragraphs": [
+        "En chalets amplios, naves o viviendas con bomba de calor suele haber acometida trifásica (fases L1, L2 y L3 más neutro común). Muchas veces la planta baja cuelga de L1 y la superior de L2. Al no existir continuidad metálica directa entre L1 y L2 en el cuadro, el PLC carece de circuito directo.",
+        "Si ocasionalmente sincronizan a 10–15 Mbps es por diafonía capacitiva entre cables paralelos dentro del tubo corrugado, pero la conexión caerá al encender electrodomésticos potentes. En trifásica solo caben dos soluciones reales: instalar un acoplador de fase capacitivo en carril DIN o mover ambos enchufes a la misma fase."
+      ]
+    },
+    {
+      "id": "como-diagnosticar-y-optimizar-tu-red-plc",
+      "heading": "Cómo diagnosticar tu instalación antes de comprar o descartar un PLC",
+      "level": 2,
+      "paragraphs": [
+        "Haz una prueba rápida de contraste: conecta emisor y receptor en tomas de pared limpias de la misma habitación y mide por cable Ethernet. Después lleva el receptor a la estancia destino y lee la tasa PHY con la app oficial (como tpPLC).",
+        "Si cae por debajo de 100 Mbps, prueba otra toma de esa habitación o desconecta temporalmente regletas y reguladores LED (dimmers) ruidosos. Si tras probar en pared limpia el cuadro trifásico bloquea la señal, conviene pasar cable Cat 6 o usar WiFi Mesh tribanda."
+      ],
+      "bullets": [
+        "Enchufa ambos PLC siempre directos a la pared, nunca en regletas protegidas.",
+        "Elige modelos Passthrough para aislar el ruido de ordenadores y televisores.",
+        "Verifica en el cuadro eléctrico si las estancias comparten diferencial y fase."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona un PLC entre dos plantas si hay cuadros eléctricos separados?",
+      "answer": "Sí funciona siempre que ambos subcuadros dependan de la misma fase eléctrica y compartan contador. Sin embargo, cruzar un subcuadro adicional añade magnetotérmicos y diferenciales en serie, reduciendo la velocidad efectiva entre un 30 % y un 50 %. En casas de varias plantas conviene usar kits MIMO como el TP-Link TL-WPA8631P."
+    },
+    {
+      "question": "¿Puedo conectar un PLC en un ladrón triple simple sin interruptor?",
+      "answer": "Sincronizará en un ladrón básico sin varistores ni filtros, pero perderás señal por contactos flojos y sufrirás ruido eléctrico si compartes la toma con televisores o fuentes de portátil. Para mantener latencia baja y velocidad estable, enchufa el PLC siempre directo a la toma de pared."
+    },
+    {
+      "question": "¿Cómo sé si mi casa tiene instalación monofásica o trifásica?",
+      "answer": "Abre la tapa de tu cuadro eléctrico y mira el Interruptor General Automático (IGA) o el diferencial principal. Si ocupa dos módulos de ancho (etiquetado 2P o 1P+N), tu vivienda es monofásica. Si ocupa cuatro módulos (4P o 3P+N), es trifásica y habrá enchufes en fases distintas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "wifi-mesh-vs-repetidor-vs-plc-powerline",
+    "por-que-repetidor-wifi-reduce-velocidad-mitad",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

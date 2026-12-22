@@ -1,0 +1,252 @@
+{
+  "id": 292,
+  "slug": "tp-link-omada-er605-analisis-router-vpn",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "puntos-acceso-poe",
+  "title": "TP-Link Omada ER605: análisis del router VPN Multi-WAN",
+  "metaDescription": "Análisis del router profesional compacto ER605: balanceo de carga entre dos operadoras, VLANs, VPN IPSec/OpenVPN/WireGuard y precio imbatible.",
+  "primaryKeyword": "tp-link omada er605 analisis",
+  "secondaryKeywords": [
+    "tp-link omada er605 analisis amazon",
+    "tp-link omada er605 analisis espana latinoamerica",
+    "tp-link omada er605",
+    "ubiquiti cloud gateway ultra"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para tp-link omada er605 analisis con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link Omada ER605",
+    "Ubiquiti Cloud Gateway Ultra",
+    "TP-Link Omada ER707-M2"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Router cableado sin WiFi (Omada SDN)",
+    "coverageArea": "Tráfico Gigabit + hasta 4 WAN",
+    "portsSpec": "5× Gigabit RJ45 + 1× USB 2.0 (v2)",
+    "keyAlert": "Sin WiFi ni salidas PoE: requiere puntos de acceso y switch PoE aparte"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1441,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TP-Link Omada ER605 (versión v2) es el router cableado más económico y fiable para montar una red doméstica profesional con Multi-WAN, VLANs 802.1Q y VPN WireGuard, OpenVPN e IPsec. Por unos 60 € permite combinar dos líneas de internet para respaldo y segmentar equipos IoT, aunque su CPU limita el rendimiento VPN intensivo frente a modelos Multi-Gigabit como el ER707-M2.",
+  "comparisonTable": {
+    "caption": "TP-Link Omada ER605 frente a alternativas VPN Multi-WAN en Amazon",
+    "headers": [
+      "Modelo",
+      "Puertos físicos",
+      "Controlador integrado",
+      "VPN",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "TP-Link Omada ER605 v2",
+        "5× 1 GbE + USB 2.0",
+        "No (web o OC200)",
+        "WireGuard, OpenVPN, IPsec",
+        "Doble WAN económica"
+      ],
+      [
+        "TP-Link Omada ER707-M2",
+        "2× 2.5 GbE + 4× 1 GbE + SFP",
+        "No (web o OC200)",
+        "WireGuard, OpenVPN, IPsec",
+        "Fibra 2.5G y VPN rápida"
+      ],
+      [
+        "Ubiquiti Cloud Gateway Ultra",
+        "1× 2.5 GbE + 4× 1 GbE",
+        "Sí (UniFi Network)",
+        "WireGuard, OpenVPN, IPsec",
+        "Ecosistema UniFi todo en uno"
+      ],
+      [
+        "MikroTik hEX (RB750Gr3)",
+        "5× 1 GbE + USB + microSD",
+        "No (RouterOS)",
+        "WireGuard, IPsec, OpenVPN",
+        "Control granular RouterOS"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Omada ER605 (v2)",
+      "badge": "🏆 Mejor Calidad-Precio",
+      "bestFor": "Hogares avanzados y despachos que buscan doble WAN, VLANs y respaldo 4G barato",
+      "wifiStandard": "Router cableado (sin WiFi)",
+      "coverageArea": "Hasta ~940 Mbps NAT Gigabit en 1–4 WAN",
+      "portsSpec": "5× Gigabit (1 WAN, 3 WAN/LAN, 1 LAN) + USB 2.0",
+      "priceRange": "55–69 € / $59–$69",
+      "keySpecs": [
+        "Hasta 4 puertos WAN para failover o balanceo",
+        "Puerto USB 2.0 para módem 4G/LTE de respaldo",
+        "VPN WireGuard, OpenVPN, IPsec, L2TP y PPTP"
+      ],
+      "pros": [
+        "Precio imbatible en chasis metálico sin ventiladores",
+        "Segmentación VLAN 802.1Q y enrutamiento por políticas",
+        "Consumo eléctrico mínimo (~7 W) y alta estabilidad"
+      ],
+      "cons": [
+        "Sin puertos 2.5GbE ni salidas PoE",
+        "Cifrado OpenVPN e IPsec modesto (~40–55 Mbps)"
+      ],
+      "analysis": "El TP-Link Omada ER605 v2 cabe en cualquier registro de telecomunicaciones doméstico y resuelve con solvencia el salto desde un router de operador. Sus cinco puertos Gigabit (con hasta cuatro configurables como WAN) más la toma USB 2.0 para pincho 4G permiten unir dos operadoras en balanceo de carga o failover automático. Mueve fibras simétricas de 1 Gbps sin esfuerzo, separa redes mediante VLANs 802.1Q y, gracias al soporte de WireGuard en la revisión v2, supera los 100 Mbps en acceso remoto VPN (aunque OpenVPN e IPsec quedan en cifras más modestas).",
+      "queryES": "TP-Link Omada ER605",
+      "queryUS": "TP-Link Omada ER605"
+    },
+    {
+      "name": "TP-Link Omada ER707-M2",
+      "badge": "⚡ Salto Multi-Gigabit 2.5G",
+      "bestFor": "Fibras de 2 Gbps o superior y usuarios que exigen VPN rápida dentro de Omada",
+      "wifiStandard": "Router cableado Multi-Gigabit",
+      "coverageArea": "Tráfico WAN/LAN hasta 2,5 Gbps",
+      "portsSpec": "2× 2.5 GbE + 4× 1 GbE + SFP + USB 2.0",
+      "priceRange": "159–199 € / $169–$199",
+      "keySpecs": [
+        "Dos puertos 2.5GbE + cuatro 1GbE + ranura SFP",
+        "CPU ARM Cortex-A53 Quad-Core a 1,6 GHz",
+        "Chasis metálico pasivo sin ventiladores"
+      ],
+      "pros": [
+        "Soporta fibras de 2 a 2,5 Gbps sin cuello de botella",
+        "Rendimiento WireGuard e IPsec varias veces superior",
+        "Misma gestión autónoma o Omada SDN que el ER605"
+      ],
+      "cons": [
+        "Cuesta casi el triple que el ER605",
+        "Tampoco integra controlador Omada ni PoE"
+      ],
+      "analysis": "Cuando tu fibra supera 1 Gbps o transfieres copias de seguridad pesadas por VPN, el TP-Link Omada ER707-M2 corrige los límites del ER605. Añade dos bocas 2.5GbE, una ranura SFP y un procesador de cuatro núcleos capaz de sostener 400–600 Mbps en WireGuard sin despeinarse. Mantiene la refrigeración pasiva y la compatibilidad exacta con controladores OC200 o software Omada para escalar sin rehacer la red.",
+      "queryES": "TP-Link Omada ER707-M2",
+      "queryUS": "TP-Link Omada ER707-M2"
+    },
+    {
+      "name": "Ubiquiti Cloud Gateway Ultra",
+      "badge": "🛡️ Mejor Todo en Uno",
+      "bestFor": "Quienes prefieren ecosistema UniFi con controlador integrado e IDS/IPS",
+      "wifiStandard": "Router cableado UniFi",
+      "coverageArea": "Routing con IDS/IPS activo a 1 Gbps",
+      "portsSpec": "1× 2.5 GbE WAN + 4× 1 GbE LAN",
+      "priceRange": "115–135 € / $129",
+      "keySpecs": [
+        "Ejecuta UniFi Network integrado sin Cloud Key",
+        "WAN 2.5GbE + 4 puertos LAN Gigabit",
+        "Inspección profunda IDS/IPS a 1 Gbps"
+      ],
+      "pros": [
+        "Ahorra comprar controlador hardware aparte para APs UniFi",
+        "Interfaz visual muy superior para tráfico y seguridad",
+        "WireGuard rápido (~500+ Mbps) y Teleport en un clic"
+      ],
+      "cons": [
+        "Los cuatro puertos LAN quedan limitados a 1 Gbps",
+        "Fuera de ecosistema Omada si ya tienes APs TP-Link"
+      ],
+      "analysis": "El Ubiquiti Cloud Gateway Ultra incluye el controlador UniFi Network dentro del propio router por unos 120 €, evitando tener que comprar un controlador dedicado como el OC200 o mantener un servidor local. Además ofrece inspección IDS/IPS a velocidad Gigabit y un túnel WireGuard mucho más rápido que el ER605. Si vas a empezar desde cero con puntos de acceso UniFi es una opción redonda; si ya usas antenas Omada, el ER605 encaja mejor.",
+      "queryES": "Ubiquiti Cloud Gateway Ultra",
+      "queryUS": "Ubiquiti Cloud Gateway Ultra"
+    },
+    {
+      "name": "MikroTik hEX (RB750Gr3)",
+      "badge": "🧠 Máximo Control Técnico",
+      "bestFor": "Administradores de red que buscan RouterOS al menor precio",
+      "wifiStandard": "Router cableado RouterOS",
+      "coverageArea": "Hasta ~940 Mbps con FastTrack",
+      "portsSpec": "5× Gigabit + USB + microSD (PoE In)",
+      "priceRange": "59–75 € / $59–$69",
+      "keySpecs": [
+        "Sistema operativo MikroTik RouterOS completo",
+        "Aceleración IPsec por hardware",
+        "Entrada PoE pasiva en puerto 1"
+      ],
+      "pros": [
+        "Control total sobre firewall, scripts y colas QoS",
+        "IPsec por hardware más veloz que el ER605",
+        "Muy compacto y con ranura microSD"
+      ],
+      "cons": [
+        "Curva de aprendizaje exigente para principiantes",
+        "Sin ecosistema SDN unificado para puntos de acceso"
+      ],
+      "analysis": "En el mismo rango de precio que el ER605, el MikroTik hEX (RB750Gr3) aporta la potencia de RouterOS y aceleración por hardware para túneles IPsec. Es imbatible si disfrutas escribiendo reglas de firewall detalladas o scripts de failover a medida, pero exige conocimientos sólidos de redes frente a la configuración guiada en pocos minutos del ER605.",
+      "queryES": "MikroTik hEX RB750Gr3",
+      "queryUS": "MikroTik hEX RB750Gr3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-multiwan-failover",
+      "heading": "Arquitectura Multi-WAN y respaldo 4G en el TP-Link Omada ER605",
+      "level": 2,
+      "paragraphs": [
+        "La gran baza del ER605 es gestionar hasta cuatro conexiones WAN simultáneas mediante sus puertos conmutables y su entrada USB 2.0 para módems 4G/5G. Puedes operar en modo Failover —pasando a la línea secundaria en segundos si cae la fibra principal— o en Balanceo de Carga con reglas fijas por dispositivo.",
+        "Esto resulta especialmente útil en teletrabajo o pequeños comercios donde quedarse sin internet supone perder videollamadas o el TPV, manteniendo un presupuesto muy contenido."
+      ],
+      "callout": {
+        "label": "Revisión Hardware v2",
+        "text": "Comprueba que la caja o ficha indique ER605 v2 (estándar actual en Amazon): incorpora puerto USB 2.0 para módem 4G, mayor memoria y soporte oficial de WireGuard y mDNS."
+      }
+    },
+    {
+      "id": "vlans-vpn-rendimiento",
+      "heading": "Segmentación VLAN y rendimiento real con WireGuard, OpenVPN e IPsec",
+      "level": 2,
+      "paragraphs": [
+        "El ER605 permite crear VLANs 802.1Q para aislar dispositivos domóticos y red de invitados de tus ordenadores y NAS, además de etiquetar VLAN en el puerto WAN para prescindir del router de operadoras de fibra dejando solo la ONT.",
+        "En VPN, WireGuard alcanza unos 110–145 Mbps reales en la versión v2, suficientes para acceder a tu red doméstica desde fuera, mientras OpenVPN e IPsec rondan los 35–55 Mbps por el límite de su procesador."
+      ],
+      "bullets": [
+        "NAT Gigabit estándar: ~935 Mbps sostenidos.",
+        "WireGuard (hardware v2): ~110–145 Mbps reales.",
+        "OpenVPN / IPsec cifrado: ~35–55 Mbps reales."
+      ]
+    },
+    {
+      "id": "standalone-vs-omada-veredicto",
+      "heading": "Modo autónomo frente a Omada SDN y veredicto de compra",
+      "level": 2,
+      "paragraphs": [
+        "No estás obligado a comprar el controlador hardware OC200: el ER605 funciona de forma autónoma desde su panel web local con todas sus opciones de Multi-WAN, VLANs y VPN disponibles. Solo conviene añadir el controlador (OC200, Docker o nube gratuita) si despliegas varios puntos de acceso Omada para unificar roaming 802.11k/v/r.",
+        "Compra el ER605 si tienes fibra de hasta 1 Gbps y quieres entrar al mundo Multi-WAN y VLANs gastando 60 €. Si tu fibra es de 2 Gbps o haces uso intensivo de VPN, sube al ER707-M2; y si prefieres ecosistema UniFi integrado, elige el Ubiquiti Cloud Gateway Ultra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué añadir junto al TP-Link Omada ER605 para completar tu red",
+    "paragraphs": [
+      "Al comprar un router profesional como el ER605 recuerda que no tiene antenas WiFi ni puertos PoE. Para dar cobertura inalámbrica estable en casa necesitarás conectarlo a un switch PoE Gigabit y alimentar uno o varios puntos de acceso de techo o pared como la serie TP-Link Omada EAP.",
+      "Si vas a sustituir el router de tu operadora, comprueba primero si tienes una ONT independiente o un router todo en uno con la fibra directa. En este segundo caso tendrás que poner el equipo del operador en modo bridge o usar una ONT compatible junto con los datos PPPoE y VLAN de tu compañía.",
+      "Planifica también la administración: para un montaje sencillo basta la web local del ER605 en modo Standalone; si instalas varios puntos de acceso Omada, ejecutar el controlador gratuito en una Raspberry Pi o NAS te da roaming rápido sin gastar en un OC200."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El TP-Link Omada ER605 tiene WiFi o puertos PoE?",
+      "answer": "No. Es un router exclusivamente cableado y sus cinco puertos Gigabit no entregan alimentación PoE. Para ofrecer WiFi debes conectarle puntos de acceso alimentados mediante un inyector o un switch PoE."
+    },
+    {
+      "question": "¿Es obligatorio comprar el controlador Omada OC200?",
+      "answer": "No. Funciona perfectamente en modo Standalone desde su interfaz web local. El controlador Omada (OC200 o software gratuito) solo es recomendable si gestionas varios puntos de acceso y switches Omada desde un único panel."
+    },
+    {
+      "question": "¿Puedo conectar dos líneas de internet distintas a la vez?",
+      "answer": "Sí. Hasta cuatro puertos pueden configurarse como WAN (más un módem USB 4G), permitiendo conmutación automática por fallo o balanceo de carga proporcional entre operadoras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

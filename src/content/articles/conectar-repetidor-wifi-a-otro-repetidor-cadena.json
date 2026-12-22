@@ -1,0 +1,167 @@
+{
+  "id": 251,
+  "slug": "conectar-repetidor-wifi-a-otro-repetidor-cadena",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "¿Se puede conectar un repetidor WiFi a otro repetidor en cadena?",
+  "metaDescription": "Qué ocurre con la latencia y la velocidad al encadenar dos repetidores tradicionales (salto doble) y qué arquitectura alternativa usar en pasillos largos.",
+  "primaryKeyword": "conectar repetidor wifi a otro repetidor",
+  "secondaryKeywords": [
+    "conectar repetidor wifi a otro repetidor amazon",
+    "conectar repetidor wifi a otro repetidor espana latinoamerica",
+    "tp-link deco x50",
+    "tp-link deco px50"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver conectar repetidor wifi a otro repetidor paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Deco X50",
+    "TP-Link Deco PX50"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Topología WiFi / Salto Doble",
+    "coverageArea": "Pasillos largos y casas alargadas",
+    "portsSpec": "Alternativa Mesh Tribanda o PLC G.hn",
+    "keyAlert": "Encadenar dos repetidores clásicos reduce la velocidad útil hasta un 75 %."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1232,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Técnicamente sí puedes conectar un repetidor WiFi a otro repetidor en cadena configurando el segundo para que se enlace al SSID del primero, pero en la práctica es una topología desaconsejada. Cada repetidor tradicional de doble banda trabaja en half-duplex y divide el ancho de banda disponible a la mitad: tras dos saltos en cadena conservarás apenas entre un 15 % y un 25 % de la velocidad original del router, con picos de latencia y microcortes constantes.",
+  "sections": [
+    {
+      "id": "como-funciona-el-salto-doble-en-repetidores",
+      "heading": "Qué sucede físicamente al encadenar dos repetidores WiFi",
+      "level": 2,
+      "paragraphs": [
+        "Un repetidor estándar económico utiliza la misma radio para escuchar al router y para retransmitir los datos a tu ordenador o teléfono. Como una antena WiFi estándar no puede transmitir y recibir simultáneamente en el mismo canal (funcionamiento half-duplex), el primer repetidor reduce a la mitad el caudal efectivo que recibe del router principal.",
+        "Cuando conectas un segundo repetidor al primero, el problema se multiplica de forma exponencial. El segundo equipo vuelve a dividir por dos un enlace ya degradado por la distancia y los tabiques, mientras el tiempo aire (airtime) de ese canal queda saturado por paquetes repetidos tres veces. Aunque el móvil muestre cobertura completa al final del pasillo, el acceso real a internet será lento e inestable."
+      ],
+      "bullets": [
+        "Pérdida severa de velocidad: de una fibra de 600 Mbps pasarás a unos 180-220 Mbps tras el primer salto y a menos de 50-80 Mbps tras el segundo.",
+        "Aumento del ping y jitter: cada salto inalámbrico añade retardos variables que arruinan videollamadas de trabajo y partidas online.",
+        "Sin itinerancia inteligente: los repetidores clásicos no coordinan protocolos 802.11k/v/r, de modo que el teléfono queda enganchado al nodo más lejano al caminar por casa."
+      ]
+    },
+    {
+      "id": "comparativa-topologias-para-cubrir-pasillos-largos",
+      "heading": "Rendimiento real según la topología elegida en viviendas alargadas",
+      "level": 2,
+      "paragraphs": [
+        "En pisos antiguos con pasillos de diez o quince metros, casas entre medianeras o locales estrechos, suele surgir la tentación de colocar dos enchufes repetidores seguidos. Antes de hacerlo, conviene comparar la degradación real frente a alternativas diseñadas específicamente para saltos múltiples."
+      ],
+      "table": {
+        "caption": "Velocidad estimada y estabilidad sobre fibra de 600 Mbps tras cubrir 20 metros y 3 tabiques",
+        "headers": [
+          "Arquitectura de red",
+          "Velocidad útil al final",
+          "Latencia adicional",
+          "Roaming automático",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "2 repetidores WiFi en cadena",
+            "35 – 75 Mbps",
+            "+12 a +40 ms (inestable)",
+            "No (cortes al cambiar)",
+            "Evitar siempre que sea posible"
+          ],
+          [
+            "2 repetidores en estrella (ambos al router)",
+            "140 – 220 Mbps",
+            "+5 a +12 ms",
+            "Limitado",
+            "Solo si el router está en el centro"
+          ],
+          [
+            "Sistema Mesh WiFi 6 (ej. TP-Link Deco X50)",
+            "220 – 340 Mbps",
+            "+3 a +6 ms",
+            "Sí (802.11k/v/r)",
+            "Adecuado sin cableado ni muros gruesos"
+          ],
+          [
+            "Mesh híbrido PLC G.hn (ej. TP-Link Deco PX50)",
+            "300 – 450 Mbps",
+            "+2 a +5 ms",
+            "Sí (802.11k/v/r)",
+            "Ideal con muros de carga o varias plantas"
+          ],
+          [
+            "Punto de acceso o Mesh cableado Ethernet",
+            "550 – 590 Mbps",
+            "< 1 ms",
+            "Sí",
+            "La solución definitiva si hay tubo o cable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternativa-estrella-antes-de-encadenar",
+      "heading": "Si ya tienes dos repetidores: configúralos en estrella, no en cadena",
+      "level": 2,
+      "paragraphs": [
+        "Si por presupuesto o urgencia ya dispones de dos repetidores en casa y el router de tu operadora está ubicado en una posición relativamente céntrica, evita el encadenamiento en serie. Conecta ambos repetidores directamente al SSID del router principal en direcciones opuestas (topología en estrella) y asígnales el mismo nombre de red con canales distintos si trabajan como puntos de acceso.",
+        "En caso de que el router esté inevitablemente en un extremo del salón y un segundo repetidor no alcance al router, comprueba primero si puedes aprovechar un cable Ethernet temporal o una toma telefónica antigua por cuyo tubo corrugado quepa un cable Cat 6 para convertir el primer salto en cableado y usar el segundo únicamente como punto de acceso."
+      ],
+      "callout": {
+        "label": "Modo Punto de Acceso (AP) oculto",
+        "text": "Casi todos los repetidores con puerto RJ45 inferior permiten activarse en modo AP desde su panel web. Si conectas uno por cable al router, deja de dividir la velocidad a la mitad."
+      }
+    },
+    {
+      "id": "como-configurar-correctamente-si-no-hay-otra-opcion",
+      "heading": "Cómo minimizar daños si estás obligado a hacer un salto en serie",
+      "level": 2,
+      "paragraphs": [
+        "Existen escenarios puntuales —por ejemplo, dar conexión básica a unos enchufes inteligentes o a un televisor en una terraza alejada donde solo necesitas 20 Mbps estables— en los que un usuario decide enlazar temporalmente un segundo repetidor. Para que la red no colapse, debes separar funciones y evitar el modo automático.",
+        "Desactiva el botón WPS para enlazar el segundo repetidor y haz la configuración manualmente desde la interfaz web (normalmente `192.168.0.254` o la app del fabricante), fijando qué banda recibe y cuál emite si tu equipo soporta modo Crossband."
+      ],
+      "bullets": [
+        "Usa 5 GHz para el enlace troncal entre el router y el primer repetidor, y 2,4 GHz para que los dispositivos finales se conecten si el modelo permite Crossband.",
+        "Coloca el primer repetidor donde aún reciba al menos -62 dBm del router principal; nunca donde la señal ya llega débil.",
+        "Asigna un SSID distinto al segundo repetidor (por ejemplo `MiCasa_Fondo`) para evitar que móviles o portátiles del salón queden atrapados en él.",
+        "Desactiva la obtención automática de IP conflictiva manteniendo el servidor DHCP deshabilitado en ambos repetidores."
+      ]
+    },
+    {
+      "id": "arquitecturas-recomendadas-mesh-y-plc",
+      "heading": "Qué hardware elegir para sustituir una cadena de repetidores",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el objetivo es trabajar desde casa, ver plataformas en 4K o jugar sin lag en el otro extremo de la vivienda, la inversión más sensata consiste en abandonar los repetidores independientes y pasar a un sistema coordinado.",
+        "Si tu casa tiene tabiques estándar de ladrillo hueco o pladur, un pack de dos o tres nodos como el TP-Link Deco X50 gestiona el retorno inalámbrico de forma dinámica, elige el mejor camino entre nodos y aplica roaming 802.11k/v/r para que el cambio de antena sea imperceptible. Si en cambio hay paredes maestras de hormigón, armarios metálicos o un pasillo muy largo con pérdida total de 5 GHz a mitad de camino, un sistema híbrido como el TP-Link Deco PX50 combina WiFi 6 con PLC G.hn de hasta 1500 Mbps a través de la instalación eléctrica, enviando los datos por los cables de cobre de los enchufes entre nodos sin sufrir la caída del doble salto inalámbrico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un repetidor WiFi por cable Ethernet a otro repetidor?",
+      "answer": "Sí, si el primer repetidor tiene un puerto Ethernet libre y pasas un cable Cat 5e o Cat 6 hasta el segundo dispositivo configurado en modo Punto de Acceso (AP), eliminarás el problema del doble salto inalámbrico. El segundo equipo emitirá señal limpia sin volver a dividir el ancho de banda, aunque seguirá siendo recomendable usar un sistema Mesh si buscas roaming automático."
+    },
+    {
+      "question": "¿Por qué al conectar un segundo repetidor me aparece sin acceso a internet o error de IP?",
+      "answer": "Suele ocurrir por un conflicto de direcciones IP o por intentar enlazar mediante el botón WPS cuando el primer repetidor oculta o renombra la red con sufijos como _EXT. Entra en la configuración web del segundo repetidor, comprueba que su servidor DHCP esté apagado y selecciona manualmente el SSID exacto del primer repetidor introduciendo su contraseña."
+    },
+    {
+      "question": "¿Cuántos nodos Mesh se pueden encadenar sin perder demasiada velocidad?",
+      "answer": "En un sistema Mesh inalámbrico de doble banda se recomienda no superar un salto (es decir, que los satélites conecten directamente con el nodo principal). Si necesitas enlazar un tercer nodo en cascada por la longitud de la casa, conviene elegir un Mesh Tribanda dedicado o un modelo híbrido con retorno por cable Ethernet o PLC G.hn."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

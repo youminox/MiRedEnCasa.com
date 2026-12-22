@@ -1,0 +1,151 @@
+{
+  "id": 22,
+  "slug": "como-poner-router-operadora-modo-bridge",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "routers-wifi",
+  "title": "Cómo poner el router de tu operadora en modo Bridge",
+  "metaDescription": "Guía paso a paso para activar el modo Bridge o monopuesto en el router de tu compañía, eliminar la Doble NAT y dejar que tu router neutro gestione todo.",
+  "primaryKeyword": "poner router operadora modo bridge",
+  "secondaryKeywords": [
+    "poner router operadora modo bridge amazon",
+    "poner router operadora modo bridge espana latinoamerica",
+    "tp-link archer ax55",
+    "asus rt-ax58u v2"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver poner router operadora modo bridge paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer AX55",
+    "ASUS RT-AX58U V2"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Compatible con routers neutros Wi-Fi 6 / Wi-Fi 7",
+    "coverageArea": "Topología WAN -> LAN doméstica sin Doble NAT",
+    "portsSpec": "Puerto LAN 1 Gigabit (habitual) hacia puerto WAN del router neutro",
+    "keyAlert": "Desactiva siempre el WiFi del router de la operadora tras activar el modo Bridge"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1137,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para poner el router de tu operadora en modo Bridge (o monopuesto), entra en su panel web (habitualmente 192.168.1.1 o 192.168.0.1), desactiva sus redes WiFi de 2.4 y 5 GHz, cambia el modo de operación de Router a Bridge o Passthrough y conecta su puerto LAN 1 al puerto WAN de tu router neutro. Así eliminas la Doble NAT y recibes la IP pública directamente.",
+  "sections": [
+    {
+      "id": "que-es-modo-bridge-y-doble-nat",
+      "heading": "Qué hace exactamente el modo Bridge y por qué evita la Doble NAT",
+      "level": 2,
+      "paragraphs": [
+        "Cuando conectas un router neutro propio (como un TP-Link Archer AX55 o un sistema Mesh) detrás del router de tu compañía sin cambiar ajustes, ambos equipos crean su propia subred privada y traducen direcciones (NAT). Ese escenario se conoce como Doble NAT y provoca problemas reales: NAT estricta o moderada en consolas, fallos al abrir puertos para servidores domésticos, cortes en VPN y unos milisegundos extra de procesamiento.",
+        "Al activar el modo Bridge (también llamado modo puente o monopuesto), el equipo de la operadora apaga su servidor DHCP, su cortafuegos y su función de enrutamiento. Pasa a comportarse como un simple módem o conversor de fibra a Ethernet que entrega la dirección IP pública directamente al puerto WAN de tu router neutro."
+      ],
+      "callout": {
+        "label": "Precaución antes de empezar",
+        "text": "En conexiones con teléfono fijo VoIP o televisión IPTV gestionada por el router de la operadora, ponerlo en modo Bridge puro puede dejar sin servicio al teléfono o al decodificador. Comprueba antes si tu operador usa VLANs separadas para voz y TV."
+      }
+    },
+    {
+      "id": "preparativos-y-datos-necesarios",
+      "heading": "Preparativos previos y cuándo necesitas credenciales PPPoE o VLAN",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar la configuración del router de tu compañía, verifica cómo autentica tu operadora la salida a internet. En redes de cable coaxial (HFC) o fibra con DHCP dinámico (IPoE), el router neutro suele recibir la IP pública de forma automática nada más conectarse. En cambio, muchas operadoras de fibra FTTH utilizan autenticación PPPoE con usuario y contraseña, además de un identificador VLAN específico.",
+        "Si tu operadora emplea PPPoE o VLAN y el router de la compañía deja de gestionar la sesión al pasar a Bridge, tendrás que introducir esos mismos parámetros en la pestaña WAN de tu router neutro (por ejemplo, en un ASUS RT-AX58U V2)."
+      ],
+      "table": {
+        "caption": "Parámetros habituales según tipo de conexión al activar modo Bridge",
+        "headers": [
+          "Operadora / Tecnología",
+          "Nombre habitual en el menú",
+          "Autenticación WAN en router neutro",
+          "VLAN ID habitual"
+        ],
+        "rows": [
+          [
+            "Movistar / O2 (España)",
+            "Modo Monopuesto / Bridge",
+            "PPPoE (adslppp@telefonicanetpa / adslppp)",
+            "VLAN 6 (Datos) / VLAN 2 y 3 (TV/VoIP)"
+          ],
+          [
+            "Digi Fibra (España)",
+            "Bridge Mode (si hay router HGU)",
+            "PPPoE (usuario y clave en área de cliente)",
+            "VLAN 20"
+          ],
+          [
+            "Orange / Jazztel",
+            "Modo Bridge / DMZ avanzada",
+            "DHCP (IPoE) con opción 60 en algunos casos",
+            "VLAN 832 (según red)"
+          ],
+          [
+            "Operadoras Cable HFC / Latam",
+            "Bridge Mode / IP Passthrough",
+            "DHCP automático (IP dinámica)",
+            "Sin VLAN (Untagged)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-activar-modo-bridge",
+      "heading": "Pasos para activar el modo Bridge en el router de tu compañía",
+      "level": 2,
+      "paragraphs": [
+        "Conecta un ordenador directamente por cable Ethernet al router de la operadora durante el proceso para no perder acceso si el WiFi se reinicia. El procedimiento exacto varía según el fabricante (ZTE, MitraStar, Sagemcom, Technicolor o Huawei), pero la secuencia lógica es idéntica en casi todos los firmwares."
+      ],
+      "bullets": [
+        "1. Accede al panel de administración desde el navegador (normalmente http://192.168.1.1 o http://192.168.0.1) usando la clave impresa en la pegatina inferior del router.",
+        "2. Entra en el apartado WiFi / Wireless y desactiva por completo las radios de 2.4 GHz y 5 GHz para evitar interferencias con tu nuevo router.",
+        "3. Busca la sección Red / WAN / Modo de Operación y cambia de 'Router' o 'Enrutador' a 'Bridge' o 'Monopuesto'.",
+        "4. Guarda los cambios y espera entre 1 y 3 minutos a que el equipo reinicie sus interfaces.",
+        "5. Conecta un cable Cat 5e o Cat 6 desde el puerto LAN 1 del router de la operadora hasta el puerto WAN (Internet) de tu router neutro y reinicia este último."
+      ]
+    },
+    {
+      "id": "alternativas-si-no-hay-bridge",
+      "heading": "Qué hacer si tu router de operadora bloquea el modo Bridge",
+      "level": 2,
+      "paragraphs": [
+        "Algunos routers entregados por operadoras tienen capado el modo Bridge en su firmware, o bien la compañía opera bajo CG-NAT (Carrier-Grade NAT), donde la IP que ves en la WAN pertenece al rango 100.64.0.0/10 y no es una IP pública real. Si tu firmware no ofrece modo Bridge, la mejor alternativa para evitar la Doble NAT funcional es activar la DMZ (Zona Desmilitarizada).",
+        "Para configurar DMZ correctamente, asigna una IP estática en el router de la operadora al puerto WAN de tu router neutro (por ejemplo, 192.168.1.2), introduce esa IP en el apartado DMZ y apaga el WiFi del router de la compañía. No es un Bridge puro, pero reenvía todo el tráfico entrante hacia tu router neutro. Si además estás bajo CG-NAT, solicita a soporte técnico que te saquen a IP pública dinámica antes de abrir puertos."
+      ]
+    },
+    {
+      "id": "comprobar-que-bridge-funciona",
+      "heading": "Cómo comprobar que el modo Bridge funciona sin Doble NAT",
+      "level": 2,
+      "paragraphs": [
+        "Una vez conectado todo, entra en la interfaz de tu router neutro (como el TP-Link Archer AX55 o ASUS RT-AX58U V2) y revisa el estado de la interfaz WAN o Internet. La dirección IP que aparece allí debe coincidir exactamente con la IP pública que te muestra cualquier servicio web de consulta de IP desde tu navegador.",
+        "Si la IP WAN de tu router neutro empieza por 192.168.x.x o 10.x.x.x, el equipo de la operadora sigue haciendo de router y continúas en Doble NAT. Por último, ejecuta un comando traceroute desde tu PC: el primer salto debe ser la IP local de tu router neutro (por ejemplo, 192.168.50.1) y el segundo salto ya debe pertenecer a la red externa de tu proveedor, sin ningún 192.168.1.1 intermedio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierdo velocidad de fibra al poner el router de la compañía en modo Bridge?",
+      "answer": "No. Al desactivar el enrutamiento y el firewall del router de la operadora, el equipo trabaja menos y deja que el procesador más potente de tu router neutro gestione los 600 Mbps o 1 Gbps de tu tarifa con menor latencia bajo carga."
+    },
+    {
+      "question": "¿Puedo seguir entrando al panel del router en modo Bridge si algo falla?",
+      "answer": "En modo Bridge puro el router deja de responder por DHCP en su red normal. Para volver a entrar suele ser necesario conectar un PC por cable con IP manual en su subred o hacer un reset físico de fábrica manteniendo pulsado el botón Reset 10 segundos."
+    },
+    {
+      "question": "¿Es mejor poner el router en modo Bridge o sustituirlo directamente tras la ONT?",
+      "answer": "Si tienes una ONT independiente (cajita óptica aparte del router) y conoces la VLAN y los datos PPPoE de tu operadora, quitar el router de la compañía y conectar tu router neutro directo a la ONT es la solución más limpia y ahorra un enchufe."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

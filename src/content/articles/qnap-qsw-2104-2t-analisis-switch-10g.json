@@ -1,0 +1,253 @@
+{
+  "id": 293,
+  "slug": "qnap-qsw-2104-2t-analisis-switch-10g",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "switches-red-local",
+  "title": "QNAP QSW-2104-2T: análisis del switch 2.5G + doble 10GbE",
+  "metaDescription": "Análisis técnico del QNAP QSW-2104-2T: 2 puertos RJ45 10G + 4 puertos 2.5G sin ventilador para conectar NAS Synology/QNAP y estaciones de edición.",
+  "primaryKeyword": "qnap qsw-2104-2t analisis",
+  "secondaryKeywords": [
+    "qnap qsw-2104-2t analisis amazon",
+    "qnap qsw-2104-2t analisis espana latinoamerica",
+    "qnap qsw-2104-2t",
+    "tp-link tl-sg105-m2"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para qnap qsw-2104-2t analisis con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "QNAP QSW-2104-2T",
+    "TP-Link TL-SG105-M2",
+    "QNAP QSW-1105-5T",
+    "TP-Link TL-SX105"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Switch RJ45 10GbE + 2.5GbE (No gestionable)",
+    "coverageArea": "Conmutación 60 Gbps sin bloqueo",
+    "portsSpec": "2× 10GbE NBASE-T + 4× 2.5GbE RJ45",
+    "keyAlert": "No gestionable: sin VLANs ni LACP, pensado para enlace directo rápido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1311,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El QNAP QSW-2104-2T es el switch híbrido más equilibrado para estudios y hogares con NAS: combina 2 puertos RJ45 10GbE con 4 puertos 2.5GbE en un chasis completamente silencioso sin ventiladores. Te permite enlazar un NAS y un ordenador principal a 10 Gbps reales mientras conectas el router y otros equipos a 2,5 Gbps, sin pagar el coste ni el calor de un switch todo 10G.",
+  "comparisonTable": {
+    "caption": "QNAP QSW-2104-2T frente a los principales switches Multi-Gigabit en Amazon",
+    "headers": [
+      "Modelo",
+      "Puertos 10GbE",
+      "Puertos 2.5GbE",
+      "Refrigeración",
+      "Capacidad"
+    ],
+    "rows": [
+      [
+        "QNAP QSW-2104-2T",
+        "2× RJ45 NBASE-T",
+        "4× RJ45 2.5G",
+        "Pasiva (0 dBA)",
+        "60 Gbps"
+      ],
+      [
+        "TP-Link TL-SG105-M2",
+        "0",
+        "5× RJ45 2.5G",
+        "Pasiva (0 dBA)",
+        "25 Gbps"
+      ],
+      [
+        "QNAP QSW-1105-5T",
+        "0",
+        "5× RJ45 2.5G",
+        "Pasiva (0 dBA)",
+        "25 Gbps"
+      ],
+      [
+        "TP-Link TL-SX105",
+        "5× RJ45 NBASE-T",
+        "0 (negocia 2.5G)",
+        "Pasiva (0 dBA)",
+        "100 Gbps"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "QNAP QSW-2104-2T",
+      "badge": "🏆 Mejor Híbrido 10G + 2.5G",
+      "bestFor": "Edición desde NAS y despachos con un equipo principal a 10G y resto a 2.5G",
+      "wifiStandard": "Switch Multi-Gigabit no gestionable",
+      "coverageArea": "60 Gbps de capacidad de conmutación",
+      "portsSpec": "2× 10GbE RJ45 + 4× 2.5GbE RJ45",
+      "priceRange": "139–169 € / $139–$169",
+      "keySpecs": [
+        "2 puertos 10GbE (10G/5G/2,5G/1G/100M)",
+        "4 puertos 2,5GbE (2,5G/1G/100M)",
+        "Diseño sin ventiladores y detección de bucles"
+      ],
+      "pros": [
+        "Pareja exacta 10G para PC + NAS más cuatro bocas 2.5G",
+        "Funcionamiento 100 % silencioso para escritorio",
+        "Autonegociación RJ45 sin comprar módulos SFP+"
+      ],
+      "cons": [
+        "Sin gestión de VLANs ni agregación LACP",
+        "Se templa ligeramente bajo tráfico 10G sostenido"
+      ],
+      "analysis": "El QNAP QSW-2104-2T acierta de pleno con la topología más habitual de un estudio doméstico: casi nadie necesita cinco puertos 10GbE, pero sí unir un NAS rápido con un Mac o PC principal a 10 Gbps (~1.120 MB/s reales) dejando cuatro puertos 2.5GbE para router, portátil y puntos de acceso. Funciona en silencio absoluto sin ventiladores, consume alrededor de 12 W e incluye bloqueo automático de bucles de red.",
+      "queryES": "QNAP QSW-2104-2T",
+      "queryUS": "QNAP QSW-2104-2T"
+    },
+    {
+      "name": "TP-Link TL-SG105-M2",
+      "badge": "💶 Mejor Solo 2.5GbE",
+      "bestFor": "Quienes no tienen equipos 10G y quieren acelerar fibra 2G y NAS a 2.5GbE",
+      "wifiStandard": "Switch 2.5GbE no gestionable",
+      "coverageArea": "25 Gbps de conmutación",
+      "portsSpec": "5× 2.5GbE RJ45",
+      "priceRange": "89–109 € / $89–$109",
+      "keySpecs": [
+        "5 puertos 2,5GbE autonegociables",
+        "Carcasa metálica compacta sin ventilador",
+        "Soporte Jumbo Frames 10K y QoS 802.1p"
+      ],
+      "pros": [
+        "Mucho más barato y fresco que los switches con 10G",
+        "Reutiliza cableado Cat 5e de calidad en casa",
+        "Chasis de acero robusto montable en pared"
+      ],
+      "cons": [
+        "Ningún puerto 10GbE para NAS con SSD/NVMe",
+        "Solo 5 bocas totales"
+      ],
+      "analysis": "Si tu NAS usa discos duros mecánicos en RAID 1 o 5 (tope real ~220–280 MB/s) y tus PCs tienen placas base con Ethernet 2.5G, el TP-Link TL-SG105-M2 satura prácticamente los discos ahorrando dinero y calor respecto al QNAP. Es metálico, silencioso y fiable, siendo la alternativa más sensata si no planeas instalar tarjetas 10GbE.",
+      "queryES": "TP-Link TL-SG105-M2",
+      "queryUS": "TP-Link TL-SG105-M2"
+    },
+    {
+      "name": "QNAP QSW-1105-5T",
+      "badge": "🔇 Hermano Menor 2.5G",
+      "bestFor": "Usuarios de QNAP que buscan diseño blanco discreto con 5 puertos 2.5G",
+      "wifiStandard": "Switch 2.5GbE no gestionable",
+      "coverageArea": "25 Gbps de conmutación",
+      "portsSpec": "5× 2.5GbE RJ45",
+      "priceRange": "95–119 € / $99–$119",
+      "keySpecs": [
+        "5 puertos 2,5GbE (2.5G/1G/100M)",
+        "Bloqueo automático de bucles y diseño fanless",
+        "Jumbo Frames hasta 9 KB"
+      ],
+      "pros": [
+        "Estética blanca limpia a juego con escritorio",
+        "Silencio absoluto y baja temperatura",
+        "Detección de bucles y cables defectuosos"
+      ],
+      "cons": [
+        "Sin puertos 10GbE",
+        "Algo más caro que el TP-Link TL-SG105-M2"
+      ],
+      "analysis": "El QNAP QSW-1105-5T replica la estética blanca y el silencio del QSW-2104-2T pero limitado a cinco puertos de 2,5 Gbps. Rinde idéntico al modelo de TP-Link, aunque por la poca diferencia de precio frente al QSW-2104-2T solo compensa si estás seguro de no dar el salto a 10GbE en varios años.",
+      "queryES": "QNAP QSW-1105-5T",
+      "queryUS": "QNAP QSW-1105-5T"
+    },
+    {
+      "name": "TP-Link TL-SX105",
+      "badge": "🚀 Todo 10GbE Sin Ventilador",
+      "bestFor": "Estudios con tres o más equipos 10GbE simultáneos",
+      "wifiStandard": "Switch 10GbE NBASE-T",
+      "coverageArea": "100 Gbps de conmutación",
+      "portsSpec": "5× 10GbE RJ45",
+      "priceRange": "279–329 € / $279–$299",
+      "keySpecs": [
+        "5 puertos RJ45 multigigabit hasta 10 Gbps",
+        "Matriz sin bloqueo de 100 Gbps",
+        "Chasis metálico pasivo sin ventiladores"
+      ],
+      "pros": [
+        "Todos los puertos rinden a 10 Gbps completos",
+        "Prescinde de ventiladores ruidosos",
+        "Negocia 5G, 2.5G y 1G automáticamente"
+      ],
+      "cons": [
+        "Cuesta aproximadamente el doble que el QSW-2104-2T",
+        "Genera bastante calor si se ocupan todos los puertos a 10G"
+      ],
+      "analysis": "Si necesitas conectar más de dos equipos a 10 Gbps —por ejemplo dos estaciones de edición, un servidor y un NAS—, el TP-Link TL-SX105 ofrece cinco bocas 10GBASE-T completas sin ventilador. Es recomendable ubicarlo en un sitio ventilado porque los cinco chips 10G sobre cobre disipan calor notable; si te bastan dos tomas 10G, el QNAP cuesta la mitad.",
+      "queryES": "TP-Link TL-SX105",
+      "queryUS": "TP-Link TL-SX105"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-hibrida-2104-2t",
+      "heading": "Por qué funciona tan bien la mezcla 2× 10GbE + 4× 2.5GbE del QSW-2104-2T",
+      "level": 2,
+      "paragraphs": [
+        "Cada puerto RJ45 de 10 Gbps encarece y calienta un switch. Al reservar exactamente dos bocas 10GbE para el enlace crítico entre NAS y estación de trabajo y completar con cuatro bocas 2.5GbE, QNAP ofrece seis puertos totales por un precio mucho menor que un switch 10G completo.",
+        "De este modo mantienes aislado el tráfico pesado de vídeo o copias de seguridad en los puertos 10G mientras conectas el router Multi-Gigabit, puntos de acceso o consolas a 2,5 Gbps sin saturaciones."
+      ],
+      "callout": {
+        "label": "Ajuste de Jumbo Frames",
+        "text": "Los puertos 10G admiten Jumbo Frames de hasta 12 KB y los 2.5G hasta 9 KB. Si activas MTU elevado en tu NAS y PC 10G, fíjalo en 9000 bytes para evitar fragmentación con dispositivos 2.5G."
+      }
+    },
+    {
+      "id": "cableado-temperatura-silencio",
+      "heading": "Cableado necesario, rendimiento real y temperatura sin ventiladores",
+      "level": 2,
+      "paragraphs": [
+        "Al emplear conectores RJ45 NBASE-T evitas comprar módulos SFP+ y cables DAC. En tiradas domésticas de hasta 35–40 metros, un cable Cat 6 de cobre puro sostiene los 10 Gbps sin errores; para distancias superiores conviene usar Cat 6A.",
+        "Gracias a su disipación pasiva emite cero decibelios sobre una mesa de trabajo. Bajo copias largas a 10 Gbps la carcasa superior se templa hacia los 45 °C, por lo que basta dejar libres sus rejillas laterales."
+      ],
+      "bullets": [
+        "Entre puertos 10GbE (MTU 9000): ~9,4 Gbps (~1.120 MB/s en SMB).",
+        "En puertos 2.5GbE: ~2,35 Gbps (~280 MB/s en SMB).",
+        "Autonegociación completa hacia 5G, 2.5G, 1G y 100M."
+      ]
+    },
+    {
+      "id": "limitaciones-veredicto-qsw",
+      "heading": "Limitaciones al ser no gestionable y cuándo elegirlo",
+      "level": 2,
+      "paragraphs": [
+        "El QNAP QSW-2104-2T es plug and play puro: no tiene IP ni panel web, por lo que renuncias a VLANs etiquetadas o agregación de enlaces LACP. Si tu red exige segmentación por VLAN a 10G necesitarás un switch gestionable como la serie QSW-M.",
+        "Para la mayoría de estudios domésticos con NAS y un ordenador principal rápido es la compra más inteligente del mercado. Si ningún equipo supera los 2,5 Gbps, el TP-Link TL-SG105-M2 ahorra unos 45 €."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo preparar tu red antes de instalar un switch 10G + 2.5G",
+    "paragraphs": [
+      "Comprueba primero si tus discos realmente aprovechan 10 Gbps. Un NAS de dos bahías con discos mecánicos suele tocar techo sobre los 220–250 MB/s, velocidad que ya cubre un switch 2.5G como el TL-SG105-M2. El enlace 10GbE brilla cuando editas sobre NAS de 4 o más discos, unidades SSD o caché NVMe.",
+      "Revisa también las tarjetas de red de tus equipos. La mayoría de placas base nuevas ya traen Ethernet 2.5G, pero para usar las dos bocas 10G del QSW-2104-2T necesitarás una tarjeta PCIe 10GbE en tu torre o un adaptador Thunderbolt a 10GbE en el portátil o Mac.",
+      "Por último, revisa los latiguillos Ethernet entre el switch, el NAS y el PC: usa cables Cat 6 o Cat 6A certificados 100 % cobre (evita cables baratos CCA de aluminio recubierto) para garantizar enlaces estables a 10 Gbps sin caídas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hace ruido el QNAP QSW-2104-2T trabajando a 10 Gbps?",
+      "answer": "No, es totalmente silencioso porque carece de ventiladores. Disipa el calor por su chasis y rejillas laterales; es normal notar la superficie tibia durante transferencias largas a 10G, por lo que conviene no tapar sus laterales."
+    },
+    {
+      "question": "¿Sirve cable Cat 5e en los puertos 10GbE y 2.5GbE?",
+      "answer": "En los cuatro puertos 2.5GbE el cable Cat 5e en buen estado funciona sin problema hasta 100 metros. Para los dos puertos 10GbE es muy recomendable usar Cat 6 o Cat 6A de cobre puro para asegurar estabilidad."
+    },
+    {
+      "question": "¿Es compatible con un NAS Synology o un Mac Studio?",
+      "answer": "Sí. Es un switch Ethernet estándar no gestionable compatible con cualquier marca: Synology, QNAP, TrueNAS, Linux, Windows y Mac con interfaz 10G o 2.5G, sin necesitar drivers ni software."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

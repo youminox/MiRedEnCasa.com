@@ -1,0 +1,257 @@
+{
+  "id": 129,
+  "slug": "routers-fritzbox-comparativa-modelos-fibra",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "routers-wifi",
+  "title": "Routers AVM FRITZ!Box: comparativa de modelos para fibra",
+  "metaDescription": "Analizamos el catálogo AVM FRITZ!Box en Amazon: diferencias entre 7530 AX, 7590 AX, 4060 y 5590 Fiber, centralita DECT y estabilidad de FRITZ!OS.",
+  "primaryKeyword": "routers fritzbox comparativa",
+  "secondaryKeywords": [
+    "routers fritzbox comparativa amazon",
+    "routers fritzbox comparativa espana latinoamerica",
+    "avm fritz!box 7530 ax",
+    "avm fritz!box 7590 ax"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) en español para routers fritzbox comparativa con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "AVM FRITZ!Box 7530 AX",
+    "AVM FRITZ!Box 7590 AX",
+    "AVM FRITZ!Box 4060",
+    "AVM FRITZ!Box 5590 Fiber",
+    "AVM FRITZ!Box 5690 Pro"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 AX1800 – AX6000 (FRITZ!OS)",
+    "coverageArea": "Pisos 70–220 m² y expansión FRITZ!Mesh",
+    "portsSpec": "Gigabit / 2.5G WAN + DECT + USB 3.0",
+    "keyAlert": "Solo el 5590 Fiber sustituye a la ONT directamente; 7530 AX, 7590 AX y 4060 van tras la ONT."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1592,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El AVM FRITZ!Box 7590 AX es el modelo más equilibrado tras la ONT si conservas teléfono fijo analógico y buscas estabilidad WiFi 6 en 160 MHz. Si priorizas fibra multi-gigabit y nodos Mesh inalámbricos sin clavija RJ11, el FRITZ!Box 4060 tribanda con WAN de 2,5 Gbps rinde mejor; mientras el 5590 Fiber permite conectar la fibra óptica directa al router mediante SFP.",
+  "comparisonTable": {
+    "caption": "Comparativa de routers AVM FRITZ!Box para fibra disponibles en Amazon",
+    "headers": [
+      "Modelo AVM",
+      "WiFi y velocidad",
+      "Entrada WAN / Fibra",
+      "Puertos LAN y USB",
+      "Telefonía",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "AVM FRITZ!Box 7590 AX",
+        "WiFi 6 AX3600 (160 MHz)",
+        "1× WAN 1G + VDSL",
+        "4× LAN 1G + 2× USB 3.0",
+        "DECT + 2× FXS",
+        "Fibra ≤ 1 Gbps y fijo RJ11"
+      ],
+      [
+        "AVM FRITZ!Box 4060",
+        "WiFi 6 Tri-Banda AX6000",
+        "1× WAN 2.5 Gbps",
+        "3× LAN 1G + 1× USB 3.0",
+        "Solo base DECT",
+        "Fibra 1–2 Gbps y Mesh"
+      ],
+      [
+        "AVM FRITZ!Box 5590 Fiber",
+        "WiFi 6 AX3600 (160 MHz)",
+        "SFP GPON/AON + WAN 2.5G",
+        "4× LAN 1G + 2× USB 3.0",
+        "DECT + 2× FXS",
+        "Eliminar ONT externa"
+      ],
+      [
+        "AVM FRITZ!Box 7530 AX",
+        "WiFi 6 AX2400 (80 MHz)",
+        "LAN1 como WAN 1G",
+        "3× LAN libres + USB 2.0",
+        "DECT + 1× FXS",
+        "Pisos hasta 600 Mbps"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AVM FRITZ!Box 7590 AX",
+      "badge": "🏆 Mejor Router Neutro Completo",
+      "bestFor": "Hogares con fibra de hasta 1 Gbps, teléfono fijo RJ11 y NAS USB",
+      "wifiStandard": "WiFi 6 AX3600 (4×4 MIMO, 160 MHz)",
+      "coverageArea": "Hasta 150–180 m²",
+      "portsSpec": "1× WAN 1G + 4× LAN 1G + 2× USB 3.0 + 2× RJ11",
+      "priceRange": "225–265 € / $250–$295",
+      "keySpecs": [
+        "Antenas 4×4 MU-MIMO en 5 GHz y 2,4 GHz con 160 MHz",
+        "Centralita VoIP con 2 puertos RJ11 y base DECT integrada",
+        "Doble USB 3.0 para almacenamiento compartido",
+        "VPN WireGuard nativa y sistema operativo FRITZ!OS"
+      ],
+      "pros": [
+        "Excelente estabilidad y cobertura en muros de ladrillo",
+        "Más de 5 años de actualizaciones gratuitas de seguridad",
+        "Centralita VoIP y bloqueo de spam telefónico integrados"
+      ],
+      "cons": [
+        "Sin puertos Ethernet de 2,5 Gbps",
+        "Precio superior frente a modelos sin telefonía DECT"
+      ],
+      "analysis": "El AVM FRITZ!Box 7590 AX destaca por fiabilidad sostenida. Su matriz 4×4 con canales de 160 MHz entrega entre 800 y 930 Mbps reales cerca del router y mantiene buena señal tras dos tabiques. Además incluye una centralita VoIP completa con contestadores, base DECT para seis inalámbricos y dos puertos RJ11 para teléfonos de cable. En fibra se conecta por su puerto WAN Gigabit azul a la ONT del operador usando perfiles preconfigurados de VLAN y VoIP. Su única pega es limitarse a Ethernet Gigabit.",
+      "queryES": "AVM FRITZ!Box 7590 AX",
+      "queryUS": "AVM FRITZ Box 7590 AX"
+    },
+    {
+      "name": "AVM FRITZ!Box 4060",
+      "badge": "⚡ Mejor Tri-Banda Multi-Gigabit",
+      "bestFor": "Fibra de 1 a 2 Gbps y expansión con repetidores FRITZ!Mesh",
+      "wifiStandard": "WiFi 6 Tri-Banda AX6000",
+      "coverageArea": "Hasta 180–220 m²",
+      "portsSpec": "1× WAN 2.5 Gbps + 3× LAN 1G + 1× USB 3.0",
+      "priceRange": "195–240 € / $220–$270",
+      "keySpecs": [
+        "Tres radios independientes (dos de 5 GHz + una 2,4 GHz)",
+        "Puerto WAN de 2,5 Gbps para fibra multi-gigabit",
+        "Chasis vertical pasivo silencioso con 12 antenas",
+        "Base DECT integrada para inalámbricos y domótica"
+      ],
+      "pros": [
+        "Segunda radio de 5 GHz dedicada para nodos Mesh sin pérdidas",
+        "Aprovecha conexiones de 1 Gbps sobreprovisionadas y 2 Gbps",
+        "Diseño vertical compacto y buena disipación"
+      ],
+      "cons": [
+        "Sin conectores RJ11 para teléfono fijo de cable",
+        "Solo tres puertos LAN Gigabit disponibles"
+      ],
+      "analysis": "El AVM FRITZ!Box 4060 prescinde del módem DSL para centrarse en fibra rápida y cobertura Mesh. Sus dos radios de 5 GHz de 2402 Mbps evitan el cuello de botella habitual al enlazar repetidores inalámbricos FRITZ!Repeater 3000 AX, mientras su puerto WAN de 2,5 Gbps exprime tarifas superiores al gigabit entre varios clientes WiFi. Antes de elegirlo conviene confirmar que no usas teléfonos de cable RJ11, ya que la telefonía VoIP funciona únicamente con terminales DECT o mediante aplicación móvil.",
+      "queryES": "AVM FRITZ!Box 4060",
+      "queryUS": "AVM FRITZ Box 4060"
+    },
+    {
+      "name": "AVM FRITZ!Box 5590 Fiber",
+      "badge": "🔌 Mejor Con Fibra Directa SFP",
+      "bestFor": "Sustituir ONT y router de la operadora en un solo aparato",
+      "wifiStandard": "WiFi 6 AX3600 (4×4 MIMO, 160 MHz)",
+      "coverageArea": "Hasta 150–180 m²",
+      "portsSpec": "1× SFP Fibra + 1× WAN/LAN 2.5G + 4× LAN 1G",
+      "priceRange": "235–279 € / $260–$310",
+      "keySpecs": [
+        "Módulos SFP GPON y AON incluidos en la caja",
+        "Puerto RJ45 de 2,5 Gbps usable como LAN rápida",
+        "WiFi 6 4×4 con canales de 160 MHz y WPA3",
+        "Base DECT más 2 puertos analógicos RJ11"
+      ],
+      "pros": [
+        "Enchufa la fibra óptica directo al router sin ONT externa",
+        "Puerto de 2,5 Gbps libre para NAS o PC principal",
+        "Conserva telefonía analógica FXS y doble USB 3.0"
+      ],
+      "cons": [
+        "Exige comprobar compatibilidad y clonado GPON del operador",
+        "No soporta fibra XGS-PON de 10 Gbps"
+      ],
+      "analysis": "El AVM FRITZ!Box 5590 Fiber permite conectar el latiguillo óptico directamente gracias a sus módulos SFP GPON y AON incluidos. Si usas esa entrada directa de fibra, el puerto Ethernet de 2,5 Gbps queda libre como salida LAN ultrarrápida hacia un NAS o sobremesa. Igualando el WiFi 4×4 y la centralita del 7590 AX, deja un cuadro de comunicaciones limpio con un solo enchufe. Eso sí, verifica antes si tu operadora permite introducir el serial GPON en el menú de soporte.",
+      "queryES": "AVM FRITZ!Box 5590 Fiber",
+      "queryUS": "AVM FRITZ Box 5590 Fiber"
+    },
+    {
+      "name": "AVM FRITZ!Box 7530 AX",
+      "badge": "💰 Mejor Calidad-Precio",
+      "bestFor": "Pisos hasta 100 m² con fibra de 300 a 600 Mbps",
+      "wifiStandard": "WiFi 6 AX2400 (80 MHz)",
+      "coverageArea": "Hasta 90–120 m²",
+      "portsSpec": "4× LAN 1G (LAN1 como WAN) + 1× USB 2.0",
+      "priceRange": "135–165 € / $150–$185",
+      "keySpecs": [
+        "WiFi 6 3×3 en 5 GHz hasta 1800 Mbps teóricos",
+        "Consumo eléctrico mínimo en torno a 6 W",
+        "Centralita DECT + 1 puerto RJ11 + VPN WireGuard",
+        "Totalmente compatible con FRITZ!Mesh"
+      ],
+      "pros": [
+        "Acceso económico a todo el ecosistema FRITZ!OS",
+        "Bajo consumo ideal para aguantar cortes con un Mini UPS",
+        "Tamaño compacto y montaje sencillo en pared"
+      ],
+      "cons": [
+        "Sin 160 MHz y pierde una boca LAN al conectar la ONT",
+        "Puerto USB 2.0 lento para discos duros en red"
+      ],
+      "analysis": "El AVM FRITZ!Box 7530 AX ofrece la estabilidad de FRITZ!OS, telefonía VoIP y VPN WireGuard por bastante menos dinero. Aunque trabaja en canales de 80 MHz y no alcanza el caudal máximo del 7590 AX, en pisos medianos mantiene 500–720 Mbps reales junto al equipo con un consumo de apenas 6 W. Ten en cuenta dos recortes prácticos: usar la ONT ocupa el puerto LAN1 dejando tres bocas Gigabit libres, y su puerto USB 2.0 solo sirve para impresoras o copias puntuales.",
+      "queryES": "AVM FRITZ!Box 7530 AX",
+      "queryUS": "AVM FRITZ Box 7530 AX"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-avm-fritzbox-fritzos-dect",
+      "heading": "Qué diferencia a AVM FRITZ!Box: FRITZ!OS, soporte y centralita DECT",
+      "level": 2,
+      "paragraphs": [
+        "Mientras muchos routers domésticos dejan de recibir parches de seguridad al cabo de dos años, la marca alemana AVM mantiene soporte activo de FRITZ!OS durante cinco a siete años. Eso garantiza actualizaciones frente a vulnerabilidades, análisis espectral real de canales WiFi y VPN WireGuard integrada sin cuotas mensuales.",
+        "Su segunda ventaja frente a competidores como ASUS o TP-Link es la centralita telefónica integrada. Si conservas número fijo VoIP con tu tarifa de fibra, el FRITZ!Box gestiona listas antispam, contestadores y hasta seis teléfonos inalámbricos DECT estándar directamente sin base externa."
+      ],
+      "callout": {
+        "label": "WireGuard en dos clics",
+        "text": "Desde FRITZ!OS 7.50 puedes activar servidor y cliente WireGuard nativos escaneando un código QR desde el móvil para navegar seguro fuera de casa."
+      }
+    },
+    {
+      "id": "router-neutro-vs-fibra-directa-ont",
+      "heading": "Router neutro tras la ONT frente a fibra directa SFP",
+      "level": 2,
+      "paragraphs": [
+        "Los modelos 7530 AX, 7590 AX y 4060 se instalan como router neutro detrás de la ONT del operador o con su router en modo bridge. En compañías como Movistar, O2, Digi u Orange, FRITZ!OS trae asistentes con la VLAN de datos y telefonía ya configuradas.",
+        "El 5590 Fiber añade la opción de prescindir de la ONT conectando el latiguillo óptico directo al transceptor SFP incluido. Resulta muy limpio en armarios de entrada pequeños, aunque requiere conocer las credenciales PPPoE y confirmar que tu operador acepta módulos SFP libres."
+      ]
+    },
+    {
+      "id": "como-ampliar-cobertura-con-fritz-mesh",
+      "heading": "Expansión con FRITZ!Mesh en viviendas grandes",
+      "level": 2,
+      "paragraphs": [
+        "Si el router queda en el recibidor o en una vivienda de dos plantas, puedes enlazar repetidores como el FRITZ!Repeater 1200 AX o 3000 AX pulsando un botón. FRITZ!Mesh unifica el nombre WiFi y gestiona el salto rápido 802.11k/v entre nodos, tanto por cable Ethernet como por enlace inalámbrico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu FRITZ!Box de fibra",
+    "paragraphs": [
+      "Empieza definiendo tu velocidad contratada y si todavía usas teléfono fijo de cable. Para fibra de 300 a 600 Mbps en un piso de hasta 100 m², el FRITZ!Box 7530 AX ofrece todo el software de AVM con bajo consumo eléctrico y un coste mucho más contenido.",
+      "En fibra de 1 Gbps simétrico, la decisión queda entre el 7590 AX y el 4060. Elige el 7590 AX si necesitas clavijas analógicas RJ11, cuatro puertos LAN libres tras la ONT o doble USB 3.0. Opta por el 4060 si prefieres puerto WAN de 2,5 Gbps y tercera banda de 5 GHz para ampliar la casa con repetidores inalámbricos.",
+      "Reserva el FRITZ!Box 5590 Fiber exclusivamente para instalaciones GPON donde quieras retirar la ONT del operador. Si tu ONT actual funciona estable en el armario de telecomunicaciones, ahorrarás complicaciones eligiendo el 7590 AX o el 4060."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funcionan los routers FRITZ!Box con Movistar, O2, Digi, Orange o fibra en Latinoamérica?",
+      "answer": "Sí. En modo router neutro tras la ONT o router en modo bridge soportan PPPoE, DHCP, IPv6 y etiquetado VLAN (como VLAN 6 en Movistar/O2 o VLAN 20 en Digi), además de integrar perfiles para configurar la telefonía VoIP sin complicaciones."
+    },
+    {
+      "question": "¿Cuál es la diferencia práctica entre el FRITZ!Box 7590 AX y el 4060?",
+      "answer": "El 7590 AX aporta dos puertos analógicos RJ11, cuatro LAN Gigabit y dos USB 3.0 con WAN de 1 Gbps. El 4060 elimina las clavijas RJ11 a cambio de un puerto WAN de 2,5 Gbps y una segunda banda de 5 GHz ideal para nodos Mesh."
+    },
+    {
+      "question": "¿Merece la pena el FRITZ!Box 5690 Pro frente al 5590 Fiber?",
+      "answer": "Solo si tienes fibra XGS-PON de 10 Gbps o equipos con banda de 6 GHz de WiFi 7. Para fibra GPON doméstica de hasta 1 o 2,5 Gbps, el 5590 Fiber y el 4060 mantienen mejor relación entre precio y prestaciones reales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

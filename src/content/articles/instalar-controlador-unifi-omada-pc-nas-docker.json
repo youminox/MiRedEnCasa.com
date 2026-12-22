@@ -1,0 +1,163 @@
+{
+  "id": 140,
+  "slug": "instalar-controlador-unifi-omada-pc-nas-docker",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Cómo instalar el controlador gratuito UniFi u Omada en PC o NAS",
+  "metaDescription": "Compara ejecutar el software controlador gratis en Windows/Docker frente a comprar un Cloud Gateway Ultra o hardware OC200 dedicado.",
+  "primaryKeyword": "instalar controlador unifi omada docker pc",
+  "secondaryKeywords": [
+    "instalar controlador unifi omada docker pc amazon",
+    "instalar controlador unifi omada docker pc espana latinoamerica",
+    "tp-link omada oc200",
+    "ubiquiti cloud gateway ultra"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver instalar controlador unifi omada docker pc paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Omada OC200",
+    "Ubiquiti Cloud Gateway Ultra"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "UniFi Network / TP-Link Omada SDN",
+    "coverageArea": "PC Windows/Linux, NAS o Docker",
+    "portsSpec": "8080/8443 (UniFi) · 8043/29810+ (Omada)",
+    "keyAlert": "Desde UniFi 8.x/9.x, MongoDB exige CPU con instrucciones AVX en Docker."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1215,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto Ubiquiti UniFi Network Server como TP-Link Omada Software Controller son completamente gratuitos para instalar en un PC Windows, Linux o dentro de un contenedor Docker en tu NAS. Solo necesitas mantener el software activo 24/7 si utilizas portal cautivo para invitados, recopilación continua de estadísticas o gestión remota permanente; de lo contrario, basta con abrirlo al configurar tus puntos de acceso o saltar a un controlador dedicado como el TP-Link Omada OC200 o el Ubiquiti Cloud Gateway Ultra.",
+  "sections": [
+    {
+      "id": "software-gratuito-vs-hardware-dedicado",
+      "heading": "Controlador en PC o Docker frente a hardware dedicado: qué cambia realmente",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar puntos de acceso de techo o pared de Ubiquiti o TP-Link, mucha gente cree que necesita una llave física adicional para que el WiFi funcione. Ambos fabricantes ofrecen la aplicación controladora sin coste ni licencias mensuales para PC o servidores domésticos.",
+        "La diferencia radica en la disponibilidad continua. Si instalas el software en tu portátil, adoptarás los puntos de acceso, crearás tus SSID con VLAN y cerrarás el programa sin que el WiFi caiga. Un controlador hardware como el TP-Link Omada OC200 o el Ubiquiti Cloud Gateway Ultra permanece activo 24/7 con un consumo de 3 a 6 W y aplica mejoras sin depender del ordenador."
+      ],
+      "table": {
+        "caption": "Comparativa de opciones para alojar el controlador UniFi u Omada en casa",
+        "headers": [
+          "Opción de despliegue",
+          "Coste hardware extra",
+          "Consumo eléctrico",
+          "Portal cautivo y métricas 24/7",
+          "Mantenimiento"
+        ],
+        "rows": [
+          [
+            "Software en PC Windows / macOS",
+            "0 € / $0",
+            "Solo cuando el PC está encendido",
+            "No (salvo PC encendido 24/7)",
+            "Muy sencillo, instalación guiada"
+          ],
+          [
+            "Docker en NAS (Synology / QNAP) o mini PC",
+            "0 € si ya tienes NAS",
+            "Incluido en el servidor (~10–25 W)",
+            "Sí, disponibilidad continua",
+            "Medio (gestionar puertos y MongoDB)"
+          ],
+          [
+            "TP-Link Omada OC200",
+            "~85–100 €",
+            "~4 W (alimentado por PoE o microUSB)",
+            "Sí, hardware plug-and-play",
+            "Mínimo, actualizaciones con un clic"
+          ],
+          [
+            "Ubiquiti Cloud Gateway Ultra",
+            "~105–125 €",
+            "~6 W (incluye router multi-WAN 2.5G)",
+            "Sí, sustituye además al router neutro",
+            "Mínimo, interfaz UniFi OS unificada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "instalar-unifi-omada-pc-windows-linux",
+      "heading": "Cómo instalar el controlador UniFi u Omada en un PC Windows o Linux",
+      "level": 2,
+      "paragraphs": [
+        "La vía más rápida para instalar controlador unifi omada docker pc es usar el instalador oficial de escritorio. TP-Link Omada Software Controller empaqueta sus dependencias en Windows y levanta un servidor web local tras aceptar el permiso del firewall.",
+        "Con UniFi Network Server en Windows la instalación también es directa, verificando antes la versión de Java (Eclipse Temurin / OpenJDK) exigida por la rama actual. Luego entra en https://localhost:8443 (UniFi) o https://localhost:8043 (Omada) para adoptar tus equipos."
+      ],
+      "bullets": [
+        "Asigna siempre una IP local estática (o reserva DHCP en el router) al PC donde alojes el controlador para que los puntos de acceso no pierdan su dirección de informe.",
+        "En Windows, permite el tráfico entrante en perfiles de red privada dentro de Windows Defender Firewall; de lo contrario, el controlador no verá ningún punto de acceso en la red.",
+        "Realiza una copia de seguridad del archivo de configuración (.unf en UniFi o .cfg en Omada) antes de formatear el equipo o migrar a un NAS."
+      ]
+    },
+    {
+      "id": "despliegue-docker-nas-puertos-y-requisitos",
+      "heading": "Despliegue en Docker sobre NAS o mini PC: requisitos, red host y MongoDB",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes un NAS Synology, QNAP o un mini PC con Proxmox encendido todo el día, Docker evita comprar una caja dedicada. Para Omada destaca la imagen mbentley/omada-controller, ligera y compatible con x86_64 y ARM64.",
+        "En Ubiquiti, la imagen moderna linuxserver/unifi-network-application exige un contenedor aparte de MongoDB (4.4, 7.0 u 8.0 según rama). Muchos NAS con Celeron J3455/J4125 carecen de instrucciones AVX y no arrancan MongoDB 5.0+, por lo que debes fijar una versión sin AVX compatible."
+      ],
+      "callout": {
+        "label": "Puertos imprescindibles en Docker",
+        "text": "Usa modo de red 'host' (o mapea manualmente los puertos) para facilitar el descubrimiento por broadcast L2. UniFi necesita 8080/tcp (adopción), 8443/tcp (panel web) y 3478/udp (STUN). Omada requiere 8043/tcp (web HTTPS) y el rango 29810–29816 (UDP/TCP) para descubrir y gestionar equipos."
+      }
+    },
+    {
+      "id": "cuando-falla-adopcion-y-funcionamiento-sin-controlador",
+      "heading": "Qué sigue funcionando si apagas el PC y errores típicos de adopción",
+      "level": 2,
+      "paragraphs": [
+        "Una duda recurrente es si el WiFi de casa dejará de funcionar al apagar el ordenador donde se configuró el sistema. En condiciones normales, los puntos de acceso guardan toda la configuración de red, contraseñas WPA2/WPA3 y etiquetado VLAN en su memoria flash interna, de modo que siguen operando con normalidad aunque el controlador esté apagado.",
+        "Lo único que pierdes cuando el controlador no corre en segundo plano son las gráficas de tráfico histórico, el registro de clientes conectados, las alertas por caída y el portal cautivo de invitados con validación por código. Si al encenderlo ves tus dispositivos en estado «Adopting» o «Disconnected», casi siempre se debe a un cambio de IP del servidor o a un cortafuegos bloqueando los puertos de comunicación L3."
+      ],
+      "bullets": [
+        "Si el PC cambió de IP local, entra por SSH al punto de acceso y ejecuta el comando set-inform apuntando a la nueva IP para reconectar UniFi sin resetear.",
+        "Para adopciones en distintas VLANs o subredes, activa el parámetro Inform URL override en UniFi o la herramienta Omada Discovery Utility."
+      ]
+    },
+    {
+      "id": "cuando-comprar-oc200-o-cloud-gateway-ultra",
+      "heading": "Cuándo merece la pena comprar un TP-Link Omada OC200 o un Ubiquiti Cloud Gateway Ultra",
+      "level": 2,
+      "paragraphs": [
+        "Aunque Docker funciona muy bien si disfrutas administrando contenedores, no es lo más práctico en casas donde buscas cero mantenimiento tras cortes de luz o actualizaciones de base de datos.",
+        "En TP-Link, el Omada OC200 se alimenta por PoE desde el switch, gestiona hasta 100 dispositivos y olvida dependencias externas. En Ubiquiti, el Cloud Gateway Ultra resulta aún más rentable: añade router multi-WAN 2.5 GbE, firewall con IDS/IPS a 1 Gbps y ejecuta UniFi Network de forma nativa."
+      ],
+      "callout": {
+        "label": "Recomendación directa según tu perfil",
+        "text": "Si ya tienes un servidor o NAS 24/7 con Docker y conocimientos básicos, instala el controlador gratis en contenedor. Si solo tienes un router básico y dos puntos de acceso de techo sin servidor en casa, el OC200 o el Cloud Gateway Ultra te ahorran horas de mantenimiento."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El WiFi deja de funcionar si apago el PC donde instalé UniFi o Omada?",
+      "answer": "No. Una vez adoptados y configurados, los puntos de acceso almacenan los nombres de red WiFi, contraseñas, canales y VLANs localmente y continúan funcionando con normalidad aunque cierres el programa o apagues el ordenador. Solo necesitas el controlador encendido de forma continua si utilizas portal cautivo para invitados, roaming asistido en configuraciones específicas o registro histórico de tráfico."
+    },
+    {
+      "question": "¿Puedo migrar mi controlador de Windows a Docker o a un OC200 sin reconfigurar todo?",
+      "answer": "Sí. Tanto UniFi como Omada incorporan una herramienta de copia de seguridad y restauración completa. Basta con exportar el archivo de backup desde Ajustes en el PC, instalar el nuevo controlador en Docker, en un TP-Link OC200 o en un Cloud Gateway Ultra, y cargar ese archivo durante el asistente inicial para que todos los puntos de acceso se reconecten manteniendo tus SSID."
+    },
+    {
+      "question": "¿Por qué Docker falla al arrancar UniFi Network en mi NAS antiguo?",
+      "answer": "Las versiones recientes de UniFi Network Server exigen MongoDB 4.4 o superior (hasta 7.0/8.0 en ramas modernas), y muchas compilaciones oficiales de MongoDB utilizan instrucciones de procesador AVX que faltan en chips Intel Celeron de NAS antiguos o procesadores ARM básicos. En esos equipos conviene usar la versión de MongoDB 4.4 sin AVX si la rama lo permite, o bien optar por un controlador físico dedicado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

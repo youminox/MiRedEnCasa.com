@@ -1,0 +1,254 @@
+{
+  "id": 289,
+  "slug": "avm-fritzbox-7590-ax-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "routers-wifi",
+  "title": "AVM FRITZ!Box 7590 AX: análisis del router alemán WiFi 6",
+  "metaDescription": "Evaluamos el AVM FRITZ!Box 7590 AX: calidad de FRITZ!OS, actualizaciones durante años, telefonía DECT, soporte Mesh y cuándo elegir el 7530 AX o 5590.",
+  "primaryKeyword": "fritzbox 7590 ax analisis",
+  "secondaryKeywords": [
+    "fritzbox 7590 ax analisis amazon",
+    "fritzbox 7590 ax analisis espana latinoamerica",
+    "avm fritz!box 7590 ax",
+    "avm fritz!box 7530 ax"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para fritzbox 7590 ax analisis con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "AVM FRITZ!Box 7590 AX",
+    "AVM FRITZ!Box 7530 AX",
+    "AVM FRITZ!Box 5590 Fiber",
+    "ASUS RT-AX86U Pro"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 AX3600 (4×4 160 MHz)",
+    "coverageArea": "Viviendas de 100–160 m²",
+    "portsSpec": "1 WAN + 4 LAN 1GbE + 2× USB 3.0 + DECT",
+    "keyAlert": "Sin puertos 2.5GbE ni 6 GHz; ideal para fibra 1 Gbps + telefonía VoIP"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1670,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El AVM FRITZ!Box 7590 AX es la opción todo en uno más fiable si buscas sustituir el router de operadora conservando centralita VoIP, base DECT integrada, WireGuard nativo y más de cinco años de actualizaciones gratuitas en FRITZ!OS. Su WiFi 6 4×4 rinde con estabilidad en hogares hasta 160 m². Sin embargo, al carecer de puertos 2.5GbE, resulta caro frente al AVM FRITZ!Box 5590 Fiber o al ASUS RT-AX86U Pro si no usas teléfono fijo.",
+  "comparisonTable": {
+    "caption": "Comparativa del AVM FRITZ!Box 7590 AX frente a sus hermanos de catálogo y alternativa ASUS",
+    "headers": [
+      "Modelo",
+      "WiFi",
+      "Puertos",
+      "Extras clave",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "AVM FRITZ!Box 7590 AX",
+        "WiFi 6 AX3600 (4×4)",
+        "1 WAN + 4 LAN 1GbE + 2× USB 3.0",
+        "VDSL2 35b, DECT, 2× RJ11",
+        "Fibra 1 Gbps + VoIP y domótica"
+      ],
+      [
+        "AVM FRITZ!Box 7530 AX",
+        "WiFi 6 AX2400 (3×3)",
+        "4 LAN 1GbE (1 WAN) + USB 2.0",
+        "VDSL2 35b, DECT, 1× RJ11",
+        "Pisos medianos con menor presupuesto"
+      ],
+      [
+        "AVM FRITZ!Box 5590 Fiber",
+        "WiFi 6 AX3600 (4×4)",
+        "SFP fibra + 2.5GbE + 4 LAN 1GbE",
+        "Sin ONT (GPON/AON), DECT",
+        "Fibra directa y redes 2.5 Gbps"
+      ],
+      [
+        "ASUS RT-AX86U Pro",
+        "WiFi 6 AX5700 (4×4)",
+        "1× 2.5GbE + 1 WAN + 4 LAN 1GbE",
+        "Sin DECT; AiProtection gratis",
+        "Gaming y fibra >1 Gbps sin fijo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AVM FRITZ!Box 7590 AX",
+      "badge": "🏆 Análisis Principal · Todo en Uno",
+      "bestFor": "Hogares con fibra hasta 1 Gbps y telefonía fija VoIP/DECT",
+      "wifiStandard": "WiFi 6 AX3600 (4×4 en 5 GHz 160 MHz + 4×4 en 2.4 GHz)",
+      "coverageArea": "Viviendas de 100 a 160 m² (ampliable con FRITZ!Mesh)",
+      "portsSpec": "1 WAN + 4 LAN 1GbE + DSL + 2× USB 3.0 + 2× FXS",
+      "priceRange": "225–265 € / $240–$280",
+      "keySpecs": [
+        "Módem VDSL2 35b y modo WAN Gigabit para ONT",
+        "Base DECT para 6 teléfonos y domótica DECT ULE",
+        "FRITZ!OS con VPN WireGuard y control parental",
+        "5 años de garantía y actualizaciones prolongadas"
+      ],
+      "pros": [
+        "FRITZ!OS es el firmware más sólido para VoIP, WireGuard y diagnóstico",
+        "Cobertura homogénea con diseño MIMO 4×4 en ambas bandas",
+        "Soporte técnico largo sin suscripciones de pago"
+      ],
+      "cons": [
+        "Sin puerto Multi-Gigabit 2.5GbE ni banda de 6 GHz",
+        "Rendimiento USB limitado (~45 MB/s) frente a routers gaming"
+      ],
+      "analysis": "El AVM FRITZ!Box 7590 AX actualiza la fórmula clásica del 7590 al estándar WiFi 6 sin sacrificar su completa centralita doméstica. Monta una arquitectura 4×4 MU-MIMO tanto en 5 GHz (2400 Mbps teóricos con 160 MHz) como en 2.4 GHz (1200 Mbps), logrando mantener baja latencia incluso con decenas de dispositivos IoT conectados. Tras una ONT de 1 Gbps entrega 940 Mbps por cable y 700–820 Mbps por WiFi a media distancia. Su verdadero valor diferencial reside en FRITZ!OS: integra servidor WireGuard con configuración por QR, bloqueo de spam telefónico, contestador por email, perfiles de operadora españoles preconfigurados y emparejamiento directo FRITZ!Mesh. Conviene revisar que los lotes V2 actuales eliminaron el puerto RDSI S0 manteniendo los dos conectores analógicos RJ11.",
+      "queryES": "AVM FRITZ Box 7590 AX",
+      "queryUS": "AVM FRITZ Box 7590 AX"
+    },
+    {
+      "name": "AVM FRITZ!Box 7530 AX",
+      "badge": "💶 Mejor Calidad-Precio AVM",
+      "bestFor": "Pisos hasta 100 m² que buscan FRITZ!OS y DECT por menos dinero",
+      "wifiStandard": "WiFi 6 AX2400 (3×3 en 5 GHz 80 MHz + 2×2 en 2.4 GHz)",
+      "coverageArea": "Pisos de 70 a 110 m²",
+      "portsSpec": "4 LAN 1GbE (LAN 1 como WAN) + 1× USB 2.0 + 1× RJ11",
+      "priceRange": "140–170 € / $155–$185",
+      "keySpecs": [
+        "Consumo inferior a 7 W y chasis compacto para cuadro PAU",
+        "Mismo sistema FRITZ!OS, WireGuard y base DECT que el 7590 AX",
+        "Módem VDSL2 35b y soporte completo de VLAN para operadoras",
+        "Actualizaciones de seguridad durante años sin cuotas"
+      ],
+      "pros": [
+        "Ahorro de 80–100 € frente al 7590 AX con idéntico software",
+        "Formato compacto con escaso calentamiento",
+        "Exprime líneas de 600 Mbps y 1 Gbps en pisos estándar"
+      ],
+      "cons": [
+        "Puerto USB limitado a 2.0 y solo 3 puertos LAN libres tras ONT",
+        "Sin ancho de canal de 160 MHz en 5 GHz"
+      ],
+      "analysis": "Si te atrae el ecosistema alemán por su fiabilidad, WireGuard nativo y telefonía DECT, el FRITZ!Box 7530 AX cubre exactamente las mismas funciones de software que el 7590 AX por casi la mitad de precio. Sus recortes se centran en prescindir del puerto WAN dedicado (LAN 1 pasa a recibir la ONT), reducir el USB a versión 2.0 y usar una radio 3×3 limitada a canales de 80 MHz. En pisos de dos o tres habitaciones con móviles 2×2 habituales, la diferencia de velocidad real frente al 7590 AX pasa casi inadvertida y cabe mejor en armarios de telecomunicaciones.",
+      "queryES": "AVM FRITZ Box 7530 AX",
+      "queryUS": "AVM FRITZ Box 7530 AX"
+    },
+    {
+      "name": "AVM FRITZ!Box 5590 Fiber",
+      "badge": "🚀 Mejor para Fibra Directa y 2.5G",
+      "bestFor": "Usuarios de fibra que quieren quitar la ONT y tener puerto 2.5GbE",
+      "wifiStandard": "WiFi 6 AX3600 (4×4 en 5 GHz 160 MHz + 2.4 GHz)",
+      "coverageArea": "Viviendas de 110 a 160 m²",
+      "portsSpec": "1× SFP fibra + 1× 2.5GbE + 4× LAN 1GbE + 2× USB 3.0",
+      "priceRange": "255–290 € / $275–$310",
+      "keySpecs": [
+        "Jaula SFP con módulos GPON y AON incluidos en caja",
+        "Puerto Multi-Gigabit 2.5G para tarifas rápidas o NAS",
+        "Procesador Qualcomm Quad-Core 2.2 GHz más potente",
+        "Base DECT y 2× conectores telefónicos analógicos"
+      ],
+      "pros": [
+        "Elimina la ONT externa en operadoras compatibles",
+        "Puerto 2.5GbE real y CPU muy superior para VPN WireGuard",
+        "Cuesta apenas 20–30 € más que el 7590 AX"
+      ],
+      "cons": [
+        "Clonar el registro GPON exige conocimientos técnicos previos",
+        "Carece de módem VDSL para líneas de cobre"
+      ],
+      "analysis": "El FRITZ!Box 5590 Fiber deja en una posición difícil al 7590 AX en cualquier hogar moderno con fibra óptica. Por una diferencia mínima de precio sustituye el módem VDSL por una ranura óptica SFP (incluye módulos GPON y AON) y añade un puerto de 2.5 Gbps junto a un procesador Qualcomm de cuatro núcleos mucho más rápido en túneles VPN y discos USB. Si buscas un router AVM a futuro para quitar la ONT o aprovechar un NAS rápido conservando DECT, es superior al 7590 AX.",
+      "queryES": "AVM FRITZ Box 5590 Fiber",
+      "queryUS": "AVM FRITZ Box 5590 Fiber"
+    },
+    {
+      "name": "ASUS RT-AX86U Pro",
+      "badge": "🎮 Mejor Alternativa Sin Telefonía",
+      "bestFor": "Jugadores y usuarios avanzados que no usan teléfono fijo",
+      "wifiStandard": "WiFi 6 AX5700 (4×4 160 MHz en 5 GHz + 3×3 en 2.4 GHz)",
+      "coverageArea": "Casas y dúplex de 120 a 190 m²",
+      "portsSpec": "1× 2.5GbE + 1 WAN 1GbE + 4 LAN 1GbE + USB 3.2",
+      "priceRange": "210–245 € / $225–$260",
+      "keySpecs": [
+        "CPU Broadcom Quad-Core a 2.0 GHz de alto caudal VPN",
+        "Puerto 2.5GbE configurable + agregación LAN",
+        "Tres antenas externas de alta ganancia",
+        "AiProtection Pro gratuito y soporte AiMesh"
+      ],
+      "pros": [
+        "Mayor alcance en 5 GHz y velocidad bruta que el 7590 AX",
+        "Incluye puerto 2.5GbE y USB 3.2 veloz",
+        "Firmware ASUSWRT con VLANs y VPN Fusion por dispositivo"
+      ],
+      "cons": [
+        "Sin centralita VoIP, puertos RJ11 ni base DECT",
+        "Estética gaming menos discreta para el salón"
+      ],
+      "analysis": "Si no utilizas línea fija ni sensores DECT, el ASUS RT-AX86U Pro ofrece más potencia de red por el mismo presupuesto que el 7590 AX. Sus antenas externas junto a la radio AX5700 entregan mayor cobertura en 5 GHz a través de tabiques, añade puerto 2.5GbE y un procesador Broadcom capaz de duplicar el caudal VPN. Su sistema ASUSWRT permite enrutar solo una consola o PC mediante VPN sin frenar el resto de la casa.",
+      "queryES": "ASUS RT-AX86U Pro",
+      "queryUS": "ASUS RT-AX86U Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-y-diseno-del-fritzbox-7590-ax",
+      "heading": "Arquitectura interna, puertos y calidad de fabricación",
+      "level": 2,
+      "paragraphs": [
+        "AVM mantiene un chasis blanco discreto sin antenas externas articuladas, apto para mesa o pared y con refrigeración pasiva silenciosa. En la parte trasera reúne cuatro puertos LAN Gigabit, un WAN Gigabit azul para la ONT, toma VDSL2 y dos conectores telefónicos RJ11 (la revisión V1 añadía además puerto RDSI S0). Sus dos puertos USB 3.0 sirven para compartir impresoras o almacenamiento ligero en red local."
+      ],
+      "bullets": [
+        "Funcionamiento silencioso sin ventiladores ni ruido eléctrico.",
+        "Botones físicos frontales para WiFi, emparejado Mesh/WPS y DECT.",
+        "Consumo eléctrico contenido entre 9 y 11 W."
+      ]
+    },
+    {
+      "id": "rendimiento-wifi-6-y-ventajas-de-fritzos",
+      "heading": "Rendimiento real WiFi 6 y por qué destaca FRITZ!OS",
+      "level": 2,
+      "paragraphs": [
+        "Su radio WiFi 6 4×4 con canales de 160 MHz mantiene latencias estables con decenas de clientes activos. Pero la razón real para elegirlo es FRITZ!OS: ofrece gráficos de saturación espectral, MyFRITZ! DNS gratuito, servidor VPN WireGuard configurado mediante código QR, gestión Mesh nativa y centralita VoIP completa con agenda en la nube y filtro antispam telefónico."
+      ],
+      "callout": {
+        "label": "Configuración en España",
+        "text": "Conecta el cable Ethernet de la ONT al puerto WAN azul del 7590 AX y selecciona Movistar, O2, Orange o Digi en el asistente inicial para cargar VLAN y VoIP automáticamente."
+      }
+    },
+    {
+      "id": "fritzbox-7590-ax-vs-7530-ax-y-5590-fiber",
+      "heading": "Cuándo comprar el 7590 AX frente al 7530 AX o el 5590 Fiber",
+      "level": 2,
+      "paragraphs": [
+        "El 7590 AX solo tiene sentido si necesitas WiFi 4×4 denso, dos puertos RJ11 y dos USB 3.0 o todavía conservas una línea VDSL. Para pisos estándar con fibra hasta 1 Gbps, el FRITZ!Box 7530 AX ofrece idéntico software ahorrando casi 100 euros. Para redes de 2.5 Gbps o fibra sin ONT, el FRITZ!Box 5590 Fiber cuesta apenas un poco más y es claramente más moderno."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿merece la pena el FRITZ!Box 7590 AX hoy?",
+    "paragraphs": [
+      "El mayor argumento del AVM FRITZ!Box 7590 AX es la tranquilidad a largo plazo: ofrece cinco años de garantía oficial y actualizaciones de seguridad continuas sin suscripciones. Si buscas instalar un router fiable y olvidarte de cortes o reinicios durante años, el ecosistema alemán cumple con creces.",
+      "El filtro decisivo es la telefonía fija. Si teletrabajas con líneas VoIP SIP, tienes varios teléfonos DECT o quieres un contestador profesional sin depender del equipo cerrado de tu operadora, amortiza su precio frente a routers convencionales sin RJ11.",
+      "En cambio, si tu tarifa supera 1 Gbps, tienes un NAS con puerto 2.5GbE o no usas teléfono fijo, elige el FRITZ!Box 5590 Fiber dentro de AVM o el ASUS RT-AX86U Pro para exprimir máximo caudal inalámbrico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El FRITZ!Box 7590 AX sirve para fibra óptica de Movistar, Digi u Orange?",
+      "answer": "Sí, conectando la ONT externa mediante cable Ethernet al puerto WAN azul del router. No admite cable óptico directo porque carece de puerto SFP (disponible en el 5590 Fiber), pero incluye perfiles preconfigurados con las VLAN y VoIP de las principales operadoras."
+    },
+    {
+      "question": "¿Qué cambia entre el FRITZ!Box 7590 AX V1 y V2?",
+      "answer": "La versión V1 tenía carcasa más alta y conector digital RDSI S0. La versión V2 actual es más fina y prescinde de ese puerto heredado, manteniendo intactos WiFi 6, puertos Gigabit, USB 3.0, base DECT y las dos tomas analógicas RJ11."
+    },
+    {
+      "question": "¿Puedo ampliar su WiFi con repetidores de otra marca?",
+      "answer": "Sí en modo repetidor universal, pero perderás el roaming fluido y la gestión centralizada de FRITZ!Mesh. Para aprovechar la red mallada nativa conviene emparejarlo con unidades FRITZ!Repeater 1200 AX o 3000 AX."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

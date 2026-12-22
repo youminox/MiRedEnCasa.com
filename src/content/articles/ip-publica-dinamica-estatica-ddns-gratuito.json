@@ -1,0 +1,152 @@
+{
+  "id": 297,
+  "slug": "ip-publica-dinamica-estatica-ddns-gratuito",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "routers-wifi",
+  "title": "IP pública dinámica, estática y DDNS gratuito explicados fácil",
+  "metaDescription": "Para qué sirve un dominio DDNS (DuckDNS, No-IP, ASUS DDNS) si tu operadora cambia tu IP cada semana y quieres conectarte a tu casa de forma remota.",
+  "primaryKeyword": "diferencia ip publica dinamica estatica ddns",
+  "secondaryKeywords": [
+    "diferencia ip publica dinamica estatica ddns amazon",
+    "diferencia ip publica dinamica estatica ddns espana latinoamerica",
+    "asus rt-ax86u pro",
+    "gl.inet gl-mt6000 flint 2"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver diferencia ip publica dinamica estatica ddns paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "ASUS RT-AX86U Pro",
+    "GL.iNet GL-MT6000 Flint 2"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "IPv4 Pública / CG-NAT / DDNS + WireGuard",
+    "coverageArea": "Acceso remoto a NAS, cámaras y domótica",
+    "portsSpec": "Routers con cliente DDNS integrado en firmware",
+    "keyAlert": "Si tu operadora usa CG-NAT, ningún servicio DDNS funcionará hasta pedir IP pública."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1059,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una IP pública dinámica cambia periódicamente cuando reinicias el router o la operadora renueva concesiones, mientras que una IP pública estática permanece fija mediante pago mensual. Un servicio DDNS gratuito (como DuckDNS, No-IP o el propio de ASUS y GL.iNet) soluciona el problema de la IP dinámica asignando un nombre de dominio fijo (por ejemplo, mired.duckdns.org) que se actualiza automáticamente cada vez que cambia tu dirección real, siempre que no estés detrás de CG-NAT.",
+  "sections": [
+    {
+      "id": "ip-publica-dinamica-frente-a-estatica-y-privada",
+      "heading": "Diferencia entre IP pública dinámica, IP estática e IP privada",
+      "level": 2,
+      "paragraphs": [
+        "Cada router conectado a internet necesita una dirección IP pública para que los servidores externos sepan adónde enviar los datos. En la inmensa mayoría de contratos residenciales de fibra en España y Latinoamérica, esa IP pública es dinámica: funciona exactamente igual que una fija durante días o semanas, pero puede cambiar tras un corte eléctrico, un reinicio nocturno o un mantenimiento del operador.",
+        "No hay que confundirla con tu IP privada local (como `192.168.1.1` o `192.168.50.1`), que solo sirve dentro de tu vivienda. La IP pública estática elimina esos cambios periódicos reservando un número exclusivo para tu línea, pero las operadoras suelen cobrar un suplemento mensual de entre 10 y 20 euros o restringirla a tarifas de empresa."
+      ],
+      "callout": {
+        "label": "No confundas dinámica con compartida",
+        "text": "Una IP pública dinámica sigue siendo alcanzable desde el exterior mediante DDNS o VPN. El verdadero muro infranqueable para el acceso remoto directo es el CG-NAT, donde decenas de clientes comparten la misma IP."
+      }
+    },
+    {
+      "id": "comparativa-opciones-de-acceso-remoto",
+      "heading": "Comparativa entre IP dinámica con DDNS, IP estática y CG-NAT",
+      "level": 2,
+      "paragraphs": [
+        "Antes de contratar una IP fija o configurar puertos en el router, conviene entender qué cambia en la práctica entre usar un servicio DDNS gratuito, pagar por una IP estática o encontrarse bajo CG-NAT."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas para conectarte a tu casa desde fuera",
+        "headers": [
+          "Tipo de asignación",
+          "¿Cambia la IP?",
+          "Coste habitual",
+          "¿Sirve DDNS tradicional?",
+          "Mejor uso recomendado"
+        ],
+        "rows": [
+          [
+            "IP pública dinámica",
+            "Sí (cada reinicio o semanas)",
+            "Incluida gratis en tarifa",
+            "Sí, al 100 % con actualización automática",
+            "VPN WireGuard doméstica, NAS, Home Assistant"
+          ],
+          [
+            "IP pública estática",
+            "No, nunca cambia",
+            "10–20 €/mes extra",
+            "Innecesario (aunque puede usarse dominio)",
+            "Servidores profesionales, correo propio o accesos por lista blanca"
+          ],
+          [
+            "IP privada CG-NAT (100.64.x.x)",
+            "Compartida entre varios hogares",
+            "Por defecto en varias low-cost",
+            "No (el router no recibe conexiones entrantes)",
+            "Pedir salida de CG-NAT o usar Tailscale / Cloudflare Tunnel"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-funciona-el-ddns-gratuito-paso-a-paso",
+      "heading": "Cómo funciona un DDNS gratuito como DuckDNS, No-IP o el del router",
+      "level": 2,
+      "paragraphs": [
+        "Un DNS dinámico (DDNS) actúa como una agenda telefónica en tiempo real. Tú creas un subdominio fácil de recordar —por ejemplo `tunombre.duckdns.org` o `tunombre.asuscomm.com`— y configuras un pequeño cliente actualizador dentro del router o de un NAS.",
+        "Cada pocos minutos o en cuanto detecta un cambio de enlace WAN, ese cliente avisa al servidor DDNS de cuál es tu nueva IP pública. Así, cuando activas WireGuard en el móvil desde un hotel, tu teléfono pregunta por el dominio y obtiene al instante la dirección actual de tu casa sin que tengas que memorizar números."
+      ],
+      "bullets": [
+        "DuckDNS: totalmente gratuito hasta 5 subdominios, sin renovaciones mensuales molestas y muy fácil de integrar en routers OpenWrt o contenedores Docker.",
+        "No-IP (plan gratuito): funciona bien, pero exige confirmar por correo cada 30 días para que no caduque el dominio si no pagas.",
+        "DDNS de fabricante (ASUS / GL.iNet): vienen integrados de serie en el router sin cuentas externas complejas ni renovaciones."
+      ]
+    },
+    {
+      "id": "como-comprobar-si-tienes-cgnat-antes-de-configurar-ddns",
+      "heading": "Cómo comprobar en un minuto si estás detrás de CG-NAT",
+      "level": 2,
+      "paragraphs": [
+        "Si configuras tu DDNS correctamente y aun así no logras acceder a tu VPN o cámara desde los datos móviles, el culpable casi siempre es el CG-NAT. Ocurre con frecuencia en operadoras económicas de España y proveedores de fibra o cable en Latinoamérica para ahorrar direcciones IPv4.",
+        "Comprobarlo lleva menos de sesenta segundos y no requiere herramientas especiales:"
+      ],
+      "bullets": [
+        "Paso 1: Entra en la web de configuración de tu router y busca el apartado de estado WAN o Internet para anotar la «IP WAN» asignada.",
+        "Paso 2: Abre en el navegador una web que muestre tu IP pública visible desde fuera (como `cualesmiip.com` o `ifconfig.me`).",
+        "Paso 3: Si ambas direcciones coinciden exactamente, tienes IP pública real y tu DDNS funcionará. Si la IP WAN del router empieza por `100.64.` a `100.127.` o es distinta a la que ves en internet, estás en CG-NAT: llama a tu operadora para pedir salida gratuita o usa una red mallada tipo Tailscale."
+      ]
+    },
+    {
+      "id": "routers-recomendados-con-ddns-y-wireguard",
+      "heading": "Routers que facilitan DDNS y acceso seguro sin abrir puertos peligrosos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque muchos usuarios abren puertos sueltos hacia su NAS o servidor web mediante DDNS, la práctica más segura hoy es combinar el dominio dinámico con un servidor VPN WireGuard integrado en el propio router. Así solo expones un puerto cifrado y navegas como si estuvieras en el salón de casa.",
+        "Modelos como el ASUS RT-AX86U Pro incluyen dominio gratuito `asuscomm.com` con certificado Let's Encrypt automático y servidor WireGuard nativo en su app móvil. Por su parte, el GL.iNet GL-MT6000 Flint 2 ofrece DDNS propio `glddns.com` listo en dos clics sobre OpenWrt y mueve túneles WireGuard a casi 900 Mbps reales gracias a su procesador de cuatro núcleos y puertos 2.5GbE."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda en actualizarse un DDNS cuando cambia la IP de casa?",
+      "answer": "Si el cliente DDNS corre directamente en el router, la actualización suele enviarse en cuestión de segundos tras reconectar la fibra y propagarse en menos de uno a cinco minutos gracias al TTL corto (habitualmente 60 segundos) de servicios como DuckDNS o el DDNS integrado de ASUS y GL.iNet."
+    },
+    {
+      "question": "¿Necesito pagar una IP estática si solo quiero ver mis cámaras o entrar al NAS?",
+      "answer": "No. Con una IP pública dinámica (sin CG-NAT) y un servicio DDNS gratuito obtienes exactamente el mismo acceso remoto que con una IP fija sin pagar diez o veinte euros al mes. Solo se justifica contratar IP estática en empresas, servidores de correo propios o accesos restringidos por IP fija."
+    },
+    {
+      "question": "¿Es seguro usar DDNS para conectarse a la red de casa?",
+      "answer": "El DDNS por sí solo únicamente traduce un nombre a tu IP pública; la seguridad depende de qué servicio expongas detrás. Nunca abras el panel del router o el escritorio remoto de Windows directamente a internet: usa el DDNS junto con una VPN WireGuard en el router para que solo tú puedas entrar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

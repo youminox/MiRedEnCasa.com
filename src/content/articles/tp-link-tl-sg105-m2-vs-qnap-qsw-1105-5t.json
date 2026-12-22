@@ -1,0 +1,244 @@
+{
+  "id": 165,
+  "slug": "tp-link-tl-sg105-m2-vs-qnap-qsw-1105-5t",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "switches-red-local",
+  "title": "TP-Link TL-SG105-M2 vs QNAP QSW-1105-5T: duelo 2.5G",
+  "metaDescription": "Frente a frente de los dos switches 5 puertos 2.5 Gbps más populares: temperatura, consumo en reposo, chasis metálico vs plástico y precio en Amazon.",
+  "primaryKeyword": "tp-link tl-sg105-m2 vs qnap qsw-1105-5t",
+  "secondaryKeywords": [
+    "tp-link tl-sg105-m2 vs qnap qsw-1105-5t amazon",
+    "tp-link tl-sg105-m2 vs qnap qsw-1105-5t espana latinoamerica",
+    "tp-link tl-sg105-m2",
+    "qnap qsw-1105-5t"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) en español para tp-link tl-sg105-m2 vs qnap qsw-1105-5t con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG105-M2",
+    "QNAP QSW-1105-5T",
+    "Ubiquiti Flex Mini 2.5G"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "2.5GBASE-T (100M / 1G / 2.5G)",
+    "coverageArea": "Escritorio, NAS y fibra >1 Gbps",
+    "portsSpec": "5× RJ45 2.5 Gbps (25 Gbps)",
+    "keyAlert": "Ambos son no gestionables; para VLAN necesitas un switch Smart"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TP-Link TL-SG105-M2 es mejor compra para casi cualquier hogar: ofrece chasis metálico con mejor disipación pasiva, anclaje en pared y precio más bajo en Amazon. El QNAP QSW-1105-5T destaca por su formato plástico compacto, consumo ligeramente menor en reposo y detección automática de bucles, aunque acumula más calor bajo carga sostenida.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: TP-Link TL-SG105-M2 vs QNAP QSW-1105-5T y alternativas",
+    "headers": [
+      "Especificación",
+      "TP-Link TL-SG105-M2",
+      "QNAP QSW-1105-5T",
+      "Ubiquiti Flex Mini 2.5G"
+    ],
+    "rows": [
+      [
+        "Puertos RJ45",
+        "5× 2.5G / 1G / 100M",
+        "5× 2.5G / 1G / 100M",
+        "5× 2.5G / 1G / 100M"
+      ],
+      [
+        "Conmutación",
+        "25 Gbps sin bloqueo",
+        "25 Gbps sin bloqueo",
+        "25 Gbps sin bloqueo"
+      ],
+      [
+        "Chasis",
+        "Acero sin ventilador",
+        "Plástico sin ventilador",
+        "Policarbonato sin ventilador"
+      ],
+      [
+        "Gestión / VLAN",
+        "No gestionable",
+        "No gestionable (Loop Detect)",
+        "Gestionable L2 UniFi"
+      ],
+      [
+        "Consumo máx. / reposo",
+        "12,1 W / ~3,2 W",
+        "12,0 W / ~2,9 W",
+        "6,4 W (USB-C o PoE)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link TL-SG105-M2",
+      "badge": "🏆 Mejor Compra General",
+      "bestFor": "Escritorios y armarios PAU que exigen disipación metálica al mejor precio",
+      "wifiStandard": "2.5GBASE-T / IEEE 802.3bz",
+      "coverageArea": "Red local NAS + PC + Router",
+      "portsSpec": "5× RJ45 2.5 Gbps (Plug & Play)",
+      "priceRange": "85–110 € / $89–$115",
+      "keySpecs": [
+        "Matriz de conmutación 25 Gbps sin bloqueo y Jumbo Frames 10 KB",
+        "QoS 802.1p/DSCP e IGMP Snooping activos sin configuración",
+        "Chasis metálico pasivo (0 dBA) con ranuras traseras para pared"
+      ],
+      "pros": [
+        "Carcasa de acero que disipa calor de forma uniforme sin throttling",
+        "Suele costar 15–25 € menos en Amazon que el QNAP"
+      ],
+      "cons": [
+        "Más ancho (20,9 cm) y sin gestión web ni soporte VLAN"
+      ],
+      "analysis": "El TP-Link TL-SG105-M2 es el referente económico para pasar de Gigabit a 2.5 Gbps sin ventiladores. Sostiene 280–285 MB/s reales en transferencias SMB hacia un NAS sobre cable Cat5e de cobre puro ya instalado, manteniendo la latencia baja gracias al soporte nativo de QoS e IGMP Snooping. Su ventaja decisiva frente al QNAP está en el acero del chasis: reparte el calor generado por los chips PHY 2.5GBASE-T por toda la superficie, evitando concentraciones térmicas dentro de muebles cerrados o cajas de telecomunicaciones en verano.",
+      "queryES": "TP-Link TL-SG105-M2 switch 5 puertos 2.5G",
+      "queryUS": "TP-Link TL-SG105-M2 5 port 2.5G switch"
+    },
+    {
+      "name": "QNAP QSW-1105-5T",
+      "badge": "⚡ Compacto con Loop Detection",
+      "bestFor": "Escritorios despejados y usuarios que valoran protección automática contra bucles",
+      "wifiStandard": "2.5GBASE-T / IEEE 802.3bz",
+      "coverageArea": "Escritorios y racks domésticos",
+      "portsSpec": "5× RJ45 2.5 Gbps (Plug & Play)",
+      "priceRange": "105–130 € / $105–$129",
+      "keySpecs": [
+        "Conmutación de 25 Gbps con detección y bloqueo automático de bucles",
+        "Formato blanco compacto de plástico con rejillas de ventilación pasiva",
+        "Jumbo Frame 9 KB y ahorro energético IEEE 802.3az (~2,9 W reposo)"
+      ],
+      "pros": [
+        "Bloquea bucles accidentales antes de saturar toda la red doméstica",
+        "Estética discreta y consumo mínimo en reposo"
+      ],
+      "cons": [
+        "El plástico retiene más temperatura con los cinco puertos ocupados"
+      ],
+      "analysis": "El QNAP QSW-1105-5T comparte idéntico ancho de banda interno (25 Gbps) y velocidad real en iperf3 o copias a NAS que el TP-Link. Su aporte diferencial es la detección automática de bucles, muy práctica si alguien conecta dos extremos del mismo cable al switch por descuido, y un reposo algo más ahorrativo con enlaces inactivos. Sin embargo, su chasis plástico depende de la convección por las rendijas superiores: si apoyas un router o libros encima, se calienta bastante más rápido que el TL-SG105-M2.",
+      "queryES": "QNAP QSW-1105-5T switch 5 puertos 2.5G",
+      "queryUS": "QNAP QSW-1105-5T 5-port 2.5GbE switch"
+    },
+    {
+      "name": "Ubiquiti UniFi Flex Mini 2.5G",
+      "badge": "🎛️ Mejor si Necesitas VLAN",
+      "bestFor": "Redes UniFi o usuarios que quieren VLAN 2.5G y alimentación USB-C o PoE",
+      "wifiStandard": "2.5GBASE-T / Gestión L2 UniFi",
+      "coverageArea": "Escritorios y redes segmentadas",
+      "portsSpec": "5× RJ45 2.5 Gbps (gestionable L2)",
+      "priceRange": "55–75 € / $49–$69",
+      "keySpecs": [
+        "Switch gestionable L2 con asignación de VLAN por puerto en UniFi",
+        "Alimentación por cargador USB-C incluido o PoE 802.3af en puerto 1",
+        "Consumo máximo muy bajo de 6,4 W en tamaño bolsillo"
+      ],
+      "pros": [
+        "Precio excelente para incluir gestión real de VLAN a 2.5 Gbps",
+        "Funciona sin enchufe eléctrico si tienes un switch PoE previo"
+      ],
+      "cons": [
+        "No tiene interfaz web propia; requiere controlador UniFi para VLAN"
+      ],
+      "analysis": "El UniFi Flex Mini 2.5G ofrece algo imposible en TP-Link y QNAP: separación por VLAN en un switch 2.5G de cinco puertos y por menos dinero. Consume menos de la mitad bajo carga (6,4 W frente a ~12 W) y puede alimentarse directamente mediante PoE por el cable Ethernet de subida. Si no usas UniFi Network funciona como switch automático básico, pero brilla al integrarlo en una red UniFi para aislar tráfico domótico o de invitados.",
+      "queryES": "Ubiquiti UniFi Flex Mini 2.5G switch",
+      "queryUS": "Ubiquiti UniFi Flex Mini 2.5G switch"
+    },
+    {
+      "name": "TRENDnet TEG-S350",
+      "badge": "🧱 Alternativa Metálica",
+      "bestFor": "Cuadros de pared cuando TP-Link sube de precio o falta stock",
+      "wifiStandard": "2.5GBASE-T / IEEE 802.3bz",
+      "coverageArea": "Cuadros PAU y racks",
+      "portsSpec": "5× RJ45 2.5 Gbps (Plug & Play)",
+      "priceRange": "95–125 € / $89–$119",
+      "keySpecs": [
+        "Chasis metálico sin ventilador con anclaje trasero para pared",
+        "Capacidad de conmutación de 25 Gbps y tabla MAC 16K",
+        "Compatible con Cat5e existente hasta 100 metros"
+      ],
+      "pros": [
+        "Buena disipación térmica en cajas de comunicaciones estrechas",
+        "Stock estable en Amazon.es y Amazon.com"
+      ],
+      "cons": [
+        "Estética industrial menos cuidada para escritorio abierto"
+      ],
+      "analysis": "El TRENDnet TEG-S350 replica la receta ganadora del TP-Link TL-SG105-M2: acero sólido, cero ruido y negociación estable 2.5G/1G/100M sobre tarjetas Realtek y servidores domésticos. Es la alternativa recomendada si el TP-Link está temporalmente caro y necesitas montaje en pared dentro de un armario de entrada.",
+      "queryES": "TRENDnet TEG-S350 switch 5 puertos 2.5G",
+      "queryUS": "TRENDnet TEG-S350 5-port 2.5G switch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "temperatura-chasis-consumo",
+      "heading": "Temperatura, chasis y consumo en reposo: metal frente a plástico",
+      "level": 2,
+      "paragraphs": [
+        "Los transceptores 2.5GBASE-T trabajan con mucha mayor carga térmica que los clásicos puertos Gigabit, sobre todo en tiradas largas de cable Cat5e. El TP-Link TL-SG105-M2 aprovecha su plancha superior de acero como radiador pasivo y se mantiene templado (38–44 °C externos), mientras que el chasis plástico del QNAP QSW-1105-5T retiene más calor interno si no tiene aire libre alrededor.",
+        "En consumo eléctrico la diferencia es mínima: con un solo enlace activo, el QNAP baja a unos 2,9 W frente a 3,2 W del TP-Link, lo que supone menos de 1 euro al año en la factura eléctrica. Donde sí gana TP-Link en practicidad es al incluir ranuras de pared integradas."
+      ],
+      "bullets": [
+        "Consumo en reposo: ~2,9 W (QNAP) vs ~3,2 W (TP-Link).",
+        "Ruido acústico: 0 dBA en ambos modelos al carecer de ventiladores.",
+        "Anclaje en pared: incluido en TP-Link TL-SG105-M2; ausente en QNAP QSW-1105-5T."
+      ],
+      "callout": {
+        "label": "Dato Térmico",
+        "text": "Si el switch va dentro de un armario PAU cerrado junto al router de fibra, elige siempre chasis metálico como el TP-Link TL-SG105-M2."
+      }
+    },
+    {
+      "id": "rendimiento-nas-cable-cat5e",
+      "heading": "Rendimiento real con NAS y cableado Cat5e existente",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas reales con NAS Synology o QNAP y tarjetas PCIe/USB 2.5GbE, ambos switches entregan entre 280 y 285 MB/s sostenidos por puerto, multiplicando por 2,5 el techo de 112 MB/s de Gigabit. La matriz de 25 Gbps impide cuellos de botella aunque cuatro puertos transfieran simultáneamente.",
+        "Además, la norma 802.3bz funciona sobre cableado Cat5e de cobre puro ya metido en las paredes de casa hasta 100 metros. Solo verás caídas a 1 Gbps si el tramo usa cable CCA de aluminio o conectores RJ45 mal crimpados."
+      ]
+    },
+    {
+      "id": "veredicto-cual-comprar",
+      "heading": "Veredicto: cuándo elegir TP-Link y cuándo QNAP",
+      "level": 2,
+      "paragraphs": [
+        "Compra el TP-Link TL-SG105-M2 en el 90% de los casos: disipa mejor el calor, se puede colgar en pared y casi siempre es más barato en Amazon. Reserva el QNAP QSW-1105-5T para escritorios abiertos si valoras su estética blanca y la detección de bucles, o ve al UniFi Flex Mini 2.5G si necesitas VLAN."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar un switch 2.5G de 5 puertos",
+    "paragraphs": [
+      "Cuenta bien los puertos libres reales antes de decidirte por 5 bocas. Un puerto se pierde obligatoriamente en el cable de subida hacia el router, dejándote cuatro salidas para PC, NAS, punto de acceso WiFi o consola. Si ya ocupas cuatro dispositivos hoy, valora pasar directamente a un modelo de 8 puertos como el TP-Link TL-SG108-M2.",
+      "Verifica también que los extremos tengan puertos 2.5G reales. Un switch 2.5G no acelera ordenadores cuya placa base siga siendo Gigabit (1000 Mbps); necesitarás un adaptador USB-C 2.5G o tarjeta PCIe en el equipo, además de conectar el switch a la boca 2.5G de tu router si tienes fibra de 2 Gbps.",
+      "Por último, usa latiguillos Cat6 de cobre puro certificados entre el switch, el router y el NAS para evitar interferencias junto a regletas eléctricas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál se calienta menos: TP-Link TL-SG105-M2 o QNAP QSW-1105-5T?",
+      "answer": "El TP-Link TL-SG105-M2 disipa mejor el calor gracias a su carcasa metálica que actúa como radiador pasivo. El QNAP QSW-1105-5T usa plástico con rejillas y retiene más temperatura con varios puertos a 2.5 Gbps en verano, aunque funciona dentro de margen seguro."
+    },
+    {
+      "question": "¿Sirven mis cables Cat5e actuales para velocidades de 2.5 Gbps?",
+      "answer": "Sí, siempre que sean de cobre puro y estén bien terminados. El estándar 2.5GBASE-T fue diseñado para aprovechar cableado Cat5e doméstico existente hasta 100 metros sin necesidad de cambiarlo por Cat6."
+    },
+    {
+      "question": "¿Permiten configurar VLAN para separar red IoT o fibra de operador?",
+      "answer": "No. Tanto el TP-Link TL-SG105-M2 como el QNAP QSW-1105-5T son switches no gestionables Plug & Play. Si necesitas asignar VLAN por puerto, debes elegir un modelo gestionable como el Ubiquiti UniFi Flex Mini 2.5G."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

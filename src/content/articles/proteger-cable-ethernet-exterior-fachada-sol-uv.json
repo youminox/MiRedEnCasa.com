@@ -1,0 +1,159 @@
+{
+  "id": 255,
+  "slug": "proteger-cable-ethernet-exterior-fachada-sol-uv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "Cómo proteger un cable Ethernet por fachada frente al sol UV y agua",
+  "metaDescription": "Por qué el PVC gris de interior se agrieta en 1 año al sol, cómo hacer el bucle antigoteo antes de entrar a casa y qué tubo corrugado exterior usar.",
+  "primaryKeyword": "proteger cable ethernet exterior fachada",
+  "secondaryKeywords": [
+    "proteger cable ethernet exterior fachada amazon",
+    "proteger cable ethernet exterior fachada espana latinoamerica",
+    "dbillionda cat 8 exterior",
+    "cable matters cat 6a exterior"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver proteger cable ethernet exterior fachada paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "DbillionDa Cat 8 Exterior",
+    "Cable Matters Cat 6A Exterior"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Exterior PE/CMX UV + Tubo Corrugado",
+    "coverageArea": "Fachadas, patios y tiradas aéreas",
+    "portsSpec": "Cobre puro 100% + Bucle antigoteo",
+    "keyAlert": "El PVC gris estándar se cuartea en menos de 12 meses bajo sol directo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para proteger un cable Ethernet por fachada frente al sol y la lluvia debes usar un cable con cubierta negra de polietileno resistente a rayos UV (PE o clasificación CMX), como el Cable Matters Cat 6A Exterior, e introducirlo en tubo corrugado de doble capa con protección UV o tubo rígido de PVC-U. Antes de entrar a casa, forma un bucle antigoteo en U hacia abajo y sella el pasamuros con silicona neutra.",
+  "sections": [
+    {
+      "id": "por-que-se-destruye-el-pvc-interior-al-sol",
+      "heading": "Por qué el cable Ethernet gris de interior se agrieta en un año al sol",
+      "level": 2,
+      "paragraphs": [
+        "El latiguillo estándar gris o blanco de interior emplea una cubierta de PVC formulada sin estabilizadores solares. Bajo la radiación ultravioleta y los saltos térmicos diarios, los plastificantes se evaporan y el polímero sufre fotooxidación.",
+        "En climas soleados de España o Latinoamérica bastan entre seis y doce meses para que la funda se vuelva quebradiza, amarillee y abra microfisuras transversales. Con la primera lluvia, el agua entra por esas grietas y viaja por capilaridad entre los pares hasta inundar el conector RJ45 del router, causando corrosión y cortocircuitos."
+      ],
+      "callout": {
+        "label": "Evita el cable CCA en exterior",
+        "text": "Nunca instales en fachada cable de aluminio bañado en cobre (CCA). La humedad dispara la corrosión galvánica entre aluminio y cobre, provocando caídas continuas a 100 Mbps o pérdida total de enlace."
+      }
+    },
+    {
+      "id": "tipos-de-cubierta-y-proteccion-mecanica",
+      "heading": "Cubiertas de exterior y canalizaciones: qué combinación aguanta décadas",
+      "level": 2,
+      "paragraphs": [
+        "Un cable de intemperie sustituye el PVC por polietileno de alta o baja densidad (HDPE/LLDPE) aditivado con negro de humo para bloquear los rayos UV. Modelos preconectorizados como el Cable Matters Cat 6A Exterior o el DbillionDa Cat 8 Exterior incorporan esta funda gruesa impermeable pensada para soportar lluvia, sol directo y heladas.",
+        "Conviene tener criterio práctico: aunque un Cat 8 exterior parezca superior sobre el papel, su doble blindaje y rigidez dificultan rodear esquinas cerradas sin superar el radio mínimo de curvatura del par trenzado. Para enlaces domésticos de hasta 10 Gbps en tiradas de menos de 55 metros, un Cat 6A de cobre puro con cubierta CMX/UV ofrece un manejo mucho más limpio y fiable."
+      ],
+      "table": {
+        "caption": "Resistencia real de cada método de protección Ethernet en fachada",
+        "headers": [
+          "Configuración",
+          "Resistencia UV",
+          "Estanqueidad",
+          "Vida útil",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Cable PVC interior grapado a pared",
+            "Muy baja",
+            "Nula al agrietarse",
+            "6–14 meses",
+            "Desaconsejado en exteriores"
+          ],
+          [
+            "Cable exterior PE/CMX (Cable Matters Cat 6A)",
+            "Alta (UV)",
+            "Alta sin roces",
+            "8–12 años",
+            "Fachadas altas sin impacto"
+          ],
+          [
+            "Cable exterior bajo tubo corrugado doble capa UV",
+            "Muy alta",
+            "Muy alta (IP65)",
+            "15–20 años",
+            "Estándar ideal en patios y terrazas"
+          ],
+          [
+            "Cable exterior en tubo rígido PVC-U o acero",
+            "Máxima",
+            "Total con prensaestopas",
+            "20+ años",
+            "Zonas bajas o paso de vehículos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bucle-antigoteo-y-perforacion-en-angulo",
+      "heading": "El bucle antigoteo y la inclinación del taladro al cruzar la pared",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo habitual incluso con cable exterior ocurre justo al perforar el muro. Si el cable baja verticalmente y entra recto en la pared, las gotas de lluvia resbalan por la funda y se filtran hacia el interior de la vivienda manchando el yeso.",
+        "Para evitarlo, deja unos 15 o 20 centímetros de holgura por debajo del orificio formando una U (bucle antigoteo) antes de subir hacia el pasamuros. Así el agua cae desde el punto más bajo de la curva y nunca llega al agujero."
+      ],
+      "bullets": [
+        "Taladra de dentro hacia fuera con 5–10 grados de caída hacia el exterior para que la gravedad expulse la humedad.",
+        "Sella ambos lados con poliuretano o silicona neutra de exterior; evita la silicona acética porque corroe los metales.",
+        "Si pasas conector RJ45 ya crimpado usa broca de 14–16 mm; si crimparás después en T568B basta una de 8–10 mm."
+      ]
+    },
+    {
+      "id": "tubo-corrugado-fijacion-y-cajas-estancas",
+      "heading": "Tubo corrugado exterior, grapas y cajas IP65 en los empalmes",
+      "level": 2,
+      "paragraphs": [
+        "En tramos expuestos al viento, roces con cornisas o mascotas, mete incluso el cable exterior dentro de tubo corrugado negro de doble capa resistente a UV (nunca el tubo corrugado gris fino de tabiquería interior, que también se cristaliza al sol) o dentro de tubo rígido de PVC-U con codos registrables.",
+        "Fija la canalización cada 40 o 50 centímetros con grapas de taco inoxidable o bridas negras de nylon 6.6 para intemperie; las bridas blancas corrientes se parten tras el primer verano. Evita estrangular el cable al apretar para no deformar los pares internos y causar pérdida de paquetes."
+      ],
+      "callout": {
+        "label": "No dejes empalmes al aire",
+        "text": "Si unes dos tramos o conectas una cámara PoE en fachada, aloja el acoplador dentro de una caja estanca IP65/IP66 con prensaestopas orientados hacia abajo."
+      }
+    },
+    {
+      "id": "proteccion-sobretensiones-y-tiradas-largas",
+      "heading": "Sobretensiones atmosféricas y tiradas largas entre edificios",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un cable Ethernet recorre más de 15 metros por una fachada alta o cruza entre dos edificaciones, actúa como antena captadora frente a descargas eléctricas inducidas por tormentas cercanas. Estas sobretensiones pueden quemar el chip de red del router o la tarjeta madre del ordenador sin necesidad de que caiga un rayo directo.",
+        "En tiradas largas o zonas con tormentas frecuentes, intercala un protector de sobretensiones Ethernet RJ45 conectado a la toma de tierra antes de entrar al router o al switch, o bien sustituye el tramo exterior por fibra óptica preconectorizada con dos conversores de medio para lograr aislamiento galvánico total."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo pintar un cable Ethernet normal de interior para protegerlo del sol?",
+      "answer": "La pintura plástica bloquea algo de radiación UV al principio, pero sus disolventes atacan el PVC y la dilatación térmica termina cuarteándola en uno o dos veranos. Es mucho más seguro instalar cable de polietileno exterior o protegerlo con tubo corrugado UV."
+    },
+    {
+      "question": "¿Conviene comprar Cat 8 exterior como el DbillionDa o basta con Cat 6A exterior?",
+      "answer": "Para casi cualquier vivienda basta un Cat 6A de cobre puro con cubierta UV como el Cable Matters Cat 6A Exterior. Soporta 10 Gbps hasta 100 metros, dobla mucho mejor en esquinas de fachada y entra sin problemas en conectores estándar."
+    },
+    {
+      "question": "¿Qué pasa si el cable exterior discurre junto a un cable eléctrico en fachada?",
+      "answer": "Si comparten recorrido paralelo varios metros junto a cables de 230 V o 120 V pueden aparecer interferencias electromagnéticas. Separa ambos tubos al menos 15–20 centímetros o emplea cable apantallado (FTP/SFTP) con puesta a tierra."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

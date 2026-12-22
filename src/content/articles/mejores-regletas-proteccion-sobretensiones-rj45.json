@@ -1,0 +1,262 @@
+{
+  "id": 104,
+  "slug": "mejores-regletas-proteccion-sobretensiones-rj45",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "gaming-streaming-sai",
+  "title": "Mejores regletas protectoras contra picos con filtro RJ45 y coaxial",
+  "metaDescription": "Protege tu router, consola y televisor frente a tormentas eléctricas y subidas de tensión con regletas certificadas con entrada/salida Ethernet y TV.",
+  "primaryKeyword": "regleta proteccion sobretensiones rj45",
+  "secondaryKeywords": [
+    "regleta proteccion sobretensiones rj45 amazon",
+    "regleta proteccion sobretensiones rj45 espana latinoamerica",
+    "apc surgearrest pm5u",
+    "brennenstuhl premium-protect-line"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) en español para regleta proteccion sobretensiones rj45 con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "APC SurgeArrest PM5U",
+    "Brennenstuhl Premium-Protect-Line",
+    "Belkin SurgePlus",
+    "Salicru SPS Safe"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Protección EN 61643-11 + filtro coaxial/datos",
+    "coverageArea": "Mueble de TV, escritorio gaming y nodo red",
+    "portsSpec": "Tomas AC + RJ45/RJ11 y Coaxial (según versión)",
+    "keyAlert": "Muchos puertos RJ45 de regletas económicas capan Ethernet a 100 Mbps"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1429,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Durante una tormenta eléctrica, los picos de tensión también entran por el cable coaxial de antena y por tiradas Ethernet largas. La serie Brennenstuhl Premium-Protect-Line ofrece la protección más robusta (hasta 60.000 A / 120.000 A bajo norma EN 61643-11) con versiones con filtro RJ45 y coaxial; si buscas proteger Ethernet Gigabit sin perder velocidad ni caer en filtros de 100 Mbps, conviene usar protectores Gigabit inline dedicados como APC ProtectNet junto a una regleta fiable.",
+  "comparisonTable": {
+    "caption": "Comparativa de regletas protectoras contra sobretensiones para red y TV",
+    "headers": [
+      "Modelo / Serie",
+      "Capacidad pico",
+      "Puertos datos",
+      "Filtro Coaxial",
+      "Tomas y extras",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Brennenstuhl Premium-Protect-Line",
+        "60.000–120.000 A (EN 61643-11)",
+        "RJ45 (según variante)",
+        "Sí (versiones TV/Sat)",
+        "Aluminio + filtro EMI/RFI",
+        "45–85 € / $55–$95"
+      ],
+      [
+        "APC SurgeArrest PM5U / PMF83VT",
+        "918 J (PM5U) / 2.754 J",
+        "Sin datos (PM5U) / RJ11",
+        "Solo en PM5V / PMF83VT",
+        "5 tomas + 2 USB / Fail-Safe",
+        "28–55 € / $30–$60"
+      ],
+      [
+        "Belkin SurgePlus (Home/Office)",
+        "Hasta 3.960–4.120 J",
+        "RJ45 + RJ11 (según serie)",
+        "Sí (entrada/salida RF)",
+        "8–12 tomas espaciadas",
+        "35–60 € / $30–$50"
+      ],
+      [
+        "Salicru SPS Safe / Home",
+        "306–918 Julios",
+        "RJ45/RJ11 (10/100 Mbps)",
+        "No en básico",
+        "5–7 tomas + disyuntor",
+        "20–38 € / $25–$40"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Brennenstuhl Premium-Protect-Line",
+      "badge": "🏆 Máxima Protección Aluminio",
+      "bestFor": "Televisores OLED, PCs gaming y racks en zonas con tormentas",
+      "wifiStandard": "EN 61643-11 Tipo 3 + filtro EMI/RFI",
+      "coverageArea": "Salón completo o estación de trabajo",
+      "portsSpec": "4–12 tomas Schuko + variantes RJ45/Coaxial",
+      "priceRange": "45–85 € / $55–$95",
+      "keySpecs": [
+        "Corriente máxima de fuga de 60.000 A (hasta 120.000 A)",
+        "Cuerpo de aluminio anodizado ignífugo",
+        "Filtrado EMI/RFI frente a ruido eléctrico",
+        "Variantes con paso coaxial TV y RJ45"
+      ],
+      "pros": [
+        "Certificación europea real EN 61643-11 sin cifras infladas",
+        "Construcción muy resistente y duradera",
+        "Cable largo de 3 metros y fijación a pared"
+      ],
+      "cons": [
+        "Precio alto y longitud considerable",
+        "Comprueba la referencia: no todas incluyen RJ45 y coaxial"
+      ],
+      "analysis": "Brennenstuhl certifica su gama Premium-Protect-Line bajo la norma europea EN 61643-11 Tipo 3 soportando corrientes de descarga de hasta 60.000 A (o 120.000 A en modelos superiores), evitando las cifras opacas en julios. Su chasis de aluminio anodizado disipa mejor el calor e integra filtrado EMI/RFI. Existen variantes con conectores coaxiales de antena y puertos RJ45 integrados; verifica la ficha exacta antes de pedir y recuerda que requiere toma de tierra en el enchufe para derivar picos.",
+      "queryES": "Brennenstuhl Premium-Protect-Line regleta sobretensiones",
+      "queryUS": "Brennenstuhl Premium-Protect-Line surge protector"
+    },
+    {
+      "name": "APC SurgeArrest PM5U",
+      "badge": "🛡️ Mejor Modo Fail-Safe (Ojo Datos)",
+      "bestFor": "Router, ONT y escritorio compacto buscando seguridad eléctrica",
+      "wifiStandard": "918 Julios + desconexión Fail-Safe",
+      "coverageArea": "Mesa de router o estudio",
+      "portsSpec": "5× AC + 2× USB (sin RJ45 en PM5U)",
+      "priceRange": "28–45 € / $30–$48",
+      "keySpecs": [
+        "Corte físico Fail-Safe al agotarse la protección",
+        "LED detector de fallo de toma de tierra",
+        "918 julios y respuesta inferior a 1 ns",
+        "Combinable con APC ProtectNet PNET1GB para Gigabit"
+      ],
+      "pros": [
+        "Corta la corriente si los varistores se destruyen tras un pico",
+        "Avisa si la instalación eléctrica carece de tierra",
+        "Compacta, fiable y con carga USB integrada"
+      ],
+      "cons": [
+        "El PM5U estándar NO trae RJ45 ni coaxial (es AC + USB)",
+        "La versión PMF83VT añade coaxial y RJ11, no Ethernet RJ45"
+      ],
+      "analysis": "Conviene aclarar un punto clave de la gama APC SurgeArrest: el modelo PM5U protege 5 tomas AC y 2 puertos USB, pero NO incluye conectores RJ45 ni coaxial (ni siquiera la variante PMF83VT lleva RJ45, sino teléfono RJ11 y coaxial). Aun así destaca por su sistema Fail-Safe: si un rayo destruye sus varistores, corta la corriente para no dejar tus aparatos expuestos en falso. Para proteger un cable Gigabit de 1000 Mbps sin perder velocidad, combínala con un módulo inline APC ProtectNet PNET1GB.",
+      "queryES": "APC SurgeArrest PM5U regleta sobretensiones",
+      "queryUS": "APC SurgeArrest PM5U surge protector"
+    },
+    {
+      "name": "Belkin SurgePlus",
+      "badge": "📺 Todo en Uno Coax + Datos",
+      "bestFor": "Muebles de TV con cable-módem coaxial HFC y consolas",
+      "wifiStandard": "Hasta 3.960–4.120 Julios (según modelo)",
+      "coverageArea": "Centro multimedia de salón",
+      "portsSpec": "8–12 tomas AC + coaxial + RJ45/RJ11",
+      "priceRange": "35–60 € / $30–$50",
+      "keySpecs": [
+        "Alta absorción energética en versiones de 8–12 tomas",
+        "Entrada/salida coaxial para TV o cable-módem",
+        "Tomas espaciadas para transformadores de router",
+        "Obturadores infantiles y LEDs de tierra"
+      ],
+      "pros": [
+        "Espacio amplio entre enchufes para fuentes grandes",
+        "Amplia disponibilidad tanto en formato NEMA como europeo",
+        "Frena picos por línea coaxial en redes HFC"
+      ],
+      "cons": [
+        "Algunas variantes traen solo RJ11 telefónico",
+        "Posible límite a 100 Mbps en puertos RJ45 integrados"
+      ],
+      "analysis": "La serie Belkin SurgePlus (especialmente las regletas Home/Office de 8 y 12 tomas) es muy popular en Europa y América para proteger televisor, consola y módem de cable coaxial HFC. Sus tomas anchas permiten enchufar varios alimentadores de router y switch sin tapar huecos vecinos, y sus conectores coaxiales evitan que una descarga de antena queme la placa HDMI de la tele. Revisa las fotos del submodelo exacto para confirmar que incluya RJ45 y el tipo de enchufe de tu país.",
+      "queryES": "Belkin regleta sobretensiones coaxial RJ45",
+      "queryUS": "Belkin SurgePlus 12-Outlet Surge Protector Coax RJ45"
+    },
+    {
+      "name": "Salicru SPS Safe",
+      "badge": "💶 Económica de Oficina",
+      "bestFor": "Puestos de estudio económicos y líneas secundarias 10/100",
+      "wifiStandard": "Varistores MOV + filtro EMI/RFI",
+      "coverageArea": "Escritorio doméstico básico",
+      "portsSpec": "5–7 tomas Schuko + RJ45/RJ11 (10/100M)",
+      "priceRange": "20–38 € / $25–$40",
+      "keySpecs": [
+        "Marca española especializada en protección eléctrica",
+        "Modelos SPS Safe/Home con paso RJ45/RJ11",
+        "Disyuntor térmico rearmable ante sobrecargas",
+        "Tomas inclinadas a 45°"
+      ],
+      "pros": [
+        "Precio económico con garantía local en España",
+        "Pulsador rearmable reutilizable frente a sobrecargas",
+        "Filtro antiparasitario EMI/RFI básico"
+      ],
+      "cons": [
+        "Puertos RJ45 limitados habitualmente a 10/100 Mbps",
+        "Menor capacidad energética (306–918 J) que Brennenstuhl"
+      ],
+      "analysis": "La familia Salicru SPS Safe (junto a SPS Home) ofrece una protección doméstica honesta a bajo coste con disyuntor térmico rearmable, interruptor luminoso y tomas a 45 grados. Algunos modelos integran entrada/salida RJ45 para proteger líneas de datos, pero hay un detalle importante: sus especificaciones oficiales contemplan Fast Ethernet (10/100 Mbps). Si pasas fibra Gigabit por esos puertos RJ45, la velocidad caerá a 94 Mbps; úsalos solo en impresoras o equipos secundarios.",
+      "queryES": "Salicru SPS Safe regleta sobretensiones RJ45",
+      "queryUS": "Salicru SPS Safe surge protector"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-las-tormentas-entran-por-antena-y-ethernet",
+      "heading": "Por qué las descargas entran por antena coaxial y cables Ethernet largos",
+      "level": 2,
+      "paragraphs": [
+        "Durante una tormenta, la inducción electromagnética crea diferencias de voltaje entre la red eléctrica, el cable coaxial del tejado y los cables Ethernet largos entre plantas.",
+        "Esa corriente busca salida a través de los puertos HDMI del televisor o la tarjeta de red del ordenador, dañando las placas aunque el enchufe esté protegido."
+      ],
+      "callout": {
+        "label": "La fibra FTTH no conduce",
+        "text": "El cable de fibra óptica que entra de la calle al router es vidrio/plástico y no transmite descargas. El riesgo de red está en el coaxial HFC, la antena TDT y los Ethernet largos."
+      }
+    },
+    {
+      "id": "trampa-regletas-rj45-limitan-a-100-mbps",
+      "heading": "El cuello de botella oculto: filtros RJ45 que capan la fibra a 100 Mbps",
+      "level": 2,
+      "paragraphs": [
+        "Muchas regletas domésticas con puertos RJ45 solo protegen los 4 pines de telefonía/Fast Ethernet o introducen capacitancia excesiva, bloqueando enlaces Gigabit a 94 Mbps.",
+        "Si necesitas blindar una tirada Ethernet rápida a 1 Gbps o PoE+, utiliza un protector inline certificado 1000BASE-T (como APC PNET1GB o Ubiquiti ETH-SP-G2) unido a tierra."
+      ],
+      "bullets": [
+        "Comprueba en Windows si el enlace baja de '1000 Mbps' a '100 Mbps' al usar la regleta.",
+        "Exige certificación PoE+ si proteges cámaras IP o APs exteriores.",
+        "No encadenes nunca una regleta protectora dentro de otra regleta."
+      ]
+    },
+    {
+      "id": "importancia-toma-de-tierra-y-diferencia-sai",
+      "heading": "Sin toma de tierra no hay desvío eficaz, y por qué no sustituye a un SAI",
+      "level": 2,
+      "paragraphs": [
+        "Los varistores MOV desvían el pico hacia el cable de toma de tierra. En pisos antiguos sin conductor de tierra en el enchufe, la eficacia protectora cae bruscamente.",
+        "Además, una regleta solo frena picos de milisegundos; frente a apagones o microcortes eléctricos que corrompen discos de un NAS, necesitas un SAI con batería."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir regleta protectora para router, PC y televisor",
+    "paragraphs": [
+      "Identifica qué cables de cobre llegan a tu mueble. Si usas fibra óptica FTTH sin antena de TV ni cables Ethernet exteriores, prioriza una regleta eléctrica sólida con modo Fail-Safe como la APC SurgeArrest PM5U o la Brennenstuhl Premium-Protect-Line de aluminio.",
+      "Si el televisor recibe antena comunitaria o tu operador utiliza módem coaxial HFC, elige un modelo con entrada y salida coaxial certificada, como las versiones TV/Sat de Brennenstuhl Premium-Protect-Line o la serie Belkin SurgePlus.",
+      "Evita pasar tu conexión Gigabit principal por los puertos RJ45 de regletas económicas (como la Salicru SPS Safe básica) para no capar tu fibra a 100 Mbps; si necesitas proteger un cable Ethernet rápido, añade un protector Gigabit inline dedicado conectado a tierra."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las regletas contra sobretensiones pierden eficacia con los años?",
+      "answer": "Sí. Los varistores MOV se degradan cada vez que absorben picos y pueden agotarse tras una subida fuerte. Revisa el LED 'Protected' y sustituye la regleta en cuanto se apague."
+    },
+    {
+      "question": "¿Puedo enchufar una regleta protectora a la salida de un SAI (UPS)?",
+      "answer": "No se recomienda conectar regletas con varistores tras un SAI de onda simulada porque pueden sobrecargar el inversor. Enchufa el SAI directo a pared y usa regletas simples si faltan tomas."
+    },
+    {
+      "question": "¿Funciona igual una regleta protectora si mi enchufe no tiene toma de tierra?",
+      "answer": "No. Sin toma de tierra real los picos no tienen vía de escape segura. Regletas como la APC SurgeArrest incluyen un LED que avisa si falta toma de tierra en tu pared."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

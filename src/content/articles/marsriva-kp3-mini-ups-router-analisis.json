@@ -1,0 +1,255 @@
+{
+  "id": 61,
+  "slug": "marsriva-kp3-mini-ups-router-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "gaming-streaming-sai",
+  "title": "Marsriva KP3 Mini UPS 12V: análisis autonomía router y ONT",
+  "metaDescription": "Análisis práctico del Marsriva KP3 (10.000 mAh / 18W): cuántas horas reales aguanta una ONT + router en un apagón, cables incluidos y compatibilidad.",
+  "primaryKeyword": "marsriva kp3 mini ups router opiniones",
+  "secondaryKeywords": [
+    "marsriva kp3 mini ups router opiniones amazon",
+    "marsriva kp3 mini ups router opiniones espana latinoamerica",
+    "marsriva kp3 mini ups",
+    "shanqiu mini ups 12v"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para marsriva kp3 mini ups router opiniones con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Marsriva KP3 Mini UPS",
+    "Shanqiu Mini UPS 12V",
+    "Salicru SPS SOHO+"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Mini UPS DC 10.000 mAh (37 Wh) / 18W",
+    "coverageArea": "ONT + Router estándar 12V / 9V / 5V",
+    "portsSpec": "2× DC 5.5×2.1 mm + USB-A + Cable Y",
+    "keyAlert": "Tope de 18W combinados: no apto para routers gaming >1.5A a 12V"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1469,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Marsriva KP3 es un Mini UPS DC de 10.000 mAh (37 Wh) muy equilibrado para mantener encendidos una ONT de fibra y un router doméstico estándar durante un apagón. Con un consumo real combinado de 10–15W ofrece entre 2 y 3,5 horas de autonomía sin reiniciar la conexión (0 ms de transferencia). Su límite crítico son los 18W máximos: si tu router gaming supera 1,5A a 12V, elige el Eaton 3S Mini de 36W o un SAI tradicional.",
+  "comparisonTable": {
+    "caption": "Marsriva KP3 frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Potencia máx.",
+      "Salidas",
+      "Autonomía (12W)"
+    ],
+    "rows": [
+      [
+        "Marsriva KP3 Mini UPS",
+        "10.000 mAh (37 Wh)",
+        "18W totales",
+        "2× DC (12V/9V/5V) + USB",
+        "2,5 a 3 horas reales"
+      ],
+      [
+        "Shanqiu Mini UPS 12V",
+        "10.000 mAh (37 Wh)",
+        "18W–24W",
+        "DC 12V + 9V + 5V + USB + PoE",
+        "2,5 a 3 horas reales"
+      ],
+      [
+        "Eaton 3S Mini 36W",
+        "~32 Wh",
+        "36W reales",
+        "1× DC (9/12/15/19V)",
+        "2 a 2,5 horas (alta carga)"
+      ],
+      [
+        "Salicru SPS 650 SOHO+",
+        "Pb-Ácido 7Ah (~84 Wh)",
+        "360W AC",
+        "Tomas Schuko + USB carga",
+        "3,5 a 5 horas (pérdidas AC)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Marsriva KP3 Mini UPS 12V (10.000 mAh / 18W)",
+      "badge": "🏆 Analizado / Mejor Equilibrio",
+      "bestFor": "ONT de fibra y router doméstico de 12V en silencio absoluto",
+      "wifiStandard": "Backup DC directo (0 ms de transferencia)",
+      "coverageArea": "Hasta 2 equipos DC dentro de 18W",
+      "portsSpec": "2× DC 5.5×2.1 mm + USB-A 5V/2A",
+      "priceRange": "38–48 € / $38–$49",
+      "keySpecs": [
+        "Batería interna de 10.000 mAh (37 Wh)",
+        "Fuente interna AC sin ladrillo externo",
+        "Incluye cable divisor DC en Y y adaptadores",
+        "Ranuras traseras para fijar en pared"
+      ],
+      "pros": [
+        "Silencio total sin pitidos ni ventiladores",
+        "Conmutación instantánea sin corte de WiFi",
+        "Buena disipación en carcasa colmena"
+      ],
+      "cons": [
+        "Tope estricto de 18W entre todas las salidas",
+        "Algunos routers usan clavija 5.5×2.5 mm no incluida"
+      ],
+      "analysis": "El Marsriva KP3 elimina las pérdidas de un SAI de corriente alterna al alimentar la ONT y el router directamente en 12V continuos, logrando una transferencia de 0 milisegundos cuando se va la luz. Sus 37 Wh ofrecen entre 2,5 y 3,5 horas reales con un router todo-en-uno de operadora (8–11W) o alrededor de 2 horas con ONT separada más router WiFi 6 estándar (14–16W). Integra la fuente de alimentación dentro de la carcasa perforada y trae cable en Y de fábrica. Vigila únicamente el techo de 18W: routers gaming potentes o equipos con discos USB conectados superarán ese límite y activarán el corte por sobrecarga.",
+      "queryES": "Marsriva KP3 Mini UPS",
+      "queryUS": "Marsriva KP3 Mini UPS 12V"
+    },
+    {
+      "name": "Shanqiu Mini UPS 12V (10.000 mAh)",
+      "badge": "🔄 Alternativa Directa",
+      "bestFor": "Mezclar equipos de 12V, 9V y 5V en tomas fijas separadas",
+      "wifiStandard": "Backup DC multivoltaje 10.000 mAh",
+      "coverageArea": "Router + cámara IP + hub domótico",
+      "portsSpec": "Salidas fijas 12V, 9V, 5V USB + PoE pasivo",
+      "priceRange": "39–50 € / $39–$48",
+      "keySpecs": [
+        "Puertos de voltaje dedicados sin selector deslizable",
+        "Indicador LED de carga en cuatro niveles",
+        "Incluye cable divisor DC en Y",
+        "Protección frente a cortocircuito y sobrecarga"
+      ],
+      "pros": [
+        "Evita errores al conectar equipos de distintos voltajes",
+        "Autonomía equivalente al Marsriva KP3",
+        "Versátil para domótica y cámaras"
+      ],
+      "cons": [
+        "Su PoE pasivo (15V/24V) no sirve para APs estándar 48V",
+        "Carcasa menos ventilada que el KP3"
+      ],
+      "analysis": "El Shanqiu Mini UPS de 10.000 mAh calca prácticamente la autonomía de 2,5 a 3 horas del Marsriva KP3 sobre cargas de 12W, pero cambia los selectores por tomas separadas para 12V, 9V y 5V. Resulta muy práctico si respaldas un router de 12V junto a un bridge domótico de 5V sin riesgo de equivocarte de tensión. Precaución con el puerto PoE incluido: es pasivo de 15V o 24V, incompatible con puntos de acceso WiFi 802.3af de 48V.",
+      "queryES": "Shanqiu Mini UPS 12V 10000mAh",
+      "queryUS": "Shanqiu Mini UPS 12V"
+    },
+    {
+      "name": "Eaton 3S Mini 36W",
+      "badge": "⚡ Mayor Potencia (36W)",
+      "bestFor": "Routers potentes (ASUS, FRITZ!Box, GL.iNet) que superan los 18W",
+      "wifiStandard": "Mini SAI DC profesional de 36W",
+      "coverageArea": "Soporta 12V hasta 3A continuos",
+      "portsSpec": "1× Salida DC (9V / 12V / 15V / 19V) + 4 puntas",
+      "priceRange": "55–69 € / $59–$72",
+      "keySpecs": [
+        "36W reales continuos (doble de potencia que el KP3)",
+        "Cubre voltajes de 9V, 12V, 15V y 19V",
+        "Incluye boquillas de 2.1 mm y 2.5 mm",
+        "Respaldo de fabricante eléctrico europeo"
+      ],
+      "pros": [
+        "Mueve routers WiFi 6/6E exigentes sin apagones",
+        "Calidad eléctrica y protecciones superiores",
+        "Compatible con routers de 19V"
+      ],
+      "cons": [
+        "Menor capacidad (~32 Wh), menos horas en cargas bajas",
+        "Solo una salida física DC"
+      ],
+      "analysis": "Cuando un router ASUS o FRITZ!Box con puertos 2.5GbE consume entre 16W y 25W bajo carga WiFi, apaga un Mini UPS de 18W al instante. El Eaton 3S Mini entrega 36W continuos reales (hasta 3A en 12V) e incluye puntas de barril de 2.1 y 2.5 mm más salida de 19V. Su autonomía ronda 1,5 a 2 horas en routers exigentes, suficiente para cubrir casi cualquier corte urbano con fiabilidad profesional.",
+      "queryES": "Eaton 3S Mini UPS 36W",
+      "queryUS": "Eaton 3S Mini 36W UPS"
+    },
+    {
+      "name": "Salicru SPS 650 SOHO+",
+      "badge": "🔌 SAI AC Para Router + NAS",
+      "bestFor": "Proteger también un NAS, monitor o PC además del router",
+      "wifiStandard": "SAI Line-Interactive 650 VA / 360W AC",
+      "coverageArea": "Escritorio completo o armario doméstico",
+      "portsSpec": "Tomas Schuko AC + USB carga + USB HID",
+      "priceRange": "65–85 € / $70–$90",
+      "keySpecs": [
+        "Regulación AVR contra picos y bajadas de tensión",
+        "Potencia de 360W para router, switch y NAS",
+        "Puerto USB HID para apagado seguro de Synology/PC",
+        "Batería de plomo reemplazable"
+      ],
+      "pros": [
+        "Compatibilidad universal con cualquier transformador",
+        "Protege equipos de 230V/120V y datos en NAS",
+        "Autonomía larga usando solo la red básica"
+      ],
+      "cons": [
+        "Más grande, pesado y emite pitidos de alerta",
+        "Pierde eficiencia en la doble conversión AC-DC"
+      ],
+      "analysis": "Si quieres proteger un servidor NAS o un PC además del router, un Mini UPS DC se queda corto. El Salicru SPS 650 SOHO+ usa enchufes Schuko estándar para conectar los transformadores originales sin preocuparte de clavijas ni amperajes. Ofrece 3,5 a 5 horas alimentando solo red doméstica o unos 40 minutos con un NAS de dos bahías, enviando señal de apagado por USB antes de agotar la batería.",
+      "queryES": "Salicru SPS 650 SOHO+",
+      "queryUS": "APC Back-UPS 600VA UPS"
+    }
+  ],
+  "sections": [
+    {
+      "id": "autonomia-real-marsriva-kp3",
+      "heading": "Autonomía real del Marsriva KP3 según tu ONT y router",
+      "level": 2,
+      "paragraphs": [
+        "La cifra de «hasta 8 horas» que aparece en algunos anuncios corresponde a cargas mínimas de 4 vatios. En uso real, la batería de 37 Wh entrega unos 31–32 Wh útiles tras la eficiencia del convertidor DC-DC.",
+        "Divide 31 Wh entre el consumo real de tu red: una ONT (4–5W) más un router estándar (7–9W) suman ~12–14W, lo que equivale a 2,2–2,8 horas reales continuas."
+      ],
+      "callout": {
+        "label": "Comprueba el Consumo Antes",
+        "text": "Multiplica Voltios × Amperios en la fuente de tu router (ej. 12V × 1.5A = 18W máximos). Aunque en reposo consuma la mitad, si sumas ONT + router con cargadores de 24W–30W, verifica el consumo real."
+      }
+    },
+    {
+      "id": "compatibilidad-cables-operadoras",
+      "heading": "Compatibilidad de conectores con routers de operadoras",
+      "level": 2,
+      "paragraphs": [
+        "El KP3 emplea salidas estándar 5.5×2.1 mm con positivo al centro e incluye cable divisor en Y. Funciona directo con la mayoría de routers HGU de Movistar, Livebox de Orange, Digi y módems de fibra en Latinoamérica.",
+        "Si tu router utiliza clavija 5.5×2.5 mm más ancha en el pin central, necesitarás un adaptador de 2.1 a 2.5 mm por unos 3 euros."
+      ],
+      "bullets": [
+        "Router HGU Movistar/O2 (~10W reales): ~3 horas de autonomía.",
+        "ONT + Router WiFi 6 estándar (~14W reales): ~2 horas sólidas.",
+        "Routers ASUS/FRITZ!Box >18W reales: incompatibles; elige Eaton 3S Mini."
+      ]
+    },
+    {
+      "id": "ventilacion-y-mantenimiento",
+      "heading": "Ubicación junto al PAU y cuidado de la batería",
+      "level": 2,
+      "paragraphs": [
+        "Como permanece enchufado 24/7, el calor acorta la vida de las celdas. Evita encerrarlo en armarios herméticos sobre el router; cuélgalo en pared usando sus ranuras traseras y haz una prueba de descarga de 30 minutos cada cuatro meses."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir el Marsriva KP3 y cuándo saltar a otro modelo",
+    "paragraphs": [
+      "El Marsriva KP3 es la compra más práctica cuando solo quieres mantener internet activo de 2 a 3 horas durante apagones en un hogar con router de operadora o WiFi 6 sencillo de 12V. Su fuente integrada, el silencio total y el cable en Y incluido lo hacen imbatible por unos 40–45 euros.",
+      "No intentes usarlo con routers gaming de gama alta de 12V/3A o 19V ni añadas switches exigentes que superen los 18W combinados, porque se apagará por protección bajo tráfico alto. En ese escenario compensa pagar la diferencia por el Eaton 3S Mini de 36W.",
+      "Por último, si necesitas respaldar también un ordenador de sobremesa o un servidor NAS doméstico con apagado automático por USB, elige un SAI tradicional como el Salicru SPS 650 SOHO+."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Marsriva KP3 reinicia el router cuando se corta la luz?",
+      "answer": "No, siempre que el consumo total esté por debajo de 18W. La transferencia a batería es instantánea (0 ms), manteniendo activas tus videollamadas y partidas online sin notar el corte eléctrico."
+    },
+    {
+      "question": "¿Sigue llegando fibra óptica a casa si hay apagón en todo el barrio?",
+      "answer": "En la gran mayoría de redes FTTH, sí: las centrales de los operadores tienen baterías y generadores para mantener la luz de fibra durante horas. En cambio, las redes antiguas de cable coaxial (HFC) suelen caer si falta electricidad en los nodos de calle."
+    },
+    {
+      "question": "¿Funciona con un router cuyo cargador pone 12V 2A (24W)?",
+      "answer": "Habitualmente sí, porque los fabricantes sobredimensionan el cargador y el router consume 9–12W reales. Si además alimentas una ONT exigente o discos USB y el conjunto pasa de 18W reales, el KP3 cortará la salida por seguridad."
+    }
+  ],
+  "relatedSlugs": [
+    "que-es-bufferbloat-test-waveform-qos-sqm",
+    "ping-jitter-packet-loss-valores-ideales-gaming",
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

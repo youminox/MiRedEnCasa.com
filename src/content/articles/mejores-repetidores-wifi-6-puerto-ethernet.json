@@ -1,0 +1,255 @@
+{
+  "id": 29,
+  "slug": "mejores-repetidores-wifi-6-puerto-ethernet",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "repetidores-plc",
+  "title": "Mejores repetidores WiFi 6 con puerto Ethernet Gigabit",
+  "metaDescription": "Guía de compra de repetidores WiFi 6 con puerto RJ45 Gigabit para conectar un PC/consola por cable o usarlos en modo Punto de Acceso cableado.",
+  "primaryKeyword": "repetidores wifi 6 puerto ethernet gigabit",
+  "secondaryKeywords": [
+    "repetidores wifi 6 puerto ethernet gigabit amazon",
+    "repetidores wifi 6 puerto ethernet gigabit espana latinoamerica",
+    "tp-link re700x",
+    "tp-link re505x"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) en español para repetidores wifi 6 puerto ethernet gigabit con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link RE700X",
+    "TP-Link RE505X",
+    "FRITZ!Repeater 1200 AX",
+    "Mercusys ME80X",
+    "ASUS RP-AX58"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 AX1500 – AX3000 (160 MHz)",
+    "coverageArea": "Ampliación 60–110 m² + cableado local",
+    "portsSpec": "1× puerto RJ45 Gigabit (Modo Puente o AP)",
+    "keyAlert": "Evita modelos baratos con puerto Fast Ethernet 100 Mbps si tienes fibra de 300+ Mbps"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1650,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor repetidor WiFi 6 con puerto Ethernet Gigabit en relación calidad-precio es el TP-Link RE700X gracias a su canal de 160 MHz (AX3000) y compatibilidad EasyMesh. Si priorizas estabilidad térmica y el mejor software europeo, elige el FRITZ!Repeater 1200 AX; si usas routers ASUS, apuesta por el ASUS RP-AX58; y para fibra hasta 300 Mbps con presupuesto ajustado basta el TP-Link RE505X.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores repetidores WiFi 6 con puerto Ethernet Gigabit",
+    "headers": [
+      "Modelo",
+      "Estándar WiFi 6",
+      "Canal 5 GHz",
+      "Puerto Ethernet",
+      "Mesh / Modo AP"
+    ],
+    "rows": [
+      [
+        "TP-Link RE700X",
+        "AX3000 (2402 + 574 Mbps)",
+        "160 MHz",
+        "1× Gigabit RJ45",
+        "EasyMesh / OneMesh + AP"
+      ],
+      [
+        "FRITZ!Repeater 1200 AX",
+        "AX3000 (2400 + 600 Mbps)",
+        "160 MHz",
+        "1× Gigabit RJ45",
+        "FRITZ! Mesh + Puente LAN"
+      ],
+      [
+        "ASUS RP-AX58",
+        "AX3000 (2402 + 574 Mbps)",
+        "160 MHz",
+        "1× Gigabit RJ45",
+        "AiMesh + AP + Bridge"
+      ],
+      [
+        "TP-Link RE505X",
+        "AX1500 (1201 + 300 Mbps)",
+        "80 MHz",
+        "1× Gigabit RJ45",
+        "OneMesh + Modo AP"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link RE700X",
+      "badge": "🏆 Mejor Calidad-Precio AX3000",
+      "bestFor": "PC, consola o modo Punto de Acceso en fibra de 600–1000 Mbps",
+      "wifiStandard": "WiFi 6 AX3000 (2402 + 574 Mbps)",
+      "coverageArea": "Hasta 110 m² en vivienda de ladrillo",
+      "portsSpec": "1× RJ45 Gigabit (cliente o entrada AP)",
+      "priceRange": "65–85 € / $70–$95",
+      "keySpecs": [
+        "Canal de 160 MHz en 5 GHz",
+        "Antenas internas de alta ganancia",
+        "EasyMesh estándar y TP-Link OneMesh",
+        "App Tether con indicador de señal óptimo"
+      ],
+      "pros": [
+        "Mantiene 350–550 Mbps reales por cable tras un tabique",
+        "Diseño compacto que no tapa otros enchufes",
+        "Cambio rápido a modo Punto de Acceso cableado"
+      ],
+      "cons": [
+        "Un solo puerto RJ45 obliga a usar switch para varios equipos",
+        "Banda de 2,4 GHz limitada a 574 Mbps"
+      ],
+      "analysis": "El TP-Link RE700X resuelve el cuello de botella clásico de los extensores económicos al combinar radio AX3000 de 160 MHz con un puerto Gigabit capaz de transferir hasta 940 Mbps físicos. En pisos con tabiques de ladrillo, colocarlo en el punto intermedio respecto a un router WiFi 6 permite sacar entre 350 y 550 Mbps estables por su toma RJ45 hacia un PC de escritorio o PS5, reduciendo picos de latencia frente a adaptadores USB WiFi. Si tienes toma de red en la habitación, puedes conmutarlo desde la app Tether a modo Punto de Acceso cableado para emitir WiFi 6 sin pérdida half-duplex. Además, su compatibilidad EasyMesh crea un único SSID con routers compatibles.",
+      "queryES": "TP-Link RE700X AX3000 repetidor WiFi 6",
+      "queryUS": "TP-Link RE700X AX3000 WiFi 6 Range Extender"
+    },
+    {
+      "name": "FRITZ!Repeater 1200 AX",
+      "badge": "⚡ Mejor Estabilidad y Modo AP",
+      "bestFor": "Baja latencia continua, cero desconexiones y routers FRITZ!Box",
+      "wifiStandard": "WiFi 6 AX3000 (2400 + 600 Mbps)",
+      "coverageArea": "Hasta 100 m² en hormigón y ladrillo",
+      "portsSpec": "1× RJ45 Gigabit (Puente LAN / Cliente)",
+      "priceRange": "75–95 € / $85–$110",
+      "keySpecs": [
+        "WiFi 6 con canal de 160 MHz y 2×2 MIMO",
+        "Crossband Repeating inteligente 2,4 + 5 GHz",
+        "FRITZ!OS con medición en dBm y parches continuos",
+        "Modo Puente LAN estable 24/7"
+      ],
+      "pros": [
+        "Disipación térmica sobresaliente bajo descargas largas",
+        "Firmware muy detallado para afinar canales",
+        "Crossband Repeating reduce la caída de velocidad"
+      ],
+      "cons": [
+        "Precio algo superior al RE700X",
+        "El Mesh automático completo exige router FRITZ!Box"
+      ],
+      "analysis": "El FRITZ!Repeater 1200 AX destaca por su ingeniería de radio y fiabilidad térmica. Incorpora radio AX3000 con canales de 160 MHz y un puerto Gigabit sólido que sirve tanto para dar red cableada a un decodificador o PC como para convertir una toma de pared en Punto de Acceso WiFi 6. Frente a repetidores genéricos que sufren estrangulamiento térmico descargando juegos pesados, el 1200 AX conserva temperaturas bajas y latencias planas. Su tecnología Crossband Repeating gestiona de forma dinámica 2,4 GHz y 5 GHz al enlazar de forma inalámbrica con routers de cualquier marca para aprovechar mejor el tiempo de emisión, acompañado de años de actualizaciones gratuitas de FRITZ!OS.",
+      "queryES": "FRITZ!Repeater 1200 AX repetidor WiFi 6",
+      "queryUS": "AVM FRITZ Repeater 1200 AX WiFi 6"
+    },
+    {
+      "name": "ASUS RP-AX58",
+      "badge": "🛡️ Mejor para Red ASUS AiMesh",
+      "bestFor": "Hogares con router ASUS que buscan roaming AiMesh + Gigabit",
+      "wifiStandard": "WiFi 6 AX3000 (2402 + 574 Mbps)",
+      "coverageArea": "Hasta 115 m² según tabiquería",
+      "portsSpec": "1× RJ45 Gigabit (cliente o backhaul AiMesh)",
+      "priceRange": "85–110 € / $90–$120",
+      "keySpecs": [
+        "Nodo nativo AiMesh con routers ASUS",
+        "Modo Extensor, Punto de Acceso y Media Bridge",
+        "Soporte 160 MHz, OFDMA y WPA3",
+        "Gestión sin suscripciones desde ASUS Router"
+      ],
+      "pros": [
+        "Permite usar el RJ45 como backhaul AiMesh cableado a 1 Gbps",
+        "Roaming fluido 802.11k/v con routers ASUS",
+        "Modo Media Bridge dedicado para cablear un escritorio"
+      ],
+      "cons": [
+        "Más caro si no usas router ASUS principal",
+        "Cuerpo algo ancho en enchufes dobles"
+      ],
+      "analysis": "El ASUS RP-AX58 no se limita a clonar el nombre WiFi de tu router: si ya tienes un router ASUS compatible en el salón, se integra como un nodo AiMesh completo heredando control parental, QoS, red de invitados y transición automática entre estancias. Su puerto RJ45 Gigabit admite incluso backhaul cableado a 1 Gbps. Si usas el router de tu operadora, también funciona como repetidor universal AX3000 o en modo Media Bridge, desactivando la emisión WiFi secundaria para dedicar toda su potencia de antena a dar Ethernet rápido a un PC o NAS. Es más costoso y voluminoso que el RE700X, pero imbatible dentro del ecosistema ASUS.",
+      "queryES": "ASUS RP-AX58 AX3000 repetidor WiFi 6",
+      "queryUS": "ASUS RP-AX58 AX3000 WiFi 6 Range Extender"
+    },
+    {
+      "name": "TP-Link RE505X",
+      "badge": "💶 Mejor Opción Económica",
+      "bestFor": "Fibra de 100–300 Mbps y presupuestos ajustados",
+      "wifiStandard": "WiFi 6 AX1500 (1201 + 300 Mbps)",
+      "coverageArea": "Hasta 75 m² en una planta",
+      "portsSpec": "1× RJ45 Gigabit (cliente o modo AP)",
+      "priceRange": "45–58 € / $50–$65",
+      "keySpecs": [
+        "Dos antenas externas orientables",
+        "Puerto Ethernet Gigabit real (1000 Mbps)",
+        "Modo Punto de Acceso + OneMesh",
+        "LED indicador de intensidad de señal"
+      ],
+      "pros": [
+        "Precio muy bajo sin recortar el puerto a 100 Mbps",
+        "Antenas externas orientables útiles en pasillos",
+        "Configuración rápida en menos de 3 minutos"
+      ],
+      "cons": [
+        "Limitado a 80 MHz y WiFi 4 en 2,4 GHz",
+        "Menor alcance útil que los modelos AX3000"
+      ],
+      "analysis": "El TP-Link RE505X es la compra inteligente cuando quieres gastar poco pero rechazas los repetidores baratos con puerto Fast Ethernet de 100 Mbps. Su radio AX1500 prescinde del canal de 160 MHz y mantiene la banda de 2,4 GHz en estándar N de 300 Mbps, así que no exprime conexiones de 1 Gbps. Sin embargo, en viviendas con fibra de 100 a 300 Mbps —o para cablear una Smart TV, impresora o consola secundaria— su toma Gigabit y sus dos antenas orientables rinden con solvencia. Además, si más adelante tiras un cable hasta ese cuarto, podrás pasarlo a modo Punto de Acceso para obtener entre 500 y 650 Mbps inalámbricos limpios.",
+      "queryES": "TP-Link RE505X AX1500 repetidor WiFi 6",
+      "queryUS": "TP-Link RE505X AX1500 WiFi 6 Range Extender"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-puerto-ethernet-gigabit",
+      "heading": "Por qué el puerto RJ45 Gigabit cambia un repetidor",
+      "level": 2,
+      "paragraphs": [
+        "El puerto inferior de un repetidor WiFi 6 cumple dos papeles clave. Como puente inalámbrico (Media Bridge), capta la banda de 5 GHz con antenas mucho más sensibles que las de una consola o PC bajo el escritorio y entrega internet estable por cable. Y como Punto de Acceso cableado (AP), si conectas el repetidor por Ethernet a una toma de pared, emite WiFi 6 al 100 % de su capacidad sin perder velocidad por repetir por aire."
+      ],
+      "callout": {
+        "label": "Evita los puertos de 100 Mbps",
+        "text": "Muchos repetidores antiguos (AC750 o N300) montan una clavija Fast Ethernet de 100 Mbps. Con fibra de 600 Mbps o 1 Gbps, ese conector frena tu cable a unos 94 Mbps reales."
+      }
+    },
+    {
+      "id": "como-elegir-ax1500-vs-ax3000-160mhz",
+      "heading": "AX1500 frente a AX3000 (160 MHz) en uso real",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un repetidor doble banda trabaja de forma inalámbrica, su radio de 5 GHz alterna turnos entre recibir del router y enviar a tus equipos. Por eso importa el doble tener un enlace ancho: modelos AX3000 como el RE700X, 1200 AX o RP-AX58 usan canales de 160 MHz, duplicando la capacidad frente al RE505X de 80 MHz."
+      ],
+      "bullets": [
+        "Fibra de 100–300 Mbps: un AX1500 Gigabit (RE505X) cubre la tarifa sin problemas.",
+        "Fibra de 600–1000 Mbps: merece la pena un AX3000 de 160 MHz (RE700X, 1200 AX o RP-AX58).",
+        "Varios equipos por cable: añade un switch Gigabit de 5 puertos al RJ45 del repetidor."
+      ]
+    },
+    {
+      "id": "compatibilidad-mesh-y-posicionamiento",
+      "heading": "EasyMesh, AiMesh y ubicación correcta en el pasillo",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar redes separadas con sufijo _EXT, apuesta por modelos compatibles con EasyMesh (RE700X), AiMesh (RP-AX58) o FRITZ! Mesh (1200 AX). Sea cual sea el elegido, enchúfalo a mitad de camino entre el router y la zona oscura —donde aún lleguen -55 a -65 dBm en 5 GHz— y nunca dentro de la habitación que ya está sin señal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra: cuál elegir según tu router",
+    "paragraphs": [
+      "Antes de decidirte, comprueba la velocidad de tu fibra y el router principal que usas en casa. Para fibra de 500 Mbps o superior con el router estándar de tu operadora, el TP-Link RE700X ofrece el mejor equilibrio entre canal AX3000 de 160 MHz, compatibilidad EasyMesh y precio contenido tanto para cablear un escritorio como para usarlo en modo Punto de Acceso.",
+      "Si ya tienes un router ASUS compatible con AiMesh, pagar un poco más por el ASUS RP-AX58 garantiza roaming coordinado y gestión unificada sin cambiar de ecosistema. Del mismo modo, quienes tienen un FRITZ!Box o buscan un hardware silencioso con soporte de firmware durante años acertarán de lleno con el FRITZ!Repeater 1200 AX.",
+      "Recuerda por último que ningún repetidor supera tres muros de hormigón armado ni dos plantas sin señal previa. Si entre el router y el punto intermedio no llegan al menos dos rayas firmes de 5 GHz, obtendrás resultados mucho más estables con una pareja de PLC Gigabit o un sistema WiFi Mesh cableado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un switch al puerto Ethernet del repetidor para tener varios cables?",
+      "answer": "Sí. El puerto RJ45 Gigabit de estos repetidores admite un switch Gigabit estándar de 5 u 8 puertos, permitiéndote conectar por cable a la vez un ordenador, una consola y un televisor compartiendo el enlace que el repetidor recibe del router."
+    },
+    {
+      "question": "¿Qué diferencia hay entre usarlo como repetidor WiFi o en modo Punto de Acceso?",
+      "answer": "Como repetidor inalámbrico recibe y reenvía datos por aire, lo que recorta la velocidad máxima entre un 35 % y un 50 %. En modo Punto de Acceso recibe internet mediante cable Ethernet desde el router y entrega el 100 % de su capacidad WiFi 6 sin pérdida por salto."
+    },
+    {
+      "question": "¿Funcionan estos repetidores WiFi 6 con el router WiFi 5 de mi operadora?",
+      "answer": "Sí, todos son retrocompatibles con routers WiFi 5 y WiFi 4 de operadoras como Movistar, Digi, Orange, Telmex o Claro. Trabajarán al límite de velocidad de tu router actual y quedarán preparados cuando actualices a un router WiFi 6."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-repetidores-amplificadores-wifi-casa",
+    "mejores-plc-powerline-internet-enchufe",
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

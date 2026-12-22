@@ -1,0 +1,156 @@
+{
+  "id": 36,
+  "slug": "diferencia-punto-acceso-router-repetidor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Diferencia entre Punto de Acceso (AP), Router Neutro y Repetidor",
+  "metaDescription": "Entiende en 5 minutos el rol exacto de cada dispositivo dentro de una red doméstica bien diseñada para no comprar hardware duplicado ni crear Doble NAT.",
+  "primaryKeyword": "diferencia punto acceso router repetidor",
+  "secondaryKeywords": [
+    "diferencia punto acceso router repetidor amazon",
+    "diferencia punto acceso router repetidor espana latinoamerica",
+    "ubiquiti unifi u6 pro",
+    "tp-link omada eap650"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver diferencia punto acceso router repetidor paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Ubiquiti UniFi U6 Pro",
+    "TP-Link Omada EAP650"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6/7 · Ethernet Backhaul",
+    "coverageArea": "Arquitectura de red doméstica",
+    "portsSpec": "WAN/LAN (Router) vs Bridge (AP)",
+    "keyAlert": "Nunca pongas un segundo router en modo Router detrás de otro."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 968,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un router neutro dirige el tráfico entre tu red local e internet (asignando IPs por DHCP, aplicando NAT y cortafuegos). Un punto de acceso (AP) se conecta por cable Ethernet al router para emitir WiFi sin enrutar ni crear otra subred. Un repetidor inalámbrico, en cambio, recoge la señal WiFi por el aire sin cable y la reemite, reduciendo normalmente la velocidad a la mitad y aumentando la latencia.",
+  "sections": [
+    {
+      "id": "que-hace-cada-dispositivo-red-domestica",
+      "heading": "El papel real de cada dispositivo dentro de tu red",
+      "level": 2,
+      "paragraphs": [
+        "La confusión nace porque el router de tu operadora es un equipo todo-en-uno: combina ONT de fibra, router, switch Ethernet y punto de acceso WiFi. Cuando falla la cobertura, muchos usuarios compran otro router o un repetidor sin saber qué capa necesitan reforzar.",
+        "Un router neutro es el cerebro que traduce direcciones públicas y privadas (NAT) y asigna IPs locales. Un punto de acceso dedicado, como el Ubiquiti UniFi U6 Pro o el TP-Link Omada EAP650, no enruta nada: actúa como puente limpio entre el cable Ethernet y el aire. Un repetidor prescinde del cable y reenvía paquetes por radio."
+      ],
+      "table": {
+        "caption": "Comparativa funcional entre Router Neutro, Punto de Acceso (AP) y Repetidor",
+        "headers": [
+          "Característica",
+          "Router Neutro",
+          "Punto de Acceso (AP)",
+          "Repetidor WiFi"
+        ],
+        "rows": [
+          [
+            "Función principal",
+            "Enrutar, NAT, DHCP y firewall",
+            "Convertir cable en señal WiFi",
+            "Captar WiFi y retransmitirlo"
+          ],
+          [
+            "Conexión troncal",
+            "Cable a ONT o módem Bridge",
+            "Cable Ethernet obligatorio (PoE)",
+            "Inalámbrica (sin cable)"
+          ],
+          [
+            "Pérdida de velocidad",
+            "Nula",
+            "Nula (entrega 100 % del cable)",
+            "Alta (pierde 50–70 % en banda única)"
+          ],
+          [
+            "Riesgo de Doble NAT",
+            "Sí, detrás de otro router activo",
+            "No (misma subred)",
+            "No (modo puente)"
+          ],
+          [
+            "Uso ideal",
+            "Sustituir router de operadora",
+            "Ampliar WiFi en casas cableadas",
+            "Parche temporal sin cable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "punto-acceso-dedicado-vs-router-modo-ap",
+      "heading": "Punto de acceso dedicado (PoE) frente a usar un viejo router en modo AP",
+      "level": 2,
+      "paragraphs": [
+        "Casi cualquier router moderno incluye un Modo Punto de Acceso (AP Mode) que apaga su DHCP y cortafuegos para funcionar solo como antena WiFi y switch, una solución válida para reciclar hardware sobrante en un estudio.",
+        "Sin embargo, en instalaciones por techos o varias plantas, los puntos de acceso dedicados como el Ubiquiti UniFi U6 Pro o el TP-Link Omada EAP650 aportan tres ventajas claras: alimentación PoE por el mismo cable de red, antenas optimizadas para montaje en techo/pared y roaming rápido 802.11k/v/r coordinado."
+      ],
+      "callout": {
+        "label": "Aclaración importante",
+        "text": "Un punto de acceso dedicado nunca sustituye al router principal: necesitas mantener el router de tu operadora o un router neutro encendido gestionando IPs y salida a internet."
+      }
+    },
+    {
+      "id": "por-que-evitar-doble-nat-con-segundo-router",
+      "heading": "El error clásico del Doble NAT al conectar dos routers en cadena",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo muy extendido ocurre al tirar un cable Ethernet hasta otra habitación y enchufar un segundo router por su puerto azul WAN sin cambiar su modo. Eso crea dos redes aisladas (por ejemplo 192.168.1.x y 192.168.50.x).",
+        "Este Doble NAT impide ver la impresora, el NAS o el televisor entre habitaciones y provoca NAT estricta en consolas de videojuegos al intentar alojar partidas. Para evitarlo, activa el modo AP en el segundo router o desactiva su servidor DHCP, asignándole una IP fija dentro del mismo rango del router principal y conectando el cable Ethernet en uno de sus puertos LAN amarillos."
+      ]
+    },
+    {
+      "id": "por-que-el-repetidor-castiga-el-rendimiento",
+      "heading": "Cuándo tiene sentido un repetidor frente a un punto de acceso",
+      "level": 2,
+      "paragraphs": [
+        "Un repetidor tradicional recibe y transmite en el mismo canal de radio (half-duplex), obligando a enviar cada paquete dos veces por el aire. El resultado habitual es perder la mitad del caudal útil y duplicar la latencia.",
+        "Solo conviene usar repetidor cuando es imposible pasar cable de red ni usar PoE, colocándolo exactamente a mitad de camino donde reciba al menos un 60–70 % de señal limpia y estable del router principal de tu operadora."
+      ],
+      "bullets": [
+        "Si puedes pasar cable Cat 6: instala siempre un Punto de Acceso dedicado.",
+        "Si quieres sustituir el router de tu operadora: ponlo en modo Bridge y usa un Router Neutro.",
+        "Si no hay cable en vivienda grande: opta por un sistema WiFi Mesh tribanda."
+      ]
+    },
+    {
+      "id": "resumen-decision-arquitectura-ideal",
+      "heading": "Cómo combinarlos para diseñar una red doméstica sin cuellos de botella",
+      "level": 2,
+      "paragraphs": [
+        "La arquitectura más limpia separa responsabilidades desde el primer metro: en la entrada de la fibra óptica mantienes el router principal (o ONT más router neutro dedicado) gestionando DHCP, enrutamiento NAT y reglas de seguridad.",
+        "Desde ahí distribuyes cable Ethernet Cat 6 hacia un switch Gigabit o switch PoE central y colocas un punto de acceso dedicado como el TP-Link Omada EAP650 o el Ubiquiti UniFi U6 Pro en cada planta o ala de la vivienda. Así obtendrás el 100 % de tu velocidad de fibra en cada estancia, cero problemas de Doble NAT, baja latencia constante y roaming transparente bajo un único nombre de red WiFi."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si compro un Punto de Acceso Ubiquiti o TP-Link Omada puedo desconectar el router de mi compañía?",
+      "answer": "No. Un punto de acceso carece de módem de fibra, autenticación PPPoE y servidor DHCP para gestionar tu salida a internet. Debes mantener encendido el router de tu operadora (aunque apagues su WiFi) o sustituirlo por un router neutro conectado a la ONT."
+    },
+    {
+      "question": "¿Un sistema WiFi Mesh es un router, un punto de acceso o un repetidor?",
+      "answer": "Combina varias funciones: el nodo principal suele actuar como router neutro y punto de acceso, mientras los satélites operan como puntos de acceso si los cableas por Ethernet (Ethernet Backhaul), o como repetidores avanzados con banda dedicada si se enlazan por aire."
+    },
+    {
+      "question": "¿Qué diferencia hay entre poner un router en modo Bridge y ponerlo en modo AP?",
+      "answer": "El modo Bridge (puente) se aplica al router de la operadora para entregar la IP pública limpia a un router neutro tuyo conectado detrás. El modo AP se activa en un router secundario para anular su enrutamiento y usarlo únicamente como antena WiFi y switch."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-poe-casa",
+    "mejores-puntos-acceso-wifi-exterior-jardin",
+    "ubiquiti-unifi-u6-pro-analisis-opiniones",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

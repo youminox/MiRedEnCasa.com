@@ -1,0 +1,261 @@
+{
+  "id": 216,
+  "slug": "salicru-sps-soho-plus-analisis-sai",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "gaming-streaming-sai",
+  "title": "Salicru SPS SOHO+: análisis del SAI interactivo para casa",
+  "metaDescription": "Evaluamos el Salicru SPS SOHO+ (650VA–1200VA): estabilización AVR, tomas Schuko, puertos USB de carga, pantalla LCD y protección de NAS + router.",
+  "primaryKeyword": "salicru sps soho+ analisis opiniones",
+  "secondaryKeywords": [
+    "salicru sps soho+ analisis opiniones amazon",
+    "salicru sps soho+ analisis opiniones espana latinoamerica",
+    "salicru sps soho+",
+    "apc back-ups bx750mi"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para salicru sps soho+ analisis opiniones con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Salicru SPS SOHO+",
+    "APC Back-UPS BX750MI",
+    "CyberPower BR700ELCD"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "SAI Line-Interactive AVR (500–2200 VA)",
+    "coverageArea": "Router + ONT + NAS + PC doméstico",
+    "portsSpec": "2–4 Schuko + USB HID + carga USB 2A",
+    "keyAlert": "Onda pseudosenoidal: ideal para router y NAS; vigila fuentes PC PFC activo exigentes."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1678,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Salicru SPS SOHO+ es una compra sobresaliente para proteger un router de fibra, un NAS y un PC doméstico sin gastar de más. Integra estabilizador AVR para corregir microbajadas sin gastar batería, pantalla LCD, puertos USB de carga frontal y comunicación USB HID para apagar el NAS automáticamente. Evítalo solo si alimentas un PC gaming con fuente PFC activo sensible que requiera onda senoidal pura.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Salicru SPS SOHO+ frente a sus alternativas directas",
+    "headers": [
+      "Modelo",
+      "Potencia (VA / W)",
+      "Topología y onda",
+      "Tomas salida",
+      "Puertos USB / Red",
+      "Pantalla"
+    ],
+    "rows": [
+      [
+        "Salicru SPS SOHO+ 850",
+        "850 VA / 480 W",
+        "AVR / Pseudosenoidal",
+        "2 Schuko (4 en 1200 VA)",
+        "USB HID + 2× USB 2A carga",
+        "LCD digital"
+      ],
+      [
+        "APC Back-UPS BX750MI",
+        "750 VA / 410 W",
+        "AVR / Aproximada",
+        "4 Schuko",
+        "USB datos + RJ45 1G",
+        "Solo LEDs"
+      ],
+      [
+        "CyberPower BR700ELCD",
+        "700 VA / 420 W",
+        "AVR / Simulada",
+        "4 batería + 4 pico Schuko",
+        "USB HID + 1× USB carga",
+        "LCD orientable"
+      ],
+      [
+        "CyberPower CP900EPFCLCD",
+        "900 VA / 540 W",
+        "AVR / Senoidal pura",
+        "3 batería + 3 pico Schuko",
+        "USB HID + RJ45 + USB carga",
+        "LCD completo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Salicru SPS SOHO+ (850 VA / 1200 VA)",
+      "badge": "🏆 Análisis Principal",
+      "bestFor": "Proteger router, ONT, switch y NAS doméstico o PC de oficina con pantalla LCD y estabilizador AVR",
+      "wifiStandard": "Line-Interactive con AVR Boost & Buck",
+      "coverageArea": "15–50 min de respaldo en red casera",
+      "portsSpec": "2–4 Schuko + USB HID + 2× USB 2A",
+      "priceRange": "85–149 € / $95–$165",
+      "keySpecs": [
+        "Estabilización AVR automática ante subidas y bajadas de red",
+        "Doble puerto USB frontal 5V/2A para cargar móviles",
+        "Puerto USB HID nativo en Synology, QNAP y Windows",
+        "Pantalla LCD con voltaje, carga y nivel de batería"
+      ],
+      "pros": [
+        "Silencioso sin ventiladores en modelos de hasta 1200 VA",
+        "Excelente relación capacidad-precio en 850 VA y 1200 VA",
+        "Batería AGM estándar muy fácil de reemplazar en casa"
+      ],
+      "cons": [
+        "El modelo de 850 VA solo incluye 2 tomas Schuko traseras",
+        "Onda pseudosenoidal no óptima para fuentes PFC muy exigentes"
+      ],
+      "analysis": "El Salicru SPS SOHO+ destaca junto al router y el NAS por unir estabilización AVR real, pantalla informativa y silencio total hasta 1200 VA. Cuando la red sufre caídas puntuales de tensión, el circuito AVR corrige el voltaje sin gastar batería, alargando la vida útil del acumulador de plomo AGM. Conectado por USB a un NAS Synology o QNAP, el equipo ordena un apagado limpio automático antes de agotarse. Con ONT, router WiFi 6 y NAS de dos bahías (~45 W), el modelo de 850 VA roza los 50 minutos reales; si necesitas más de dos enchufes directos, sube al de 1200 VA con cuatro tomas Schuko.",
+      "queryES": "Salicru SPS SOHO+ 850VA 1200VA",
+      "queryUS": "Salicru SPS SOHO UPS 850VA 1200VA"
+    },
+    {
+      "name": "APC Back-UPS BX750MI",
+      "badge": "🔌 Más Tomas Compactas",
+      "bestFor": "Instalaciones discretas bajo escritorio que necesitan 4 enchufes Schuko y protección RJ45",
+      "wifiStandard": "Line-Interactive con AVR",
+      "coverageArea": "Respaldo para router + switch + PC",
+      "portsSpec": "4× Schuko + RJ45 Gigabit",
+      "priceRange": "105–135 € / $110–$145",
+      "keySpecs": [
+        "4 tomas Schuko respaldadas desde 750 VA",
+        "Protección pasante Gigabit RJ45 contra picos",
+        "Comunicación USB para PowerChute y NAS",
+        "410 W efectivos en chasis compacto"
+      ],
+      "pros": [
+        "Cuatro enchufes directos sin subir de capacidad",
+        "Buena disponibilidad de recambios Schneider Electric",
+        "Funcionamiento silencioso conectado a red estable"
+      ],
+      "cons": [
+        "Sin pantalla LCD (solo indicador LED y avisos sonoros)",
+        "Sin puertos USB frontales para recarga de dispositivos"
+      ],
+      "analysis": "El APC Back-UPS BX750MI compite directamente con el Salicru de 850 VA ofreciendo el doble de enchufes traseros en su versión de cuatro tomas Schuko, además de protección RJ45 Gigabit para filtrar picos entrantes por cable Ethernet. Su punto débil frente al Salicru es la ausencia de pantalla LCD: no puedes ver el voltaje ni el porcentaje exacto de carga de un vistazo sin abrir el software en el ordenador. Tampoco integra puertos USB frontales de carga, por lo que encaja mejor escondido bajo la mesa.",
+      "queryES": "APC Back-UPS BX750MI Schuko",
+      "queryUS": "APC Back-UPS BX750M"
+    },
+    {
+      "name": "CyberPower BR700ELCD",
+      "badge": "📏 Formato Regleta Horizontal",
+      "bestFor": "Muebles de salón o estantes bajos donde una torre vertical no cabe",
+      "wifiStandard": "Line-Interactive AVR GreenPower",
+      "coverageArea": "Router + decodificador + tele ligera",
+      "portsSpec": "4 batería + 4 pico Schuko + 1 USB",
+      "priceRange": "115–145 € / $120–$155",
+      "keySpecs": [
+        "Diseño horizontal tipo regleta con 8 tomas Schuko",
+        "Tecnología GreenPower de bajo consumo en reposo",
+        "Pantalla LCD inclinable con autonomía en minutos",
+        "Puerto USB HID trasero y carga frontal 1A"
+      ],
+      "pros": [
+        "Cuatro tomas con batería y cuatro adicionales solo contra picos",
+        "Cabe fácilmente debajo del mueble del televisor",
+        "Consumo interno reducido en modo espera"
+      ],
+      "cons": [
+        "Batería algo más pequeña (420 W)",
+        "Ocupa mayor superficie plana en el suelo"
+      ],
+      "analysis": "Si colocas el router y la ONT detrás del mueble del televisor, el formato vertical del Salicru SPS SOHO+ suele ser difícil de ocultar. El CyberPower BR700ELCD soluciona ese problema con un chasis plano de ocho tomas Schuko en la cara superior: cuatro con respaldo de batería para router y consola, y cuatro solo contra sobretensiones para altavoces o tele. Su pantalla LCD inclinada resulta muy cómoda de leer desde arriba, aunque entrega menos reserva energética que los Salicru de 850 o 1200 VA.",
+      "queryES": "CyberPower BR700ELCD",
+      "queryUS": "CyberPower CP700LCD UPS"
+    },
+    {
+      "name": "CyberPower CP900EPFCLCD",
+      "badge": "⚡ Onda Senoidal Pura",
+      "bestFor": "PC gaming o estaciones de trabajo con fuentes ATX de gama alta (PFC activo)",
+      "wifiStandard": "Line-Interactive / Onda Senoidal Pura",
+      "coverageArea": "PC gaming + monitor + router",
+      "portsSpec": "6 Schuko + USB HID + RJ45",
+      "priceRange": "185–225 € / $180–$230",
+      "keySpecs": [
+        "Salida 100 % onda senoidal pura para PFC activo",
+        "540 W reales (900 VA) con estabilización AVR",
+        "6 tomas Schuko (3 batería + 3 sobretensión)",
+        "Panel LCD extraíble y diagnóstico completo"
+      ],
+      "pros": [
+        "Cero apagones inesperados en fuentes PC Corsair, Seasonic o Mac",
+        "Regulación eléctrica muy limpia y estable",
+        "Protege a la vez torre gaming y electrónica de red"
+      ],
+      "cons": [
+        "Precio casi el doble que el Salicru 850 VA",
+        "Peso y volumen notables sobre la mesa"
+      ],
+      "analysis": "Aunque el Salicru SPS SOHO+ funciona sin problema con routers, switches y NAS domésticos, su onda pseudosenoidal puede hacer que fuentes de PC modernas con corrección de factor de potencia activa (PFC activo) muy estricta se apaguen en el milisegundo de conmutación. El CyberPower CP900EPFCLCD genera onda senoidal pura idéntica a la del enchufe doméstico, evitando zumbidos y cortes bruscos en ordenadores potentes. Cuesta bastante más, pero es la elección obligatoria si proteges un equipo gaming o estación de edición exigente.",
+      "queryES": "CyberPower CP900EPFCLCD",
+      "queryUS": "CyberPower CP1000PFCLCD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hardware-tomas-schuko-y-estabilizacion-avr",
+      "heading": "Tomas Schuko, estabilizador AVR y puertos USB útiles",
+      "level": 2,
+      "paragraphs": [
+        "El Salicru SPS SOHO+ simplifica el cableado en España usando tomas Schuko directas (2 en modelos de 500–850 VA y 4 en los de 1200–2200 VA), evitando adaptadores IEC C13. En Latinoamérica conviene confirmar que el vendedor ofrezca la variante de 120 V y tomas NEMA si tu red no es de 220–240 V.",
+        "Su circuito AVR (Automatic Voltage Regulation) corrige subidas y bajadas de tensión domésticas sin conmutar a la batería interna, evitando ciclos de descarga innecesarios que desgastan los acumuladores de plomo AGM antes de tiempo."
+      ],
+      "callout": {
+        "label": "No te quedes corto de enchufes",
+        "text": "Si conectas ONT, router, switch y NAS, la versión de 850 VA con 2 tomas exige usar una regleta sencilla sin protector de picos; es más limpio elegir directamente el modelo de 1200 VA con 4 tomas Schuko."
+      }
+    },
+    {
+      "id": "autonomia-real-y-compatibilidad-nas-pc",
+      "heading": "Autonomía real con router y NAS mediante USB HID",
+      "level": 2,
+      "paragraphs": [
+        "Con un conjunto típico de ONT, router WiFi 6 y NAS de dos bahías (~45 W reales), el Salicru SPS SOHO+ de 850 VA supera los 45 minutos de autonomía. Si solo mantienes router y ONT (~18 W), sobrepasa con holgura la hora y cuarto de conexión inalámbrica continua durante un apagón.",
+        "Al conectar el cable USB trasero hacia el NAS Synology, QNAP o un PC con Windows, el sistema lo reconoce como batería HID estándar. Puedes programar el NAS para desmontar discos y apagarse tras cinco minutos sin luz, dejando al router activo hasta agotar la carga."
+      ],
+      "bullets": [
+        "Router + ONT (~18 W): 75–95 minutos en la versión de 850 VA.",
+        "Router + ONT + NAS 2 bahías (~45 W): 40–55 minutos reales.",
+        "PC de oficina + monitor (~130 W): 12–16 minutos para guardar y apagar."
+      ]
+    },
+    {
+      "id": "cuando-comprarlo-y-cuando-saltar-a-senoidal-pura",
+      "heading": "Cuándo conviene el Salicru y cuándo elegir onda senoidal pura",
+      "level": 2,
+      "paragraphs": [
+        "Hasta 1200 VA, este SAI carece de ventiladores internos y trabaja en silencio absoluto mientras hay luz en casa. Resulta ideal para muebles de salón, escritorios de teletrabajo y armarios de red donde un zumbido constante molestaría.",
+        "Su único límite es la onda pseudosenoidal en modo batería: los cargadores de portátil, routers y fuentes de NAS la aceptan sin problemas, pero si respaldas un PC gaming de alto consumo con fuente PFC activo estricta, conviene subir al CyberPower CP900EPFCLCD de onda senoidal pura."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo dimensionar el SAI sin gastar de más",
+    "paragraphs": [
+      "No compres fijándote solo en los VA nominales: en la serie Salicru SPS SOHO+ el factor de potencia es de 0,6, lo que equivale a 360 W en el de 650 VA, 480 W en el de 850 VA y 720 W en el de 1200 VA. Suma los vatios reales de tus dispositivos y deja un 25 % de margen.",
+      "Ten presente el nivel sonoro: los modelos de 650, 850 y 1200 VA son silenciosos sin ventilador, mientras que los de 1600 y 2200 VA incorporan refrigeración activa audible. Para red doméstica y NAS, el equilibrio óptimo está en 850 VA o 1200 VA.",
+      "Nunca conectes impresoras láser ni estufas a las tomas respaldadas por batería porque sus picos de arranque sobrecargan el inversor, y realiza una prueba de desconexión eléctrica cada cuatro meses para verificar la salud real de la batería."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Salicru SPS SOHO+ hace ruido conectado normalmente?",
+      "answer": "En los modelos de hasta 1200 VA no lleva ventilador, así que es totalmente silencioso mientras hay corriente normal. Solo oirás un clic puntual del relé AVR si corrige una bajada de tensión y el zumbido suave junto al pitido de aviso (silenciable) cuando entra en modo batería."
+    },
+    {
+      "question": "¿Puedo enchufar una regleta al Salicru SPS SOHO+?",
+      "answer": "Sí, puedes conectar una regleta básica sin pasarte de los vatios máximos del SAI. Asegúrate de que sea una regleta sencilla sin protector contra sobretensiones ni filtros activos integrados, porque esos circuitos pueden interferir con la onda pseudosenoidal al trabajar con batería."
+    },
+    {
+      "question": "¿Cuánto dura la batería y se puede sustituir fácilmente?",
+      "answer": "La batería interna de plomo sellada AGM dura entre 3 y 5 años según la temperatura ambiental. En el Salicru SPS SOHO+ puede cambiarse en diez minutos desconectando los dos terminales faston estándar de una batería comercial de 12V 7Ah o 9Ah."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

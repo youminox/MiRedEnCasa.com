@@ -1,0 +1,150 @@
+{
+  "id": 170,
+  "slug": "movil-no-cambia-nodo-mesh-mas-cercano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-mesh",
+  "title": "Por qué tu móvil no cambia al nodo Mesh más cercano (Sticky Client)",
+  "metaDescription": "Qué es el fenómeno Sticky Client en iOS y Android, por qué depende tanto del teléfono como del Mesh y qué ajustes de roaming rápido solucionan el problema.",
+  "primaryKeyword": "movil no cambia nodo mesh cercano",
+  "secondaryKeywords": [
+    "movil no cambia nodo mesh cercano amazon",
+    "movil no cambia nodo mesh cercano espana latinoamerica",
+    "tp-link deco x50",
+    "ubiquiti unifi u6 pro"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver movil no cambia nodo mesh cercano paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Deco X50",
+    "Ubiquiti UniFi U6 Pro"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "IEEE 802.11k / 802.11v / 802.11r (Fast Roaming)",
+    "coverageArea": "Viviendas de 2–3 plantas con 2 o más nodos Mesh",
+    "portsSpec": "Backhaul cableado Ethernet o enlace inalámbrico 5 GHz",
+    "keyAlert": "La decisión final de cambiar de punto de acceso siempre la toma el teléfono, no el router."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1259,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tu móvil sigue aferrado al nodo lejano por el fenómeno conocido como Sticky Client: según el estándar WiFi, es el cliente (iOS o Android) quien decide cuándo saltar de punto de acceso, y no suele hacerlo mientras mantenga una señal residual usable. Para solucionarlo debes activar el roaming rápido (802.11k/v/r), evitar colocar los nodos demasiado juntos con potencia al máximo y verificar que la red usa un único SSID.",
+  "sections": [
+    {
+      "id": "que-es-sticky-client-y-por-que-decide-el-movil",
+      "heading": "Qué es el efecto Sticky Client y por qué el teléfono manda sobre el Mesh",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas instalan un kit WiFi Mesh pensando que los nodos empujan activamente al teléfono hacia la unidad más cercana. En la práctica, la arquitectura IEEE 802.11 funciona al revés: el algoritmo de itinerancia vive dentro del firmware del chip WiFi del móvil. Mientras el terminal reciba una señal superior a su umbral interno de desconexión —que en Apple iOS ronda los -70 dBm y en muchos Android baja hasta -75 o -80 dBm—, seguirá enviando paquetes al nodo del salón aunque estés sentado junto al satélite del dormitorio.",
+        "El resultado es frustrante: ves dos rayas de cobertura, las llamadas por WhatsApp se cortan y la velocidad cae por debajo de 10 Mbps. Si dos nodos se solapan demasiado en una vivienda de tabiques finos, el móvil detecta señal aceptable desde el nodo antiguo y nunca dispara el escaneo de búsqueda hacia el nuevo."
+      ],
+      "callout": {
+        "label": "Regla de los -67 dBm",
+        "text": "Mide la señal con una app como WiFiMan o NetSpot: si en la habitación del segundo nodo todavía recibes más de -62 dBm desde el nodo principal, están demasiado cerca o emiten con demasiada potencia."
+      }
+    },
+    {
+      "id": "protocolos-80211k-v-r-en-ios-android",
+      "heading": "Cómo intervienen los estándares 802.11k, 802.11v y 802.11r en el salto de nodo",
+      "level": 2,
+      "paragraphs": [
+        "Para que el cambio entre nodos sea rápido e imperceptible sin cortes en videollamadas, tanto el sistema Mesh como el teléfono deben hablar los mismos protocolos de asistencia a la itinerancia. Sistemas domésticos como el TP-Link Deco X50 o soluciones avanzadas como los puntos de acceso Ubiquiti UniFi U6 Pro integran estas extensiones para orientar al cliente.",
+        "Conviene entender qué hace cada estándar antes de activarlos todos a ciegas, ya que el roaming rápido 802.11r puede provocar incompatibilidades en electrodomésticos antiguos o impresoras WiFi que no soportan la negociación acelerada de claves."
+      ],
+      "table": {
+        "caption": "Protocolos de roaming WiFi y su impacto real en teléfonos móviles",
+        "headers": [
+          "Estándar",
+          "Función técnica",
+          "Qué aporta al móvil",
+          "Riesgo de incompatibilidad"
+        ],
+        "rows": [
+          [
+            "802.11k (Neighbor Report)",
+            "Entrega al móvil una lista de nodos vecinos y canales",
+            "Evita que el móvil escanee todos los canales a ciegas",
+            "Muy bajo; soportado desde iOS 6 y Android recientes"
+          ],
+          [
+            "802.11v (BSS Transition)",
+            "El nodo sugiere al móvil que salte a otro nodo con mejor RSSI",
+            "Reduce drásticamente el Sticky Client en Android y iOS",
+            "Bajo; algunos móviles antiguos ignoran la sugerencia"
+          ],
+          [
+            "802.11r (Fast BSS Transition)",
+            "Preautentica las claves WPA2/WPA3 en el nodo destino",
+            "Corte de salto inferior a 50 ms en llamadas VoIP",
+            "Medio-alto con dispositivos IoT o portátiles antiguos"
+          ],
+          [
+            "Minimum RSSI (Kick)",
+            "Expulsa clientes por debajo de cierto umbral (ej. -75 dBm)",
+            "Fuerza la reconexión inmediata al nodo cercano",
+            "Alto si se ajusta mal; causa desconexiones bruscas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajustes-recomendados-sistema-mesh-y-potencia",
+      "heading": "Ajustes en el router Mesh: Fast Roaming, Beamforming y potencia de transmisión",
+      "level": 2,
+      "paragraphs": [
+        "En equipos como el TP-Link Deco X50, abre la aplicación Deco, entra en Más > Avanzado y activa Fast Roaming (IEEE 802.11r) junto con Beamforming. Acto seguido comprueba que el modo de operación sea Router o Punto de acceso único y no tengas dos redes WiFi distintas con el mismo nombre emitidas por el router de tu operadora: si el router antiguo conserva su WiFi encendido, el móvil saltará hacia él sin coordinación Mesh y se quedará atrapado.",
+        "Si utilizas puntos de acceso gestionados como Ubiquiti UniFi U6 Pro o routers Asus/Omada que permiten regular la potencia, evita dejar la banda de 2,4 GHz al máximo. Como los 2,4 GHz atraviesan mejor los muros que los 5 GHz, el móvil mantiene un hilo de señal desde el salón y no cambia al nodo superior. Bajar 2,4 GHz a Media o Baja y dejar 5 GHz en Alta equilibra las celdas."
+      ],
+      "bullets": [
+        "Apaga por completo las radios WiFi del router de la operadora (Movistar, Digi, Orange o Telmex) para evitar interferencias.",
+        "Separa los nodos entre 8 y 12 metros en interior con máximo uno o dos tabiques intermedios si usan enlace inalámbrico.",
+        "Si conectas los nodos por cable Ethernet (backhaul cableado), puedes ubicarlos más lejos y el salto será más limpio."
+      ]
+    },
+    {
+      "id": "por-que-separar-ssid-o-ajustar-movil",
+      "heading": "Configuración en iOS y Android que bloquea o acelera el cambio de nodo",
+      "level": 2,
+      "paragraphs": [
+        "A veces el culpable no está en el pasillo sino en los ajustes de red del propio teléfono. Tanto iOS como Android utilizan por defecto la aleatorización de dirección MAC (Dirección WiFi privada en iPhone o MAC aleatoria en Android). Aunque es útil en cafeterías públicas, en una red doméstica con controladores avanzados puede confundir las tablas de seguimiento de cliente cuando el terminal salta de un punto de acceso a otro. Desactívala únicamente para tu SSID doméstico.",
+        "En dispositivos Samsung con One UI y algunos modelos Xiaomi existe además un ajuste oculto en Opciones de desarrollador llamado Activar registro detallado de WiFi o Cambiar a datos móviles / Asistente WiFi. Si el teléfono detecta una pérdida momentánea de paquetes durante el traspaso entre nodos, el Asistente WiFi corta la conexión inalámbrica y pasa a 4G/5G antes de completar el salto al nodo cercano. Desactivar el cambio automático agresivo a datos suele estabilizar la transición."
+      ]
+    },
+    {
+      "id": "cuando-usar-minimum-rssi-o-cambiar-ubicacion",
+      "heading": "Solución definitiva si el problema persiste: reubicación y Minimum RSSI",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar umbrales agresivos de expulsión, mueve físicamente el nodo secundario unos metros más cerca del punto muerto y colócalo sobre una mesa despejada, nunca detrás del televisor ni dentro de un mueble metálico. Si ambos nodos están en una zona donde la señal se superpone demasiado, aléjalos ligeramente para que la frontera entre celdas ronde los -65 dBm.",
+        "En entornos profesionales o avanzados como Ubiquiti UniFi U6 Pro puedes habilitar Minimum RSSI en -74 dBm para la banda de 5 GHz. De este modo, cuando camines hacia otra habitación y la señal caiga por debajo de ese valor, el punto de acceso enviará una trama de desasociación limpia para obligar al teléfono a escanear y conectarse de inmediato al nodo que tienes al lado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi iPhone se queda conectado al nodo Mesh más lejano en 2,4 GHz?",
+      "answer": "Apple fija un umbral estricto alrededor de -70 dBm antes de buscar otro punto de acceso. Como la banda de 2,4 GHz penetra mejor las paredes que la de 5 GHz, el iPhone sigue viendo más de -70 dBm desde el nodo lejano y no cambia. Reducir la potencia de 2,4 GHz en tu Mesh suele resolverlo."
+    },
+    {
+      "question": "¿Activar Fast Roaming 802.11r en un TP-Link Deco X50 tiene efectos secundarios?",
+      "answer": "En móviles, tabletas y portátiles modernos funciona sin problemas y reduce el corte del cambio por debajo de 50 milisegundos. Sin embargo, algunos enchufes inteligentes, cámaras baratas o impresoras antiguas pueden desconectarse al no entender las tramas 802.11r; si ocurre, crea una red IoT aparte o desactívalo."
+    },
+    {
+      "question": "¿Es mejor apagar el WiFi del router de mi operadora cuando instalo un Mesh?",
+      "answer": "Sí, es imprescindible. Si dejas el WiFi del router de la operadora encendido con el mismo nombre y contraseña que tu sistema Mesh, no compartirán protocolos de roaming 802.11k/v/r ni tabla de clientes, provocando que el móvil quede atrapado indefinidamente en el router principal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-wifi-mesh-casa-dos-tres-plantas",
+    "amazon-eero-6-plus-vs-tp-link-deco-x50",
+    "tp-link-deco-x50-analisis-opiniones",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

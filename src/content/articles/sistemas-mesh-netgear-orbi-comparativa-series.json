@@ -1,0 +1,248 @@
+{
+  "id": 130,
+  "slug": "sistemas-mesh-netgear-orbi-comparativa-series",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "sistemas-mesh",
+  "title": "Netgear Orbi: comparativa de series WiFi 6 y WiFi 7",
+  "metaDescription": "Analizamos la gama premium Netgear Orbi en Amazon: backhaul dedicado de alta potencia, cobertura en viviendas enormes y si compensa su precio.",
+  "primaryKeyword": "netgear orbi comparativa series",
+  "secondaryKeywords": [
+    "netgear orbi comparativa series amazon",
+    "netgear orbi comparativa series espana latinoamerica",
+    "netgear orbi rbk353",
+    "netgear orbi rbk763s"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) en español para netgear orbi comparativa series con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Netgear Orbi RBK353",
+    "Netgear Orbi RBK763S",
+    "Netgear Orbi 770 Series",
+    "Netgear Orbi 970 Series"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 AX1800–AX5400 / WiFi 7 BE27000",
+    "coverageArea": "Viviendas 250–800 m²",
+    "portsSpec": "Gigabit, 2.5GbE y hasta 10GbE en serie 970",
+    "keyAlert": "La serie 350 carece de backhaul dedicado; desde RBK763S se justifica la inversión Orbi"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1459,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de Netgear Orbi, el RBK763S (WiFi 6 tribanda) y la serie Orbi 770 (WiFi 7 con puertos 2.5GbE) ofrecen la mejor relación entre velocidad real y coste. Orbi sobresale por su enlace inalámbrico dedicado entre nodos, capaz de atravesar forjados sin cable Ethernet. Conviene evitar el RBK353 si buscas más de 400 Mbps en plantas altas, ya que su diseño doble banda comparte espectro.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de las series Netgear Orbi en Amazon",
+    "headers": [
+      "Serie / Modelo",
+      "Estándar WiFi",
+      "Backhaul inalámbrico",
+      "Puertos router",
+      "Cobertura (pack 3)"
+    ],
+    "rows": [
+      [
+        "Orbi RBK353",
+        "WiFi 6 AX1800 (doble banda)",
+        "Compartido en 5 GHz",
+        "1 WAN + 3 LAN 1G",
+        "Hasta 350 m²"
+      ],
+      [
+        "Orbi RBK763S",
+        "WiFi 6 AX5400 (tribanda)",
+        "Dedicado 5 GHz (2400 Mbps)",
+        "1 WAN + 3 LAN 1G",
+        "Hasta 525 m²"
+      ],
+      [
+        "Orbi 770 (RBE773)",
+        "WiFi 7 BE11000 (tribanda)",
+        "MLO (5 + 6 GHz)",
+        "1 WAN + 3 LAN 2.5G",
+        "Hasta 600 m²"
+      ],
+      [
+        "Orbi 970 (RBE973S)",
+        "WiFi 7 BE27000 (cuatribanda)",
+        "Dedicado 5 + 6 GHz MLO",
+        "2× 10G + 4× 2.5G",
+        "Hasta 800 m²"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Netgear Orbi RBK353",
+      "badge": "💶 Entrada Económica",
+      "bestFor": "Pisos o adosados hasta 300 Mbps con tomas Ethernet entre nodos",
+      "wifiStandard": "WiFi 6 AX1800 (1201 + 574 Mbps)",
+      "coverageArea": "Hasta 350 m² (pack 3)",
+      "portsSpec": "Router: 4× 1G / Satélite: 2× 1G",
+      "priceRange": "190–250 € / $180–$240",
+      "keySpecs": [
+        "Doble banda AX1800 con procesador quad-core a 1,8 GHz",
+        "3 puertos LAN Gigabit en el router y 2 en cada satélite",
+        "Compatible con backhaul cableado Ethernet"
+      ],
+      "pros": [
+        "Precio contenido frente a los kits tribanda",
+        "Suficientes puertos LAN en router y satélites"
+      ],
+      "cons": [
+        "Sin radio dedicada: el rendimiento cae a la mitad por WiFi",
+        "Limitado a 80 MHz y puertos Gigabit"
+      ],
+      "analysis": "El Orbi RBK353 es la puerta de acceso a la marca, aunque carece del rasgo estrella de Orbi: el enlace troncal dedicado. Al ser doble banda AX1800, los satélites usan la misma radio de 5 GHz (1201 Mbps) para hablar con tus dispositivos y con el router. Tras dos tabiques de ladrillo suele entregar 180–270 Mbps reales. Rinde mucho mejor si enlazas los satélites mediante cable Ethernet de pared, liberando todo el WiFi para clientes.",
+      "queryES": "Netgear Orbi RBK353",
+      "queryUS": "Netgear Orbi RBK353"
+    },
+    {
+      "name": "Netgear Orbi RBK763S",
+      "badge": "🏆 Mejor Equilibrio Tribanda",
+      "bestFor": "Casas de dos o tres plantas sin cableado con fibra de 600–1000 Mbps",
+      "wifiStandard": "WiFi 6 AX5400 (2402 + 2402 + 574)",
+      "coverageArea": "Hasta 525 m² (pack 3)",
+      "portsSpec": "Router: 4× 1G / Satélite: 2× 1G",
+      "priceRange": "390–490 € / $399–$499",
+      "keySpecs": [
+        "Banda dedicada de 5 GHz 4×4 (2402 Mbps) exclusiva entre nodos",
+        "Canal de 160 MHz en 5 GHz y 1 año de Netgear Armor",
+        "Soporte IPTV/VLAN y modo Punto de Acceso (AP)"
+      ],
+      "pros": [
+        "Mantiene velocidades altas y baja latencia entre plantas sin cable",
+        "Gran penetración en hormigón y ladrillo con 6 antenas internas"
+      ],
+      "cons": [
+        "Puertos limitados a 1 Gbps (sin 2.5GbE)",
+        "Armor y control parental avanzado son de pago tras el primer año"
+      ],
+      "analysis": "El RBK763S representa el punto óptimo de la familia Orbi. Su tercera radio de 5 GHz con cuatro flujos espaciales reserva un carril exclusivo de 2402 Mbps para unir el router con los satélites. En viviendas de varias alturas con fibra de 600 Mbps o 1 Gbps mantiene entre 550 y 700 Mbps estables incluso sin cablear paredes, permitiendo conectar un PC al satélite por Ethernet con ping muy bajo.",
+      "queryES": "Netgear Orbi RBK763S",
+      "queryUS": "Netgear Orbi RBK763S"
+    },
+    {
+      "name": "Netgear Orbi 770 Series",
+      "badge": "⚡ Mejor WiFi 7 Racional",
+      "bestFor": "Hogares con fibra de 1–2,5 Gbps y clientes WiFi 6E/7",
+      "wifiStandard": "WiFi 7 BE11000 (2.4 + 5 + 6 GHz)",
+      "coverageArea": "Hasta 600 m² (pack 3)",
+      "portsSpec": "Router: 4× 2.5GbE / Satélite: 2× 2.5GbE",
+      "priceRange": "750–950 € / $799–$999",
+      "keySpecs": [
+        "Multi-Link Operation (MLO) combinando 5 y 6 GHz como backhaul",
+        "Todos los puertos WAN y LAN son Multi-Gigabit de 2,5 Gbps",
+        "Canales de 320 MHz en 6 GHz y red IoT independiente"
+      ],
+      "pros": [
+        "Puertos 2.5GbE en router y satélites para fibra multi-Gigabit o NAS",
+        "Banda de 6 GHz despejada de interferencias vecinales"
+      ],
+      "cons": [
+        "Coste elevado si aún usas portátiles o móviles WiFi 5/6",
+        "Los 6 GHz se atenúan antes tras muros gruesos"
+      ],
+      "analysis": "La serie Orbi 770 (RBE772/RBE773) lleva el WiFi 7 a un formato más compacto y elimina el tope del Gigabit: tanto el router como cada satélite montan puertos de 2,5 Gbps. Gracias al MLO de WiFi 7, el backhaul enlaza simultáneamente por 5 y 6 GHz, evitando microcortes si una pared atenúa los 6 GHz. Es la elección lógica para exprimir fibras de 2 Gbps y dispositivos modernos durante años.",
+      "queryES": "Netgear Orbi 770 WiFi 7 RBE773",
+      "queryUS": "Netgear Orbi 770 WiFi 7 RBE773"
+    },
+    {
+      "name": "Netgear Orbi 970 Series",
+      "badge": "👑 Tope de Gama 10G",
+      "bestFor": "Chalets de +500 m², NAS 10GbE y fibra de hasta 10 Gbps",
+      "wifiStandard": "WiFi 7 BE27000 (cuatribanda)",
+      "coverageArea": "Hasta 800 m² (pack 3)",
+      "portsSpec": "Router: 2× 10G + 4× 2.5G / Satélite: 1× 10G + 2× 2.5G",
+      "priceRange": "1.600–2.200 € / $1.799–$2.299",
+      "keySpecs": [
+        "Cuatro radios reales: dos bandas de 5 GHz, 6 GHz (320 MHz) y 2,4 GHz",
+        "Backhaul dedicado 5+6 GHz con MLO para cero congestión",
+        "Puertos WAN y LAN de 10 Gbps además de múltiples bocas 2.5GbE"
+      ],
+      "pros": [
+        "Velocidad inalámbrica máxima incluso tras dos saltos entre nodos",
+        "Conectividad 10GbE lista para fibra XGS-PON y servidores"
+      ],
+      "cons": [
+        "Precio prohibitivo para un hogar convencional",
+        "Nodos voluminosos con mayor consumo eléctrico"
+      ],
+      "analysis": "La serie Orbi 970 (RBE973S) es el buque insignia residencial de Netgear. Sus cuatro radios separan por completo las autopistas frontales del enlace troncal dedicado entre nodos mediante MLO, logrando sostener más de 2 Gbps reales en satélites remotos y admitir hasta 200 clientes simultáneos. Sus puertos de 10GbE brillan con fibra de 10 Gbps o NAS profesionales, aunque en pisos normales resulta desproporcionada frente a la serie 770.",
+      "queryES": "Netgear Orbi 970 WiFi 7 RBE973S",
+      "queryUS": "Netgear Orbi 970 WiFi 7 RBE973S"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-entender-nomenclatura-orbi",
+      "heading": "Cómo descifrar las siglas Orbi antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Netgear identifica cada kit mediante un código claro: RBK (WiFi 6) y RBE (WiFi 7) señalan packs completos, mientras RBR y RBS corresponden a routers o satélites sueltos. El último dígito indica cuántas unidades trae la caja: un RBK762S incluye 2 nodos y un RBK763S incluye 3.",
+        "La letra S final añade un año de Netgear Armor (antivirus en red). Además, no mezcles generaciones: un satélite WiFi 6 de la serie 350 o 760 no se empareja con bases WiFi 7 de las series 770 o 970."
+      ],
+      "callout": {
+        "label": "Regla rápida de compatibilidad",
+        "text": "Comprueba siempre la tabla oficial de compatibilidad antes de comprar un satélite suelto RBS/RBE; en Orbi cada serie exige su propio satélite hermano."
+      }
+    },
+    {
+      "id": "backhaul-dedicado-vs-doble-banda",
+      "heading": "Por qué el backhaul tribanda importa en casas de ladrillo",
+      "level": 2,
+      "paragraphs": [
+        "En sistemas doble banda como el RBK353, cada salto inalámbrico divide casi a la mitad el caudal útil porque el satélite recibe y reemite por la misma radio de 5 GHz. En chalets con muros gruesos, eso limita teletrabajo y streaming simultáneo.",
+        "Los Orbi tribanda (RBK763S) y cuatribanda (970) reservan espectro dedicado exclusivamente para la comunicación entre router y satélites, logrando latencia baja y estabilidad casi cableada."
+      ],
+      "bullets": [
+        "Con cable Ethernet entre nodos: el RBK353 cumple bien hasta 300–500 Mbps.",
+        "Sin cable entre plantas: elige RBK763S (hasta 1 Gbps) o serie 770 (hasta 2,5 Gbps)."
+      ]
+    },
+    {
+      "id": "interfaz-suscripciones-y-alternativas",
+      "heading": "Interfaz web, suscripciones y cuándo mirar otras marcas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de rivales que todo lo limitan al móvil, Orbi conserva una interfaz web local muy completa para ajustar reservas DHCP, redirección de puertos, VLANs de fibra (Movistar, Digi) y modo Punto de Acceso.",
+        "Su punto débil son los extras de pago: Armor y controles parentales avanzados pasan a suscripción tras el primer año. Si quieres control parental gratis o gastar menos de 200 €, alternativas como TP-Link Deco X50 o ASUS ZenWiFi rinden mejor por euro invertido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu kit Netgear Orbi",
+    "paragraphs": [
+      "Mide primero tu tarifa de fibra y si existe cableado Ethernet en las paredes. En casas de dos o tres plantas sin cable y con fibra de hasta 1 Gbps, el Netgear Orbi RBK763S es el campeón indiscutible por su radio dedicada de 5 GHz y precio contenido frente a la generación WiFi 7.",
+      "Da el salto a la serie Orbi 770 solo si tienes fibra multi-Gigabit (1,5–2,5 Gbps), NAS de 2,5 Gbps o varios equipos WiFi 6E/7. Sus puertos 2.5GbE en todas las unidades aseguran vigencia a largo plazo y el MLO mejora la estabilidad en bloques saturados.",
+      "Reserva la serie Orbi 970 para chalets enormes con fibra de 10 Gbps y red 10GbE. Una vez instalado cualquier Orbi, apaga el WiFi del router de tu operador (o ponlo en modo bridge) para evitar interferencias."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar los satélites Orbi por cable Ethernet?",
+      "answer": "Sí, todas las series admiten backhaul cableado directo o mediante switches Gigabit/2.5GbE. Al cablearlos desaparece la pérdida por distancia entre muros y cada satélite entrega casi el 100 % de la velocidad contratada."
+    },
+    {
+      "question": "¿Es obligatorio pagar Netgear Armor para que funcione el Orbi?",
+      "answer": "No. Tras el periodo de prueba inicial el sistema sigue funcionando con firewall, WPA3, red de invitados y actualizaciones de firmware sin ningún coste adicional."
+    },
+    {
+      "question": "¿Funciona Orbi con fibra de Movistar, Digi u operadores con VLAN?",
+      "answer": "Sí. Puedes usarlo en modo Punto de Acceso detrás del router del operador, o configurarlo directo a la ONT introduciendo la VLAN (como VLAN 6 en Movistar o 20 en Digi) desde la web avanzada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-wifi-mesh-casa-dos-tres-plantas",
+    "amazon-eero-6-plus-vs-tp-link-deco-x50",
+    "tp-link-deco-x50-analisis-opiniones",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

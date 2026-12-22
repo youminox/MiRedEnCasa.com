@@ -1,0 +1,162 @@
+{
+  "id": 37,
+  "slug": "que-es-poe-poe-plus-poe-pasivo-24v",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Qué es PoE, PoE+ (802.3at), PoE++ y PoE Pasivo 24V",
+  "metaDescription": "Tabla completa de voltajes y vatios de cada estándar PoE y cómo evitar quemar un equipo al confundir PoE activo 802.3af/at con PoE pasivo de 24V.",
+  "primaryKeyword": "que es poe 802.3af 802.3at pasivo",
+  "secondaryKeywords": [
+    "que es poe 802.3af 802.3at pasivo amazon",
+    "que es poe 802.3af 802.3at pasivo espana latinoamerica",
+    "ubiquiti u-poe-at",
+    "tp-link tl-sg1005p"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver que es poe 802.3af 802.3at pasivo paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Ubiquiti U-POE-at",
+    "TP-Link TL-SG1005P"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "IEEE 802.3af / 802.3at / 802.3bt",
+    "coverageArea": "Hasta 100 m por cable Ethernet",
+    "portsSpec": "48–57V Activo vs 24V Pasivo",
+    "keyAlert": "El PoE pasivo envía corriente sin negociar: puede quemar tarjetas."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 957,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "PoE (Power over Ethernet) envía electricidad y datos por un mismo cable Ethernet hasta 100 metros. Los estándares activos IEEE —PoE 802.3af (15,4 W), PoE+ 802.3at (30 W) y PoE++ 802.3bt (60–90 W)— negocian antes de inyectar 44–57 voltios de forma segura. El PoE pasivo de 24V, en cambio, aplica voltaje continuo sin negociación y puede quemar un portátil o punto de acceso no compatible si los conectas por error.",
+  "sections": [
+    {
+      "id": "como-funciona-alimentacion-por-ethernet",
+      "heading": "Cómo viajan electricidad y datos por el mismo cable Ethernet",
+      "level": 2,
+      "paragraphs": [
+        "Un cable Ethernet Cat 5e o Cat 6 estándar contiene cuatro pares trenzados de cobre. Mediante alimentación en modo común (phantom power), los transformadores internos de cada puerto RJ45 separan con total aislamiento las señales diferenciales de datos de alta frecuencia respecto a la corriente continua (DC) que alimenta el aparato remoto.",
+        "Así puedes instalar puntos de acceso en techos falsos, pasillos o cámaras IP en fachadas exteriores sin contratar a un electricista para llevar enchufes hasta cada punto. Además, al conectar tu switch PoE —como el TP-Link TL-SG1005P— a un pequeño SAI (UPS), toda tu red WiFi y videovigilancia seguirán operativas durante un apagón doméstico."
+      ]
+    },
+    {
+      "id": "estandares-ieee-poe-poe-plus-poe-bt",
+      "heading": "Diferencias entre PoE (802.3af), PoE+ (802.3at) y PoE++ (802.3bt)",
+      "level": 2,
+      "paragraphs": [
+        "Los estándares IEEE utilizan detección de firma (handshaking). Antes de entregar 48–57 voltios, el switch o inyector como el Ubiquiti U-POE-at manda un pulso de baja tensión para comprobar la resistencia de 25 kΩ del receptor. Si conectas un PC normal, no detecta firma y envía solo datos sin corriente.",
+        "Las tres generaciones varían en potencia disponible y son retrocompatibles: un puerto PoE+ 802.3at alimentará con seguridad un equipo PoE 802.3af básico entregando únicamente lo que pida."
+      ],
+      "table": {
+        "caption": "Tabla técnica de voltajes y potencia de los estándares PoE",
+        "headers": [
+          "Estándar",
+          "Voltaje",
+          "Máx. puerto",
+          "Útil a 100 m",
+          "Equipos típicos"
+        ],
+        "rows": [
+          [
+            "PoE 802.3af (Tipo 1)",
+            "44 – 57 V",
+            "15,4 W",
+            "12,95 W",
+            "Cámaras fijas, VoIP, AP básicos"
+          ],
+          [
+            "PoE+ 802.3at (Tipo 2)",
+            "50 – 57 V",
+            "30,0 W",
+            "25,5 W",
+            "AP WiFi 6/7 (U6 Pro, EAP650), PTZ"
+          ],
+          [
+            "PoE++ 802.3bt (Tipo 3)",
+            "50 – 57 V",
+            "60,0 W",
+            "51,0 W",
+            "AP WiFi 7 gama alta, mini switches"
+          ],
+          [
+            "PoE++ 802.3bt (Tipo 4)",
+            "52 – 57 V",
+            "90,0 W",
+            "71,3 W",
+            "Domos calefactados, pantallas"
+          ],
+          [
+            "PoE Pasivo (Propietario)",
+            "24 V fijo",
+            "12 – 24 W",
+            "Variable",
+            "Antenas PtP (Loco 5AC, CPE510)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peligro-poe-pasivo-24v-como-evitar-averias",
+      "heading": "El peligro del PoE Pasivo de 24V: por qué puede quemar hardware",
+      "level": 2,
+      "paragraphs": [
+        "El PoE pasivo —frecuente en antenas exteriores Ubiquiti airMAX o TP-Link Pharos— no realiza ninguna comprobación previa. Nada más enchufarse a la pared envía 24 voltios continuos permanentes por los pines 4-5 (+) y 7-8 (-).",
+        "Si enchufas ese cable energizado a un portátil, consola o router convencional, esos 24V entrarán directo a los transformadores de red esperando milivoltios, pudiendo quemar la tarjeta Ethernet al instante. Igualmente, una antena pasiva de 24V no encenderá en un switch 802.3af/at estándar y se dañará de forma irreversible si aplicas 48V pasivos por equivocación desde un switch antiguo."
+      ],
+      "callout": {
+        "label": "Regla de seguridad",
+        "text": "Etiqueta con cinta de color los cables de inyectores 24V pasivos. Para alimentar una antena de 24V desde un switch 802.3af/at moderno, intercala un conversor activo Ubiquiti INS-3AF-O-G."
+      }
+    },
+    {
+      "id": "cableado-cat5e-cat6-cobre-vs-cca",
+      "heading": "Por qué el tipo de cable Ethernet importa mucho más con PoE",
+      "level": 2,
+      "paragraphs": [
+        "Un cable barato de aluminio bañado en cobre (CCA) puede pasar datos en distancias cortas, pero en PoE supone un riesgo real: el aluminio tiene un 55 % más de resistencia eléctrica que el cobre, generando caídas de voltaje y calentamiento dentro del tubo cuando un AP PoE+ consume 20 W.",
+        "Usa siempre cable Cat 5e o Cat 6 certificado de cobre sólido 100 % (Bare Copper) de calibre 23 o 24 AWG para evitar pérdidas térmicas y garantizar los 100 metros de alcance."
+      ],
+      "bullets": [
+        "Evita cables CCA (Copper Clad Aluminum) en cualquier tirada PoE.",
+        "Para PoE++ (802.3bt de 60–90 W), instala cable Cat 6 o Cat 6A de cobre puro 23 AWG para disipar mejor el calor en mazo.",
+        "Revisa siempre la ficha del fabricante por si tu AP exige PoE+ 802.3at aunque su consumo medio en reposo sea menor."
+      ]
+    },
+    {
+      "id": "inyector-poe-vs-switch-poe-cual-elegir",
+      "heading": "Cuándo usar un inyector PoE suelto y cuándo un switch PoE",
+      "level": 2,
+      "paragraphs": [
+        "Si solo vas a alimentar un punto de acceso WiFi en el techo o una antena exterior, un inyector individual como el Ubiquiti U-POE-at (15–20 €) resuelve la instalación ocupando un único enchufe junto al router principal.",
+        "A partir de dos o más puntos de acceso y cámaras IP de seguridad, un switch compacto como el TP-Link TL-SG1005P (4 puertos PoE+ con 65 W de presupuesto total) elimina múltiples transformadores sueltos, ordena el armario de comunicaciones y permite reiniciar cada dispositivo remoto cortando su puerto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un ordenador o Smart TV normal a un puerto de un switch PoE+ 802.3at?",
+      "answer": "Sí, es totalmente seguro en cualquier switch PoE activo IEEE (802.3af/at/bt) como el TP-Link TL-SG1005P. El switch comprueba primero si el dispositivo conectado solicita alimentación PoE; al detectar un PC o televisor estándar, solo transmite datos con cero voltaje."
+    },
+    {
+      "question": "¿Un punto de acceso WiFi 6 o WiFi 7 funciona con un switch 802.3af antiguo de 15 W?",
+      "answer": "Depende del consumo pico del modelo. Algunos básicos como el EAP615-Wall funcionan con 802.3af (~10 W), pero modelos más potentes —como Ubiquiti U6 Pro, U7 Pro o EAP650— exigen PoE+ 802.3at. Con 802.3af pueden arrancar limitados o reiniciarse bajo carga intensa."
+    },
+    {
+      "question": "¿Qué ocurre si conecto un dispositivo PoE usando un cable Ethernet de solo 4 hilos?",
+      "answer": "Además de quedar limitado a 100 Mbps, la alimentación PoE suele fallar porque muchos equipos usan los pares 4-5 y 7-8 (Modo B) y PoE++ 802.3bt emplea los cuatro pares completos. Utiliza siempre cables completos de 8 hilos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-exterior-jardin",
+    "ubiquiti-unifi-u6-pro-analisis-opiniones",
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

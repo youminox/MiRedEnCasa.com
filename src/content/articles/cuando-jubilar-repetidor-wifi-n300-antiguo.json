@@ -1,0 +1,163 @@
+{
+  "id": 315,
+  "slug": "cuando-jubilar-repetidor-wifi-n300-antiguo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "Por qué un repetidor WiFi N300 viejo frena toda tu red moderna",
+  "metaDescription": "El impacto del tiempo en aire (Airtime Fairness) al mantener dispositivos WiFi 4 de 2.4 GHz conectados a una fibra actual de 600 Mbps o 1 Gbps.",
+  "primaryKeyword": "repetidor wifi n300 antiguo frena red",
+  "secondaryKeywords": [
+    "repetidor wifi n300 antiguo frena red amazon",
+    "repetidor wifi n300 antiguo frena red espana latinoamerica",
+    "tp-link re505x",
+    "tp-link re700x"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver repetidor wifi n300 antiguo frena red paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link RE505X",
+    "TP-Link RE700X"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 4 (N300) vs WiFi 6 (AX3000)",
+    "coverageArea": "Viviendas con fibra de 600 Mbps – 1 Gbps",
+    "portsSpec": "Fast Ethernet 100 Mbps vs Gigabit",
+    "keyAlert": "Un solo repetidor N300 antiguo acapara el tiempo en aire (airtime) de la banda de 2.4 GHz y frena a los equipos modernos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1242,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un repetidor WiFi N300 (WiFi 4 / 802.11n) opera únicamente en la saturada banda de 2.4 GHz, trabaja en modo half-duplex y suele integrar un puerto Fast Ethernet limitado a 100 Mbps. Al retransmitir paquetes a velocidades reales de 30 a 60 Mbps, consume muchísimo tiempo en aire (airtime) del router principal y dispara la latencia, reduciendo el rendimiento efectivo de tu fibra de 600 Mbps o 1 Gbps.",
+  "sections": [
+    {
+      "id": "limitaciones-tecnicas-n300-fibra-actual",
+      "heading": "Qué es exactamente un repetidor WiFi N300 y dónde nace su cuello de botella",
+      "level": 2,
+      "paragraphs": [
+        "El nombre comercial N300 indica que el equipo utiliza el estándar WiFi 4 (IEEE 802.11n) publicado en 2009, con dos flujos espaciales (2×2 MIMO) en la banda de 2.4 GHz y un enlace teórico máximo de 300 Mbps en condiciones de laboratorio. En una vivienda real con paredes de ladrillo, interferencias de vecinos y ancho de canal de 20 MHz, ese enlace cae rápidamente a una tasa efectiva de entre 35 y 70 Mbps.",
+        "Además de su límite de radio, estos repetidores antiguos carecen de banda de 5 GHz y casi siempre montan un puerto RJ45 Fast Ethernet de 10/100 Mbps si permiten modo punto de acceso. Enchufarlo a una línea de fibra simétrica de 600 Mbps o 1 Gbps deja el 90 % de tu tarifa contratada desperdiciada antes de salir de la primera habitación."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre un repetidor WiFi 4 N300 antiguo y modelos WiFi 6 actuales",
+        "headers": [
+          "Parámetro técnico",
+          "Repetidor WiFi 4 (N300)",
+          "TP-Link RE505X (WiFi 6 AX1500)",
+          "TP-Link RE700X (WiFi 6 AX3000)"
+        ],
+        "rows": [
+          [
+            "Estándar y bandas",
+            "802.11n solo 2.4 GHz",
+            "802.11ax 2.4 + 5 GHz",
+            "802.11ax 2.4 + 5 GHz (160 MHz)"
+          ],
+          [
+            "Velocidad real típica",
+            "25 – 60 Mbps",
+            "300 – 550 Mbps",
+            "600 – 900 Mbps"
+          ],
+          [
+            "Puerto Ethernet",
+            "100 Mbps (o sin puerto)",
+            "1× Gigabit (1000 Mbps)",
+            "1× Gigabit (1000 Mbps)"
+          ],
+          [
+            "Gestión multiusuario",
+            "Sin OFDMA ni MU-MIMO",
+            "OFDMA + MU-MIMO (5 GHz)",
+            "OFDMA + MU-MIMO completo"
+          ],
+          [
+            "Impacto en latencia",
+            "Muy alto (colas en 2.4 GHz)",
+            "Bajo con banda cruzada",
+            "Mínimo (AP / OneMesh)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "airtime-fairness-como-frena-otros-equipos",
+      "heading": "Airtime Fairness: por qué un equipo lento perjudica al resto de la casa",
+      "level": 2,
+      "paragraphs": [
+        "El WiFi es un medio compartido donde solo un dispositivo transmite a la vez dentro del mismo canal de radio. Cuando un repetidor N300 recibe una trama débil del router y la reenvía en el mismo canal de 2.4 GHz, necesita el doble de tiempo de emisión por cada megabyte transferido respecto a un cliente moderno.",
+        "Si tu router no aplica Airtime Fairness (equidad de tiempo en aire) o lo tiene desactivado, asigna turnos por número de paquetes en lugar de por microsegundos de ocupación. Un repetidor viejo descargando vídeo o sincronizando cámaras acaba monopolizando el canal de 2.4 GHz, haciendo que otros clientes de domótica, impresoras o portátiles sufran microcortes y picos de ping superiores a 150 ms."
+      ],
+      "callout": {
+        "label": "Dato de diagnóstico",
+        "text": "Aunque tengas teléfonos en 5 GHz, cada vez que un portátil o televisor se conecta por error al SSID del repetidor N300 en 2.4 GHz, toda su experiencia de navegación se degrada al ritmo del enlace antiguo."
+      }
+    },
+    {
+      "id": "half-duplex-y-retrocompatibilidad-80211n",
+      "heading": "Doble salto half-duplex, tramas de protección y puertos de 100 Mbps",
+      "level": 2,
+      "paragraphs": [
+        "Un repetidor monobanda N300 trabaja en modo half-duplex sobre un único espectro: primero escucha al router y después repite la misma información hacia tu móvil. Esa conmutación obligatoria recorta automáticamente el caudal a la mitad incluso antes de restar atenuación por tabiques o ruido electromagnético de microondas y dispositivos Bluetooth.",
+        "Por otra parte, cuando un router WiFi 6 o WiFi 5 detecta un repetidor WiFi 4 antiguo asociado en la misma red de 2.4 GHz, se ve obligado a activar mecanismos de compatibilidad como CTS-to-Self y preámbulos largos. Ese tráfico de control adicional reduce la eficiencia espectral global para que el hardware heredado pueda seguir entendiendo cuándo está libre el canal."
+      ],
+      "bullets": [
+        "Puertos Fast Ethernet: muchos repetidores N300 tienen puerto de 100 Mbps; si los usas cableados como punto de acceso nunca superarás ~94 Mbps reales.",
+        "Seguridad obsoleta: numerosos modelos de hace diez años solo soportan WPA2-PSK con cifrado básico y carecen de parches de firmware frente a vulnerabilidades como Krack o FragAttacks.",
+        "Roaming inexistente: no admiten 802.11k/v/r, obligando al móvil a aferrarse a una señal moribunda hasta perder la conexión."
+      ]
+    },
+    {
+      "id": "senales-claras-para-jubilar-repetidor",
+      "heading": "Cinco señales inequívocas de que debes retirar ese repetidor hoy mismo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios conservan un repetidor antiguo en un enchufe del pasillo pensando que 'algo ayuda', cuando en realidad empeora el comportamiento de la red completa. Comprobar si ese hardware es el culpable lleva menos de cinco minutos desde cualquier teléfono.",
+        "Desenchufa físicamente el repetidor N300 y ejecuta una prueba de velocidad y latencia en el borde de la zona problematica. Con frecuencia comprobarás que la señal directa de 5 GHz del router principal, aunque marque dos rayas menos, entrega el triple de velocidad y cero pérdida de paquetes frente al enlace retransmitido en 2.4 GHz."
+      ],
+      "bullets": [
+        "El nombre de la red repetida acaba en '_EXT' y obliga a cambiar de WiFi manualmente entre habitaciones.",
+        "Tu fibra supera los 300 Mbps, pero detrás del repetidor los test se clavan entre 25 y 65 Mbps.",
+        "Las videollamadas se congelan cuando alguien sube fotos o descarga actualizaciones en la misma banda.",
+        "El fabricante dejó de publicar actualizaciones de firmware hace más de cuatro años.",
+        "La carcasa se calienta en exceso o exige reinicios semanales para recuperar acceso."
+      ]
+    },
+    {
+      "id": "como-sustituir-repetidor-n300-correctamente",
+      "heading": "Qué hardware instalar en su lugar según la distribución de tu vivienda",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas ampliar cobertura sin pasar cable Ethernet, el salto mínimo recomendable es un repetidor WiFi 6 de doble banda con puerto Gigabit y banda cruzada, como el TP-Link RE505X para pisos medianos o el TP-Link RE700X para fibra de 600 Mbps a 1 Gbps con canales de 160 MHz.",
+        "Estos modelos usan la banda de 5 GHz para enlazar a alta velocidad con el router o activan transmisión cruzada inteligente, reduciendo el tiempo en aire consumido. Si además conectas su puerto Gigabit por cable Ethernet al router en modo Punto de Acceso (AP), eliminarás la penalización half-duplex y entregarás la velocidad íntegra de tu línea."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un repetidor WiFi N300 viejo puede ralentizar también los dispositivos conectados por cable Ethernet?",
+      "answer": "No ralentiza directamente el enlace físico de un ordenador conectado por cable al router, pero sí puede saturar el ancho de banda total si está generando retransmisiones constantes o bloquear la tabla ARP/DHCP si su firmware falla. Su mayor impacto ocurre sobre todos los equipos inalámbricos que comparten la banda de 2.4 GHz y en la latencia percibida cuando otro dispositivo cae a su cobertura."
+    },
+    {
+      "question": "¿Sirve de algo reutilizar un repetidor N300 solo para enchufes inteligentes y bombillas IoT?",
+      "answer": "Solo compensa si lo conectas por cable Ethernet en modo punto de acceso con un SSID independiente y en un canal de 2.4 GHz distinto al del router principal (por ejemplo, canal 11 frente al canal 1). En modo repetidor inalámbrico puro, seguirá duplicando tramas en el aire y generando interferencias cocanal innecesarias."
+    },
+    {
+      "question": "¿Qué diferencia real notaré al pasar de un repetidor N300 a un TP-Link RE505X o RE700X?",
+      "answer": "Pasarás de un techo real de 30–60 Mbps con cortes en videollamadas a velocidades de entre 300 y 850 Mbps según la distancia y el ancho de canal de tu router. Además, ganarás soporte de banda de 5 GHz, puerto Gigabit para conectar un PC o consola por cable, cifrado WPA3 y compatibilidad EasyMesh para evitar cambios manuales de red."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

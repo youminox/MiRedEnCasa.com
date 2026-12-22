@@ -1,0 +1,154 @@
+{
+  "id": 252,
+  "slug": "diferencia-ip65-ip66-ip67-equipos-wifi-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Grados IP65, IP66 e IP67 en puntos de acceso WiFi de exterior",
+  "metaDescription": "Qué nivel de estanqueidad exige realmente una terraza cubierta frente a un mástil expuesto a lluvia intensa, salinidad costera o heladas.",
+  "primaryKeyword": "diferencia ip65 ip66 ip67 wifi exterior",
+  "secondaryKeywords": [
+    "diferencia ip65 ip66 ip67 wifi exterior amazon",
+    "diferencia ip65 ip66 ip67 wifi exterior espana latinoamerica",
+    "tp-link omada eap650-outdoor",
+    "ubiquiti unifi u6 mesh"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver diferencia ip65 ip66 ip67 wifi exterior paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Omada EAP650-Outdoor",
+    "Ubiquiti UniFi U6 Mesh"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Protección IEC 60529 Exterior",
+    "coverageArea": "Terrazas, jardines y mástiles",
+    "portsSpec": "Prensaestopas PoE + Toma tierra ESD",
+    "keyAlert": "Un punto de acceso IP67 falla igual si dejas el conector RJ45 sin prensaestopas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1243,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre IP65, IP66 e IP67 en un punto de acceso WiFi de exterior está exclusivamente en el grado de resistencia al agua (el primer dígito, 6, garantiza estanqueidad total al polvo en los tres). IP65 soporta lluvia moderada o chorros suaves bajo porche; IP66 resiste lluvia torrencial y rachas fuertes de viento en fachada o mástil; e IP67 añade inmunidad frente a inmersión temporal de hasta 1 metro durante 30 minutos, clave en entornos muy húmedos o zonas inundables.",
+  "sections": [
+    {
+      "id": "que-significa-el-codigo-ip-en-equipos-de-red",
+      "heading": "Qué significan exactamente las dos cifras del estándar IEC 60529",
+      "level": 2,
+      "paragraphs": [
+        "El código IP (Ingress Protection) clasifica el nivel de sellado de una carcasa frente a sólidos y líquidos según la norma internacional IEC 60529. Cuando buscas un punto de acceso exterior, verás casi siempre el número 6 en la primera posición: significa protección absoluta contra polvo fino, arena en suspensión e insectos pequeños que de otro modo anidarían junto al puerto PoE.",
+        "La segunda cifra es la que marca la supervivencia de la electrónica en el jardín, la azotea o una finca rural. Un error habitual es creer que IP67 incluye automáticamente todas las pruebas de IP66; en la normativa oficial, los ensayos de chorro a alta presión (5 y 6) y los de inmersión (7) son pruebas distintas con juntas mecánicas diferentes."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de grados IP65, IP66 e IP67 aplicados a puntos de acceso WiFi",
+        "headers": [
+          "Grado IP",
+          "Protección contra sólidos",
+          "Resistencia al agua (IEC 60529)",
+          "Escenario doméstico recomendado",
+          "Riesgo si se usa mal"
+        ],
+        "rows": [
+          [
+            "IP65",
+            "6: Total contra polvo",
+            "Chorros de agua a baja presión (boquilla 6,3 mm, 12,5 l/min)",
+            "Porche techado, pérgola o fachada protegida de viento directo",
+            "Filtración en tormentas horizontales o limpieza con hidrolimpiadora"
+          ],
+          [
+            "IP66",
+            "6: Total contra polvo",
+            "Chorros potentes de agua (boquilla 12,5 mm, 100 l/min)",
+            "Mástil de tejado, fachada expuesta a lluvia intensa y zonas costeras",
+            "Entrada de agua solo si queda sumergido en charco o nieve acumulada"
+          ],
+          [
+            "IP67",
+            "6: Total contra polvo",
+            "Inmersión temporal a 1 m de profundidad durante 30 minutos",
+            "Jardines bajos, zonas de niebla densa, humedad extrema o riego automático",
+            "Condensación interna si hay cambios bruscos de temperatura sin válvula"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ip65-vs-ip66-vs-ip67-cual-necesita-tu-instalacion",
+      "heading": "Cuándo basta IP65 y cuándo debes exigir IP66 o IP67",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a instalar el punto de acceso bajo un voladizo, un porche cubierto o la visera de una terraza donde apenas llega agua pulverizada por el viento, un equipo certificado IP65 ofrece protección sobrada. Muchos modelos cilíndricos compactos pensados para uso mixto interior/exterior, como el Ubiquiti UniFi U6 Mesh, utilizan certificación IPX5 (resistente a chorros moderados y lluvia vertical) precisamente porque se montan bajo aleros o en paredes resguardadas.",
+        "En cambio, si el punto de acceso va sujeto a un mástil de antena en el tejado, en una pared sur donde azota la lluvia de lado o cerca del mar con brisa salina, debes subir a IP66 o IP67. Equipos dedicados como el TP-Link Omada EAP650-Outdoor cuentan con carcasa sellada IP67, antenas externas con juntas tóricas y una cubierta inferior protectora pensada para soportar aguaceros continuos durante años."
+      ],
+      "callout": {
+        "label": "Nota sobre la X en IPX5",
+        "text": "Si ves la letra X en lugar del primer dígito (por ejemplo IPX5 en Ubiquiti UniFi U6 Mesh), indica que el fabricante no sometió la unidad al ensayo formal de cámara de polvo, aunque resista chorros de agua."
+      }
+    },
+    {
+      "id": "el-punto-debil-real-conector-rj45-y-cable-exterior",
+      "heading": "Por qué el conector PoE y el cable arruinan carcasas IP67",
+      "level": 2,
+      "paragraphs": [
+        "Más del 80 % de las averías en puntos de acceso exteriores no se producen por fallo de la carcasa principal, sino por humedad que entra siguiendo el cable Ethernet por capilaridad hasta el conector RJ45 inferior. Un equipo IP67 montado boca abajo o sin su prensaestopas de goma apretado pierde toda su estanqueidad en el primer invierno.",
+        "Además, el sol directo degrada en menos de dos años la cubierta de PVC de un cable Ethernet convencional de interior: se agrieta, absorbe agua de lluvia y la canaliza por dentro de la funda directamente hacia el puerto PoE del aparato o hasta el switch del salón."
+      ],
+      "bullets": [
+        "Utiliza siempre cable Cat 6 específico de exterior con cubierta de polietileno (PE) resistente a rayos UV, preferiblemente apantallado (FTP/STP) si va en mástil.",
+        "Instala el punto de acceso en posición vertical siguiendo la orientación del fabricante; nunca tumbado ni con las entradas de cables apuntando hacia arriba.",
+        "Forma un bucle de goteo (drip loop) dejando que el cable baje unos 10 cm por debajo del prensaestopas antes de subir hacia el equipo o entrar en la pared.",
+        "En zonas costeras o de riego, añade grasa dieléctrica de silicona o cinta vulcanizable alrededor de las uniones roscadas expuestas."
+      ]
+    },
+    {
+      "id": "proteccion-rayos-temperatura-y-uv",
+      "heading": "Factores olvidados: radiación UV, heladas y descargas electrostáticas",
+      "level": 2,
+      "paragraphs": [
+        "La tabla IP no mide ni la resistencia térmica ni la protección eléctrica. Un chasis barato puede aprobar el test IP66 en laboratorio y amarillear o resquebrajarse tras un verano a pleno sol en Andalucía o el norte de México si el plástico ABS carece de aditivos estabilizadores contra rayos ultravioleta.",
+        "Revisa siempre el rango de temperatura operativa en la ficha técnica: los equipos de exterior serios trabajan entre -30 °C y +60 °C o +70 °C sin throttling térmico. Si el montaje se realiza en un mástil elevado o zona abierta con tormentas eléctricas, verifica que incluya protección contra sobretensiones (ESD de 15 kV o protección contra rayos de 4-6 kV) y conecta un protector RJ45 con toma de tierra antes de que el cable entre en el router o switch de casa."
+      ]
+    },
+    {
+      "id": "resumen-practico-para-elegir-equipo-exterior",
+      "heading": "Checklist rápido antes de fijar tu punto de acceso en el exterior",
+      "level": 2,
+      "paragraphs": [
+        "Antes de taladrar la fachada, define primero dónde caerá la lluvia y cómo llegará la alimentación PoE desde el interior de la vivienda. Elegir el grado IP adecuado acompañado de un cableado correcto alarga la vida útil del punto de acceso por encima de los seis o siete años sin mantenimientos."
+      ],
+      "bullets": [
+        "Porche cubierto o pérgola cerrada lateralmente: IPX5 o IP65 es suficiente.",
+        "Fachada abierta, jardín sin tejadillo o clima lluvioso: exige IP66 o IP67.",
+        "Zona de piscina, riego por aspersión o humedad extrema: apuesta por IP67 con goma prensaestopas y cable PE negro.",
+        "Montaje en mástil alto: verifica protección ESD integrada, abrazaderas metálicas inoxidables y puesta a tierra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un equipo WiFi IP67 aguanta quedar sumergido bajo nieve o agua estancada?",
+      "answer": "La certificación IP67 garantiza resistencia frente a inmersión accidental en agua dulce hasta 1 metro durante 30 minutos, pero no está pensada para operar de forma continua bajo el agua ni cubierta de hielo durante días. Su objetivo en redes WiFi es soportar lluvias torrenciales y humedad ambiental extrema sin fallar si se instala correctamente en vertical."
+    },
+    {
+      "question": "¿Puedo limpiar un punto de acceso IP65 con agua a presión si se llena de polvo?",
+      "answer": "No se recomienda usar hidrolimpiadoras sobre equipos IP65 ni siquiera IP66 o IP67. La presión concentrada de una pistola de lavado supera las pruebas normalizadas de laboratorio y puede dañar juntas de goma, membranas barométricas o prensaestopas. Límpialo siempre con un paño húmedo y deja que se seque al aire."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el TP-Link Omada EAP650-Outdoor y el Ubiquiti UniFi U6 Mesh para jardín?",
+      "answer": "El TP-Link Omada EAP650-Outdoor cuenta con certificación IP67 completa, antenas externas desmontables y formato plano pensado para mástiles o fachadas totalmente expuestas. El Ubiquiti UniFi U6 Mesh tiene un diseño cilíndrico más discreto con certificación IPX5 y antenas internas, ideal para terrazas semicubiertas, aleros o mesas exteriores sin exposición extrema."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

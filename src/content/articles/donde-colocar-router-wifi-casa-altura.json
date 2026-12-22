@@ -1,0 +1,156 @@
+{
+  "id": 201,
+  "slug": "donde-colocar-router-wifi-casa-altura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "routers-wifi",
+  "title": "Dónde colocar el router en casa: altura, ubicación y enemigos",
+  "metaDescription": "Reglas físicas de propagación de antenas: por qué nunca meter el router en un armario metálico, detrás del televisor ni cerca de espejos o microondas.",
+  "primaryKeyword": "donde colocar router wifi casa",
+  "secondaryKeywords": [
+    "donde colocar router wifi casa amazon",
+    "donde colocar router wifi casa espana latinoamerica",
+    "tp-link archer ax73",
+    "tp-link deco x50"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver donde colocar router wifi casa paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer AX73",
+    "TP-Link Deco X50"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Propagación RF 2.4 / 5 / 6 GHz",
+    "coverageArea": "Altura ideal 1,2–1,8 m en zona central",
+    "portsSpec": "Evitar armarios PAU y obstáculos metálicos",
+    "keyAlert": "Cada muro de ladrillo u hormigón puede absorber entre 8 y 18 dB de señal en 5 GHz"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1168,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor lugar donde colocar el router WiFi en casa es un punto céntrico, elevado entre 1,2 y 1,8 metros del suelo y completamente despejado de muebles cerrados o electrodomésticos. Las antenas omnidireccionales emiten en forma de rosquilla horizontal, por lo que situarlo en el suelo, detrás del televisor o encerrado en el armario de telecomunicaciones de la entrada reduce drásticamente el alcance útil en la banda de 5 GHz.",
+  "sections": [
+    {
+      "id": "altura-optima-y-patron-de-radiacion",
+      "heading": "Altura ideal y cómo irradian realmente las antenas de un router",
+      "level": 2,
+      "paragraphs": [
+        "Las antenas externas de un router doméstico y los dipolos internos de un nodo Mesh irradian la señal de forma perpendicular a su eje, dibujando un patrón similar a un dónut o rosquilla alrededor del equipo. Cuando dejas el router sobre el suelo o en la balda inferior de un mueble bajo, casi la mitad de esa energía se pierde contra el forjado y las patas metálicas de sofás y mesas.",
+        "Elevar el equipo sobre una estantería abierta o fijarlo a la pared entre 1,2 y 1,8 metros permite que la señal viaje por encima del mobiliario pesado con menos rebotes. En viviendas de una sola planta, mantén las antenas completamente verticales; en chalés o dúplex de dos plantas, inclinar la mitad de las antenas unos 45 grados ayuda a proyectar parte del lóbulo de cobertura hacia la planta superior o inferior."
+      ],
+      "callout": {
+        "label": "Regla de orientación de antenas",
+        "text": "Nunca apuntes la punta de la antena hacia la habitación lejana: la zona con menor emisión de una antena dipolo es precisamente su extremo superior."
+      }
+    },
+    {
+      "id": "atenuacion-materiales-y-enemigos-fisicos",
+      "heading": "Enemigos invisibles: cuánta señal absorbe cada material de tu casa",
+      "level": 2,
+      "paragraphs": [
+        "En radiofrecuencia, reducir la señal en apenas 3 dB equivale a perder la mitad de la potencia útil que llega a tu móvil o portátil. Mientras la banda de 2.4 GHz rodea mejor las esquinas, las frecuencias de 5 GHz y 6 GHz sufren una atenuación muy agresiva al atravesar estructuras sólidas habituales en pisos de España y Latinoamérica.",
+        "Colocar el router en un pasillo lleno de puertas cerradas, frente a un espejo de cuerpo entero con lámina metálica trasera o junto a una pecera grande frena la señal casi tanto como un muro exterior. En el caso del agua, su frecuencia de resonancia coincide con la banda de 2.4 GHz, absorbiendo ondas electromagnéticas con extrema facilidad."
+      ],
+      "table": {
+        "caption": "Pérdida estimada de señal WiFi (atenuación en dB) según obstáculo doméstico",
+        "headers": [
+          "Material u obstáculo",
+          "Pérdida en 2.4 GHz",
+          "Pérdida en 5 GHz",
+          "Impacto real en cobertura"
+        ],
+        "rows": [
+          [
+            "Tabique de pladur / cartón yeso",
+            "2 – 4 dB",
+            "4 – 7 dB",
+            "Bajo; permite atravesar 2 o 3 tabiques sin cortes"
+          ],
+          [
+            "Pared de ladrillo hueco / macizo",
+            "5 – 9 dB",
+            "10 – 16 dB",
+            "Alto en 5 GHz; dos muros suelen forzar cambio a 2.4 GHz"
+          ],
+          [
+            "Hormigón armado o forjado entre plantas",
+            "12 – 18 dB",
+            "20 – 30 dB",
+            "Crítico; bloquea casi por completo el enlace de 5 GHz"
+          ],
+          [
+            "Espejo grande o cristal tintado metálico",
+            "8 – 12 dB",
+            "14 – 22 dB",
+            "Refleja la señal hacia atrás creando zonas muertas"
+          ],
+          [
+            "Armario metálico (cuadro PAU)",
+            "18 – 28 dB",
+            "25 – 35+ dB",
+            "Efecto jaula de Faraday; anula el WiFi fuera del recibidor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nunca-en-el-cuadro-pau-ni-detras-del-televisor",
+      "heading": "Por qué sacar el router del armario de entrada y de detrás de la TV",
+      "level": 2,
+      "paragraphs": [
+        "En muchas viviendas de obra nueva el instalador de fibra deja el router dentro del registro de telecomunicaciones (cuadro PAU) junto a la puerta de entrada. Ese cajón suele tener puerta de chapa metálica y queda en un extremo de la casa, obligando a la señal a cruzar baños con alicatado cerámico, tuberías de agua y la cocina antes de llegar al salón o los dormitorios.",
+        "Otro error muy frecuente en el salón es esconder el router justo detrás del televisor para ocultar cables. Los paneles Smart TV actuales incorporan grandes placas metálicas traseras para disipar calor y blindar la electrónica: actúan como un escudo perfecto en esa dirección y, además, el calor que desprende el televisor acelera el envejecimiento térmico de los componentes del router."
+      ]
+    },
+    {
+      "id": "interferencias-microondas-y-usb3",
+      "heading": "Fuentes de interferencia electromagnética que debes mantener lejos",
+      "level": 2,
+      "paragraphs": [
+        "Además de las barreras físicas, existen dispositivos cotidianos que inyectan ruido directo sobre el espectro radioeléctrico y disparan los reintentos de paquetes sin que el icono de cobertura baje de rayas:",
+        "Separar el router al menos dos metros de estos focos mejora de inmediato la estabilidad de videollamadas y la latencia en juegos online."
+      ],
+      "bullets": [
+        "Horno microondas: su magnetrón opera a 2,45 GHz; cada vez que calienta comida cerca del router, satura por completo los canales de 2.4 GHz.",
+        "Discos duros y puertos USB 3.0 sin blindaje: los cables USB 3.0 baratos irradian ruido de banda ancha en torno a 2,4–2,5 GHz que ahoga la recepción cercana.",
+        "Altavoces inalámbricos, barras de sonido con subwoofer wireless y bases de teléfonos DECT antiguos ubicados a menos de medio metro del router."
+      ]
+    },
+    {
+      "id": "cuando-reubicar-no-basta-que-hardware-usar",
+      "heading": "Qué hacer si la roseta de fibra te obliga a dejar el router en mal sitio",
+      "level": 2,
+      "paragraphs": [
+        "Si tu toma de fibra óptica entra obligatoriamente dentro de un cuadro metálico o en una esquina cerrada y no puedes moverla, la solución más limpia consiste en dejar el router de operadora dentro con el WiFi apagado (o en modo puente) y llevar un cable Ethernet Cat 6 por el tubo corrugado hasta un punto abierto del salón o el pasillo.",
+        "En esa ubicación despejada puedes instalar un router neutro de mayor potencia y mejores amplificadores en 5 GHz como el TP-Link Archer AX73 para pisos de hasta 120 m², o desplegar un sistema WiFi Mesh como el TP-Link Deco X50 repartiendo dos o tres nodos en distintas zonas de la vivienda para eliminar cualquier muro grueso de la ecuación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo colocar el router encima de una mesa baja o en el suelo?",
+      "answer": "Sí, reduce notablemente la cobertura útil. A ras de suelo gran parte de las ondas choca contra el forjado, patas de muebles y radiadores, aumentando las reflexiones. Subirlo a una repisa o mueble alto entre 1,2 y 1,8 metros suele mejorar entre 5 y 8 dB la señal en habitaciones alejadas sin gastar un euro."
+    },
+    {
+      "question": "¿Se pierde mucha velocidad por poner el router en un mueble de madera cerrado?",
+      "answer": "Una puerta de madera hueca resta entre 2 y 4 dB, lo cual no es crítico en 2.4 GHz pero ya recorta velocidad en 5 GHz y sobrecalienta el equipo por falta de ventilación. El verdadero problema ocurre si el mueble tiene espejos, herrajes metálicos o si dentro acumulas regletas y descodificadores."
+    },
+    {
+      "question": "¿Dónde colocar el router en una casa de dos plantas?",
+      "answer": "Si solo vas a usar un router, colócalo en un lugar céntrico de la planta donde pases más horas, preferiblemente cerca del hueco de la escalera y a media altura, evitando el suelo. Aun así, si el forjado es de hormigón armado, lo más fiable será tirar un cable Ethernet entre plantas y añadir un segundo nodo Mesh o punto de acceso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

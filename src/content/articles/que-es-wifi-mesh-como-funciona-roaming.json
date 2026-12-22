@@ -1,0 +1,139 @@
+{
+  "id": 26,
+  "slug": "que-es-wifi-mesh-como-funciona-roaming",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-mesh",
+  "title": "Qué es una red WiFi Mesh y cómo funciona el roaming sin cortes",
+  "metaDescription": "Explicación clara de cómo los protocolos 802.11k, 802.11v y 802.11r permiten moverte por toda la vivienda sin que se corten tus videollamadas ni cambies de red.",
+  "primaryKeyword": "que es wifi mesh como funciona",
+  "secondaryKeywords": [
+    "que es wifi mesh como funciona amazon",
+    "que es wifi mesh como funciona espana latinoamerica",
+    "tp-link deco x50",
+    "amazon eero 6+"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver que es wifi mesh como funciona paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Deco X50",
+    "Amazon eero 6+"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "IEEE 802.11k / 802.11v / 802.11r",
+    "coverageArea": "Cobertura unificada multi-estancia",
+    "portsSpec": "Backhaul inalámbrico o cableado",
+    "keyAlert": "Un repetidor tradicional crea redes paralelas y corta las videollamadas al cambiar."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una red WiFi Mesh (red en malla) sustituye el router único por dos o más nodos coordinados que emiten una sola red WiFi en toda la vivienda. Su secreto frente a los repetidores clásicos está en los protocolos de roaming 802.11k, 802.11v y 802.11r: los nodos comparten información de señal y transfieren tu móvil de una unidad a otra en milisegundos mientras caminas, evitando que se corten tus llamadas por WhatsApp, Teams o Zoom.",
+  "sections": [
+    {
+      "id": "arquitectura-malla-vs-estrella",
+      "heading": "Arquitectura en malla frente a un router con repetidor clásico",
+      "level": 2,
+      "paragraphs": [
+        "En una instalación doméstica tradicional con un router y un repetidor de enchufe, ambos aparatos funcionan como islas independientes. Aunque les pongas el mismo nombre de red, el repetidor no habla con el router para coordinar qué dispositivo debe atender a quién. Tu teléfono móvil suele quedarse aferrado al router principal con una sola raya de cobertura hasta que la conexión muere del todo, momento en el que tarda varios segundos en desconectarse y volver a autenticarse en el repetidor.",
+        "En un sistema WiFi Mesh —como un TP-Link Deco X50 o un Amazon eero 6+— todos los nodos forman una única red inteligente gestionada por un controlador común. Además de comunicarse en cadena o en malla entre sí (si un nodo intermedio falla o se satura, los satélites recalculan la ruta óptima hacia el nodo principal), todos comparten las tablas de clientes y la calidad de señal en tiempo real."
+      ],
+      "table": {
+        "caption": "Diferencias operativas entre repetidor tradicional y sistema WiFi Mesh",
+        "headers": [
+          "Aspecto técnico",
+          "Repetidor WiFi clásico",
+          "Sistema WiFi Mesh real"
+        ],
+        "rows": [
+          [
+            "Nombre de red (SSID)",
+            "Suele crear _EXT o _5G_EXT aparte",
+            "Un único SSID unificado en toda la casa"
+          ],
+          [
+            "Protocolos de roaming",
+            "Rara vez coordina 802.11k/v/r",
+            "802.11k y 802.11v (y 802.11r en la mayoría)"
+          ],
+          [
+            "Tiempo de salto al caminar",
+            "2 a 8 segundos (corte perceptible)",
+            "20 a 100 milisegundos (imperceptible)"
+          ],
+          [
+            "Pérdida de velocidad por salto",
+            "50 % o más en cada repetición",
+            "Menor pérdida; nula si usas backhaul cableado o tribanda"
+          ],
+          [
+            "Gestión y actualizaciones",
+            "Individual por cada aparato",
+            "Centralizada desde una sola app"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-funcionan-80211k-v-r",
+      "heading": "Los tres protocolos invisibles del roaming: 802.11k, 802.11v y 802.11r",
+      "level": 2,
+      "paragraphs": [
+        "El roaming sin cortes no lo decide únicamente el router; es una conversación continua entre el sistema Mesh y la tarjeta WiFi de tu móvil o portátil mediante tres estándares complementarios del IEEE:"
+      ],
+      "bullets": [
+        "IEEE 802.11k (Mapa de vecinos): en lugar de que tu móvil pierda tiempo escaneando todos los canales cuando la señal baja, el nodo actual le entrega una lista exacta de los nodos cercanos y en qué canales emiten, acelerando la búsqueda.",
+        "IEEE 802.11v (Dirección asistida): permite al sistema Mesh analizar que tu señal ha caído por debajo de -70 dBm y enviar una sugerencia directa al móvil indicando qué nodo satélite le ofrecerá mejor enlace en ese instante.",
+        "IEEE 802.11r (Fast BSS Transition): reduce drásticamente el intercambio de claves de seguridad WPA2/WPA3 al saltar de un nodo a otro, haciendo que la transición dure unos 30–50 milisegundos y no se corte el audio de una llamada."
+      ]
+    },
+    {
+      "id": "que-es-el-backhaul-y-por-que-importa",
+      "heading": "El backhaul: la autopista interna entre nodos Mesh",
+      "level": 2,
+      "paragraphs": [
+        "Para que tu móvil reciba internet desde un nodo satélite en el dormitorio, ese satélite debe enviar los datos de vuelta al nodo principal conectado a la fibra. Ese enlace interno entre torres se denomina backhaul. En sistemas doble banda económicos como el TP-Link Deco X50 o el Amazon eero 6+, el backhaul comparte la banda de 5 GHz con tus dispositivos, aunque las radios AX3000 de 160 MHz dejan margen suficiente para entregar 500–750 Mbps sin problemas.",
+        "Si tu vivienda tiene paredes muy gruesas o quieres velocidad Gigabit real en todas las plantas, la mejor práctica es usar backhaul cableado (Ethernet Backhaul): conectas el nodo principal y los satélites mediante cable de red Cat 6 por las canalizaciones de la casa o a través de un switch. Al liberar la radio de 5 GHz de la tarea de enlace, todo el espectro inalámbrico queda disponible para tus equipos."
+      ],
+      "callout": {
+        "label": "Nota sobre dispositivos antiguos y 802.11r",
+        "text": "Algunos dispositivos IoT antiguos o impresoras WiFi viejas rechazan conectarse si el estándar 802.11r (Fast Roaming) está activado. Por eso muchas marcas como TP-Link permiten desactivar 802.11r en la app manteniendo 802.11k/v activos, o relegar esa domótica a la red de invitados."
+      }
+    },
+    {
+      "id": "cuando-necesitas-mesh-y-cuando-no",
+      "heading": "Cuándo te compensa instalar una red Mesh",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en un apartamento diáfano de 60 m², un único router bien centrado suele cubrir toda la superficie con menor latencia y menor gasto eléctrico que un kit Mesh. En cambio, en cuanto tienes un pasillo largo que aleja los dormitorios del salón, dos plantas o muros de carga que bloquean la señal de 5 GHz, un sistema Mesh de dos o tres nodos es la solución definitiva para olvidarte de cambiar de red manualmente o sufrir congelaciones en videollamadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer una red Mesh mezclando mi router actual con un repetidor cualquiera?",
+      "answer": "No funciona como un Mesh real a menos que ambos equipos compartan exactamente el mismo estándar propietario (por ejemplo, dos equipos ASUS AiMesh o dos equipos TP-Link EasyMesh compatibles). Un repetidor genérico no coordina 802.11k/v con un router de operadora."
+    },
+    {
+      "question": "¿El roaming rápido 802.11k/v/r funciona en cualquier teléfono?",
+      "answer": "Todos los smartphones iOS y Android fabricados en los últimos ocho años soportan 802.11k y 802.11v, y la inmensa mayoría soporta 802.11r. Aun así, la decisión final de cuándo cambiar de nodo siempre la toma el sistema operativo del teléfono; iOS suele ser algo más conservador que Android antes de soltar un nodo débil."
+    },
+    {
+      "question": "¿Es obligatorio que todos los nodos Mesh vayan enchufados a la corriente?",
+      "answer": "Sí, cada nodo necesita alimentación eléctrica mediante su adaptador de corriente (o mediante PoE si compras modelos de montaje en techo). Solo el nodo principal necesita estar conectado por cable Ethernet al router de la operadora o a la ONT de fibra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-wifi-mesh-calidad-precio-baratos",
+    "cuantos-nodos-mesh-necesito-segun-metros",
+    "donde-colocar-nodos-mesh-regla-punto-medio",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

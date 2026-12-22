@@ -1,0 +1,159 @@
+{
+  "id": 223,
+  "slug": "longitud-maxima-cable-ethernet-100-metros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "Longitud máxima de un cable Ethernet (regla de 100 metros)",
+  "metaDescription": "Por qué la norma marca 90 metros de cable fijo más 10 metros de latiguillos y cómo llegar a 150–200 metros poniendo un switch intermedio o fibra.",
+  "primaryKeyword": "longitud maxima cable ethernet 100 metros",
+  "secondaryKeywords": [
+    "longitud maxima cable ethernet 100 metros amazon",
+    "longitud maxima cable ethernet 100 metros espana latinoamerica",
+    "cable matters bobina cat 6a",
+    "tp-link tl-sg105"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver longitud maxima cable ethernet 100 metros paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Cable Matters Bobina Cat 6A",
+    "TP-Link TL-SG105"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "TIA-568 / ISO 11801 (100 m)",
+    "coverageArea": "90 m sólido + 10 m latiguillos",
+    "portsSpec": "Regeneración PoE o switch",
+    "keyAlert": "El cable CCA (aluminio bañado en cobre) pierde la señal Gigabit mucho antes de los 100 metros."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1183,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La norma ANSI/TIA-568 establece un límite de 100 metros para un enlace Ethernet completo: un máximo de 90 metros de cable sólido estructurado por pared más 10 metros combinados de latiguillos flexibles en los extremos. Superar esa distancia provoca atenuación excesiva, caída a 100 Mbps o pérdida total de paquetes; para cubrir 150 o 200 metros necesitas regenerar la señal con un switch intermedio o pasar a fibra óptica.",
+  "sections": [
+    {
+      "id": "regla-90-mas-10-por-que-100-metros",
+      "heading": "Por qué la regla dice 90 + 10 metros y qué pasa si te pasas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando consultas la longitud maxima cable ethernet 100 metros, la mayoría de guías simplifica el dato, pero la norma real distingue dos tramos dentro del canal completo. Los 90 metros corresponden al enlace permanente instalado dentro de tubos o canaletas con cable rígido (solid core) de cobre puro 23 AWG o 24 AWG terminado en tomas hembra RJ45 o paneles de parcheo.",
+        "Los 10 metros restantes se reservan para los dos latiguillos flexibles (stranded) que conectan el router y el ordenador a las rosetas de pared, ya que el cable multifilar flexible atenúa aproximadamente un 20% más la señal que el cable rígido. Si te pasas de ese presupuesto de atenuación y diafonía, la negociación automática cae de 1 Gbps a 100 Mbps o sufre microcortes constantes."
+      ],
+      "bullets": [
+        "Atenuación eléctrica: la señal de alta frecuencia se debilita al viajar por los pares trenzados y llega con ruido térmico al receptor.",
+        "Límites temporales de enlace: incluso en Ethernet full-duplex moderno, la electrónica de los puertos está calibrada bajo esa ventana máxima de propagación.",
+        "El peligro del cable barato CCA: un rollo de aluminio bañado en cobre (CCA) tiene un 55% más de resistencia eléctrica y suele fallar a Gigabit o PoE a partir de 45–60 metros."
+      ]
+    },
+    {
+      "id": "distancias-maximas-cat5e-cat6-cat6a-velocidades",
+      "heading": "Distancia máxima real según categoría de cable y velocidad (1G, 2.5G, 10G)",
+      "level": 2,
+      "paragraphs": [
+        "El tope de 100 metros no se mantiene igual para todas las velocidades ni para todos los cables. Aunque Cat 5e soporta 1 Gbps y 2.5 Gbps hasta los 100 metros teóricos en instalaciones de cobre puro bien crimpadas, al subir a 10 Gbps (10GBASE-T) la frecuencia de trabajo aumenta a 500 MHz y exige cambiar de categoría.",
+        "Si vas a realizar un tendido largo por un chalet, nave o jardín, invertir directamente en una bobina certificada de cobre puro como una Cable Matters Bobina Cat 6A evita tener que volver a pasar cable por los corrugados dentro de unos años."
+      ],
+      "table": {
+        "caption": "Alcance máximo certificado por categoría de cable de cobre puro (TIA-568 / IEEE 802.3)",
+        "headers": [
+          "Categoría",
+          "Ancho de banda",
+          "Alcance 1 Gbps / 2.5 Gbps",
+          "Alcance 10 Gbps",
+          "Uso recomendado en tiradas largas"
+        ],
+        "rows": [
+          [
+            "Cat 5e (Cobre puro)",
+            "100 MHz",
+            "100 m",
+            "No soportado oficialmente",
+            "Solo tiradas existentes en buen estado"
+          ],
+          [
+            "Cat 6 (Cobre puro 23 AWG)",
+            "250 MHz",
+            "100 m",
+            "37 a 55 m (según ruido alienígena)",
+            "Viviendas estándar hasta 50 m"
+          ],
+          [
+            "Cat 6A (Cobre puro 23 AWG)",
+            "500 MHz",
+            "100 m",
+            "100 m completos",
+            "Tiradas de 55–100 m y futuro 10G / PoE+"
+          ],
+          [
+            "Cable CCA (Aluminio)",
+            "No cumple norma",
+            "40–65 m reales",
+            "Inestable (<15 m)",
+            "Evitar siempre en cualquier instalación"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-llegar-a-150-200-metros-switch-o-extensor-poe",
+      "heading": "Cómo cubrir 150 o 200 metros: switch intermedio o repetidor PoE",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas llevar red desde la casa principal hasta una caseta de invitados, un garaje lejano o una cámara situada a 160 metros, no intentes cruzar esa distancia con un único cable continuo de cobre aunque sea Cat 6A o Cat 7.",
+        "La solución más sencilla cuando hay un punto eléctrico a mitad de camino (por ejemplo a los 80 metros) es cortar el tramo e intercalar un switch Gigabit sencillo y fiable como el TP-Link TL-SG105. Cada puerto del switch regenera por completo la señal eléctrica y vuelve a iniciar el contador de otros 100 metros adicionales."
+      ],
+      "callout": {
+        "label": "Alternativa sin enchufe a mitad de camino",
+        "text": "Si no dispones de toma eléctrica en el punto intermedio para alimentar un switch, utiliza un extensor PoE pasivo/activo (PoE Extender) alimentado desde el propio router o inyector PoE+; permite alcanzar 200 metros manteniendo enlace Gigabit."
+      }
+    },
+    {
+      "id": "fibra-optica-exterior-superar-100-metros-rayos",
+      "heading": "Cuándo conviene saltar directamente a fibra óptica pre-conectorizada",
+      "level": 2,
+      "paragraphs": [
+        "Entre dos edificios independientes separados por más de 80 o 100 metros, tirar fibra óptica multimodo OM3 o monomodo OS2 pre-conectorizada resulta hoy casi igual de económico que el cobre Cat 6A blindado de exterior, y resuelve dos problemas críticos de un plumazo.",
+        "Primero, alcanza desde 300 metros hasta varios kilómetros a 10 Gbps sin pérdidas apreciables. Segundo, al ser dieléctrica (vidrio o plástico sin metal), aísla eléctricamente ambos edificios frente a diferencias de potencial de tierra y evita que la caída de un rayo cercano queme los routers y switches de toda la casa a través del cable de red."
+      ],
+      "bullets": [
+        "Qué necesitas: un cable de fibra exterior armada pre-terminado LC-LC, dos conversores de medios Gigabit/2.5G o dos switches con puerto SFP.",
+        "Cuidado en la instalación: respeta siempre el radio mínimo de curvatura de la fibra al pasarla por codos estrechos."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-en-tiradas-largas-poe",
+      "heading": "Precauciones en tiradas largas con cables planos, empalmes y PoE",
+      "level": 2,
+      "paragraphs": [
+        "En instalaciones domésticas que rozan los 70 o 90 metros, cualquier defecto menor que en un salón de 5 metros pasaría inadvertido se convierte en un fallo intermitente. Los cables Ethernet planos tienen conductores finos (30 o 32 AWG) y un trenzado deficiente; úsalos solo para latiguillos cortos bajo puertas, nunca para recorridos largos.",
+        "Evita también los empalmes baratos hembra-hembra en exteriores o lugares húmedos y desconfía de los cables gruesos etiquetados comercialmente como Cat 8 si solo traen conductores finos sin certificación real. Comprar cobre sólido 23 AWG certificado y crimpar respetando la norma T568B en ambos extremos garantiza que tus 90–100 metros rindan al 100%."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo tirar un cable Cat 6A de 115 metros de una sola pieza si solo quiero 100 Mbps?",
+      "answer": "En ocasiones un cable de cobre puro de buena sección (23 AWG) logra negociar enlace a 100 Mbps o incluso 1 Gbps a 110–115 metros en laboratorio, pero queda fuera de norma y es muy vulnerable a interferencias eléctricas, cambios de temperatura o ruido de motores cercanos. Lo recomendable si pasas de 100 metros es intercalar un switch o usar un extensor PoE."
+    },
+    {
+      "question": "¿El límite de 100 metros afecta también a las cámaras de seguridad y puntos de acceso PoE?",
+      "answer": "Sí, y de forma más crítica. Además de la atenuación de datos, el cable de cobre sufre caída de voltaje en corriente continua con la distancia. En tiradas de 80–90 metros con alimentación PoE (IEEE 802.3af/at), es obligatorio usar cable de cobre puro 23 AWG o 24 AWG; con cable CCA o calibre fino, la cámara se reiniciará cada vez que encienda los LED infrarrojos nocturnos."
+    },
+    {
+      "question": "¿Un switch intermedio como el TP-Link TL-SG105 añade lag por hacer el puente a los 90 metros?",
+      "answer": "No de forma perceptible. Un switch Ethernet Gigabit moderno reenvía los paquetes por hardware ASIC con una latencia aproximada de entre 2 y 5 microsegundos (0,005 milisegundos). Para videojuegos online, videollamadas o streaming 4K ese retraso es completamente invisible frente a los 10–30 milisegundos habituales de tu conexión a Internet."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

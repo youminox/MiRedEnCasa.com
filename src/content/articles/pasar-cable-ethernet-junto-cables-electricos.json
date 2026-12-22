@@ -1,0 +1,155 @@
+{
+  "id": 143,
+  "slug": "pasar-cable-ethernet-junto-cables-electricos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "¿Se puede pasar cable Ethernet por el mismo tubo que la luz 220V?",
+  "metaDescription": "Qué dice el reglamento eléctrico (REBT/NEC), riesgos reales de seguridad e interferencia electromagnética y qué alternativas seguras existen.",
+  "primaryKeyword": "pasar cable ethernet por tubo electricidad",
+  "secondaryKeywords": [
+    "pasar cable ethernet por tubo electricidad amazon",
+    "pasar cable ethernet por tubo electricidad espana latinoamerica",
+    "cable matters cat 6a s/ftp",
+    "screenbeam moca 2.5"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver pasar cable ethernet por tubo electricidad paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Cable Matters Cat 6A S/FTP",
+    "ScreenBeam MoCA 2.5"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Seguridad REBT / NEC / NOM",
+    "coverageArea": "Canalizaciones de 220V–230V / 120V",
+    "portsSpec": "Cat 6A S/FTP vs Coaxial MoCA 2.5",
+    "keyAlert": "Un cable Ethernet común (300V) junto a fase 230V incumple el reglamento."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1027,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No debes pasar un cable Ethernet estándar por el mismo tubo corrugado que los cables eléctricos de 220V/230V o 120V. Tanto el Reglamento Electrotécnico para Baja Tensión (REBT) en España como las normas NEC o NOM en América prohíben mezclar circuitos de potencia con cables de datos cuyo aislamiento no iguale la tensión eléctrica de la línea. Además de interferencias electromagnéticas, existe riesgo grave de electrocución, avería en cascada y de invalidar el seguro del hogar.",
+  "sections": [
+    {
+      "id": "que-dice-el-reglamento-rebt-y-nec",
+      "heading": "Qué dice el reglamento eléctrico (REBT en España y NEC/NOM en América)",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar cómo llevar red cableada a una habitación sin hacer obra, surge enseguida la duda de si se puede pasar cable ethernet por tubo electricidad. La normativa eléctrica es tajante: las líneas de telecomunicaciones y señal deben ir por canalizaciones independientes de la corriente de fuerza.",
+        "En España, las instrucciones ITC-BT-19 e ITC-BT-21 del REBT prohíben compartir tubo con 230V salvo que exista tabique separador físico o que el cable de datos posea aislamiento certificado para la máxima tensión del circuito (450/750V). Igual ocurre en el artículo 800.133 del NEC y las normas NOM o RETIE americanas: un latiguillo Cat 6 doméstico de 300V nominales incumple el requisito."
+      ]
+    },
+    {
+      "id": "riesgos-seguridad-y-interferencias-emi",
+      "heading": "Riesgos reales: seguridad eléctrica primero, interferencias electromagnéticas después",
+      "level": 2,
+      "paragraphs": [
+        "Muchos foros debaten solo si la corriente mete ruido en los datos y concluyen que «da 1 Gbps igual», pasando por alto el peligro físico dentro de un tubo estrecho con curvas cerradas.",
+        "Al empujar una guía pasacables es muy fácil rasgar la camisa aislante de un cable de fase eléctrica o dañar el recubrimiento del Ethernet. Si el cobre toca una fase de 230V por roce o calor, enviará tensión directamente por el conector RJ45 hasta el switch, el router y tu PC, con riesgo de descarga eléctrica e incendio."
+      ],
+      "bullets": [
+        "Peligro de derivación y avería en cascada: 230V en un cable UTP destruyen routers, tarjetas de red y equipos PoE al instante.",
+        "Invalidación del seguro de hogar: ante un siniestro eléctrico, el perito puede rechazar la cobertura si halla cables de red no homologados dentro de cajas de 220V.",
+        "Interferencia electromagnética (EMI): aunque el trenzado cancela el zumbido de 50/60 Hz, los picos de motores (nevera, aire acondicionado, persianas) provocan pérdidas de paquetes y bajadas de 2.5G a 100 Mbps."
+      ]
+    },
+    {
+      "id": "sirve-un-cable-apantallado-cat-6a-s-ftp",
+      "heading": "Por qué un cable apantallado Cat 6A S/FTP ayuda con el ruido pero no lo hace legal",
+      "level": 2,
+      "paragraphs": [
+        "A veces se aconseja meter un cable apantallado como el Cable Matters Cat 6A S/FTP (con lámina por par y malla exterior) para compartir tubo con enchufes. Sin embargo, conviene separar blindaje electromagnético y aislamiento eléctrico.",
+        "Un cable S/FTP conectado a tierra en un extremo mediante conectores metálicos frena muy bien el ruido electromagnético en bandejas separadas o cruces en falso techo. Pero si esa malla metálica toca un hilo de fase pelado dentro de un tubo eléctrico sin toma de tierra adecuada, quedará energizada a 230V de punta a punta."
+      ],
+      "callout": {
+        "label": "Cuándo sí usar S/FTP con sentido",
+        "text": "Si cruzas en perpendicular cables eléctricos en un falso techo o compartes canaleta con separador interno, un cable Cable Matters Cat 6A S/FTP puesto a tierra elimina interferencias; nunca lo uses para meterlo en el mismo corrugado que la luz."
+      }
+    },
+    {
+      "id": "alternativas-seguras-para-llevar-internet",
+      "heading": "Alternativas seguras y legales si no tienes tubo de red libre",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las viviendas construidas en los últimos treinta años cuentan con tubos independientes para señales débiles que hoy están vacíos o infrautilizados. Antes de asumir riesgos, comprueba tus tomas de teléfono y antena.",
+        "Las alternativas más fiables reutilizan esos conductos antiguos, convierten el cable coaxial de TV mediante MoCA 2.5 o disimulan el cable en una microcanaleta junto al rodapié."
+      ],
+      "table": {
+        "caption": "Alternativas legales y fiables para llevar red cableada sin compartir tubo de 220V",
+        "headers": [
+          "Alternativa",
+          "Velocidad real típica",
+          "Latencia añadida",
+          "Nivel de obra",
+          "Cuándo elegirla"
+        ],
+        "rows": [
+          [
+            "Tubo antiguo de teléfono (RJ11)",
+            "1.000 – 10.000 Mbps (Cat 6/6A)",
+            "0 ms (cable directo)",
+            "Nulo (sustituir par por Ethernet)",
+            "Viviendas con rosetas telefónicas en cuartos"
+          ],
+          [
+            "Adaptadores MoCA 2.5 (coaxial TV)",
+            "1.500 – 2.500 Mbps",
+            "2 – 3 ms",
+            "Nulo (enchufar a tomas TV)",
+            "Pisos con toma de antena TV en habitaciones"
+          ],
+          [
+            "Fibra óptica plástica (POF) por tubo",
+            "1.000 Mbps",
+            "<1 ms",
+            "Mínimo (cable fino dieléctrico)",
+            "Tubo de telecomunicaciones muy estrecho"
+          ],
+          [
+            "Microcanaleta adhesiva en rodapié",
+            "1.000 – 10.000 Mbps",
+            "0 ms (cable directo)",
+            "Bajo (pegar junto al zócalo)",
+            "Pasillos rectos sin ningún tubo disponible"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-aprovechar-coaxial-moca-o-roseta-telefono",
+      "heading": "MoCA 2.5 y tubo de teléfono: los dos trucos que mejor funcionan en pisos",
+      "level": 2,
+      "paragraphs": [
+        "Si abres la roseta telefónica antigua de tu cuarto, verás que su tubo llega directo desde el registro de telecomunicaciones (PAU) sin cruzarse con la fuerza eléctrica. Puedes atar un Cat 6 de cobre puro al cable telefónico viejo para sustituirlo en minutos, o pasar fibra óptica plástica (POF) de 2,2 mm si el conducto es estrecho.",
+        "Si no hay tubo libre pero tienes tomas de antena TV en las habitaciones, una pareja de adaptadores ScreenBeam MoCA 2.5 convierte el coaxial existente en un enlace de hasta 2,5 Gbps reales con menos de 3 ms de latencia y sin afectar a la TDT, superando por mucho a cualquier PLC eléctrico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo pasar fibra óptica plástica (POF) por el tubo de la luz?",
+      "answer": "Aunque la fibra óptica plástica es 100% dieléctrica (no conduce electricidad ni sufre interferencias), el reglamento REBT en España exige canalizaciones separadas para telecomunicaciones y desaconseja manipular cajas de empalme con 230V activos al pasar la guía."
+    },
+    {
+      "question": "¿Un cable Ethernet de exterior o blindado puede ir junto al cable de corriente?",
+      "answer": "No por ser de exterior o apantallado. Para compartir canalización con 230V sin separador físico, la normativa exige una cubierta homologada de aislamiento 450/750V (o 600V según país). Los cables Cat 6/6A convencionales de Amazon suelen estar certificados hasta 300V o menos."
+    },
+    {
+      "question": "¿Qué diferencia hay entre pasar Ethernet por tubo eléctrico y usar adaptadores PLC?",
+      "answer": "Un PLC modula datos sobre la red eléctrica cumpliendo la normativa gracias a sus transformadores de aislamiento certificados en la clavija. Es seguro y legal, pero su velocidad real rara vez supera 100–350 Mbps y sufre ruido con electrodomésticos; prioriza siempre tubo telefónico o coaxial MoCA 2.5."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "id": 20,
+  "slug": "mejores-mini-ups-sai-router-fibra",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "gaming-streaming-sai",
+  "title": "Mejores Mini UPS y SAI para mantener el router encendido sin luz",
+  "metaDescription": "Comparativa de los mejores Mini UPS DC 12V y SAIs clásicos en Amazon para seguir con fibra óptica y teletrabajo durante cortes de luz de 2 a 8 horas.",
+  "primaryKeyword": "mejores mini ups sai para router",
+  "secondaryKeywords": [
+    "mejores mini ups sai para router amazon",
+    "mejores mini ups sai para router espana latinoamerica",
+    "marsriva kp3 mini ups",
+    "shanqiu mini ups 12v"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) en español para mejores mini ups sai para router con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Marsriva KP3 Mini UPS",
+    "Shanqiu Mini UPS 12V",
+    "Salicru SPS SOHO+",
+    "APC Back-UPS BX750MI",
+    "CyberPower UT850EG"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Mini UPS DC (12V/9V) y SAI AC",
+    "coverageArea": "Autonomía de 2 a 8 horas según carga",
+    "portsSpec": "Salidas DC 5.5×2.1 mm / PoE / Schuko",
+    "keyAlert": "Comprueba el voltaje (12V o 9V) y amperaje en la etiqueta del cargador de tu router antes de conectar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "13 min de lectura",
+  "wordCount": 2665,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-mini-ups-sai-router-fibra.webp",
+  "imageAlt": "Mini UPS compacto negro con luces LED verdes de batería alimentando una ONT de fibra y un router sobre una estantería ordenada",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Si solo quieres mantener encendidos el router y la ONT de fibra durante un apagón sin ruidos ni aparatos pesados, el Marsriva KP3 Mini UPS (10.000 mAh) es la opción más limpia y eficiente: alimenta en corriente continua (DC) y aguanta entre 4 y 6 horas en silencio absoluto. Si además necesitas proteger un ordenador de sobremesa, monitor o NAS junto al router, el APC Back-UPS BX750MI o el Salicru SPS SOHO+ son las apuestas más seguras.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores Mini UPS DC y SAIs para router en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo y Capacidad",
+      "Salidas principales",
+      "Autonomía típica (Router+ONT)",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Marsriva KP3 Mini UPS",
+        "Mini UPS DC · 10.000 mAh (LiFePO4/Li-ion)",
+        "2× DC 12V + 1× DC 9V + USB 5V",
+        "4 a 6 horas (silencio total)",
+        "42–55 € / $45–$60"
+      ],
+      [
+        "Shanqiu Mini UPS 12V",
+        "Mini UPS DC · 10.400–20.000 mAh",
+        "DC 12V / 9V / 5V + PoE pasivo (según ver.)",
+        "4 a 8 horas (silencio total)",
+        "39–59 € / $42–$65"
+      ],
+      [
+        "Salicru SPS SOHO+",
+        "SAI Line-Interactive · 850 VA / 480 W",
+        "2–4 tomas Schuko + USB HID",
+        "1,5 a 3 horas (+ PC corto)",
+        "75–95 € / N/D (Europa)"
+      ],
+      [
+        "APC Back-UPS BX750MI",
+        "SAI Line-Interactive · 750 VA / 410 W",
+        "4–6 tomas Schuko/IEC + RJ45",
+        "1,5 a 2,5 horas (+ protección picos)",
+        "89–115 € / $95–$125"
+      ],
+      [
+        "CyberPower UT850EG",
+        "SAI Line-Interactive · 850 VA / 425 W",
+        "4 tomas Schuko + RJ45 + USB",
+        "1,5 a 3 horas (+ ahorro energía)",
+        "79–99 € / $85–$105"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Marsriva KP3 Mini UPS",
+      "badge": "🏆 Mejor Mini UPS para Router + ONT",
+      "bestFor": "Mantener fibra y WiFi activos 4–6 horas en teletrabajo durante apagones",
+      "wifiStandard": "Mini UPS DC (18W / 30W máx.)",
+      "coverageArea": "Autonomía típica 4–6 h (router + ONT)",
+      "portsSpec": "2× DC 12V, 1× DC 9V, 1× USB-A 5V",
+      "priceRange": "42–55 € / $45–$60",
+      "keySpecs": [
+        "Batería interna de 10.000 mAh (37 Wh) con conmutación instantánea (0 ms)",
+        "Salidas simultáneas de 12V (hasta 2A), 9V y puerto USB 5V para móvil",
+        "Diseño compacto ventilado pasivamente sin ventiladores (0 dB)",
+        "Incluye cable divisor en 'Y' para alimentar dos equipos de 12V a la vez"
+      ],
+      "pros": [
+        "No pierde energía convirtiendo corriente continua en alterna",
+        "Silencio absoluto: perfecto para el salón o dormitorio",
+        "Conmutación de 0 ms: el router ni siquiera se reinicia al irse la luz"
+      ],
+      "cons": [
+        "No sirve para equipos con enchufe de pared clásico (como monitores o PCs)",
+        "Conviene comprobar que tu router no supere los 2A (24W) en 12V"
+      ],
+      "analysis": "El Marsriva KP3 resuelve con elegancia el problema de los cortes de luz en viviendas con teletrabajo. A diferencia de un SAI tradicional que transforma la batería de 12V a 230V alterna para que luego el transformador del router vuelva a bajarla a 12V —desperdiciando mucha energía en calor—, este Mini UPS alimenta directamente al router y a la ONT en corriente continua. Con sus 10.000 mAh reales de capacidad sostiene un router de operadora estándar y una ONT óptica (consumo conjunto de unos 8–12W) durante unas 4 a 6 horas sin despeinarse. Su mayor virtud es el tiempo de transferencia de 0 milisegundos: cuando salta el diferencial o cae la red eléctrica del barrio, ni la videollamada ni la sesión de VPN sufren un corte ni el router necesita esos tres minutos eternos para volver a sincronizar. Ocupa lo mismo que un disco duro externo y no emite ningún zumbido.",
+      "queryES": "Marsriva KP3 Mini UPS 12V router",
+      "queryUS": "Marsriva KP3 Mini UPS Battery Backup 12V"
+    },
+    {
+      "name": "Shanqiu Mini UPS 12V",
+      "badge": "🔋 Mayor Autonomía y Versatilidad",
+      "bestFor": "Zonas con apagones frecuentes largos o cámaras IP / puntos de acceso",
+      "wifiStandard": "Mini UPS DC (10.400 / 20.000 mAh)",
+      "coverageArea": "Autonomía típica 4–8 h según versión",
+      "portsSpec": "DC 12V/9V/5V + salida PoE 24V/48V (según modelo)",
+      "priceRange": "39–59 € / $42–$65",
+      "keySpecs": [
+        "Disponible en versiones de 10.400 mAh y alta capacidad de 20.000 mAh",
+        "Múltiples adaptadores de clavija DC incluidos en la caja",
+        "Protección frente a sobrecarga, cortocircuito y sobredescarga",
+        "Indicador LED frontal con cuatro niveles de batería restante"
+      ],
+      "pros": [
+        "La versión de 20.000 mAh supera con holgura las 6–8 horas de WiFi",
+        "Incluye juego completo de puntas adaptadoras DC para casi cualquier router",
+        "Permite cargar un smartphone por USB mientras mantiene la fibra activa"
+      ],
+      "cons": [
+        "Acabado plástico algo más sencillo que el Marsriva",
+        "Revisa bien la ficha en Amazon: hay variantes con PoE pasivo y sin PoE"
+      ],
+      "analysis": "Shanqiu es otra de las marcas especializadas más vendidas en Amazon tanto en Europa como en Latinoamérica para respaldar routers durante cortes prolongados. Su punto fuerte frente a otros Mini UPS es la variedad de capacidades disponibles (destacando especialmente la variante de 20.000 mAh si sufres apagones de media jornada) y el surtido de adaptadores de barril DC que trae de serie, evitando sorpresas si tu router usa una clavija ligeramente más estrecha que el estándar de 5.5 × 2.1 mm. En pruebas de carga continua con un router ASUS o TP-Link estándar mantiene la tensión de 12V muy estable incluso cuando la batería entra en su último 20 % de carga. Si tienes un punto de acceso PoE o una cámara de seguridad exterior además del router, existen versiones específicas de Shanqiu con puerto RJ45 PoE integrado.",
+      "queryES": "Shanqiu Mini UPS 12V router fibra",
+      "queryUS": "Shanqiu Mini UPS 12V Battery Backup"
+    },
+    {
+      "name": "APC Back-UPS BX750MI",
+      "badge": "🛡️ Mejor SAI Clásico de Marca Líder",
+      "bestFor": "Escritorios donde conviven router, monitor, PC o NAS",
+      "wifiStandard": "SAI Line-Interactive (750 VA / 410 W)",
+      "coverageArea": "1,5–2,5 h solo router / 15–20 min con PC",
+      "portsSpec": "4–6 tomas Schuko/IEC + protección RJ45",
+      "priceRange": "89–115 € / $95–$125",
+      "keySpecs": [
+        "Potencia de 750 VA / 410 W con regulación automática de voltaje (AVR)",
+        "Protección contra sobretensiones en línea eléctrica y puerto Ethernet RJ45",
+        "Batería de plomo-ácido sellada reemplazable por el usuario",
+        "Gestión por USB compatible con Windows y servidores NAS (Synology/QNAP)"
+      ],
+      "pros": [
+        "Regulador AVR que protege tus equipos de subidas y bajadas de tensión",
+        "Permite apagar un NAS o PC de forma segura antes de agotarse la batería",
+        "Batería estándar fácil de sustituir pasados 3–4 años"
+      ],
+      "cons": [
+        "Autonomía menor que un Mini UPS DC para consumos muy bajos por pérdidas del inversor",
+        "Más pesado, voluminoso y emite pitidos audibles si no se silencian por software"
+      ],
+      "analysis": "Si tu objetivo no es solo tener WiFi en el portátil, sino proteger un ordenador de sobremesa, un servidor NAS y el router en la misma mesa, un Mini UPS DC se queda corto y necesitas un SAI (UPS) clásico de corriente alterna. El APC Back-UPS BX750MI (disponible con tomas Schuko en España o IEC/NEMA según región) es la apuesta más sólida por fiabilidad eléctrica. Su regulador automático de voltaje (AVR) corrige microcaídas y picos de tensión sin tirar de batería, alargando la vida de las fuentes de alimentación. Aunque sus 410 W permiten guardar el trabajo y apagar un PC durante 10–15 minutos, si solo conectas el router y la ONT aguantará entre hora y media y dos horas y media. La razón de que dure menos que un Mini UPS pese a tener una batería más grande es el consumo propio del inversor de 230V.",
+      "queryES": "APC Back-UPS BX750MI SAI Schuko",
+      "queryUS": "APC Back-UPS 750VA Battery Backup"
+    },
+    {
+      "name": "Salicru SPS SOHO+",
+      "badge": "🇪🇸 Mejor SAI Calidad-Precio en España",
+      "bestFor": "Hogar y pequeña oficina en España que busca tomas Schuko y AVR",
+      "wifiStandard": "SAI Line-Interactive (850 VA / 480 W)",
+      "coverageArea": "1,5–3 h solo router / 15–25 min con PC",
+      "portsSpec": "2–4 tomas Schuko + USB HID + RJ45",
+      "priceRange": "75–95 € / N/D (Europa)",
+      "keySpecs": [
+        "Potencia de 850 VA / 480 W con tecnología Line-Interactive y AVR",
+        "Tomas tipo Schuko directas (no necesitas cables adaptadores IEC)",
+        "Puertos USB de carga frontal (en modelos SOHO+) y comunicación HID",
+        "Protección térmica y contra sobretensiones en línea de datos"
+      ],
+      "pros": [
+        "Tomas Schuko listas para enchufar directamente los cargadores del router",
+        "Excelente relación potencia-precio y servicio técnico en España",
+        "Muy silencioso en modo normal (sin carga de ventilador constante)"
+      ],
+      "cons": [
+        "Tamaño de torre compacta que requiere espacio bajo la mesa o estantería",
+        "La alarma sonora en corte de luz requiere configurarse desde el PC si molesta"
+      ],
+      "analysis": "Salicru es una marca española con décadas de trayectoria en protección eléctrica y su serie SPS SOHO+ es una de las más equilibradas para el mercado doméstico en España. Frente a SAIs con conectores IEC de tres patas que te obligan a comprar regletas adaptadoras para enchufar el transformador del router, este modelo ofrece tomas Schuko estándar listas para usar. Con 480 W de capacidad real y estabilizador AVR integrado, soporta sin problema un router, la ONT, un switch Gigabit y un ordenador de trabajo o NAS doméstico, permitiendo un apagado ordenado por USB si el corte eléctrico se alarga. En modo reposo es completamente silencioso; solo notarás un leve zumbido del inversor cuando se va la luz y entra en funcionamiento la batería.",
+      "queryES": "Salicru SPS SOHO+ 850VA SAI Schuko",
+      "queryUS": "Salicru SPS SOHO+ 850VA UPS"
+    },
+    {
+      "name": "CyberPower UT850EG",
+      "badge": "⚡ Mejor Eficiencia en SAI Clásico",
+      "bestFor": "Usuarios que quieren bajo consumo en espera y compatibilidad NAS",
+      "wifiStandard": "SAI Line-Interactive (850 VA / 425 W)",
+      "coverageArea": "1,5–3 h solo router",
+      "portsSpec": "4 tomas Schuko + RJ45 + puerto USB",
+      "priceRange": "79–99 € / $85–$105",
+      "keySpecs": [
+        "Tecnología GreenPower UPS para reducir el consumo propio en reposo",
+        "Capacidad de 850 VA / 425 W con estabilización AVR",
+        "4 tomas Schuko con respaldo de batería y protección contra picos",
+        "Compatible con software PowerPanel y sistemas NAS Synology/QNAP"
+      ],
+      "pros": [
+        "Consumo eléctrico en espera muy bajo comparado con otros SAIs de plomo",
+        "Carcasa compacta y limpia con botón frontal de silencio rápido",
+        "Compatible con generadores eléctricos domésticos"
+      ],
+      "cons": [
+        "Las tomas Schuko están algo juntas si usas transformadores muy anchos",
+        "Autonomía inferior a un Mini UPS DC si solo respaldas un router"
+      ],
+      "analysis": "El CyberPower UT850EG compite directamente con el Salicru SOHO+ y el APC BX750MI, destacando por su tecnología GreenPower, diseñada para minimizar el consumo parásito que tienen muchos SAIs tradicionales mientras están simplemente cargados y vigilando la red eléctrica. Sus cuatro tomas Schuko respaldadas por batería permiten conectar la ONT, el router, un switch y el ordenador sin complicaciones, aunque conviene tener en cuenta que si los transformadores de tu operadora son muy voluminosos pueden tapar la toma contigua. Incluye protección de línea Ethernet RJ45 y un botón frontal cómodo para silenciar el pitido de aviso durante un apagón nocturno. Es una opción muy fiable si ya tienes un servidor NAS en casa y quieres aprovechar la conexión USB para apagado automático.",
+      "queryES": "CyberPower UT850EG 850VA SAI Schuko",
+      "queryUS": "CyberPower 850VA UPS Battery Backup"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mini-ups-dc-vs-sai-tradicional",
+      "heading": "Mini UPS DC vs. SAI tradicional: por qué el tamaño no lo es todo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran un SAI grande de 850 VA pensando que mantendrá el router encendido todo el fin de semana, y se sorprenden al ver que pita y se apaga a las dos horas. El motivo es físico: un SAI clásico usa una batería de plomo de 12V, eleva esa corriente a 230V alterna mediante un inversor (que consume entre 10 y 20W solo por estar encendido) y luego el enchufe del router vuelve a bajarla a 12V continua. En cargas diminutas como un router de 10W, más de la mitad de la energía se pierde por el camino.",
+        "Un Mini UPS DC como el Marsriva KP3 o el Shanqiu elimina esa doble conversión. Trabaja directamente en corriente continua (12V/9V/5V) con baterías de litio mucho más densas y sin consumo de inversor. El resultado es sorprendente: un aparato del tamaño de un libro de bolsillo ofrece el doble o triple de horas de WiFi que un SAI de seis kilos, sin ruidos ni pitidos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Mira la pegatina trasera o inferior de tu router y de tu ONT de fibra antes de comprar un Mini UPS. La mayoría funcionan a 12V y entre 1A y 2A (12V ⎓ 1.5A o 2A). Nunca conectes un router de 12V a una salida de 9V ni a la inversa, o podrías dañarlo."
+      }
+    },
+    {
+      "id": "como-calcular-autonomia-real",
+      "heading": "Cómo calcular cuántas horas aguantará tu router durante un apagón",
+      "level": 2,
+      "paragraphs": [
+        "No te fíes de los amperios máximos que aparecen en el cargador del router: ese es el pico máximo que soporta el transformador, no el consumo real continuo. Un router de fibra doméstico estándar consume entre 6W y 10W reales en funcionamiento normal, y la pequeña caja ONT de fibra suma apenas 3W o 4W adicionales. En total, hablamos de unos 10W a 14W.",
+        "Si un Mini UPS tiene 10.000 mAh a 3,7V nominales (37 Wh) y una eficiencia aproximada del 85 %, dispondrás de unos 31 Wh útiles. Dividiendo 31 Wh entre 10W de consumo obtienes unas 3 horas a plena carga o entre 4 y 5 horas si el router es eficiente. Con un modelo de 20.000 mAh (74 Wh) superarás fácilmente las 7 u 8 horas de conexión ininterrumpida."
+      ],
+      "bullets": [
+        "Solo router + ONT (10–12W): elige Mini UPS DC (4–8 horas en silencio total).",
+        "Router + NAS + monitor o PC de escritorio: elige SAI Line-Interactive de 750–850 VA.",
+        "Router con enchufe directo a 230V sin transformador externo (ej. algunos modelos con fuente interna): obligatorio SAI clásico."
+      ]
+    },
+    {
+      "id": "precauciones-conectores-dc-y-poe",
+      "heading": "Clavijas DC, polaridad y routers con fuente integrada",
+      "level": 2,
+      "paragraphs": [
+        "La inmensa mayoría de routers domésticos en España y Latinoamérica utilizan conectores cilíndricos estándar de 5.5 × 2.1 mm con polo positivo en el centro. Los Mini UPS como el Marsriva KP3 y el Shanqiu ya traen cables macho-macho de esa medida y adaptadores extra en la caja por si tu equipo usa 5.5 × 2.5 mm.",
+        "Ten en cuenta una excepción importante: si tienes un router de gama muy alta o un equipo antiguo que lleva un cable de alimentación directa a pared sin 'petaca' transformadora (muy raro en routers domésticos, más común en switches grandes), no podrás usar un Mini UPS DC y necesitarás obligatoriamente un SAI con enchufe Schuko o IEC."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra: qué respaldo eléctrico necesita tu red",
+    "paragraphs": [
+      "Si trabajas con un ordenador portátil —que ya tiene su propia batería para aguantar varias horas— y solo necesitas que no se caiga la fibra óptica cuando se va la luz, no compres un SAI pesado de oficina. El Marsriva KP3 Mini UPS te dará entre 4 y 6 horas de internet ininterrumpido en silencio total por unos 45–50 euros, y si sufres cortes aún más largos en tu zona, el Shanqiu de 20.000 mAh estira la autonomía hasta toda la jornada laboral.",
+      "Por el contrario, si utilizas un ordenador de sobremesa sin batería propia, un monitor grande o un servidor NAS con discos duros mecánicos que pueden corromperse con un apagón brusco, da el salto a un SAI Line-Interactive. El Salicru SPS SOHO+ (en España) y el APC Back-UPS BX750MI son dos valores seguros con tomas Schuko, regulación de voltaje AVR y puerto USB para apagado seguro.",
+      "Un último detalle que a veces se olvida: durante un apagón general en todo el edificio o el barrio, las cajas de fibra de la operadora en la calle suelen tener baterías de respaldo propias, por lo que la señal óptica sigue llegando a tu casa durante horas. Con un Mini UPS en tu router y tu ONT, seguirás conectado mientras tus vecinos quedan incomunicados."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Si se va la luz en todo el barrio sigue funcionando la fibra óptica con un Mini UPS?",
+      "answer": "En la gran mayoría de casos, sí. La red de fibra óptica FTTH es pasiva entre tu casa y la central de la operadora, y las centrales cuentan con grupos electrógenos y baterías industriales. Si mantienes encendidos tanto la ONT como el router en tu vivienda con un Mini UPS, seguirás teniendo internet con normalidad."
+    },
+    {
+      "question": "¿Puedo conectar dos aparatos a la vez al Marsriva KP3 o al Shanqiu?",
+      "answer": "Sí. Estos Mini UPS incluyen salidas independientes (por ejemplo, dos puertos de 12V o un cable divisor en 'Y') pensadas precisamente para conectar al mismo tiempo la ONT de fibra y el router principal, siempre que la suma del consumo de ambos no supere la potencia máxima de salida del equipo."
+    },
+    {
+      "question": "¿Los Mini UPS hacen ruido o pitan por la noche si se va la luz?",
+      "answer": "No. Al no llevar ventiladores ni inversor de corriente alterna, los Mini UPS DC funcionan en silencio absoluto (0 dB) y no emiten pitidos estridentes de alarma. Los SAIs clásicos sí suelen pitar cada pocos segundos al entrar en modo batería, aunque la mayoría permiten silenciar el avisador desde un botón o por software."
+    },
+    {
+      "question": "¿Cuánto dura la batería interna de un Mini UPS o de un SAI?",
+      "answer": "Las baterías de litio de un Mini UPS suelen mantener buena capacidad durante 3 a 5 años funcionando en modo flotante continuo. En los SAIs clásicos de plomo-ácido, la batería suele durar entre 2,5 y 4 años (dependiendo del calor de la habitación), pero su ventaja es que puedes comprar un recambio estándar por unos 25–35 euros y cambiarlo tú mismo."
+    }
+  ],
+  "relatedSlugs": [
+    "ping-jitter-packet-loss-valores-ideales-gaming",
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "id": 200,
+  "slug": "shanqiu-mini-ups-12v-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "gaming-streaming-sai",
+  "title": "Shanqiu Mini UPS DC 12V/9V/5V: análisis para cortes de luz",
+  "metaDescription": "Revisamos el Mini UPS superventas de Amazon (versiones 10.000 y 20.000 mAh): salidas simultáneas DC + PoE, transición 0 ms y verificación de polaridad.",
+  "primaryKeyword": "shanqiu mini ups 12v opiniones",
+  "secondaryKeywords": [
+    "shanqiu mini ups 12v opiniones amazon",
+    "shanqiu mini ups 12v opiniones espana latinoamerica",
+    "shanqiu mini ups 12v",
+    "marsriva kp3 mini ups"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para shanqiu mini ups 12v opiniones con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Shanqiu Mini UPS 12V",
+    "Marsriva KP3 Mini UPS",
+    "APC Back-UPS BX750MI"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "DC 5V/9V/12V + PoE 15V/24V",
+    "coverageArea": "Router + ONT (10k / 20k mAh)",
+    "portsSpec": "Barril 5.5×2.1 mm + USB + RJ45 PoE",
+    "keyAlert": "Verifica amperaje máximo (18W/36W) y polaridad centro positivo antes de conectar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1652,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Shanqiu Mini UPS 12V es una solución práctica y económica para mantener encendidos la ONT y el router durante apagones sin reiniciar la sesión PPPoE, gracias a su conmutación en 0 ms en corriente continua. La versión de 20.000 mAh (36W) entrega entre 4 y 6 horas reales en fibra doméstica, siempre que verifiques la polaridad centro positivo y no excedas su potencia máxima.",
+  "comparisonTable": {
+    "caption": "Shanqiu Mini UPS 12V frente a sus principales alternativas en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Potencia máx.",
+      "Salidas",
+      "Transición",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Shanqiu Mini UPS 12V",
+        "10.000 / 20.000 mAh",
+        "18W / 36W",
+        "5V USB + 9V/12V DC + PoE 15/24V",
+        "0 ms",
+        "35–58 € / $38–$62"
+      ],
+      [
+        "Marsriva KP3 Mini UPS",
+        "10.000 mAh (37 Wh)",
+        "18W totales",
+        "1× USB 5V + 3× DC (5/9/12V)",
+        "0 ms",
+        "32–45 € / $35–$48"
+      ],
+      [
+        "Eaton 3S Mini UPS",
+        "~16 Wh (Li-ion)",
+        "36W (3A a 12V)",
+        "1× DC (9/12/15/19V)",
+        "0 ms",
+        "55–70 € / $60–$75"
+      ],
+      [
+        "APC Back-UPS BX750MI",
+        "84 Wh (Plomo-Ácido)",
+        "410W / 750 VA",
+        "4× Schuko / 6× NEMA",
+        "6–10 ms",
+        "85–110 € / $90–$120"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shanqiu Mini UPS 12V",
+      "badge": "🏆 Modelo Analizado",
+      "bestFor": "ONT + router de fibra o cámaras IP con varias salidas simultáneas",
+      "wifiStandard": "UPS DC-DC 100–240V AC",
+      "coverageArea": "2,5 h (10k mAh) a 5,5 h (20k mAh)",
+      "portsSpec": "DC 5V/9V/12V, USB-A 5V y PoE 15V/24V",
+      "priceRange": "35–58 € / $38–$62",
+      "keySpecs": [
+        "Celdas 18650 de 10.000 mAh (37 Wh) o 20.000 mAh (74 Wh)",
+        "Cable divisor en Y 5.5×2.1 mm y puntas adaptadoras incluidas",
+        "Conmutación instantánea de 0 ms sin inversión DC-AC",
+        "Indicadores LED de porcentaje de batería y selector PoE"
+      ],
+      "pros": [
+        "Alimenta ONT y router a la vez en completo silencio",
+        "Mucho más eficiente que un SAI AC convencional",
+        "Compatible con redes de 110V y 230V (España y Latinoamérica)"
+      ],
+      "cons": [
+        "El modelo de 10.000 mAh limita la salida total a 18W (1,5A)",
+        "Su PoE pasivo de 15V/24V no alimenta equipos 802.3af de 48V"
+      ],
+      "analysis": "Al revisar shanqiu mini ups 12v opiniones en Amazon conviene distinguir sus dos versiones: el formato básico de 10.000 mAh (18W máx.) y el chasis de 20.000 mAh (36W). En fibra doméstica con ONT y router separados a 12V, el consumo típico ronda 10–14W en reposo y sube a 18–22W con tráfico WiFi intenso. Por ello, si tu router trae fuente de 12V 2A o 2.5A, la variante de 20.000 mAh evita disparos por sobrecarga. Su arquitectura DC-DC alimenta las salidas de forma continua desde las celdas internas, logrando 0 ms de transición sin pitidos ni reinicios de sesión PPPoE.",
+      "queryES": "Shanqiu Mini UPS 12V 20000mAh router",
+      "queryUS": "Shanqiu Mini UPS 12V 20000mAh battery backup router"
+    },
+    {
+      "name": "Marsriva KP3 Mini UPS",
+      "badge": "⚡ Compacto y Ventilado",
+      "bestFor": "Routers de consumo moderado en entornos cálidos",
+      "wifiStandard": "UPS DC-DC pasivo 100–240V",
+      "coverageArea": "2 a 3,5 h reales (router + ONT)",
+      "portsSpec": "2× DC 12V/9V + 1× DC 5V + 1× USB-A",
+      "priceRange": "32–45 € / $35–$48",
+      "keySpecs": [
+        "Batería de 10.000 mAh (37 Wh) con gestión BMS",
+        "Anclaje trasero para fijar directamente en pared o cuadro",
+        "Potencia máxima compartida de 18W",
+        "Carcasa ABS con rejillas de refrigeración pasiva"
+      ],
+      "pros": [
+        "Excelente disipación térmica en habitaciones calurosas",
+        "Múltiples tomas DC independientes sin depender siempre de splitters",
+        "Muy estable frente a caídas de voltaje de 100V a 240V"
+      ],
+      "cons": [
+        "Sin versión de 36W ni puerto PoE en el modelo KP3",
+        "Corto para routers gaming o mini PC por encima de 18W"
+      ],
+      "analysis": "El Marsriva KP3 Mini UPS compite directamente con el Shanqiu pequeño y goza de gran reputación en Latinoamérica. Comparte la transición de 0 ms en corriente continua, pero destaca por una carcasa mejor ventilada y ranuras traseras para colgarlo junto al PAU. Su límite de 18W lo hace idóneo para una ONT ligera más un router estándar AC1200 o AX3000; si necesitas 12V 3A, deberás elegir el Shanqiu de 20.000 mAh o el Eaton.",
+      "queryES": "Marsriva KP3 Mini UPS router",
+      "queryUS": "Marsriva KP3 Mini UPS 10000mAh"
+    },
+    {
+      "name": "Eaton 3S Mini UPS",
+      "badge": "🛡️ Máxima Certificación",
+      "bestFor": "Quienes priorizan seguridad eléctrica y 36W de marca reconocida",
+      "wifiStandard": "Mini SAI DC 36W certificado",
+      "coverageArea": "1 a 2 h reales (16 Wh útiles)",
+      "portsSpec": "1× salida DC seleccionable (9/12/15/19V)",
+      "priceRange": "55–70 € / $60–$75",
+      "keySpecs": [
+        "Entrega hasta 36W continuos (3A reales a 12V)",
+        "Incluye 4 boquillas de barril intercambiables",
+        "Protección electrónica certificada CE/UL de Eaton",
+        "Selector frontal de voltaje con LED indicador"
+      ],
+      "pros": [
+        "Electrónica fiable de un fabricante industrial líder",
+        "Soporta routers exigentes de 12V 3A o mini PC de 19V",
+        "Bajo rizado eléctrico y protecciones térmicas estrictas"
+      ],
+      "cons": [
+        "Menor capacidad (16 Wh) que el Shanqiu de 20.000 mAh",
+        "Solo incluye un puerto de salida DC físico"
+      ],
+      "analysis": "Si prefieres no dejar baterías genéricas enchufadas sin supervisión dentro de un mueble, el Eaton 3S Mini ofrece un estándar de seguridad muy superior. Sus 16 Wh reales dan menos autonomía —entre 60 y 90 minutos en un router WiFi 6 potente—, pero sus 36W constantes y su selector de 9V a 19V permiten respaldar routers exigentes o hubs domóticos con total fiabilidad.",
+      "queryES": "Eaton 3S Mini UPS 36W",
+      "queryUS": "Eaton 3S Mini UPS 36W DC"
+    },
+    {
+      "name": "APC Back-UPS BX750MI",
+      "badge": "🔌 Opción Multi-Equipo AC",
+      "bestFor": "Respaldar router, switch PoE 48V, NAS y monitor juntos",
+      "wifiStandard": "SAI Line-Interactive 750 VA / 410 W",
+      "coverageArea": "35 a 90 min según carga conectada",
+      "portsSpec": "4× Schuko (EU) o 6× NEMA (US) + USB",
+      "priceRange": "85–110 € / $90–$120",
+      "keySpecs": [
+        "Regulador automático AVR contra subidas y bajadas de tensión",
+        "410W reales válidos para switches PoE+ y NAS",
+        "Batería de plomo-ácido estándar reemplazable",
+        "Puerto USB para apagado automático de servidores"
+      ],
+      "pros": [
+        "Compatible con cualquier fuente sin mirar polaridad ni clavijas",
+        "Protege frente a sobretensiones y subtensiones severas",
+        "Respalda switches PoE de 48V y servidores domésticos"
+      ],
+      "cons": [
+        "Menos eficiente si solo conectas un router de 10W",
+        "Voluminoso, pesado y con pitidos al entrar en batería"
+      ],
+      "analysis": "El APC Back-UPS BX750MI es la alternativa lógica cuando tu red incluye un switch PoE de 48V o un NAS que no funcionan a 12V DC. Sus tomas convencionales y regulación AVR eliminan cualquier preocupación por conectores de barril, aunque el consumo interno del inversor reduce la eficiencia frente a un Mini UPS DC si solo deseas alimentar el router.",
+      "queryES": "APC Back-UPS BX750MI 750VA Schuko",
+      "queryUS": "APC Back-UPS BX750MI 750VA"
+    }
+  ],
+  "sections": [
+    {
+      "id": "salidas-simultaneas-polaridad-y-versiones-shanqiu",
+      "heading": "Salidas DC, PoE pasivo y verificación obligatoria de polaridad",
+      "level": 2,
+      "paragraphs": [
+        "El Shanqiu Mini UPS 12V integra salidas simultáneas de 5V (USB-A), 9V y 12V en corriente continua junto a un puerto RJ45 PoE pasivo seleccionable entre 15V y 24V. La diferencia crítica entre sus dos modelos está en la entrega máxima: 18W (1,5A a 12V) en la versión de 10.000 mAh frente a 36W (3A a 12V) en la de 20.000 mAh.",
+        "Antes de enchufar el cable divisor en Y incluido, revisa la etiqueta del transformador de tu router y ONT. Casi todos usan barril 5.5×2.1 mm o 5.5×2.5 mm con polaridad centro positivo (el símbolo muestra el signo más conectado al pin interior). Invertir la polaridad o enviar 24V PoE pasivo a un puerto estándar dañará el equipo conectado."
+      ],
+      "bullets": [
+        "Multiplica voltios por amperios de tus fuentes (12V × 1,5A = 18W) para elegir versión sin quedarte corto.",
+        "No conectes puntos de acceso 802.3af/at (48V) al puerto PoE pasivo de 15V/24V.",
+        "Usa el adaptador de 5.5×2.5 mm incluido si la clavija baila en el conector del router."
+      ],
+      "callout": {
+        "label": "Precaución con el voltaje PoE",
+        "text": "Comprueba la posición del interruptor lateral (15V / 24V) antes de enchufar ningún cable Ethernet al puerto PoE del Shanqiu."
+      }
+    },
+    {
+      "id": "autonomia-real-y-transicion-0-ms",
+      "heading": "Autonomía real en apagones y ventaja de la transición en 0 ms",
+      "level": 2,
+      "paragraphs": [
+        "Los 10.000 mAh y 20.000 mAh anunciados corresponden al voltaje interno del litio (3,7V), es decir, 37 Wh y 74 Wh nominales. Tras las pérdidas del convertidor elevador a 12V (eficiencia del 82–86%), quedan unos 31 Wh útiles en el modelo pequeño y unos 62 Wh en el grande.",
+        "Con una ONT doméstica (4–5W) y un router WiFi 6 medio (7–9W), el gasto real ronda los 12W: unas 2,5 horas en la versión de 10.000 mAh y cerca de 5 horas en la de 20.000 mAh. Al entregar corriente desde el bus DC de forma continua, el salto durante un apagón tarda 0 ms y no corta ni videollamadas ni partidas online."
+      ]
+    },
+    {
+      "id": "cuanto-dura-y-cuando-elegir-otro-sai",
+      "heading": "Limitaciones térmicas y cuándo conviene otro modelo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las opiniones destacan su fiabilidad frente a microcortes, mantener celdas 18650 al 100% dentro de armarios cerrados por encima de 32 °C reduce su vida útil a unos 24–30 meses. Colócalo siempre en una balda ventilada.",
+        "Si tu router supera los 36W o necesitas respaldar un switch PoE de 48V o un NAS, descarta los Mini UPS DC y pasa a un SAI AC como el APC Back-UPS BX750MI. Si solo buscas proteger un router de marca exigente con máximas certificaciones europeas, el Eaton 3S Mini es mejor compra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu Mini UPS 12V sin equivocarte de versión",
+    "paragraphs": [
+      "Antes de comprar, suma el consumo nominal de los adaptadores de tu ONT y tu router. Si el total no pasa de 15W, tanto el Shanqiu de 10.000 mAh como el Marsriva KP3 trabajan cómodos; entre 16W y 30W es obligatorio optar por el Shanqiu de 20.000 mAh (36W) para evitar apagones bajo carga WiFi alta.",
+      "El Shanqiu admite entrada universal 100–240V a 50/60 Hz, funcionando sin adaptadores de voltaje tanto en España (230V) como en Latinoamérica (110V/220V). Solo asegúrate de seleccionar el tipo de enchufe correcto (EU o US) en la ficha de Amazon.",
+      "Por último, recuerda que un Mini UPS DC está pensado para cortes limpios y microcortes breves. En zonas con tormentas o bajadas severas de tensión, conéctalo a una regleta con protección contra sobretensiones (SPD) para proteger su fuente interna."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Shanqiu Mini UPS sirve para routers de 12V 2A o 12V 2.5A?",
+      "answer": "Sí, eligiendo la versión de 20.000 mAh (36W, hasta 3A a 12V). El modelo de 10.000 mAh tiene un tope de 18W (1,5A a 12V) y puede apagarse si el router alcanza picos elevados de consumo."
+    },
+    {
+      "question": "¿Se desconecta el WiFi o se reinicia el router cuando se va la luz?",
+      "answer": "No. Al operar directamente en corriente continua de 12V o 9V sin inversor AC, la transición dura 0 milisegundos. Ni la ONT ni el router perciben el corte y mantienen tu conexión activa si la central de fibra sigue alimentada."
+    },
+    {
+      "question": "¿Es seguro dejar el Shanqiu Mini UPS enchufado las 24 horas?",
+      "answer": "Sí, incorpora circuito BMS contra sobrecarga y sobredescarga para uso continuo. Conviene ubicarlo en un espacio ventilado lejos de radiadores o armarios metálicos cerrados para alargar la vida de las celdas de litio."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

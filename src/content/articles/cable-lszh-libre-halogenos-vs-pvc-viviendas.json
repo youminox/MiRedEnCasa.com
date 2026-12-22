@@ -1,0 +1,155 @@
+{
+  "id": 311,
+  "slug": "cable-lszh-libre-halogenos-vs-pvc-viviendas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "Cable LSZH (libre de halógenos) vs PVC en instalaciones domésticas",
+  "metaDescription": "Seguridad contra incendios y normativa CPR europea (Dca/Eca) para elegir una bobina de cable de red segura al pasar por falsos techos y paredes.",
+  "primaryKeyword": "cable ethernet lszh vs pvc viviendas",
+  "secondaryKeywords": [
+    "cable ethernet lszh vs pvc viviendas amazon",
+    "cable ethernet lszh vs pvc viviendas espana latinoamerica",
+    "cable matters bobina cat 6a",
+    "kabeldirekt bobina cat 7"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver cable ethernet lszh vs pvc viviendas paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Cable Matters Bobina Cat 6A",
+    "KabelDirekt Bobina Cat 7"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Cat 6 / Cat 6A / Cat 7 LSZH",
+    "coverageArea": "Empotrado, falsos techos y patinillos",
+    "portsSpec": "Normativa CPR (B2ca, Cca, Dca, Eca)",
+    "keyAlert": "El PVC barato libera gases ácidos tóxicos si llega a arder."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1222,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al elegir un cable ethernet lszh vs pvc viviendas, la diferencia clave está en la cubierta externa ante el fuego, no en la velocidad de red. El PVC estándar es flexible y barato, pero al quemarse genera humo negro denso y cloruro de hidrógeno corrosivo; el LSZH (Low Smoke Zero Halogen) casi no emite humo ni gases tóxicos. Para tiradas empotradas o por falsos techos es imprescindible usar cubierta LSZH con marcado CPR Dca o superior.",
+  "sections": [
+    {
+      "id": "diferencia-real-entre-cubierta-lszh-y-pvc",
+      "heading": "Qué cambia realmente entre cubierta LSZH y PVC en un cable Ethernet",
+      "level": 2,
+      "paragraphs": [
+        "Cuando cableas una vivienda con tomas de pared RJ45, la categoría (Cat 6 o Cat 6A) y el conductor de cobre puro determinan los gigabits por segundo que soporta el enlace. Sin embargo, el material de la chaqueta exterior define qué sucede en tu casa si un cortocircuito eléctrico alcanza el tubo corrugado o el falso techo.",
+        "El PVC (policloruro de vinilo) es el plástico tradicional de los latiguillos cortos de 1 o 2 metros que conectan el router con la consola. Contiene cloro en su composición química: si prende, desprende humo espeso que impide ver las salidas y gases halogenados ácidos capaces de dañar los pulmones y corroer las placas electrónicas cercanas. Por el contrario, el compuesto LSZH (Low Smoke Zero Halogen, también llamado LSOH o libre de halógenos) utiliza poliolefinas libres de cloro, bromo o flúor que reducen drásticamente la opacidad del humo y eliminan los vapores tóxicos ácidos."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre cubiertas de cable de red PVC, LSZH y equivalentes CMR/CMP",
+        "headers": [
+          "Propiedad",
+          "Cubierta PVC estándar",
+          "Cubierta LSZH (Libre de halógenos)",
+          "Plenum / Riser (CMP/CMR América)"
+        ],
+        "rows": [
+          [
+            "Emisión de humo al arder",
+            "Muy alta (humo negro denso)",
+            "Mínima (baja opacidad)",
+            "Muy baja en CMP / media en CMR"
+          ],
+          [
+            "Gases tóxicos y corrosivos",
+            "Sí (ácido clorhídrico / halógenos)",
+            "No (cero halógenos)",
+            "Bajos en CMP fluoropolímero"
+          ],
+          [
+            "Flexibilidad y radio de curvatura",
+            "Muy flexible y blando",
+            "Algo más rígido (requiere cuidado en curvas)",
+            "Rígido (diseñado para canalización)"
+          ],
+          [
+            "Uso recomendado en casa",
+            "Solo latiguillos visibles cortos",
+            "Empotrado, tubos, falsos techos y PAU",
+            "Conductos verticales y techos en EE. UU./Latam"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "normativa-cpr-europea-dca-eca-cca-en-espana",
+      "heading": "Normativa CPR europea (Eca, Dca, Cca): qué exige en España",
+      "level": 2,
+      "paragraphs": [
+        "En España y el resto de la Unión Europea, el Reglamento de Productos de Construcción (CPR) obliga a clasificar los cables permanentes instalados en edificios según su reacción al fuego. No basta con que un anuncio en Amazon diga «alta calidad»: en la funda o ficha técnica debe figurar la euroclase exacta.",
+        "La clase básica Eca suele corresponder a cubiertas de PVC o LSZH muy finas que solo pasan un ensayo elemental de propagación vertical de llama; son válidas para cables sueltos en estancias, pero insuficientes en obras y reformas serias. Para canalizaciones interiores en viviendas, patinillos comunitarios o falsos techos, la recomendación técnica mínima es clase Dca-s2,d2,a2 (LSZH), y en locales de pública concurrencia o garajes sube a Cca o B2ca-s1a,d1,a1."
+      ],
+      "bullets": [
+        "s1 / s2 / s3 (Smoke): mide la opacidad y cantidad de humo; s1 es el mejor nivel.",
+        "d0 / d1 / d2 (Droplets): indica si caen gotas inflamadas que propagan el fuego; d0 significa cero goteo.",
+        "a1 / a2 / a3 (Acidity): evalúa la acidez y conductividad del humo; los cables LSZH alcanzan a1 o a2."
+      ],
+      "callout": {
+        "label": "Equivalencia en Latinoamérica",
+        "text": "En países como México, Colombia, Chile o Argentina es habitual ver bobinas con certificación americana UL en lugar de CPR europeo. En ese caso, busca marcado CMR (Riser) para bajantes entre pisos o CMP (Plenum) para falsos techos donde circula aire, evitando el simple CM/PVC para tiradas ocultas."
+      }
+    },
+    {
+      "id": "donde-es-obligatorio-lszh-y-donde-basta-pvc",
+      "heading": "Dónde necesitas cable LSZH sí o sí y dónde vale PVC",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios dudan sobre si deben tirar a la basura sus latiguillos de PVC de 1 metro del escritorio. No hace falta: el riesgo real aparece cuando escondes decenas de metros de cable detrás de placas de pladur, junto a cables eléctricos de 230 V o atravesando habitaciones cerradas.",
+        "Si vas a pasar cable por el tubo corrugado del salón al despacho, por un falso techo de escayola o por el cuadro de telecomunicaciones (PAU), compra siempre una bobina rígida (solid core) 100 % cobre con cubierta LSZH. En cambio, para unir el router con el televisor a la vista o conectar un portátil de forma temporal en una mesa, un latiguillo multifilar (stranded) con cubierta de PVC ofrece mayor flexibilidad y soporta mejor los dobleces diarios."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-comprar-bobinas-de-red",
+      "heading": "Errores frecuentes al comprar bobinas Ethernet LSZH en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar bobinas de 50 o 100 metros aparecen ofertas llamativas que mezclan términos técnicos para confundir. El fallo más grave no está en el plástico exterior, sino en comprar aluminio bañado en cobre (CCA) disfrazado de cable profesional; el CCA se rompe al pasarlo por la guía pasacables y se recalienta si algún día usas alimentación PoE para cámaras o puntos de acceso.",
+        "Asegúrate de elegir modelos contrastados de cobre desnudo 23 AWG o 24 AWG con especificación clara de cubierta, como la bobina Cable Matters Bobina Cat 6A (con versiones certificadas para instalación en pared y cobre puro) o la KabelDirekt Bobina Cat 7 (que suele fabricarse con cubierta LSZH libre de halógenos para tiradas de largo alcance en viviendas). Ten en cuenta también que la cubierta LSZH es ligeramente más rígida y menos resbaladiza que el PVC: usa gel lubricante para guías si el tubo corrugado tiene varias curvas de 90 grados."
+      ]
+    },
+    {
+      "id": "como-identificar-si-un-cable-es-lszh-o-pvc",
+      "heading": "Cómo comprobar en segundos si tu cable es realmente LSZH",
+      "level": 2,
+      "paragraphs": [
+        "Antes de meter la guía por el tubo de tu casa, revisa la serigrafía impresa cada metro a lo largo de la funda del cable. Los fabricantes serios graban toda la especificación física sobre la cubierta."
+      ],
+      "bullets": [
+        "Busca las siglas «LSZH», «LSOH», «FRNC» o «HFFR» impresas directamente en la chaqueta exterior.",
+        "Comprueba la clase CPR en bobinas europeas: verás códigos como «Dca-s2,d2,a2» o «Cca-s1a,d1,a1».",
+        "Si solo aparece «CM», «UL Type CM» o «PVC», es cubierta estándar de policloruro de vinilo.",
+        "Verifica junto a la cubierta el calibre y material: debe indicar «23AWG SOLID BARE COPPER» (cobre sólido) y nunca «CCA»."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un cable Ethernet LSZH da más velocidad o menos latencia que uno de PVC?",
+      "answer": "No. La cubierta exterior LSZH o PVC no influye en los Mbps ni en el ping de tu red. La velocidad depende de la categoría del cable (Cat 6 o Cat 6A), la calidad del trenzado de los pares internos, el blindaje si pasa junto a líneas eléctricas y que los hilos sean 100 % cobre sólido en lugar de aluminio CCA."
+    },
+    {
+      "question": "¿Por qué el cable LSZH es algo más difícil de pasar por tubos corrugados?",
+      "answer": "Los plásticos libres de halógenos contienen cargas minerales ignífugas (como hidróxido de aluminio o magnesio) en lugar de plastificantes clorados. Eso hace que la funda sea un poco más rígida y genere algo más de fricción contra el tubo corrugado, por lo que conviene tirar con una guía de nailon o acero y gel pasacables."
+    },
+    {
+      "question": "¿Puedo mezclar latiguillos de PVC con una instalación empotrada LSZH?",
+      "answer": "Sí, sin ningún problema técnico ni normativo. Lo habitual es instalar cable rígido LSZH dentro de las paredes hasta las rosetas RJ45 de superficie o empotradas, y después usar latiguillos cortos y flexibles de PVC o LSZH entre la roseta de la pared y el router, el televisor o el ordenador."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

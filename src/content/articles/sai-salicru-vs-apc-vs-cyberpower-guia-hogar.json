@@ -1,0 +1,256 @@
+{
+  "id": 136,
+  "slug": "sai-salicru-vs-apc-vs-cyberpower-guia-hogar",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "gaming-streaming-sai",
+  "title": "Salicru vs APC vs CyberPower: qué marca de SAI elegir en casa",
+  "metaDescription": "Comparamos las 3 marcas líderes de SAI en Amazon España y Latinoamérica: recambios de batería, ruido, software para NAS y servicio postventa.",
+  "primaryKeyword": "salicru vs apc vs cyberpower sai",
+  "secondaryKeywords": [
+    "salicru vs apc vs cyberpower sai amazon",
+    "salicru vs apc vs cyberpower sai espana latinoamerica",
+    "salicru sps soho+",
+    "apc back-ups bx750mi"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) en español para salicru vs apc vs cyberpower sai con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Salicru SPS SOHO+",
+    "APC Back-UPS BX750MI",
+    "CyberPower BR700ELCD",
+    "Eaton Ellipse ECO"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "SAI Line-Interactive AVR / Offline",
+    "coverageArea": "Router, NAS, PC gaming y oficina",
+    "portsSpec": "Schuko / IEC / NEMA + USB HID",
+    "keyAlert": "Comprueba siempre si tu NAS o fuente PFC activo exige onda senoidal pura o tolera onda simulada."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1499,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En España, Salicru ofrece la mejor relación vatios-precio en formato Schuko con asistencia local; en Latinoamérica y entornos exigentes, APC lidera por disponibilidad de recambios y compatibilidad casi universal; y CyberPower gana si quieres pantalla LCD, ocho tomas protegidas y USB HID directo para NAS Synology o QNAP. Para dormitorios donde el silencio manda, Eaton Ellipse ECO es la alternativa más silenciosa.",
+  "comparisonTable": {
+    "caption": "Comparativa de modelos domésticos de Salicru, APC, CyberPower y Eaton",
+    "headers": [
+      "Modelo",
+      "Potencia real",
+      "Topología y AVR",
+      "Tomas y USB NAS",
+      "Punto fuerte clave"
+    ],
+    "rows": [
+      [
+        "Salicru SPS SOHO+",
+        "850 VA / 480 W",
+        "Line-Interactive AVR",
+        "Schuko + USB carga/datos",
+        "Más vatios por euro en España"
+      ],
+      [
+        "APC Back-UPS BX750MI",
+        "750 VA / 410 W",
+        "Line-Interactive AVR",
+        "4 Schuko (o IEC) + USB + RJ45",
+        "Recambios y soporte universal"
+      ],
+      [
+        "CyberPower BR700ELCD",
+        "700 VA / 420 W",
+        "Line-Interactive AVR",
+        "8 Schuko (4 bat.) + LCD + USB",
+        "Pantalla LCD y gestión NAS"
+      ],
+      [
+        "Eaton Ellipse ECO",
+        "650 VA / 400 W",
+        "Offline / Eco-Control",
+        "4 Schuko + USB HID + RJ45",
+        "Silencio total en reposo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Salicru SPS SOHO+",
+      "badge": "🇪🇸 Mejor precio-vatios en España",
+      "bestFor": "Router, NAS y PC doméstico con tomas Schuko en España",
+      "wifiStandard": "Line-Interactive AVR (onda simulada)",
+      "coverageArea": "Equipos de hasta 480 W (850 VA)",
+      "portsSpec": "Tomas Schuko + USB HID + cargador USB frontal",
+      "priceRange": "85–115 € / Poco común en US",
+      "keySpecs": [
+        "Estabilizador automático AVR ante fluctuaciones",
+        "Dos puertos USB frontales para carga rápida",
+        "Arranque en frío sin tensión de red",
+        "USB trasero para apagado ordenado de PC/NAS"
+      ],
+      "pros": [
+        "Más vatios reales (480 W) que rivales del mismo precio",
+        "Tomas Schuko directas sin adaptadores IEC",
+        "Servicio técnico y garantía ágiles en España"
+      ],
+      "cons": [
+        "Escasa disponibilidad en Latinoamérica",
+        "Ligero zumbido AVR en habitaciones muy silenciosas"
+      ],
+      "analysis": "Salicru domina las ventas domésticas en Amazon España con su gama SPS SOHO+ porque entrega más potencia efectiva por euro. La versión de 850 VA alcanza 480 W reales con estabilizador AVR, corrigiendo subidas y bajadas de tensión sin gastar la batería interna AGM. Sus tomas Schuko permiten enchufar directamente los transformadores del router y la ONT, mientras el puerto USB trasero comunica con el PC o un NAS compatible para ejecutar un apagado seguro antes de agotar la carga.",
+      "queryES": "Salicru SPS SOHO+ 850 SAI",
+      "queryUS": "Salicru UPS 850VA"
+    },
+    {
+      "name": "APC Back-UPS BX750MI",
+      "badge": "🌎 Líder global y recambios",
+      "bestFor": "Hogares y NAS en España y Latinoamérica con soporte duradero",
+      "wifiStandard": "Line-Interactive AVR (onda escalonada)",
+      "coverageArea": "Equipos de hasta 410 W (750 VA)",
+      "portsSpec": "4× Schuko (GR) o IEC + protección RJ45 + USB",
+      "priceRange": "95–125 € / $105–$140 (versión NEMA)",
+      "keySpecs": [
+        "Regulación automática de voltaje (AVR)",
+        "Protección Ethernet Gigabit RJ45 integrada",
+        "Reconocimiento nativo en Synology y QNAP",
+        "Batería estándar 12V 7Ah/9Ah reemplazable"
+      ],
+      "pros": [
+        "Detección inmediata vía USB en casi cualquier NAS",
+        "Recambios de batería fáciles en España y América",
+        "Filtro de sobretensión para cable de red Gigabit"
+      ],
+      "cons": [
+        "Solo cuatro tomas en la variante Schuko",
+        "Pitidos de alarma activos por defecto"
+      ],
+      "analysis": "APC es la referencia internacional cuando buscas cero sorpresas con servidores NAS o equipos críticos. El Back-UPS BX750MI —con versiones Schuko en Europa y NEMA en América— combina 410 W con AVR y protección Gigabit Ethernet frente a tormentas eléctricas. Su gran baza aparece a los tres o cuatro años: encontrar baterías estándar 12V 7Ah/9Ah compatibles resulta inmediato en cualquier país, y Synology DSM o QNAP QTS detectan su puerto USB en segundos para proteger tus discos RAID.",
+      "queryES": "APC Back-UPS BX750MI-GR SAI",
+      "queryUS": "APC Back-UPS 750VA BX750"
+    },
+    {
+      "name": "CyberPower BR700ELCD",
+      "badge": "📊 Mejor pantalla LCD y NAS",
+      "bestFor": "Usuarios de NAS y switches que quieren ver carga y minutos",
+      "wifiStandard": "Line-Interactive AVR (GreenPower)",
+      "coverageArea": "Equipos de hasta 420 W (700 VA)",
+      "portsSpec": "8× Schuko (4 con batería) + LCD + USB HID",
+      "priceRange": "105–135 € / $110–$145 (serie CP/BR)",
+      "keySpecs": [
+        "Pantalla LCD con vatios, voltaje y autonomía",
+        "Modo GreenPower de bajo consumo en espera",
+        "8 tomas para separar equipos críticos y secundarios",
+        "USB HID plug-and-play sin drivers propietarios"
+      ],
+      "pros": [
+        "Pantalla LCD frontal clara y muy práctica",
+        "Ocho enchufes integrados en formato plano",
+        "Compatibilidad limpia con Linux, Proxmox y NAS"
+      ],
+      "cons": [
+        "Fuentes gaming PFC muy estrictas piden gama senoidal",
+        "Stock puntual más irregular en España que Salicru"
+      ],
+      "analysis": "CyberPower destaca en escritorios con varios periféricos gracias a su diseño plano de sobremesa y su panel LCD frontal, que muestra al instante los vatios consumidos y los minutos de batería restantes. El BR700ELCD reparte ocho tomas Schuko: cuatro respaldadas por batería para router, ONT, switch y NAS, y cuatro contra picos para monitor o impresora. Su puerto USB HID funciona sin complicaciones en Synology, Unraid y Linux, y su gama americana equivalente (NEMA) mantiene idéntica fiabilidad.",
+      "queryES": "CyberPower BR700ELCD SAI",
+      "queryUS": "CyberPower UPS 700VA LCD"
+    },
+    {
+      "name": "Eaton Ellipse ECO",
+      "badge": "🤫 Opción más silenciosa",
+      "bestFor": "Dormitorios y despachos donde molesta cualquier zumbido",
+      "wifiStandard": "Offline / Eco-Control (onda escalonada)",
+      "coverageArea": "Equipos de hasta 400 W (650 VA)",
+      "portsSpec": "4× Schuko + protección RJ45 + USB HID",
+      "priceRange": "100–130 € / $115–$150",
+      "keySpecs": [
+        "Topología Offline silenciosa en reposo",
+        "Chasis ultraplano horizontal o vertical",
+        "Función EcoControl para apagar periféricos",
+        "Disyuntor rearmable frontal"
+      ],
+      "pros": [
+        "Inaudible mientras hay suministro eléctrico estable",
+        "Tamaño delgado fácil de ocultar bajo un monitor",
+        "Buena calidad constructiva europea"
+      ],
+      "cons": [
+        "Sin regulación AVR continua ante redes muy inestables",
+        "Menor capacidad frente a Salicru al mismo precio"
+      ],
+      "analysis": "Muchos usuarios descubren tarde que un SAI Line-Interactive emite un leve zumbido constante de 50/60 Hz por su transformador AVR. Si colocas el router o el equipo en tu dormitorio y tu red eléctrica es estable, el Eaton Ellipse ECO 650 (u 800) resuelve esa molestia: al ser Offline permanece prácticamente en silencio total y solo conmuta a batería durante cortes o caídas bruscas, entregando 400 W suficientes para guardar archivos y mantener el NAS a salvo.",
+      "queryES": "Eaton Ellipse ECO 650 SAI",
+      "queryUS": "Eaton Ellipse ECO 650 UPS"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-clave-salicru-apc-cyberpower",
+      "heading": "Salicru vs APC vs CyberPower: servicio, ruido y mercado regional",
+      "level": 2,
+      "paragraphs": [
+        "La elección óptima cambia según tu país. En España, Salicru ofrece más vatios reales por euro, servicio técnico nacional rápido y tomas Schuko directas sin necesidad de regletas especiales.",
+        "En México, Colombia, Chile, Argentina y Estados Unidos, APC y CyberPower lideran con versiones NEMA de 110–127 V o 220 V y baterías de repuesto disponibles en cualquier ciudad. APC sobresale por robustez y soporte corporativo; CyberPower, por sus pantallas LCD y múltiples tomas."
+      ],
+      "bullets": [
+        "España: Salicru (potencia/precio) y Eaton (silencio en dormitorio).",
+        "Latinoamérica: APC y CyberPower con voltajes y enchufes locales correctos."
+      ]
+    },
+    {
+      "id": "baterias-recambio-avr-onda-simulada",
+      "heading": "Baterías de recambio, AVR y onda simulada vs fuentes PFC activo",
+      "level": 2,
+      "paragraphs": [
+        "Los modelos de esta gama usan baterías selladas AGM (12V 7Ah o 9Ah) con una vida útil de 3 a 5 años y un coste de recambio de 18 a 30 euros en cualquiera de las tres marcas.",
+        "Todos ellos generan onda senoidal simulada en batería, ideal para routers, ONT y NAS domésticos. Sin embargo, si proteges un PC gaming con fuente de 750–1000 W con PFC activo sensible, conviene elegir gamas de onda senoidal pura (como CyberPower PFC Sinewave o APC Smart-UPS) para evitar apagones al conmutar."
+      ],
+      "callout": {
+        "label": "Evita este error común",
+        "text": "Nunca conectes el SAI detrás de una regleta protectora ni enchufes impresoras láser al SAI: sus picos de consumo disparan la protección por sobrecarga."
+      }
+    },
+    {
+      "id": "compatibilidad-nas-synology-qnap-software",
+      "heading": "Integración USB con NAS Synology, QNAP y routers de fibra",
+      "level": 2,
+      "paragraphs": [
+        "Conectar un NAS sin cable USB al SAI solo retrasa el apagón unos minutos y sigue poniendo en riesgo tus volúmenes RAID. El enlace USB permite que el sistema operativo del NAS detecte el corte eléctrico y desmonte los discos de forma segura.",
+        "APC y CyberPower cuentan con la compatibilidad USB HID más probada en Synology DSM, QNAP QTS, TrueNAS y NUT, aunque modelos actuales de Salicru y Eaton también se integran sin complicaciones."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para elegir potencia, tomas y marca sin equivocarte",
+    "paragraphs": [
+      "No mires solo los VA e ignora la etiqueta comercial: fija tu presupuesto según los vatios reales (W). Un router más ONT gastan unos 20 W y un NAS doméstico unos 40 W, pero un PC gaming a plena carga puede superar los 450 W. Deja siempre al menos un 25 % de margen libre.",
+      "Verifica el tipo de enchufe antes de pagar. En España resulta mucho más práctico elegir tomas Schuko directas que salidas IEC C13 que obligan a comprar cables adaptadores para transformadores de pared. En América comprueba siempre que el modelo sea 110–120 V NEMA o 220 V según tu país.",
+      "Por último, define tu objetivo: un SAI de plomo-ácido aguanta un PC unos 5–10 minutos para guardar trabajo; si solo buscas mantener fibra y WiFi activos durante 4 horas de apagón, un Mini UPS DC específico para router es más silencioso y eficiente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto aguanta un router y un NAS en un SAI de 750 VA?",
+      "answer": "Con un consumo conjunto de unos 50 W (router de fibra, ONT y NAS de dos bahías), un SAI de 700–850 VA suele dar entre 35 y 55 minutos de autonomía. Si sumas un ordenador encendido, baja a unos 6–12 minutos."
+    },
+    {
+      "question": "¿Sirven Salicru, APC o CyberPower para PC gaming con PFC activo?",
+      "answer": "Los equipos de consumo moderado suelen funcionar bien si el SAI tiene margen de vatios. Aun así, fuentes modernas de 750 W o más con PFC activo exigente pueden apagarse durante el corte; para ellas es más seguro un SAI de onda senoidal pura."
+    },
+    {
+      "question": "¿Cada cuánto se cambia la batería de un SAI y cuánto cuesta?",
+      "answer": "Dura entre 3 y 5 años según la temperatura ambiente. El recambio estándar de 12V 7Ah o 9Ah cuesta entre 18 y 30 euros (o dólares equivalentes) y se sustituye fácilmente en diez minutos en las tres marcas."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

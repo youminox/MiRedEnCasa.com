@@ -1,0 +1,161 @@
+{
+  "id": 192,
+  "slug": "diferencia-mbps-y-mbs-velocidad-descarga",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "Mbps vs MB/s: por qué Steam descarga a 75 MB/s con fibra de 600 Mbps",
+  "metaDescription": "Regla simple de dividir entre 8 (bits vs bytes) con tabla de equivalencias reales para entender las velocidades de descarga de juegos y archivos.",
+  "primaryKeyword": "diferencia mbps y mbs velocidad descarga",
+  "secondaryKeywords": [
+    "diferencia mbps y mbs velocidad descarga amazon",
+    "diferencia mbps y mbs velocidad descarga espana latinoamerica",
+    "tp-link archer ax55",
+    "tp-link tl-sg108"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver diferencia mbps y mbs velocidad descarga paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer AX55",
+    "TP-Link TL-SG108"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "1 Byte = 8 bits (Conversión ×8 / ÷8)",
+    "coverageArea": "Fibra 100M / 600M / 1G / 2.5G",
+    "portsSpec": "Techo Ethernet GbE: ~118 MB/s reales",
+    "keyAlert": "La «b» minúscula (Mbps) es 8 veces menor que la «B» mayúscula (MB/s)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 958,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia mbps y mbs velocidad descarga está en la escala: Mbps (con «b» minúscula) mide megabits por segundo y MB/s (con «B» mayúscula) mide megabytes por segundo. Como 1 Byte equivale a 8 bits, divide tu fibra entre 8: una línea de 600 Mbps tiene un techo teórico exacto de 75 MB/s (unos 68–72 MB/s reales en Steam tras el margen del protocolo).",
+  "sections": [
+    {
+      "id": "bits-vs-bytes-regla-dividir-entre-8",
+      "heading": "Bits frente a Bytes: por qué operadoras y plataformas usan escalas distintas",
+      "level": 2,
+      "paragraphs": [
+        "Operadoras de fibra, fabricantes de routers como el TP-Link Archer AX55, switches Gigabit como el TP-Link TL-SG108 y medidores como Speedtest expresan el ancho de banda en megabits por segundo (Mbps o Gbps), porque las interfaces de red transmiten señales binarias bit a bit.",
+        "En cambio, Windows, macOS, navegadores web y tiendas de juegos digitales muestran la descarga en megabytes por segundo (MB/s) para que coincida con el tamaño en gigabytes (GB) del juego en disco. Como cada Byte agrupa exactamente 8 bits, divide tus Mbps contratados entre 8 para calcular el máximo teórico."
+      ],
+      "table": {
+        "caption": "Equivalencias reales entre velocidad contratada (Mbps) y descarga en disco (MB/s)",
+        "headers": [
+          "Fibra contratada (Mbps)",
+          "Máximo teórico (÷ 8)",
+          "Velocidad real típica (Steam / Web)",
+          "Tiempo aprox. para 100 GB"
+        ],
+        "rows": [
+          [
+            "100 Mbps",
+            "12,5 MB/s",
+            "11 – 11,8 MB/s",
+            "~2 h 20 min"
+          ],
+          [
+            "300 Mbps",
+            "37,5 MB/s",
+            "34 – 35,5 MB/s",
+            "~47 minutos"
+          ],
+          [
+            "600 Mbps",
+            "75,0 MB/s",
+            "68 – 71,5 MB/s",
+            "~24 minutos"
+          ],
+          [
+            "1.000 Mbps (1 Gbps)",
+            "125,0 MB/s",
+            "110 – 118 MB/s",
+            "~14 minutos"
+          ],
+          [
+            "2.500 Mbps (2.5 Gbps)",
+            "312,5 MB/s",
+            "275 – 295 MB/s (red 2.5G)",
+            "~5,5 minutos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sobrecarga-tcp-ip-y-mebibytes-en-steam",
+      "heading": "Por qué 1 Gbps marca 112 MB/s y el efecto de los MiB/s",
+      "level": 2,
+      "paragraphs": [
+        "Cada paquete de datos añade cabeceras Ethernet, IP y TCP de control que consumen entre un 5 % y un 7 % del caudal bruto. Por eso un puerto Gigabit de 1.000 Mbps (125 MB/s teóricos) entrega un máximo real de 112–118 MB/s útiles.",
+        "Además, muchos programas calculan en base binaria (MiB/s de 1.024) aunque muestren «MB/s» en pantalla, lo que introduce otra diferencia visual del 4,8 % respecto al sistema decimal. En Steam puedes activar Parámetros → Descargas → «Mostrar tasas de descarga en bits por segundo» para ver directamente los Mbps coincidiendo con tu test de velocidad."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Ver 600 Mbps en red y 70 MB/s de escritura en SSD al mismo tiempo en Steam es totalmente coherente: representan el mismo flujo visto en bits y en bytes."
+      }
+    },
+    {
+      "id": "cuellos-botella-cuando-descarga-baja-de-lo-esperado",
+      "heading": "Cuando bajas muy por debajo de tu fibra ÷ 8: los 4 culpables",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes fibra de 600 Mbps (75 MB/s teóricos) pero descargas juegos estancado a 11,5 MB/s o 25 MB/s, el problema ya no es matemático sino un cuello de botella físico dentro de tu red local o de tu propio ordenador.",
+        "Revisa estos cuatro puntos antes de reclamar a tu operadora de internet:"
+      ],
+      "bullets": [
+        "Cable o switch a 100 Mbps: descargar clavado a 11,5 MB/s indica un pin 4-5 o 7-8 dañado o un switch viejo 10/100 en lugar de un Gigabit como el TP-Link TL-SG108.",
+        "WiFi lento o 2.4 GHz: usa cable Cat 6 o un router WiFi 6 en 5 GHz como el TP-Link Archer AX55.",
+        "Descompresión en CPU/SSD: Steam descomprime bloques al vuelo; un disco HDD lento o SSD sin DRAM pausa la descarga.",
+        "Saturación del servidor CDN del juego o uso de VPN activa."
+      ]
+    },
+    {
+      "id": "que-red-necesitas-para-exprimir-fibra-1-gbps-y-25-gbps",
+      "heading": "Hardware recomendado para sostener 115 MB/s sin caídas",
+      "level": 2,
+      "paragraphs": [
+        "Descargar juegos de 120 GB de forma sostenida pone a prueba la disipación térmica y conmutación de tu red doméstica. Si repartes cable hacia varios PCs o consolas en el estudio, un switch metálico Gigabit de 8 puertos como el TP-Link TL-SG108 evita bloqueos internos y caídas de paquetes bajo tráfico simultáneo.",
+        "Si juegas por WiFi lejos del salón, un router WiFi 6 con canal de 160 MHz como el TP-Link Archer AX55 supera los 800 Mbps reales (cerca de 100 MB/s efectivos) en la misma planta, manteniendo la latencia controlada mientras otro miembro de la casa reproduce vídeo en 4K."
+      ]
+    },
+    {
+      "id": "como-comprobar-velocidad-real-en-windows-y-router",
+      "heading": "Cómo confirmar si tu PC enlaza a 100 Mbps, 1 Gbps o 2.5 Gbps",
+      "level": 2,
+      "paragraphs": [
+        "En Windows 10 y Windows 11 entra en Configuración → Red e Internet → Ethernet (o Propiedades de Wi-Fi) y revisa la línea «Velocidad del vínculo (recepción/transmisión)». Es la forma más rápida de verificar la negociación física entre tu tarjeta y el router.",
+        "Si marca 100/100 Mbps con fibra superior, cambia el latiguillo por un cable Cat 6 de cobre puro o revisa la roseta de pared. Debe indicar 1000/1000 Mbps (para líneas de 300M, 600M o 1G) o 2500/2500 Mbps en conexiones Multi-Gig con tarjetas y routers compatibles."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si alcanzas 115 MB/s constantes con fibra de 1 Gbps, estás en el límite físico del cable Gigabit; para superar esa barrera necesitas tarifa, router y tarjeta 2.5GbE."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Si tengo 1.000 Mbps (1 Gbps), ¿por qué descargo a 112 MB/s?",
+      "answer": "Es el rendimiento máximo real de Gigabit Ethernet. 1.000 Mbps divididos entre 8 son 125 MB/s brutos, pero las cabeceras TCP/IP consumen alrededor de un 6–8 %, dejando un techo útil de 112–118 MB/s."
+    },
+    {
+      "question": "¿Por qué en Steam la descarga cae a 0 MB/s mientras el disco trabaja?",
+      "answer": "Steam descarga archivos comprimidos que tu procesador descomprime en tiempo real. Si el parche exige mucha CPU o tu unidad SSD/HDD se satura escribiendo, la descarga se pausa brevemente hasta vaciar la cola."
+    },
+    {
+      "question": "¿Cómo pongo Steam en Mbps en vez de MB/s?",
+      "answer": "Entra en Steam → Parámetros → Descargas y activa la opción «Mostrar tasas de descarga en bits por segundo». Verás cifras de 550–600 Mbps o 900+ Mbps directas para comparar con tu test de velocidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

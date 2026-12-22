@@ -1,0 +1,155 @@
+{
+  "id": 42,
+  "slug": "que-es-switch-ethernet-diferencia-router-hub",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "switches-red-local",
+  "title": "Qué es un Switch de red Ethernet y cómo se diferencia de un Router",
+  "metaDescription": "Explicación directa de para qué sirve un switch en casa, cómo multiplica las tomas cableadas sin perder velocidad y por qué nunca sustituye al router.",
+  "primaryKeyword": "que es switch ethernet diferencia router",
+  "secondaryKeywords": [
+    "que es switch ethernet diferencia router amazon",
+    "que es switch ethernet diferencia router espana latinoamerica",
+    "tp-link tl-sg108",
+    "netgear gs308"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver que es switch ethernet diferencia router paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG108",
+    "Netgear GS308"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Capa 2 OSI (Switching Gigabit 1G / 2.5G)",
+    "coverageArea": "Multiplicador de puertos RJ45 en red local",
+    "portsSpec": "Conmutación Full-Duplex sin pérdida de velocidad",
+    "keyAlert": "Un switch nunca asigna IPs ni enruta hacia internet; va siempre detrás del router."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1200,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un switch Ethernet es un distribuidor inteligente de red local que convierte un único cable Ethernet en 5, 8 o más tomas cableadas funcionando a máxima velocidad simultáneamente (1 Gbps o 2,5 Gbps), leyendo la dirección física (MAC) de cada dispositivo para enviar los datos solo al puerto correcto. A diferencia de un router —que gestiona las direcciones IP, el firewall y la salida a internet—, el switch no puede conectar tu casa a la fibra óptica por sí solo y siempre debe ir conectado detrás del router.",
+  "sections": [
+    {
+      "id": "como-funciona-switch-en-casa",
+      "heading": "Para qué sirve un switch Ethernet y cómo trabaja por dentro",
+      "level": 2,
+      "paragraphs": [
+        "Los routers domésticos que entregan las operadoras suelen incluir únicamente cuatro puertos Ethernet traseros. En cuanto conectas un televisor, una consola, un ordenador de sobremesa y un nodo WiFi o NAS, te quedas sin bocas libres. Un switch doméstico como el TP-Link TL-SG108 o el Netgear GS308 resuelve este límite al instante: conectas un cable desde el router a cualquiera de sus puertos y dispones de siete tomas adicionales para tus equipos.",
+        "Por dentro, un switch opera en Capa 2 del modelo OSI. Cada vez que un dispositivo envía información, el switch anota en una tabla interna su dirección MAC y el puerto físico donde está enchufado. De este modo, si transfieres archivos grandes entre tu ordenador y un NAS conectados al mismo switch, el tráfico viaja directo entre esos dos puertos a 1.000 Mbps Full-Duplex sin molestar al router ni ralentizar el resto de tomas."
+      ]
+    },
+    {
+      "id": "comparativa-hub-switch-router",
+      "heading": "Diferencia exacta entre Hub, Switch y Router",
+      "level": 2,
+      "paragraphs": [
+        "A menudo se confunden estos tres dispositivos porque todos tienen puertos RJ45 parecidos y luces verdes parpadeando, pero cumplen funciones completamente distintas dentro de la arquitectura de red. Mientras el hub (ya obsoleto) repetía a ciegas todo lo que entraba provocando colisiones, el switch dirige paquetes en la red local y el router actúa como puerta de enlace hacia el exterior."
+      ],
+      "table": {
+        "caption": "Comparación técnica y funcional entre Hub, Switch Ethernet y Router doméstico",
+        "headers": [
+          "Característica",
+          "Hub (Obsoleto)",
+          "Switch Ethernet",
+          "Router doméstico"
+        ],
+        "rows": [
+          [
+            "Capa de red (OSI)",
+            "Capa 1 (Física / eléctrica)",
+            "Capa 2 (Enlace / MAC)",
+            "Capa 3 (Red / IP y NAT)"
+          ],
+          [
+            "Gestión del ancho de banda",
+            "Compartido y Half-Duplex (lento)",
+            "Dedicado y Full-Duplex por puerto",
+            "Enruta LAN-WAN + gestiona WiFi"
+          ],
+          [
+            "Asignación de IPs (DHCP)",
+            "No",
+            "No",
+            "Sí (asigna IP a cada equipo)"
+          ],
+          [
+            "Conexión directa a la ONT de fibra",
+            "No funciona",
+            "No funciona (solo da IP pública a 1 equipo)",
+            "Sí (marca PPPoE/DHCP de operadora)"
+          ],
+          [
+            "Ejemplo real en Amazon",
+            "Descatalogado (solo cables pasivos)",
+            "TP-Link TL-SG108 / Netgear GS308",
+            "ASUS RT-AX86U Pro / Router ISP"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-no-sustituye-al-router",
+      "heading": "Por qué un switch nunca puede sustituir al router de la fibra",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al montar un armario de telecomunicaciones (PAU) es conectar el cable que sale de la ONT de fibra óptica directamente a un switch de 8 puertos pensando que así repartirá internet a las tomas de toda la casa. En la práctica, tu operadora entrega una única dirección IP pública por línea: el primer equipo que la pida tendrá internet y todos los demás quedarán desconectados y expuestos sin cortafuegos.",
+        "El router es obligatorio porque crea tu red privada doméstica (normalmente 192.168.1.x), ejecuta el servidor DHCP para repartir direcciones locales a decenas de dispositivos y aplica traducción de direcciones (NAT) junto al firewall para que todos compartan esa única conexión de fibra de forma segura. El orden correcto siempre es: ONT de fibra → Puerto WAN del Router → Puerto LAN del Router → Switch Ethernet."
+      ],
+      "callout": {
+        "label": "Ojo con los ladrones Ethernet pasivos",
+        "text": "Evita los pequeños adaptadores en 'Y' o duplicadores RJ45 pasivos sin corriente eléctrica: dividen los 8 hilos de un cable en dos enlaces de 4 hilos limitados a 100 Mbps y no sirven para compartir una conexión simultánea real. Usa siempre un switch activo."
+      }
+    },
+    {
+      "id": "como-conectar-topologia-cascada",
+      "heading": "Cómo conectar un switch en casa o en cascada sin errores",
+      "level": 2,
+      "paragraphs": [
+        "En un switch no gestionable moderno como el TP-Link TL-SG108 todos los puertos son equivalentes gracias a la función Auto-MDI/MDIX: da exactamente igual en qué puerto conectes el cable que viene del router (aunque por orden visual muchos usuarios reservan el puerto 1 o el puerto 8 para esa entrada).",
+        "También puedes conectar switches en cascada cuando las paredes solo tienen un tubo hasta el despacho y otro hasta el salón: del router sale un cable al switch del PAU, y de este parte otro cable hacia un segundo switch detrás del televisor. La única precaución técnica es no formar nunca un anillo cerrado conectando dos cables entre los mismos dos switches (o del switch de vuelta al router), ya que un bucle satura toda la red en cuestión de segundos."
+      ],
+      "bullets": [
+        "Usa cables Ethernet Cat 5e o Cat 6 certificados con los 8 hilos íntegros para negociar enlace a 1 Gbps.",
+        "Si un LED del switch se enciende en color ámbar en lugar de verde (o parpadea lento según el fabricante), revisa el cable: probablemente está enlazando a 100 Mbps.",
+        "Coloca un switch metálico sin ventilador si va en el salón o estudio para mantener 0 dB de ruido."
+      ]
+    },
+    {
+      "id": "pierde-velocidad-pasar-por-switch",
+      "heading": "Cuánto pierde la velocidad o el ping al pasar por un switch Gigabit",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que añadir un switch intermedio reduce la velocidad de la fibra o empeora la latencia en videojuegos competitivos. En la realidad, un switch Gigabit moderno con arquitectura de conmutación no bloqueante (16 Gbps de backplane en un modelo de 8 puertos como el Netgear GS308) procesa cada trama por hardware en apenas 2 a 5 microsegundos (0,005 milisegundos), una cifra totalmente imperceptible frente a los 10–30 ms habituales de la fibra.",
+        "El único límite físico es el cable troncal que une el switch con el router. Si conectas cinco equipos a un switch Gigabit y todos descargan a la vez desde internet, compartirán los 1.000 Mbps de ese único cable troncal hacia el router; para uso doméstico de 300 Mbps a 1 Gbps sigue rindiendo al 100% de la línea."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito configurar algo al enchufar un switch Ethernet en casa?",
+      "answer": "Si compras un switch no gestionable (Plug & Play) como el TP-Link TL-SG108 o el Netgear GS308, no hay que configurar absolutamente nada. Lo enchufas a la corriente, conectas un cable desde cualquier puerto LAN de tu router hasta el switch y en dos segundos todos los demás puertos entregan internet a máxima velocidad."
+    },
+    {
+      "question": "¿Puedo conectar un router secundario o nodo Mesh detrás de un switch?",
+      "answer": "Sí, es una de las mejores formas de llevar red cableada a toda la casa. Si conectas los nodos de tu sistema WiFi Mesh (en modo punto de acceso o backhaul Ethernet) a través de un switch Gigabit estándar, se comunicarán entre sí a 1 Gbps con latencia mínima y cobertura WiFi uniforme."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el TP-Link TL-SG108 y un switch PoE?",
+      "answer": "Un switch estándar como el TL-SG108 transmite únicamente datos de red por el cable Ethernet. Un switch PoE (Power over Ethernet) inyecta además corriente eléctrica continua (~48 V) por los mismos pares del cable para encender cámaras IP de vigilancia o puntos de acceso WiFi sin necesitar un enchufe cercano."
+    }
+  ],
+  "relatedSlugs": [
+    "velocidad-cable-ethernet-limitada-100-mbps-solucion",
+    "mejores-switches-ethernet-gigabit-casa",
+    "mejores-switches-ethernet-25g-multigigabit",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

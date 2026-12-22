@@ -1,0 +1,156 @@
+{
+  "id": 80,
+  "slug": "tipos-nat-ps5-xbox-switch-abrir-puertos-upnp",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "Tipos de NAT en PS5, Xbox y Switch: cómo conseguir NAT Abierta",
+  "metaDescription": "Diferencia real entre NAT Tipo 1, 2 y 3, cuándo usar UPnP seguro, cómo abrir puertos específicos y por qué CGNAT o Doble NAT te dejan en NAT Estricta.",
+  "primaryKeyword": "tipos nat ps5 xbox switch nat abierta",
+  "secondaryKeywords": [
+    "tipos nat ps5 xbox switch nat abierta amazon",
+    "tipos nat ps5 xbox switch nat abierta espana latinoamerica",
+    "asus tuf gaming ax3000 v2",
+    "asus rt-ax86u pro"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver tipos nat ps5 xbox switch nat abierta paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "ASUS TUF Gaming AX3000 V2",
+    "ASUS RT-AX86U Pro"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "NAT Tipo 1/2 · Abierta/A",
+    "coverageArea": "PS5, Xbox Series y Switch",
+    "portsSpec": "UPnP / Port Forwarding / DMZ",
+    "keyAlert": "Si tu operadora aplica CGNAT, abrir puertos en el router no cambiará la NAT."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "5 min de lectura",
+  "wordCount": 1009,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para jugar sin cortes de chat ni errores de emparejamiento necesitas NAT Tipo 2 en PS5, NAT Abierta en Xbox o NAT Tipo A/B en Nintendo Switch. El Tipo 1 solo aparece si la consola recibe IP pública directa sin router ni firewall intermedio, algo innecesario y menos seguro. Si tienes NAT Tipo 3 o Estricta, comprueba primero si sufres Doble NAT o CGNAT de tu operadora antes de abrir puertos o activar UPnP.",
+  "sections": [
+    {
+      "id": "equivalencias-nat-consolas",
+      "heading": "Qué significa cada tipo de NAT en PlayStation, Xbox y Nintendo Switch",
+      "level": 2,
+      "paragraphs": [
+        "La traducción de direcciones de red (NAT) permite que todos los dispositivos domésticos compartan una única IPv4 pública. En partidas multijugador o grupos de voz, la consola necesita recibir conexiones entrantes en puertos UDP y TCP concretos; si el router bloquea ese tráfico, surgen expulsiones de sala, chat mudo y matchmaking lento.",
+        "Cada fabricante usa nombres distintos para describir lo mismo. NAT Tipo 2 en PS5 no da peor ping que Tipo 1: simplemente indica que estás detrás de un router con firewall activo y los puertos bien mapeados."
+      ],
+      "table": {
+        "caption": "Equivalencia real de estados NAT entre consolas y su impacto en partidas online",
+        "headers": [
+          "Estado de la red",
+          "PS5 / PS4",
+          "Xbox Series / One",
+          "Nintendo Switch",
+          "Impacto en juego y chat"
+        ],
+        "rows": [
+          [
+            "IP pública directa (sin NAT)",
+            "Tipo 1 (Abierta)",
+            "Abierta",
+            "Tipo A",
+            "Empareja con todos; expone la consola sin firewall"
+          ],
+          [
+            "Router con puertos accesibles",
+            "Tipo 2 (Moderada/Abierta)",
+            "Abierta o Moderada",
+            "Tipo B",
+            "Óptima y segura; sin cortes con Tipo A/B y Abierta"
+          ],
+          [
+            "Puertos cerrados, Doble NAT o CGNAT",
+            "Tipo 3 (Estricta)",
+            "Estricta",
+            "Tipo C / D / F",
+            "Falla el chat de voz e impide alojar salas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cgnat-y-doble-nat-culpables",
+      "heading": "El verdadero culpable de la NAT Estricta: CGNAT y Doble NAT",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir puertos, compara la IP WAN que muestra tu router con la IP pública externa visible en internet. Si la IP WAN empieza por 100.64.x.x a 100.127.x.x o no coincide, tu operadora aplica CGNAT (Carrier-Grade NAT). Bajo CGNAT compartes IP pública con otros clientes, por lo que ninguna regla de Port Forwarding funcionará.",
+        "El segundo culpable es el Doble NAT: conectar un router propio o sistema Mesh en modo router detrás del equipo de la operadora sin activar el modo Bridge. Dos firewalls encadenados dejan la consola atrapada en NAT Tipo 3 aunque el segundo router tenga UPnP."
+      ],
+      "bullets": [
+        "Contra CGNAT: pide a tu operadora (Digi, MásMóvil, Yoigo o proveedores locales) salir de CGNAT para obtener IPv4 pública dinámica.",
+        "Contra Doble NAT: pon el router de la operadora en modo Bridge o pasa tu router/Mesh secundario a modo Punto de Acceso (AP)."
+      ],
+      "callout": {
+        "label": "Diagnóstico Rápido",
+        "text": "Si tu consola pasa de NAT Tipo 3 a Tipo 2 al conectarla por cable directamente al router de la operadora, tienes un Doble NAT en tu router secundario."
+      }
+    },
+    {
+      "id": "upnp-vs-abrir-puertos-vs-dmz",
+      "heading": "UPnP, apertura manual de puertos o DMZ: qué método elegir",
+      "level": 2,
+      "paragraphs": [
+        "Con IP pública real y un único router haciendo NAT, puedes usar UPnP, reenvío manual de puertos o DMZ. UPnP resulta ideal si conviven varias consolas en casa (por ejemplo PS5 y Xbox a la vez), ya que solicita puertos dinámicamente y evita colisiones por el puerto UDP 3074.",
+        "Si juegas con una sola consola y buscas máximo control, desactiva UPnP, asigna una IP privada fija por reserva DHCP y abre los puertos específicos por Port Forwarding. Evita la DMZ en ordenadores; en una consola cerrada úsala solo como último recurso."
+      ],
+      "bullets": [
+        "PlayStation (PS5/PS4): TCP 1935, 3478-3480 y UDP 3074, 3478-3479.",
+        "Xbox Live (Series X|S / One): TCP 3074 y UDP 88, 500, 3074, 3544, 4500.",
+        "Nintendo Switch: UPnP recomendado para evitar NAT Tipo C o D en partidas P2P."
+      ]
+    },
+    {
+      "id": "pasos-practicos-router-consola",
+      "heading": "Pasos exactos para fijar IP privada y abrir puertos sin fallos",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al abrir puertos es dejar la consola con IP dinámica por DHCP. Si tras un apagón el router le asigna otra IP local, todas tus reglas de reenvío dejarán de funcionar y volverás a NAT Moderada o Estricta.",
+        "Entra en la configuración web del router, busca la lista de clientes conectados y crea una reserva DHCP vinculando la dirección MAC de la consola a una IP fija. Después crea las reglas de Port Forwarding apuntando a esa IP, guarda cambios y reinicia router y consola."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Conecta la PS5 o Xbox por cable Cat 6 al hacer pruebas; ciertos repetidores WiFi crean subredes aisladas que provocan NAT Estricta."
+      }
+    },
+    {
+      "id": "routers-con-buen-nat-upnp",
+      "heading": "Por qué el router influye: Open NAT, QoS y UPnP estable",
+      "level": 2,
+      "paragraphs": [
+        "Muchos routers básicos de operadora saturan su tabla de conexiones NAT con tráfico simultáneo y dejan puertos UPnP bloqueados hasta que reinicias el equipo.",
+        "Routers dedicados como el ASUS TUF Gaming AX3000 V2 o el ASUS RT-AX86U Pro integran perfiles Open NAT preconfigurados por juego, gestión UPnP fiable para múltiples consolas y QoS adaptativo que protege el ping cuando alguien descarga archivos en casa. Si ya descartaste el CGNAT pero la NAT sigue fallando, pasar a un router neutro en modo Bridge resuelve el problema."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor tener NAT Tipo 1 que NAT Tipo 2 en PS5?",
+      "answer": "No da menor latencia ni ventaja competitiva. NAT Tipo 1 significa conexión directa a IP pública sin cortafuegos de router, lo que reduce la protección y complica compartir internet en casa. NAT Tipo 2 es el estado óptimo y seguro para jugar sin problemas de chat ni emparejamiento."
+    },
+    {
+      "question": "¿Puedo conseguir NAT Abierta si mi operadora usa CGNAT?",
+      "answer": "No desde los ajustes del router. El CGNAT bloquea conexiones entrantes en la red de la operadora porque compartes IP pública con otros vecinos. Debes solicitar a tu proveedor que desactive el CGNAT en tu línea o contratar una IP pública fija."
+    },
+    {
+      "question": "¿Es inseguro activar UPnP para abrir los puertos de la consola?",
+      "answer": "En redes domésticas con equipos conocidos y actualizados el riesgo es bajo, aunque cualquier aplicación local puede solicitar puertos. Si buscas máxima privacidad o tienes domótica barata, desactiva UPnP, fija la IP de tu consola por DHCP y abre únicamente sus puertos manualmente."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

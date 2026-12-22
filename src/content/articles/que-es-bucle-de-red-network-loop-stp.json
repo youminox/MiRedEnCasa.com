@@ -1,0 +1,154 @@
+{
+  "id": 125,
+  "slug": "que-es-bucle-de-red-network-loop-stp",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "switches-red-local",
+  "title": "Qué es un bucle de red (Network Loop) y por qué tumba todo tu internet",
+  "metaDescription": "Cómo un simple cable mal enchufado o un altavoz Sonos crea una tormenta de broadcast en segundos y cómo la prevención de bucles/STP protege tu switch.",
+  "primaryKeyword": "que es bucle de red switch stp",
+  "secondaryKeywords": [
+    "que es bucle de red switch stp amazon",
+    "que es bucle de red switch stp espana latinoamerica",
+    "tp-link tl-sg108e",
+    "ubiquiti lite 8 poe"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver que es bucle de red switch stp paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG108E",
+    "Ubiquiti Lite 8 PoE"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "IEEE 802.1D (STP) / 802.1w (RSTP)",
+    "coverageArea": "Redes domésticas y pequeñas oficinas",
+    "portsSpec": "Switches con Loop Prevention o RSTP",
+    "keyAlert": "Un cable enchufado en dos bocas del mismo switch o un altavoz con WiFi y cable activos tumba la red en segundos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1241,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un bucle de red ocurre cuando existen dos caminos físicos o inalámbricos simultáneos entre los mismos switches o hacia el router. Como las tramas Ethernet de capa 2 carecen de límite de vida (TTL), los paquetes de difusión se multiplican exponencialmente creando una tormenta de broadcast que satura al 100 % el procesador del router y los puertos en pocos segundos. Activar Loop Prevention o el protocolo RSTP en un switch gestionado corta el puerto redundante automáticamente.",
+  "sections": [
+    {
+      "id": "que-es-tormenta-broadcast-bucle-red",
+      "heading": "Qué es un bucle de red y por qué colapsa tu conexión en segundos",
+      "level": 2,
+      "paragraphs": [
+        "En una red local Ethernet bien diseñada, el tráfico sigue una topología en árbol donde solo hay una ruta válida entre cada dispositivo y el router principal. Cuando conectas por error un segundo enlace redundante sin control —por ejemplo, dos cables entre el router y un switch, o ambos extremos de un mismo latiguillo en dos puertos libres—, cierras un anillo físico.",
+        "El problema está en cómo opera la capa 2 del modelo OSI. A diferencia de los paquetes IP de capa 3, que llevan un contador TTL para caducar tras cierto número de saltos, las tramas Ethernet nunca caducan. Cuando un PC envía una petición ARP de difusión (broadcast), el switch la reenvía por todos sus puertos salvo el de entrada; al volver por el enlace redundante, se repite en un ciclo infinito que satura la red y colapsa la CPU del router."
+      ],
+      "callout": {
+        "label": "Síntoma visual inconfundible",
+        "text": "Si todas las luces LED de actividad de tu switch y de tu router parpadean al mismo ritmo frenético mientras pierdes acceso incluso a la puerta de enlace 192.168.1.1, estás sufriendo una tormenta de broadcast."
+      }
+    },
+    {
+      "id": "causas-frecuentes-hogar-latiguillos-sonos",
+      "heading": "Las cuatro causas más frecuentes de un bucle en redes domésticas",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta administrar un centro de datos para provocar un bucle de red. En casas cableadas, suele aparecer tras mover muebles detrás del televisor o al añadir un equipo nuevo sin revisar cómo se conecta.",
+        "Los altavoces multiroom y barras de sonido como Sonos son un clásico silencioso. Muchos usuarios conectan dos altavoces por cable al switch dejando activa su red WiFi o SonosNet; sin STP en el switch, el tráfico vuelve por el aire y entra de nuevo por el cable."
+      ],
+      "bullets": [
+        "Doble latiguillo en cajas de pared o regletas: enchufar un cable entre dos tomas RJ45 de la misma habitación que acaban en el mismo switch del cuadro de comunicaciones.",
+        "Equipos Sonos o extensores con doble enlace: mantener activo el enlace inalámbrico propio mientras dos unidades están cableadas a switches económicos sin STP.",
+        "Sistemas Mesh o adaptadores PLC en anillo: conectar un satélite Mesh por cable a un switch que ya alimenta a otro nodo cuyo backhaul inalámbrico sigue activo en paralelo.",
+        "Switches no gestionables antiguos: al carecer de microcontrolador para detectar tramas devueltas, propagan el bucle sin bloquear jamás el puerto afectado."
+      ]
+    },
+    {
+      "id": "como-funciona-stp-rstp-loop-prevention",
+      "heading": "Cómo protegen tu red STP, RSTP y la función Loop Prevention",
+      "level": 2,
+      "paragraphs": [
+        "Existen dos mecanismos principales para evitar que un error de cableado tire abajo toda la vivienda: los protocolos estándar de árbol de expansión (STP y RSTP) y la detección simple de bucles (Loopback Detection o Loop Prevention) presente en switches Smart asequibles.",
+        "El Spanning Tree Protocol (IEEE 802.1D) y su evolución rápida RSTP (IEEE 802.1w) permiten a los switches intercambiar tramas especiales llamadas BPDU para descubrir la topología real. Si detectan dos caminos hacia el switch raíz, ponen uno de los puertos en estado de bloqueo lógico (blocking), manteniendo el enlace como respaldo pasivo. Por su parte, un equipo sencillo como el TP-Link TL-SG108E emplea Loop Prevention enviando paquetes de prueba periódicos y desactivando temporalmente la boca conflictiva."
+      ],
+      "table": {
+        "caption": "Niveles de protección frente a bucles según el tipo de switch",
+        "headers": [
+          "Tipo de switch",
+          "Mecanismo de defensa",
+          "Tiempo de corte",
+          "Comportamiento ante bucle",
+          "Ejemplo real"
+        ],
+        "rows": [
+          [
+            "No gestionable básico",
+            "Ninguno (salvo modelos con chip dedicado)",
+            "No bloquea",
+            "La red entera colapsa en menos de 5 segundos",
+            "Switches económicos de 5 bocas sin gestión"
+          ],
+          [
+            "Easy Smart (Capa 2 ligera)",
+            "Loop Prevention / Loopback Detection",
+            "1 a 3 segundos",
+            "Apaga el puerto donde retorna su propio paquete de prueba",
+            "TP-Link TL-SG108E (8 puertos Gigabit)"
+          ],
+          [
+            "Gestionado completo",
+            "STP (802.1D) y RSTP (802.1w)",
+            "< 1 segundo (RSTP)",
+            "Negocia árbol de topología sin bucles y bloquea rutas redundantes",
+            "Ubiquiti Lite 8 PoE"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diagnostico-paso-a-paso-encontrar-bucle",
+      "heading": "Cómo localizar y eliminar un bucle activo paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Cuando internet deja de responder y sospechas de un bucle, reiniciar el router de la operadora solo te dará unos segundos de respiro antes de que la tormenta vuelva a arrancar. La única forma rápida de aislar el origen es reducir la red a su mínima expresión física.",
+        "Desenchufa todos los cables Ethernet del router principal excepto el que llega de la ONT (si es externa). Comprueba si el WiFi y el acceso al panel del router recuperan la fluidez al instante. A continuación, reconecta los cables uno por uno esperando quince segundos entre cada conexión: en el instante en que los LEDs vuelvan a enloquecer y el ping suba a miles de milisegundos, habrás identificado el ramal exacto donde se cierra el anillo."
+      ],
+      "bullets": [
+        "Si el culpable va hacia un switch secundario, repite el proceso puerto por puerto.",
+        "Revisa barras de sonido, decodificadores IPTV y repetidores conectados a esa línea.",
+        "Etiqueta ambos extremos de cada cable en el cuadro para evitar cruces futuros."
+      ]
+    },
+    {
+      "id": "configurar-proteccion-switch-domestico",
+      "heading": "Qué activar en un TP-Link TL-SG108E o Ubiquiti Lite 8 PoE",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un switch gestionado básico como el TP-Link TL-SG108E, entra en su interfaz web local, accede al apartado Switching y busca la opción Loop Prevention. Actívala en estado Enabled: esta sola casilla impide que cualquier niño, invitado o fallo en un altavoz tumben la red de toda la casa, y no requiere conocimientos avanzados de topología.",
+        "En redes exigentes con varios switches y puntos de acceso UniFi, como el Ubiquiti Lite 8 PoE, activa RSTP desde el controlador UniFi Network y asigna la prioridad de puente más baja (por ejemplo 4096) al switch principal. Así garantizas que cualquier enlace redundante se bloquee en los extremos y no en el centro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un bucle de red puede dañar físicamente mi router o el switch?",
+      "answer": "No quema la electrónica ni daña los chips de red de forma permanente, pero sí somete al procesador del router y a la fuente de alimentación a una carga continua del 100 % que provoca sobrecalentamiento y bloqueos. En cuanto desconectas el cable que cierra el anillo, el tráfico sobrante desaparece y el hardware vuelve a operar con total normalidad en pocos segundos."
+    },
+    {
+      "question": "¿Por qué ocurre un bucle de red con altavoces Sonos o sistemas Mesh?",
+      "answer": "Porque esos dispositivos mantienen interfaces cableadas e inalámbricas funcionando en puente al mismo tiempo. Si conectas dos unidades al switch y además conservan activo su enlace WiFi o SonosNet, la trama que sale por el cable regresa por el aire y vuelve a entrar por el otro puerto, engañando a los switches sencillos que no ejecutan STP."
+    },
+    {
+      "question": "¿Necesito un switch caro para evitar bucles en casa?",
+      "answer": "No hace falta gastar mucho dinero. Un switch Easy Smart como el TP-Link TL-SG108E ronda los 25 a 35 euros e incluye Loop Prevention activable en dos clics. Solo necesitas dar el salto a modelos gestionados con RSTP completo como el Ubiquiti Lite 8 PoE si encadenas varios switches, alimentas cámaras PoE o quieres redundancia automática entre plantas."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

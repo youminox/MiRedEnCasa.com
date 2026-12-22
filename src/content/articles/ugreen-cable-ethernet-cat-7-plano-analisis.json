@@ -1,0 +1,267 @@
+{
+  "id": 199,
+  "slug": "ugreen-cable-ethernet-cat-7-plano-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cables-herramientas-red",
+  "title": "UGREEN Cable Cat 7 Plano S/FTP: análisis para pasar bajo puertas",
+  "metaDescription": "Análisis práctico del cable plano blindado UGREEN Cat 7: grosor real de 2.2 mm, rendimiento sostenido a 10 Gbps en distancias cortas y manejo en esquinas.",
+  "primaryKeyword": "ugreen cable cat 7 plano opiniones",
+  "secondaryKeywords": [
+    "ugreen cable cat 7 plano opiniones amazon",
+    "ugreen cable cat 7 plano opiniones espana latinoamerica",
+    "ugreen cat 7 plano s/ftp",
+    "ugreen cat 6 plano"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para ugreen cable cat 7 plano opiniones con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "UGREEN Cat 7 Plano S/FTP",
+    "UGREEN Cat 6 Plano",
+    "Cable Matters Cat 6A S/FTP"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Cat 7 S/FTP 600 MHz (10 Gbps cortos)",
+    "coverageArea": "Grosor 2.2 mm — Bajo puertas y rodapiés",
+    "portsSpec": "RJ45 chapados en oro + cobre 30AWG",
+    "keyAlert": "No apto para tramos largos (>15 m) con PoE de alta potencia"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1654,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El UGREEN Cable Cat 7 Plano S/FTP cumple con creces su cometido principal: deslizarse bajo puertas cerradas, rodapiés y alfombras gracias a su perfil de apenas 2.2 mm de grosor. Fabricado con cobre puro 30AWG (no aluminio CCA) y doble blindaje S/FTP, sostiene 1 Gbps, 2.5 Gbps e incluso 10 Gbps en tramos de hasta 15 metros, aunque para tiradas largas por tubo o PoE exigente siempre conviene un cable redondo Cat 6A.",
+  "comparisonTable": {
+    "caption": "UGREEN Cat 7 Plano frente a cables planos y redondos equivalentes en Amazon",
+    "headers": [
+      "Modelo",
+      "Categoría / Blindaje",
+      "Formato y Grosor",
+      "Conductor / Calibre",
+      "Uso Recomendado",
+      "Precio aprox. (10 m)"
+    ],
+    "rows": [
+      [
+        "UGREEN Cat 7 Plano S/FTP",
+        "Cat 7 (600 MHz) S/FTP",
+        "Plano ~2.2 × 7.2 mm",
+        "Cobre puro 30AWG",
+        "Bajo puertas, rodapiés y 2.5G/10G corto",
+        "13–18 € / $14–$20"
+      ],
+      [
+        "UGREEN Cat 6 Plano",
+        "Cat 6 (250 MHz) UTP",
+        "Plano ~1.5 × 6 mm",
+        "Cobre puro 32AWG",
+        "Puertas muy bajas y Gigabit",
+        "9–13 € / $10–$14"
+      ],
+      [
+        "Cable Matters Cat 6A S/FTP",
+        "Cat 6A (500 MHz) S/FTP",
+        "Redondo ~6.2 mm",
+        "Cobre puro 26AWG",
+        "Tramos largos 10 Gbps y PoE+",
+        "15–21 € / $16–$22"
+      ],
+      [
+        "Amazon Basics Cat 6",
+        "Cat 6 (250 MHz) UTP",
+        "Redondo ~5.8 mm",
+        "Cobre puro 24/26AWG",
+        "Conexión directa escritorio",
+        "8–12 € / $9–$13"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UGREEN Cat 7 Plano S/FTP",
+      "badge": "🏆 Mejor Cable Plano Blindado",
+      "bestFor": "Pasar bajo puertas cerradas, bordes de rodapié y enlaces de 1 a 15 m",
+      "wifiStandard": "Hasta 10 Gbps / 600 MHz (distancias cortas)",
+      "coverageArea": "Disponible de 0.5 m a 30 m",
+      "portsSpec": "RJ45 metálicos chapados en oro (T568B)",
+      "priceRange": "13–18 € / $14–$20 (10 m)",
+      "keySpecs": [
+        "Doble blindaje S/FTP (lámina por par + malla general)",
+        "Perfil fino de 2.2 mm de alto por 7.2 mm de ancho",
+        "Cobre trenzado puro 30AWG con grapas de fijación en largos"
+      ],
+      "pros": [
+        "Cabe sin rozar debajo de la mayoría de puertas interiores",
+        "Cobre real y blindaje eficaz cerca de regletas eléctricas",
+        "Negocia 2.5GbE y 10GbE sin pérdidas en tramos hasta 15 m"
+      ],
+      "cons": [
+        "Calibre fino 30AWG menos eficiente en 25–30 m o con PoE intenso",
+        "Doblarlo a 90° en esquinas exige técnica de pliegue en 45°"
+      ],
+      "analysis": "El UGREEN Cat 7 Plano S/FTP resuelve llevar red cableada por viviendas sin canalización interna. Sus 2.2 mm de altura pasan limpiamente bajo hojas de puerta estándar e incluye grapas en tiradas largas para fijarlo al zócalo. A diferencia de cables planos baratos de aluminio cobreado (CCA) que fallan o caen a 100 Mbps, usa cobre puro 30AWG con doble apantallamiento S/FTP por pares. En tramos domésticos de 10–15 metros negocia 2.5 Gbps y 10 Gbps con total estabilidad. Solo exige cuidado en las esquinas de los marcos y evitar usarlo para PoE de alta potencia en distancias largas.",
+      "queryES": "UGREEN Cable Ethernet Cat 7 Plano",
+      "queryUS": "UGREEN Cat 7 Flat Ethernet Cable"
+    },
+    {
+      "name": "UGREEN Cat 6 Plano",
+      "badge": "📏 Más Fino y Económico",
+      "bestFor": "Puertas con poquísima holgura al suelo y enlaces Gigabit",
+      "wifiStandard": "Hasta 1 Gbps (10 Gbps cortos) / 250 MHz",
+      "coverageArea": "Disponible de 0.5 m a 30 m",
+      "portsSpec": "RJ45 UTP chapados en oro",
+      "priceRange": "9–13 € / $10–$14 (10 m)",
+      "keySpecs": [
+        "Grosor ultrabajo de ~1.5 mm sin láminas metálicas",
+        "Conductores de cobre puro 32AWG muy maleables",
+        "Fácil de ocultar tras burletes estrechos o alfombras"
+      ],
+      "pros": [
+        "Entra bajo puertas casi pegadas al suelo donde 2.2 mm roza",
+        "Más económico y fácil de doblar en marcos"
+      ],
+      "cons": [
+        "Sin blindaje frente a cables eléctricos paralelos",
+        "Calibre 32AWG no apto para 10 Gbps largos ni PoE"
+      ],
+      "analysis": "Si mides la rendija bajo tu puerta y el UGREEN Cat 7 de 2.2 mm queda demasiado justo, el UGREEN Cat 6 Plano baja hasta unos 1.5 mm eliminando el apantallamiento metálico y usando hilo 32AWG. Se adapta algo mejor en giros cerrados alrededor de marcos de madera y cuesta unos euros menos. A cambio pierdes protección contra interferencias eléctricas y margen para enlaces 10G largos; para fibra de hasta 1 Gbps a menos de 15 metros cumple perfectamente.",
+      "queryES": "UGREEN Cable Ethernet Cat 6 Plano",
+      "queryUS": "UGREEN Cat 6 Flat Ethernet Cable"
+    },
+    {
+      "name": "Cable Matters Cat 6A S/FTP",
+      "badge": "🏗️ Estándar Real para Largas Tiradas",
+      "bestFor": "Tramos de 15–30 m, 10 Gbps garantizados y alimentación PoE+",
+      "wifiStandard": "10 Gbps certificados / 500 MHz",
+      "coverageArea": "Tramos largos y racks",
+      "portsSpec": "RJ45 blindados antienredos",
+      "priceRange": "15–21 € / $16–$22 (10 m)",
+      "keySpecs": [
+        "Certificación Cat 6A real con conectores RJ45 blindados",
+        "Cobre puro de mayor sección (26AWG)",
+        "Apto para PoE+ continuo sin caída eléctrica"
+      ],
+      "pros": [
+        "Sección 26AWG mucho más robusta eléctrica y mecánicamente",
+        "10 Gbps sólidos incluso entre 25 y 50 metros"
+      ],
+      "cons": [
+        "Formato redondo grueso (~6.2 mm) imposible bajo puertas",
+        "Mayor rigidez en curvas cerradas"
+      ],
+      "analysis": "Si no necesitas pasar bajo puertas cerradas ni esconder el cable bajo una alfombra, un cable redondo certificado Cat 6A como el de Cable Matters es siempre superior técnicamente. Su geometría cilíndrica mantiene uniforme el trenzado de los pares y su cobre 26AWG ofrece menor resistencia que el 30AWG plano. Eso garantiza 10 Gbps limpios más allá de 15 metros y mejor manejo térmico con equipos PoE+ como puntos de acceso o cámaras.",
+      "queryES": "Cable Matters Cat 6A S/FTP",
+      "queryUS": "Cable Matters Cat 6A Snagless Shielded"
+    },
+    {
+      "name": "Amazon Basics Cat 6",
+      "badge": "🔌 Básico Redondo de Escritorio",
+      "bestFor": "Latiguillos directos entre router, PC y consola en la misma sala",
+      "wifiStandard": "1 Gbps (10 Gbps cortos) / 250 MHz",
+      "coverageArea": "Distancias cortas-medias",
+      "portsSpec": "RJ45 UTP chapados en oro",
+      "priceRange": "8–12 € / $9–$13 (10 m)",
+      "keySpecs": [
+        "Cable redondo UTP flexible con cubierta PVC",
+        "Cobre puro 24/26AWG con botas moldeadas"
+      ],
+      "pros": [
+        "Muy económico y fiable para escritorio",
+        "Mayor sección de cobre que un latiguillo plano"
+      ],
+      "cons": [
+        "No pasa bajo puertas por su diámetro redondo",
+        "Sin blindaje ni grapas de fijación"
+      ],
+      "analysis": "El cable Cat 6 redondo de Amazon Basics es la referencia lógica cuando el recorrido no atraviesa marcos de puerta ni requiere quedar oculto sobre un zócalo. Ofrece cobre puro de mayor grosor que un cable plano por menos dinero y rinde sin fallos a 1 Gbps y 2.5 Gbps dentro de una misma habitación. Reserva el UGREEN Cat 7 plano únicamente para salvar puertas cerradas o pasillos vistos.",
+      "queryES": "Amazon Basics Cable Ethernet Cat 6",
+      "queryUS": "Amazon Basics Cat 6 Ethernet Patch Cable"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-cable-plano-y-cat7-rj45",
+      "heading": "La verdad técnica sobre los cables planos y el «Cat 7» con conector RJ45",
+      "level": 2,
+      "paragraphs": [
+        "La norma oficial ISO para Categoría 7 especifica conectores GG45 o TERA, no RJ45 estándar. Por tanto, cualquier latiguillo comercial «Cat 7» con RJ45 opera eléctricamente como un cable blindado equivalente a Cat 6A de alto rendimiento, suficiente para 1, 2.5 y 10 Gbps en casa.",
+        "En formato plano, los cuatro pares viajan alineados en paralelo en lugar de girar en espiral. Hasta 15 metros el doble blindaje S/FTP de UGREEN compensa bien esa geometría, pero en 25–30 metros su calibre 30AWG atenúa más que un redondo 26AWG."
+      ],
+      "bullets": [
+        "De 1 a 15 metros: soporta 1 Gbps, 2.5 Gbps y 10 Gbps sin incidencias.",
+        "De 20 a 30 metros: perfecto a 1 Gbps, pero para 10G o PoE mejor redondo Cat 6A.",
+        "Cobre puro 30AWG: evita los fallos habituales de cables planos CCA."
+      ],
+      "callout": {
+        "label": "Prueba la puerta primero",
+        "text": "Antes de clavar grapas en el rodapié, pasa el cable por debajo de la puerta y ábrela varias veces comprobando que el canto inferior no lo pellizca."
+      }
+    },
+    {
+      "id": "como-instalar-en-esquinas-y-rodapies",
+      "heading": "Cómo manejar esquinas de 90° sin dañar los pares internos",
+      "level": 2,
+      "paragraphs": [
+        "El único punto delicado al tender el UGREEN Cat 7 plano por un pasillo son los giros de 90 grados en marcos y esquinas. Forzar un cable plano de lado abomba la cubierta y daña los hilos.",
+        "Realiza un pequeño pliegue diagonal a 45 grados (como una cinta) o gira suavemente el plano de apoyo en la esquina, evitando pisarlo en zonas de paso sin alfombra o aplastarlo bajo patas de muebles."
+      ],
+      "bullets": [
+        "Fíjalo con cinta de doble cara fina o las grapas planas incluidas.",
+        "No aprietes clavos contra el centro de la banda del cable.",
+        "Su blindaje S/FTP protege frente a alargadores de corriente cercanos."
+      ]
+    },
+    {
+      "id": "cuando-evitar-cable-plano",
+      "heading": "Cuándo NO debes comprar un cable plano (aunque ponga Cat 7)",
+      "level": 2,
+      "paragraphs": [
+        "Pese a su enorme popularidad en Amazon, el UGREEN plano no sirve para cualquier montaje. Si lo pasas por tubos corrugados empotrados en pared o alimentas puntos de acceso PoE+ a veinte metros, su perfil plano y calibre fino juegan en contra.",
+        "Para canalizaciones internas o PoE exigente, un cable redondo sólido Cat 6 o Cat 6A de 23–26AWG soporta mejor la tracción al pasar guías y disipa más calor."
+      ],
+      "bullets": [
+        "Sí al UGREEN plano: sobre rodapiés, bajo alfombras y debajo de puertas.",
+        "No al UGREEN plano: tubos corrugados empotrados, exteriores o PoE largo.",
+        "Compra la medida exacta (5 m, 10 m, 15 m) sin dejar bobinas sobrantes."
+      ],
+      "callout": {
+        "label": "Evita enrollar cable sobrante",
+        "text": "Dejar seis metros enrollados en bucle detrás del router añade atenuación innecesaria. Ajusta la longitud al recorrido real."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al elegir entre UGREEN Cat 7 plano, Cat 6 plano o Cat 6A redondo",
+    "paragraphs": [
+      "Mide primero el recorrido completo pegado al rodapié y suma medio metro de margen para poder mover el escritorio. Solo si necesitas pasar por debajo de una puerta o disimular el cable en superficie merece la pena elegir formato plano.",
+      "Con al menos 3 mm de hueco bajo la puerta, el UGREEN Cat 7 plano de 2.2 mm te da cobre puro 30AWG y doble blindaje S/FTP válidos incluso para redes 2.5G y 10G cortas.",
+      "Si la puerta roza el suelo, baja al UGREEN Cat 6 plano de 1.5 mm para uso Gigabit. Y si el cable va por canaleta o alimenta PoE a distancia, ve directo a un redondo Cat 6A de 26AWG como Cable Matters."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El cable plano UGREEN Cat 7 pasa realmente por debajo de una puerta cerrada?",
+      "answer": "Sí, en la mayoría de viviendas. Mide unos 2.2 mm de grosor y cabe holgadamente bajo puertas interiores estándar con 3 a 6 mm de espacio. Solo podría rozar en puertas muy rebajadas o con burlete inferior, donde conviene el UGREEN Cat 6 plano de 1.5 mm."
+    },
+    {
+      "question": "¿Alcanza de verdad 10 Gbps o 2.5 Gbps el UGREEN Cat 7 plano?",
+      "answer": "Sí en distancias domésticas cortas y medias (de 1 a 15 metros), siempre que tu tarjeta de red y router o switch soporten 2.5GbE o 10GbE. En tramos de 25–30 metros sigue dando 1 Gbps estable, pero para 10 Gbps largos conviene Cat 6A redondo."
+    },
+    {
+      "question": "¿Sirve el UGREEN Cat 7 plano para alimentar un punto de acceso o cámara PoE?",
+      "answer": "En tiradas cortas (hasta 10–15 metros) con consumo PoE moderado (10–15 W) funciona bien al ser cobre puro. Para distancias mayores o equipos PoE+ de alto consumo es muy recomendable usar cable redondo Cat 6 o Cat 6A de 24–26AWG."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": 303,
+  "slug": "conectores-rj45-cat5e-cat6-cat6a-calibre-awg",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "Conectores RJ45 Cat 5e vs Cat 6 vs Cat 6A: el error del calibre AWG",
+  "metaDescription": "Por qué los hilos gruesos de un cable Cat 6A (23 AWG) no entran en clavijas baratas Cat 5e (24–26 AWG) y cómo elegir conectores escalonados compatibles.",
+  "primaryKeyword": "conectores rj45 cat 6 vs cat 6a awg",
+  "secondaryKeywords": [
+    "conectores rj45 cat 6 vs cat 6a awg amazon",
+    "conectores rj45 cat 6 vs cat 6a awg espana latinoamerica",
+    "cable matters conectores rj45 cat 6",
+    "klein tools vdv226-110"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver conectores rj45 cat 6 vs cat 6a awg paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Cable Matters Conectores RJ45 Cat 6",
+    "Klein Tools VDV226-110"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Terminación RJ45 23–26 AWG",
+    "coverageArea": "Instalaciones Cat 5e / Cat 6 / Cat 6A",
+    "portsSpec": "Clavijas rectas vs escalonadas",
+    "keyAlert": "Un número AWG menor significa un hilo de cobre más grueso."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1246,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El fallo más común al crimpar cable Ethernet en casa es intentar meter hilos gruesos de un cable Cat 6 o Cat 6A (habitualmente de calibre 23 AWG) en conectores RJ45 baratos diseñados para Cat 5e (24–26 AWG). Al tener un aislamiento exterior de más de 1,05 mm por conductor, los hilos no caben en fila plana y quedan fuera de posición o sin hacer contacto. Para evitarlo, debes comprar conectores específicos con canales escalonados o tipo pass-through homologados para el calibre AWG exacto de tu bobina.",
+  "sections": [
+    {
+      "id": "como-funciona-el-calibre-awg-en-cables-ethernet",
+      "heading": "El error inverso del calibre AWG: por qué Cat 6A no entra en clavijas estándar",
+      "level": 2,
+      "paragraphs": [
+        "La escala AWG (American Wire Gauge) funciona al revés de lo intuitivo: menor número implica mayor grosor del cobre y de su funda. Un cable Cat 5e usa hilos de 24 o 26 AWG, mientras que la mayoría de bobinas fijas Cat 6 y Cat 6A emplean cobre sólido de 23 AWG.",
+        "Esa diferencia cambia la geometría dentro del conector RJ45. En una clavija Cat 5e, los ocho canales forman una fila recta de 0,95 a 1,00 mm de ancho. Al meter conductores 23 AWG con funda de 1,05 a 1,18 mm, los hilos se montan encima o no llegan al fondo."
+      ],
+      "callout": {
+        "label": "No confundas diámetro del cobre con diámetro con funda",
+        "text": "Muchos cables Cat 6A apantallados tienen un cobre 23 AWG más un aislante de polietileno espumado grueso para reducir la diafonía a 500 MHz. Revisa siempre el diámetro exterior del hilo aislado (OD) que admite el conector."
+      }
+    },
+    {
+      "id": "comparativa-conectores-rj45-segun-categoria-y-calibre",
+      "heading": "Diferencias físicas entre conectores RJ45 Cat 5e, Cat 6 y Cat 6A",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista todas las clavijas 8P8C parecen idénticas porque deben encajar en la misma toma de router, switch o tarjeta de red. Sin embargo, internamente cambian la disposición de los carriles, el uso de guía de carga (load bar), el diámetro de entrada de la cubierta y el tipo de cuchilla metálica para hilo sólido o multifilar.",
+        "Consultar las especificaciones mecánicas antes de comprar evita desperdiciar decenas de conectores forzando cables que nunca quedarán bien crimpados."
+      ],
+      "table": {
+        "caption": "Compatibilidad técnica entre categoría de cable, calibre AWG y diseño del conector RJ45",
+        "headers": [
+          "Tipo de conector RJ45",
+          "Calibre AWG compatible",
+          "Diámetro máx. por hilo",
+          "Diseño interno habitual"
+        ],
+        "rows": [
+          [
+            "RJ45 estándar Cat 5e",
+            "24 AWG a 26 AWG (ocasional 28 AWG slim)",
+            "0,90 – 1,02 mm",
+            "8 canales en línea recta en una sola pieza"
+          ],
+          [
+            "RJ45 Cat 6 (ej. Cable Matters Conectores RJ45 Cat 6)",
+            "23 AWG a 24 AWG",
+            "1,02 – 1,10 mm",
+            "Canales escalonados (zig-zag) en dos filas o con guía pasante"
+          ],
+          [
+            "RJ45 Cat 6A blindado / sin herramientas",
+            "22 AWG a 23 AWG",
+            "1,10 – 1,45 mm",
+            "Cuerpo ancho con guía separadora, blindaje metálico y alivio de tensión trasero"
+          ],
+          [
+            "RJ45 Pass-Through (pasantes) Cat 6",
+            "23 AWG a 24 AWG (según modelo)",
+            "1,00 – 1,12 mm",
+            "Permiten que los hilos salgan por delante para verificar T568B antes de cortar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "conectores-escalonados-guia-carga-y-pass-through",
+      "heading": "Conectores escalonados, con barra guía y pasantes (Pass-Through)",
+      "level": 2,
+      "paragraphs": [
+        "Para resolver el problema de anchura manteniendo el ancho exterior reglamentario del RJ45, los conectores Cat 6 genuinos —como los Cable Matters Conectores RJ45 Cat 6— distribuyen los ocho orificios en zig-zag (arriba-abajo alternados) o incorporan una pequeña pieza plástica independiente llamada barra de carga (load bar).",
+        "Otra alternativa muy popular para instalaciones domésticas son los conectores pasantes (Pass-Through), donde los hilos atraviesan el frente del conector por completo. Esto facilita confirmar visualmente la secuencia T568B antes de presionar la crimpadora y asegura que el cobre llegue al punto exacto debajo de las cuchillas doradas."
+      ],
+      "bullets": [
+        "Si compras conectores pasantes, necesitas obligatoriamente una crimpadora con cuchilla de corte enrasado integrada como la Klein Tools VDV226-110; si los cortas luego con alicates manuales quedan rebabas que atascan el puerto del switch.",
+        "Fíjate en las puntas metálicas de tres dientes (3-prong) frente a dos dientes: los conectores de tres dientes abrazan mejor tanto hilo sólido de pared (solid) como cable flexible multifilar (stranded).",
+        "No intentes pelar la funda de cada hilo individual para que entre en un conector Cat 5e: perderás el aislamiento entre pares, provocarás cortocircuitos y arruinarás la velocidad Gigabit."
+      ]
+    },
+    {
+      "id": "herramienta-crimpado-adecuada-klein-tools-vdv226-110",
+      "heading": "Por qué la crimpadora importa tanto como el conector en Cat 6 y Cat 6A",
+      "level": 2,
+      "paragraphs": [
+        "Una crimpadora de plástico barata ejerce presión desigual sobre los ocho contactos dorados, dejando a menudo los pines exteriores (1 y 8) ligeramente levantados o aplastando en exceso la pestaña trasera de retención. Además, muchos conectores Cat 6A industriales tienen un cuerpo demasiado ancho que ni siquiera cabe en el troquel de crimpadoras antiguas.",
+        "Invertir en una herramienta de precisión con trinquete completo y matriz metálica como la Klein Tools VDV226-110 garantiza que el mecanismo no se abra hasta completar la presión exacta sobre los pines y corte al ras el sobrante en conectores pasantes."
+      ],
+      "bullets": [
+        "Comprueba tras crimpar que la cubierta exterior del cable queda mordida por la cuña plástica trasera del RJ45; si solo sujetan los hilitos de colores, el conector fallará al primer tirón.",
+        "Evita usar conectores pasantes en enlaces PoE de muy alta potencia en exteriores húmedos si no quedan perfectamente recortados, ya que los extremos de cobre quedan expuestos en el frontal.",
+        "En cables de pared rígidos Cat 6A 23 AWG muy gruesos, suele ser mucho más limpio y fiable terminar en tomas hembra Keystone sin herramientas y usar latiguillos flexibles certificados hasta el switch."
+      ]
+    },
+    {
+      "id": "checklist-antes-de-comprar-conectores-rj45",
+      "heading": "Cómo acertar a la primera según tu bobina de cable",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar clavijas, lee la serigrafía impresa en la cubierta del cable Ethernet, donde figuran datos como «CAT6 UTP 23AWG SOLID» o «CAT6A S/FTP 23AWG».",
+        "Si tu cable es 23 AWG sólido, descarta conectores genéricos sin soporte explícito para 23 AWG y funda de 1,05 mm o más. Combinando Cable Matters Conectores RJ45 Cat 6 con una crimpadora calibrada como la Klein Tools VDV226-110 lograrás enlaces fiables de 1 a 10 Gbps."
+      ],
+      "callout": {
+        "label": "Alternativa sin crimpadora para Cat 6A rígido",
+        "text": "Si solo vas a terminar 4 o 6 cables Cat 6A muy gruesos dentro de un cuadro PAU, los conectores macho toolless (sin herramientas) o los módulos hembra Keystone son más fáciles de montar que un RJ45 clásico."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar conectores RJ45 Cat 6 en un cable Cat 5e de 24 AWG?",
+      "answer": "En la mayoría de casos sí funciona si el conector Cat 6 especifica compatibilidad con 23–24 AWG, como ocurre con muchos modelos escalonados de marcas reputadas. Sin embargo, si el cable Cat 5e es muy fino (26 AWG o 28 AWG), los canales anchos del conector Cat 6 pueden dejar holgura en los hilos y causar fallos de contacto al morder las cuchillas."
+    },
+    {
+      "question": "¿Por qué mis conectores pasan el tester básico pero van a 100 Mbps o dan errores?",
+      "answer": "Un comprobador básico solo verifica continuidad eléctrica a baja frecuencia. Si dejaste destrenzados más de 1,3 cm de hilos fuera del conector, doblaste demasiado el cable o aplastaste un conector incompatible sobre hilos 23 AWG, habrá diafonía excesiva y el switch bajará la velocidad a 100 Mbps o generará errores CRC bajo carga."
+    },
+    {
+      "question": "¿Son mejores los conectores Pass-Through o los cerrados tradicionales?",
+      "answer": "Para instalaciones domésticas y bricolaje, los conectores pasantes facilitan muchísimo el trabajo porque ves el orden de colores salir por delante antes de crimpar, reduciendo errores casi a cero cuando se usan con una crimpadora de corte limpio como la Klein Tools VDV226-110. En exteriores o ambientes húmedos siguen prefiriéndose conectores cerrados con bota protectora."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

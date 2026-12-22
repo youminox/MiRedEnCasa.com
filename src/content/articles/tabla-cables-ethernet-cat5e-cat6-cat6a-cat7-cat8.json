@@ -1,0 +1,162 @@
+{
+  "id": 55,
+  "slug": "tabla-cables-ethernet-cat5e-cat6-cat6a-cat7-cat8",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "Cat 5e vs Cat 6 vs Cat 6A vs Cat 7 vs Cat 8: tabla técnica",
+  "metaDescription": "Tabla definitiva con velocidades reales, frecuencias en MHz, distancias máximas y aplicaciones domésticas para no caer en trampas de marketing.",
+  "primaryKeyword": "diferencias cat 5e cat 6 cat 6a cat 7 cat 8",
+  "secondaryKeywords": [
+    "diferencias cat 5e cat 6 cat 6a cat 7 cat 8 amazon",
+    "diferencias cat 5e cat 6 cat 6a cat 7 cat 8 espana latinoamerica",
+    "cable matters cat 6a s/ftp",
+    "ugreen cat 6 utp"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver diferencias cat 5e cat 6 cat 6a cat 7 cat 8 paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Cable Matters Cat 6A S/FTP",
+    "UGREEN Cat 6 UTP"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Cat 5e a Cat 8 (1 Gbps – 40 Gbps)",
+    "coverageArea": "Tramos de 30 m a 100 m según categoría",
+    "portsSpec": "RJ45 8P8C retrocompatible",
+    "keyAlert": "Cat 7 no es un estándar TIA/EIA para RJ45 y Cat 8 pierde sentido más allá de 30 m."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1220,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia real entre cables Ethernet reside en su ancho de banda (MHz), el control de diafonía entre pares y la distancia máxima a la que garantizan 10 Gbps. Para fibra de hasta 1 Gbps o 2,5 Gbps en casa, un Cat 6 de cobre puro basta en casi todo el hogar; si cableas paredes pensando en 10 Gbps estables hasta 100 metros, la opción técnica correcta es Cat 6A. Cat 7 y Cat 8 están sobredimensionados y se usan con frecuencia como reclamo comercial.",
+  "sections": [
+    {
+      "id": "tabla-comparativa-categorias-ethernet",
+      "heading": "Tabla técnica completa: velocidades, MHz y distancias reales",
+      "level": 2,
+      "paragraphs": [
+        "Cada salto de categoría Ethernet no cambia el conector RJ45 doméstico, sino la geometría interna del cable: pasos de trenzado más apretados por centímetro, separadores plásticos centrales (cruceta), grosor del cobre (calibre AWG) y nivel de blindaje frente a interferencias electromagnéticas (EMI) y diafonía cruzada (NEXT/FEXT).",
+        "Mientras un cable antiguo Cat 5e trabaja a 100 MHz y cumple con 1 Gbps o 2.5 Gbps en tramos cortos, las categorías superiores amplían el espectro de frecuencias hasta 500 MHz (Cat 6A) o 2000 MHz (Cat 8) para transportar señales moduladas más densas sin errores de transmisión."
+      ],
+      "table": {
+        "caption": "Comparativa de especificaciones técnicas reales de Cat 5e a Cat 8",
+        "headers": [
+          "Categoría",
+          "Ancho de banda",
+          "Velocidad máx. (distancia)",
+          "Blindaje habitual",
+          "Uso recomendado en el hogar"
+        ],
+        "rows": [
+          [
+            "Cat 5e",
+            "100 MHz",
+            "1 Gbps (100 m) / 2.5 Gbps (100 m)",
+            "UTP (sin blindaje)",
+            "Mantener si ya está empotrado; no instalar nuevo"
+          ],
+          [
+            "Cat 6",
+            "250 MHz",
+            "1 Gbps (100 m) / 10 Gbps (37–55 m)",
+            "UTP o F/UTP",
+            "Mejor compra para pisos de hasta 100 m² y 1–2.5G"
+          ],
+          [
+            "Cat 6A",
+            "500 MHz",
+            "10 Gbps (100 m completos)",
+            "F/UTP o S/FTP",
+            "Cableado empotrado futuro, NAS, puntos de acceso PoE"
+          ],
+          [
+            "Cat 7",
+            "600 MHz",
+            "10 Gbps (100 m) — ISO Clase F",
+            "S/FTP obligatorio",
+            "Solo latiguillos planos; no recomendado para pared"
+          ],
+          [
+            "Cat 8",
+            "2000 MHz",
+            "25 / 40 Gbps (máx. 30 m)",
+            "S/FTP doble blindaje",
+            "Racks, centros de datos y enlaces cortos 10G"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cat5e-vs-cat6-en-fibra-domestica",
+      "heading": "Cat 5e vs Cat 6: qué pasa con las conexiones de 1 Gbps y 2,5 Gbps",
+      "level": 2,
+      "paragraphs": [
+        "Si tu vivienda ya tiene cable Cat 5e pasado por las paredes y los ocho hilos están bien crimpados en las rosetas, no necesitas arrancarlo para aprovechar una fibra de 600 Mbps o 1 Gbps. De hecho, el estándar IEEE 802.3bz (2.5GBASE-T) se diseñó expresamente para funcionar hasta a 100 metros sobre cableado Cat 5e existente de cobre puro.",
+        "Sin embargo, si compras un latiguillo nuevo hoy, elegir un Cat 6 como el UGREEN Cat 6 UTP tiene todo el sentido por la mínima diferencia de precio frente al Cat 5e. Su cruceta separadora interna reduce la interferencia entre pares y permite negociar 5 Gbps o incluso 10 Gbps si la distancia entre el router y tu ordenador no supera los 35–55 metros en un entorno sin ruido eléctrico."
+      ],
+      "callout": {
+        "label": "Mito del ping",
+        "text": "Pasar de un Cat 5e sano a un Cat 6A o Cat 8 no rebaja tu ping en videojuegos ni hace que las webs carguen más rápido si tu enlace actual ya sincroniza a 1 Gbps sin pérdidas de paquetes."
+      }
+    },
+    {
+      "id": "por-que-cat6a-es-el-techo-practico",
+      "heading": "Por qué Cat 6A es el estándar real para 10 Gbps y PoE",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el objetivo es garantizar 10 Gbps en toda la casa (incluyendo tiradas largas desde el cuadro de entrada hasta la buhardilla o el sótano) o alimentar puntos de acceso WiFi 6/7 y cámaras mediante PoE+ o PoE++, el Cat 6A es el estándar oficial de la industria reconocido tanto por TIA/EIA como por IEEE.",
+        "Un latiguillo o bobina certificada como Cable Matters Cat 6A S/FTP trabaja a 500 MHz con un aislamiento superior frente a la diafonía exógena (ANEXT) cuando varios cables discurren juntos en el mismo tubo. Además, al usar conductores de cobre más gruesos (habitualmente 23 AWG en instalación fija y 26 AWG en latiguillos), disipa mucho mejor el calor generado por el envío de corriente PoE continua."
+      ]
+    },
+    {
+      "id": "la-trampa-del-cat7-y-cat8",
+      "heading": "La trampa comercial de los cables Cat 7 y Cat 8 baratos",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar cables en tiendas online, es habitual ver anuncios de cables Cat 7 y Cat 8 planos o sospechosamente baratos prometiendo 40 Gbps mágicos. Conviene saber que la categoría Cat 7 fue definida por ISO/IEC para conectores especiales GG45 o TERA, nunca fue reconocida por la alianza norteamericana TIA/EIA y, al montarle un conector RJ45 convencional en los extremos, el conjunto pasa a comportarse eléctricamente como un Cat 6A en el mejor de los casos.",
+        "El estándar Cat 8 sí es oficial y soporta 25GBASE-T y 40GBASE-T, pero exclusivamente en canales de hasta 30 metros entre equipos de centro de datos. Para uso residencial resulta más grueso, caro y rígido sin aportar velocidad extra sobre tarjetas 1G, 2.5G o 10G. Peor aún: muchas marcas sin certificación venden cables marcados como Cat 7 o Cat 8 hechos con aluminio bañado en cobre (CCA) de pésima conductividad."
+      ],
+      "bullets": [
+        "Desconfía de cualquier bobina Cat 7 o Cat 8 con precios inferiores a los de una bobina Cat 6 de cobre puro.",
+        "Comprueba que la ficha técnica indique '100% Bare Copper' o 'Cobre Puro', nunca CCA.",
+        "Si necesitas blindaje S/FTP en casa, verifica que los conectores RJ45 también sean metálicos para dar continuidad a la malla."
+      ]
+    },
+    {
+      "id": "guia-rapida-segun-tu-escenario",
+      "heading": "Qué categoría comprar según tu vivienda y equipo",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el cable adecuado evita gastar de más y facilita el montaje físico detrás de muebles o dentro de canaletas. En pisos pequeños donde los tramos no superan los 15 o 20 metros y la fibra es de hasta 1 Gbps o 2,5 Gbps, un latiguillo flexible Cat 6 UTP de cobre puro ofrece el equilibrio perfecto entre diámetro, precio y velocidad.",
+        "Reserva el Cat 6A para reformas con cableado por pared, enlaces hacia servidores NAS con puertos 10G o tendidos que pasen cerca de cuadros eléctricos. Y si decides comprar un Cat 7 o Cat 8 por su estética trenzada o formato plano para pasar bajo una puerta, prioriza fabricantes contrastados que garanticen cobre puro en las especificaciones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un cable Cat 6A o Cat 8 en un router antiguo Cat 5e?",
+      "answer": "Sí. Todas las categorías desde Cat 5e hasta Cat 8 comparten el conector RJ45 (8P8C) y son totalmente retrocompatibles entre sí. El enlace negociará automáticamente la velocidad máxima del componente más lento de la cadena, ya sea el puerto del router, la tarjeta de red del PC o el propio cable."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre un cable UTP, FTP y S/FTP?",
+      "answer": "UTP indica pares trenzados sin ningún blindaje metálico; es ideal en hogares porque es fino, flexible y barato. FTP añade una lámina global rodeando los cuatro pares. S/FTP añade lámina individual a cada par más una malla metálica exterior, siendo necesario en Cat 6A de alto rendimiento, Cat 7 y Cat 8 para evitar interferencias junto a cables eléctricos."
+    },
+    {
+      "question": "¿Hasta cuántos metros puedo tirar un cable Ethernet sin perder velocidad?",
+      "answer": "La norma oficial garantiza velocidad nominal hasta 100 metros totales (90 m de cable sólido en pared más 10 m de latiguillos) para Cat 5e a 1G/2.5G y Cat 6A a 10G. En Cat 6 estándar, los 10 Gbps se limitan a 37–55 metros según la diafonía, mientras que Cat 8 alcanza sus 40 Gbps solo hasta 30 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

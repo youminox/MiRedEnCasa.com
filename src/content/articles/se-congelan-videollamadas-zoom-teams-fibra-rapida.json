@@ -1,0 +1,162 @@
+{
+  "id": 160,
+  "slug": "se-congelan-videollamadas-zoom-teams-fibra-rapida",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "Por qué se congelan tus videollamadas Zoom/Teams con fibra rápida",
+  "metaDescription": "El secreto está en el jitter de subida y el cambio de canal WiFi: 6 ajustes rápidos para lograr videollamadas fluidas sin microcortes al teletrabajar.",
+  "primaryKeyword": "se congelan videollamadas zoom teams wifi",
+  "secondaryKeywords": [
+    "se congelan videollamadas zoom teams wifi amazon",
+    "se congelan videollamadas zoom teams wifi espana latinoamerica",
+    "tp-link deco x50",
+    "ugreen usb-c a ethernet 2.5g"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver se congelan videollamadas zoom teams wifi paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Deco X50",
+    "UGREEN USB-C a Ethernet 2.5G"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Diagnóstico UDP / QoS / WiFi 5–6",
+    "coverageArea": "Teletrabajo en pisos y casas",
+    "portsSpec": "WiFi 5/6 GHz o Ethernet RJ45",
+    "keyAlert": "Un test de 600 Mbps no detecta picos de jitter de subida ni saltos de canal DFS"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 1025,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tener fibra simétrica de 600 Mbps o 1 Gbps no impide que Zoom o Microsoft Teams se congelen, porque las videollamadas solo consumen 2–4 Mbps pero exigen estabilidad milisegundo a milisegundo. Las causas reales son el jitter de subida por bufferbloat, los saltos automáticos de canal DFS o banda en el router, el ahorro energético de la tarjeta WiFi del portátil y la pérdida de paquetes UDP por interferencias.",
+  "sections": [
+    {
+      "id": "por-que-falla-videollamada-con-mucha-velocidad",
+      "heading": "Por qué el test de velocidad marca 600 Mbps y tu cámara se congela igual",
+      "level": 2,
+      "paragraphs": [
+        "Un test de velocidad convencional descarga y sube archivos grandes por TCP durante varios segundos y promedia el caudal. Si ocurre un microcorte de 350 ms, la cifra apenas cambia y sigue marcando 600 o 900 Mbps. Zoom, Teams y Google Meet usan paquetes UDP en tiempo real sin retransmisión: si un paquete se retrasa o se pierde, tu imagen se congela y el audio suena robótico.",
+        "La métrica clave no es la velocidad pico, sino el jitter (variación entre paquetes consecutivos) y la pérdida de paquetes. Una llamada fluida requiere jitter inferior a 5 ms y 0 % de pérdida; cuando otro equipo sube archivos a la nube o el router cambia de frecuencia, el jitter supera los 60 ms y la reunión se entrecorta."
+      ],
+      "callout": {
+        "label": "Prueba rápida de 10 segundos",
+        "text": "Abre las estadísticas de Zoom (Configuración > Estadísticas) o Teams durante una llamada: vigila Fluctuación (Jitter) y Pérdida de paquetes en envío. Si superan 30 ms o 1 %, el fallo está en tu WiFi o la cola de subida."
+      }
+    },
+    {
+      "id": "diagnostico-causas-microcortes-wifi-teletrabajo",
+      "heading": "Los 6 culpables habituales de los microcortes en Zoom y Teams",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cambiar de operadora o comprar hardware nuevo, identifica qué mecanismo interrumpe el tráfico UDP. Casi todas las incidencias domésticas con fibra rápida corresponden a uno de estos seis escenarios técnicos.",
+        "Vigila especialmente el cambio automático de banda (Band Steering) y de canal (Auto-Channel) en los routers de operadora: cuando detectan un radar en canales DFS (52–140), desconectan al portátil durante 2 a 4 segundos para cambiar de canal."
+      ],
+      "table": {
+        "caption": "Mapa de diagnóstico: causas técnicas de congelaciones en videollamadas con fibra",
+        "headers": [
+          "Causa técnica",
+          "Síntoma en la reunión",
+          "Métrica afectada",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "Bufferbloat en subida (backups, OneDrive)",
+            "Cortes cuando alguien sube archivos",
+            "Jitter > 60 ms bajo carga",
+            "Limitar subida de apps o activar QoS/SQM"
+          ],
+          [
+            "Salto de canal DFS o Band Steering",
+            "Corte total de 2–4 s cada cierto tiempo",
+            "Pérdida puntual del 100 %",
+            "Separar SSID y fijar canal 36, 40, 44 o 48"
+          ],
+          [
+            "Ahorro de energía del adaptador WiFi",
+            "Microtirones cada pocos minutos",
+            "Picos de ping cada 30–90 s",
+            "Desactivar ahorro energético en Windows"
+          ],
+          [
+            "Interferencias en 2.4 GHz (Bluetooth / USB 3.0)",
+            "Audio cortado con cascos Bluetooth",
+            "Pérdida constante del 2–5 %",
+            "Conectar portátil a 5 GHz o alejar hub USB"
+          ],
+          [
+            "Roaming tardío entre router y repetidor",
+            "Caída al moverte o entre plantas",
+            "Desconexión hasta reconectar",
+            "Usar Mesh con 802.11k/v/r o cable Ethernet"
+          ],
+          [
+            "Doble NAT o VPN corporativa saturada",
+            "Retraso de 1–2 s y vídeo borroso",
+            "Latencia > 120 ms y fragmentación",
+            "Router propio en modo AP o revisar VPN"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajustes-router-canales-qos-sin-gastar",
+      "heading": "Tres ajustes gratuitos en el router que estabilizan las videollamadas",
+      "level": 2,
+      "paragraphs": [
+        "Primero, desactiva el canal automático en 5 GHz y fija un canal sin radar (36, 40, 44 o 48) a 80 MHz para eliminar pausas DFS. Segundo, separa los SSID de 2.4 GHz y 5 GHz para impedir que el portátil salte entre bandas tras dos tabiques.",
+        "Tercero, activa el QoS del router priorizando tu portátil y limita al 40 % la velocidad de subida de Google Drive, OneDrive o iCloud en horario laboral para frenar el bufferbloat."
+      ],
+      "bullets": [
+        "En Windows, desmarca 'Permitir que el equipo apague este dispositivo para ahorrar energía' en las propiedades del adaptador WiFi.",
+        "Baja la 'Agresividad de itinerancia' (Roaming Aggressiveness) a Medio-Bajo si trabajas en un escritorio fijo.",
+        "Pausa copias NAS, torrents y descargas pesadas antes de presentar pantalla."
+      ]
+    },
+    {
+      "id": "cuando-cablear-ethernet-o-cambiar-a-mesh",
+      "heading": "Cuándo pasar a Ethernet 2.5G o desplegar una red Mesh",
+      "level": 2,
+      "paragraphs": [
+        "Si tu despacho recibe menos de -70 dBm por culpa de pasillos largos o paredes de ladrillo, ningún ajuste de canal estabilizará el enlace. La solución definitiva y más barata es conectar por cable Cat 6; si tu portátil carece de puerto RJ45, un adaptador UGREEN USB-C a Ethernet 2.5G ofrece latencia fija de 1 ms y cero jitter en Windows y macOS.",
+        "Cuando no es viable tirar cable hasta el estudio, evita los repetidores clásicos que reducen el tiempo de antena a la mitad. Un sistema Mesh WiFi 6 como el TP-Link Deco X50 ofrece roaming 802.11k/v/r, QoS gratuito para teletrabajo y tres puertos Gigabit por nodo para enchufar el portátil por cable al satélite más cercano."
+      ]
+    },
+    {
+      "id": "comprobacion-final-antes-de-reunion-importante",
+      "heading": "Comprobación rápida de estabilidad antes de una reunión crítica",
+      "level": 2,
+      "paragraphs": [
+        "Antes de una presentación importante, lanza 30 pings continuos (`ping -n 30 1.1.1.1` en Windows o `ping -c 30 1.1.1.1` en macOS). Si los tiempos oscilan apenas 2–3 ms y hay 0 % de pérdida, la llamada irá fluida.",
+        "Si aparecen saltos repentinos de 15 ms a más de 150 ms, aún tienes ruido WiFi, ahorro de energía activo o una subida saturando tu línea."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos megas necesito realmente para Zoom y Microsoft Teams en HD?",
+      "answer": "Zoom y Teams consumen entre 1,5 y 3,8 Mbps en llamadas HD y unos 4 Mbps al compartir pantalla a 1080p. Con 50 Mbps sobra caudal para varios usuarios; los congelamientos ocurren por jitter alto, bufferbloat o interferencias WiFi, nunca por falta de megas."
+    },
+    {
+      "question": "¿Por qué los auriculares Bluetooth empeoran mis videollamadas con WiFi?",
+      "answer": "Bluetooth trabaja en 2.4 GHz, la misma frecuencia que el WiFi básico. Si tu portátil usa esa banda, ambos protocolos compiten por la antena y provocan cortes de audio. Cambia el portátil a la red de 5 GHz o usa cable Ethernet."
+    },
+    {
+      "question": "¿Un adaptador USB-C a Ethernet funciona en Mac y Windows sin drivers complejos?",
+      "answer": "Sí. Adaptadores estándar como el UGREEN USB-C a Ethernet 2.5G funcionan de forma directa en macOS y Windows 11, permitiéndote conectar el portátil a un puerto LAN del router o de un nodo Mesh cercano para eliminar microcortes inalámbricos."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

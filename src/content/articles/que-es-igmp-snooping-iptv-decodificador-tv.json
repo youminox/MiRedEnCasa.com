@@ -1,0 +1,150 @@
+{
+  "id": 77,
+  "slug": "que-es-igmp-snooping-iptv-decodificador-tv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "switches-red-local",
+  "title": "Qué es IGMP Snooping y por qué tu decodificador congela el WiFi",
+  "metaDescription": "Aprende cómo el tráfico multicast de la televisión por fibra inunda switches sin IGMP Snooping y cómo activarlo en 2 minutos para recuperar tu WiFi.",
+  "primaryKeyword": "que es igmp snooping iptv switch",
+  "secondaryKeywords": [
+    "que es igmp snooping iptv switch amazon",
+    "que es igmp snooping iptv switch espana latinoamerica",
+    "tp-link tl-sg108e",
+    "netgear gs108e"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver que es igmp snooping iptv switch paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG108E",
+    "Netgear GS108E"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "IGMPv2 / IGMPv3 Snooping + Fast Leave",
+    "coverageArea": "Redes con IPTV (Movistar, Orange, Claro, etc.)",
+    "portsSpec": "Switches Smart gestionables Gigabit",
+    "keyAlert": "Sin IGMP Snooping, el multicast de la TV inunda cada puerto y ahoga el WiFi."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1217,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "IGMP Snooping es una función de los switches gestionables que escucha las suscripciones multicast para enviar la señal de televisión IPTV únicamente al puerto donde está enchufado el decodificador. Sin esta función, un switch doméstico básico trata el flujo de TV en directo como tráfico desconocido y lo replica por todos sus puertos a la vez. Si tienes un punto de acceso WiFi o un nodo Mesh conectado al mismo switch, ese flujo constante de 12 a 30 Mbps satura el aire WiFi y provoca microcortes o congelamientos en toda la casa.",
+  "sections": [
+    {
+      "id": "por-que-la-iptv-inunda-la-red",
+      "heading": "Por qué el decodificador de televisión por fibra satura tu WiFi",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ves un vídeo en YouTube o Netflix utilizas tráfico unicast: tu televisor pide los datos y el servidor responde solo a la dirección IP de ese dispositivo. En cambio, la televisión lineal de muchos operadores de fibra (como Movistar Plus+, Orange TV o diversos servicios IPTV en Latinoamérica) emite los canales en directo mediante tráfico multicast UDP.",
+        "El multicast está pensado para ahorrar ancho de banda en la red del operador enviando una única emisión por canal hacia los clientes suscritos mediante el protocolo IGMP (Internet Group Management Protocol). El problema estalla en casa cuando colocas un switch Ethernet barato detrás del router para repartir señal en el salón hacia la consola, el televisor, el decodificador y un punto de acceso WiFi o sistema Mesh.",
+        "Un switch no gestionable convencional opera en Capa 2 sin inspeccionar el protocolo IGMP. Al recibir paquetes con una dirección MAC destino de multicast, no sabe en qué puerto vive el decodificador y aplica la regla de inundación (flooding): copia esos 15–25 Mbps constantes de vídeo en alta definición o 4K por absolutamente todos los puertos del switch, incluido el puerto que alimenta tu router Mesh o punto de acceso WiFi."
+      ],
+      "callout": {
+        "label": "Síntoma inequívoco",
+        "text": "Si tu WiFi de 2,4 GHz va perfecto hasta que alguien enciende el decodificador de TV —momento en que las videollamadas se pixelan y el ping sube de golpe—, estás sufriendo inundación multicast."
+      }
+    },
+    {
+      "id": "como-funciona-igmp-snooping",
+      "heading": "Qué hace exactamente IGMP Snooping dentro del switch",
+      "level": 2,
+      "paragraphs": [
+        "Un switch con IGMP Snooping (como los populares modelos Easy Smart TP-Link TL-SG108E o Netgear GS108E) inspecciona silenciosamente las tramas IGMP Join y IGMP Leave que intercambian el decodificador y el router principal.",
+        "Con esa información construye una tabla dinámica que asocia cada grupo multicast (cada canal de TV) exclusivamente con el puerto físico donde está conectado el decodificador. El resto de puertos —donde enchufas el PC, la NAS o los nodos WiFi— dejan de recibir ese torrente de paquetes UDP innecesarios, recuperando al instante la estabilidad de la red inalámbrica.",
+        "Además, los switches adecuados añaden una opción complementaria llamada Fast Leave (abandono rápido). Cuando cambias de canal con el mando a distancia, el switch corta de inmediato el envío del canal antiguo sin esperar varios segundos a que expire el temporizador, evitando que durante unos instantes se acumulen dos canales simultáneos saturando el enlace."
+      ]
+    },
+    {
+      "id": "comparativa-switches-con-y-sin-igmp",
+      "heading": "Comportamiento de la red según el tipo de switch en el salón",
+      "level": 2,
+      "paragraphs": [
+        "No todos los switches que presumen de soportar IPTV funcionan igual en entornos reales. En la siguiente tabla puedes ver qué pasa con el tráfico de vídeo y la latencia del WiFi según el hardware utilizado."
+      ],
+      "table": {
+        "caption": "Impacto de IGMP Snooping y Fast Leave en una red doméstica con IPTV",
+        "headers": [
+          "Tipo de switch",
+          "Destino del tráfico TV",
+          "Efecto en WiFi / Mesh conectado",
+          "Cambio de canal (zapping)",
+          "Modelos recomendados"
+        ],
+        "rows": [
+          [
+            "Switch básico no gestionable",
+            "Todos los puertos (flooding)",
+            "Saturación grave en 2,4 GHz y jitter alto",
+            "Acumulación temporal de flujos",
+            "Evitar si conviven Deco TV y AP WiFi"
+          ],
+          [
+            "No gestionable con IGMP fijo (algunos)",
+            "Solo puerto del deco (limitado)",
+            "Bueno si el router hace de Querier",
+            "Lento si carece de Fast Leave",
+            "TP-Link TL-SG108 (solo revisiones nuevas)"
+          ],
+          [
+            "Easy Smart gestionable configurado",
+            "Filtrado estricto al puerto TV",
+            "Cero impacto en WiFi y latencia estable",
+            "Instantáneo con Fast Leave activo",
+            "TP-Link TL-SG108E / Netgear GS108E"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-activarlo-en-2-minutos",
+      "heading": "Cómo activar IGMP Snooping en tu switch paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Configurar un switch Easy Smart como el TP-Link TL-SG108E o el Netgear GS108E lleva literalmente dos minutos desde el navegador web y no requiere conocimientos de redes empresariales. Solo debes asegurarte de asignar al switch una IP fija dentro de tu red local o usar su utilidad de descubrimiento."
+      ],
+      "bullets": [
+        "Paso 1: Entra en la interfaz web del switch desde tu navegador (por defecto suele ser 192.168.0.1 o la IP asignada por el DHCP de tu router) e inicia sesión.",
+        "Paso 2: Navega al apartado Switching > IGMP Snooping (en TP-Link) o Switching > Multicast > IGMP Snooping Status (en Netgear).",
+        "Paso 3: Marca Enable en el estado global de IGMP Snooping y asegúrate de activarlo sobre la VLAN por defecto (normalmente VLAN 1) o la VLAN específica si usas etiquetado.",
+        "Paso 4: Activa también Fast Leave en los puertos correspondientes y guarda la configuración (Save Config) para que no se borre tras un corte de luz."
+      ]
+    },
+    {
+      "id": "cuidado-con-multicast-en-wifi-y-vlans",
+      "heading": "Otros dos culpables si el problema persiste tras activarlo",
+      "level": 2,
+      "paragraphs": [
+        "Si ya has activado IGMP Snooping en tu switch y el WiFi sigue sufriendo microcortes cuando ves la televisión, revisa otros dos ajustes habituales en el router o en el sistema Mesh.",
+        "El primero es la función IGMP Proxy / Multicast Forwarding dentro del router principal o del nodo Mesh principal: asegúrate de que el sistema Mesh tiene activado el reenvío IGMP (o IPTV/VLAN en modo puente), ya que algunos sistemas Mesh antiguos convierten el tráfico multicast en broadcast WiFi a la velocidad básica más baja (6 Mbps) si intentas conectar un decodificador de forma inalámbrica o si el nodo principal no filtra las peticiones.",
+        "El segundo caso afecta a operadores que entregan la TV por una VLAN separada (como la VLAN 2 de Movistar en España cuando sustituyes el router del operador por uno neutro como ASUS o UniFi). En ese escenario, además de IGMP Snooping, el switch debe permitir el paso de etiquetas 802.1Q o mantener un puerto dedicado únicamente a esa VLAN para que el decodificador reciba dirección IP de televisión sin interferir con la red doméstica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierdo velocidad de Internet al activar IGMP Snooping en un switch?",
+      "answer": "Al contrario: liberas el ancho de banda que antes se desperdiciaba enviando vídeo multicast por puertos que no lo pedían. La inspección IGMP en switches como el TP-Link TL-SG108E o el Netgear GS108E se ejecuta por hardware a velocidad de línea (wire-speed), por lo que no añade latencia ni limita tus transferencias Gigabit."
+    },
+    {
+      "question": "¿Necesito IGMP Snooping si solo veo Netflix, Prime Video o YouTube?",
+      "answer": "No. Las plataformas de streaming bajo demanda utilizan tráfico unicast TCP/HTTPS dirigido únicamente al dispositivo que reproduce el vídeo, nunca multicast masivo hacia toda la red. IGMP Snooping solo marca una diferencia real cuando tienes decodificadores IPTV de operadoras de fibra con emisión de canales en directo por multicast."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el TP-Link TL-SG108 y el TL-SG108E para IPTV?",
+      "answer": "El TL-SG108 es un switch no gestionable sin interfaz web: aunque las últimas revisiones de hardware incluyen IGMP Snooping básico automático, no puedes verificar si está actuando ni activar Fast Leave o VLANs. El TL-SG108E cuesta apenas unos euros más, ofrece gestión web completa, Fast Leave configurable y diagnóstico de cable."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

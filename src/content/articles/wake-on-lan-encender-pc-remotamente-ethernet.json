@@ -1,0 +1,160 @@
+{
+  "id": 269,
+  "slug": "wake-on-lan-encender-pc-remotamente-ethernet",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "switches-red-local",
+  "title": "Wake-on-LAN (WoL): cómo encender tu PC a distancia por Ethernet",
+  "metaDescription": "Activa el paquete mágico en BIOS, Windows 11 y tu router o VPN para encender tu ordenador de sobremesa desde el móvil cuando teletrabajas fuera.",
+  "primaryKeyword": "configurar wake on lan pc ethernet",
+  "secondaryKeywords": [
+    "configurar wake on lan pc ethernet amazon",
+    "configurar wake on lan pc ethernet espana latinoamerica",
+    "tp-link tl-sg108",
+    "asus rt-ax86u pro"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver configurar wake on lan pc ethernet paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG108",
+    "ASUS RT-AX86U Pro"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Magic Packet Ethernet (UDP 7 / 9)",
+    "coverageArea": "Teletrabajo remoto desde fuera de casa",
+    "portsSpec": "LAN Gigabit + BIOS + VPN en router",
+    "keyAlert": "Desactiva el «Inicio rápido» de Windows 11 y «ErP Ready» en la BIOS o el PC ignorará la señal."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1219,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que Wake-on-LAN (WoL) funcione con tu ordenador apagado por completo, debes unirlo al router mediante cable Ethernet (o switch Gigabit), activar «Power On By PCI-E» y desactivar «ErP Ready» en la BIOS, desmarcar el «Inicio rápido» en Windows 11 y activar «Magic Packet» en la tarjeta de red. Para encenderlo desde fuera de casa con seguridad, conéctate a tu router por VPN (WireGuard/OpenVPN) antes de enviar la señal.",
+  "sections": [
+    {
+      "id": "que-es-paquete-magico-y-por-que-exige-ethernet",
+      "heading": "Qué es el paquete mágico y por qué requiere cable Ethernet",
+      "level": 2,
+      "paragraphs": [
+        "Wake-on-LAN es un estándar hardware que mantiene la tarjeta de red Ethernet alimentada en modo de muy bajo consumo (<1 W) mientras el ordenador está apagado (estado ACPI S5) o suspendido. La tarjeta escucha en silencio la llegada de una trama especial llamada «Magic Packet», que contiene repetida 16 veces su propia dirección física MAC.",
+        "Cuando recibe esa secuencia exacta, la tarjeta envía un pulso eléctrico a la placa base equivalente a pulsar el botón físico de encendido. Por este motivo, Wake-on-LAN estándar exige conexión por cable RJ45 directo al router o a través de un switch Ethernet clásico como el TP-Link TL-SG108: el WiFi suele desconectarse por completo al apagar el sistema operativo."
+      ],
+      "callout": {
+        "label": "Comprueba la luz del puerto al apagar el PC",
+        "text": "Una prueba infalible tras apagar el ordenador: mira el LED verde o ámbar trasero del conector Ethernet o del puerto en tu switch TP-Link TL-SG108. Si el LED se apaga por completo al cerrarse Windows, la BIOS está cortando la corriente de la placa."
+      }
+    },
+    {
+      "id": "paso-1-activar-wol-en-bios-uefi",
+      "heading": "Paso 1: Configurar la BIOS/UEFI y desactivar ErP Ready",
+      "level": 2,
+      "paragraphs": [
+        "Sin permiso explícito de la placa base, Windows no puede mantener viva la tarjeta de red tras un apagado completo. Reinicia el ordenador pulsando Supr o F2 para entrar en la BIOS/UEFI y busca los ajustes de energía avanzada (normalmente en Advanced > APM Configuration o Power Management).",
+        "El ajuste que bloquea el 80 % de intentos de Wake-on-LAN en placas modernas (ASUS, MSI, Gigabyte o ASRock) se llama «ErP Ready» o «EuP 2013». Esta función europea reduce el consumo en reposo por debajo de 0,5 W cortando por completo la corriente de los puertos PCIe y Ethernet al apagar, por lo que debe permanecer desactivada."
+      ],
+      "bullets": [
+        "ErP Ready / Deep Sleep: ponlo siempre en Disabled.",
+        "Power On By PCI-E / Wake on LAN: ponlo en Enabled (en placas Intel suele llamarse «Wake on Magic Packet» o «Resume by PCI-E Device»).",
+        "Guarda los cambios con F10 y deja que arranque Windows 11."
+      ]
+    },
+    {
+      "id": "paso-2-ajustes-windows-11-y-tabla-resumen",
+      "heading": "Paso 2: Ajustar la tarjeta de red y el inicio rápido en Windows 11",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la BIOS bien configurada, Windows 11 introduce dos trampas: el «Inicio rápido» (Fast Startup, que lleva al sistema a un estado híbrido S4 donde algunos drivers apagan el chip de red) y el ahorro agresivo de energía en adaptadores Realtek o Intel.",
+        "La siguiente tabla reúne los ajustes exactos que debes verificar tanto en el Administrador de dispositivos como en las Opciones de energía de Windows."
+      ],
+      "table": {
+        "caption": "Checklist completo de configuración Wake-on-LAN en placa base y Windows 11",
+        "headers": [
+          "Ubicación del ajuste",
+          "Opción exacta",
+          "Valor obligatorio",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "BIOS / UEFI (APM)",
+            "ErP Ready / Deep S5",
+            "Disabled",
+            "Evita que la placa corte los 5VSB hacia el puerto RJ45"
+          ],
+          [
+            "BIOS / UEFI (APM)",
+            "Power On By PCI-E",
+            "Enabled",
+            "Permite que la tarjeta de red dispare el arranque"
+          ],
+          [
+            "Panel de control > Energía",
+            "Activar inicio rápido",
+            "Desmarcado",
+            "Evita el estado híbrido S4 que bloquea WoL en Realtek/Intel"
+          ],
+          [
+            "Admin. dispositivos > Red > Energía",
+            "Permitir que este dispositivo reactive el equipo",
+            "Marcado (+ solo Magic Packet)",
+            "Impide que tráfico aleatorio de red despierte el PC solo"
+          ],
+          [
+            "Admin. dispositivos > Red > Opciones avanzadas",
+            "Reactivar con Magic Packet / Shutdown Wake-On-Lan",
+            "Habilitado (Enabled)",
+            "Mantiene activo el filtro de trama MAC al apagar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-3-encender-desde-fuera-de-casa-con-vpn",
+      "heading": "Paso 3: Encender el PC a distancia desde la calle sin abrir puertos inseguros",
+      "level": 2,
+      "paragraphs": [
+        "Enviar un paquete mágico dentro de tu propia casa usando una app como WolOn o Depicus en el móvil conectado al WiFi es trivial porque el mensaje broadcast viaja por la red local. Sin embargo, los routers domésticos bloquean por seguridad la difusión broadcast (255.255.255.255) si llega desde internet, y abrir el puerto UDP 9 hacia fuera suele fallar a las pocas horas cuando la tabla ARP del router borra la IP del PC apagado.",
+        "La forma profesional, fiable y segura de encender el PC desde el trabajo o de viaje es conectar tu móvil mediante un túnel VPN alojado en tu router —como el servidor WireGuard o OpenVPN integrado en el ASUS RT-AX86U Pro—. Una vez dentro de la VPN, o bien usas la pestaña nativa «Wake on LAN» de la interfaz del propio router ASUS, o lanzas el Magic Packet desde el móvil como si estuvieras sentado en el salón."
+      ],
+      "callout": {
+        "label": "Fija la IP y la MAC en tu router (DHCP estático)",
+        "text": "Entra en tu router y reserva siempre la misma IP local para la dirección MAC de tu PC (DHCP Binding). Si además tu router permite configurar entradas ARP estáticas o incluye botón directo de WoL en su panel web, no volverá a olvidarse del ordenador tras pasar días apagado."
+      }
+    },
+    {
+      "id": "errores-frecuentes-despues-de-varias-horas",
+      "heading": "Por qué despierta recién apagado pero falla tras varias horas fuera",
+      "level": 2,
+      "paragraphs": [
+        "Es el clásico dolor de cabeza: pruebas WoL justo después de apagar el PC y enciende al instante, pero al día siguiente desde la oficina no responde. Esto sucede por dos razones concretas.",
+        "Primero, si intentaste usar redirección de puerto UDP 9 en lugar de despertar desde el propio router o vía VPN, el router vacía su caché ARP pasados unos 5 a 15 minutos y ya no sabe a qué puerto físico enviar la trama. Segundo, algunos switches económicos con función agresiva de ahorro energético (EEE / Green Ethernet) reducen demasiado el enlace si el PC cae a 10 Mbps en reposo; en ese caso, desactiva «Energy Efficient Ethernet» en las opciones avanzadas del driver de red en Windows y asegúrate de que la regleta eléctrica de tu escritorio nunca corte la corriente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar Wake-on-LAN si tengo un switch entre el router y mi ordenador?",
+      "answer": "Sí, sin ningún problema. Un switch Gigabit estándar no gestionable como el TP-Link TL-SG108 reenvía sin alterar las tramas broadcast o unicast del paquete mágico hacia el puerto donde está enchufado el PC, manteniendo el enlace físico activo en modo espera a 10/100 Mbps mientras el equipo está apagado."
+    },
+    {
+      "question": "¿Funciona Wake-on-LAN si mi operadora me tiene detrás de CG-NAT?",
+      "answer": "Si tienes CG-NAT y no dispones de IPv4 pública propia, no podrás conectarte desde fuera directamente a una VPN alojada en tu router ni abrir el puerto UDP 9. En ese caso, puedes solicitar salir de CG-NAT gratis a tu operadora, usar Tailscale en una Raspberry Pi o mini-PC siempre encendido en casa, o recurrir a un enchufe inteligente con la opción «Restore on AC Power Loss» en la BIOS."
+    },
+    {
+      "question": "¿Cuánto consume el ordenador en espera para escuchar Wake-on-LAN?",
+      "answer": "Muy poco. Un PC moderno de sobremesa con fuente eficiente mantiene alimentada únicamente la línea de 5V Standby hacia la tarjeta de red, consumiendo entre 0,8 W y 1,8 W en total. Al año supone apenas uno o dos euros en la factura eléctrica frente a dejar el ordenador encendido todo el día."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": 219,
+  "slug": "plc-se-desconecta-solo-modo-ahorro-energia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "Por qué tu PLC se desconecta cada hora (Power Saving) y solución",
+  "metaDescription": "Cómo usar la utilidad tpPLC o FRITZ!Powerline para desactivar el modo de suspensión automática que provoca microcortes al retomar videollamadas.",
+  "primaryKeyword": "plc se desconecta solo ahorro energia",
+  "secondaryKeywords": [
+    "plc se desconecta solo ahorro energia amazon",
+    "plc se desconecta solo ahorro energia espana latinoamerica",
+    "tp-link tl-wpa8631p",
+    "tp-link tl-pa7017p"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver plc se desconecta solo ahorro energia paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-WPA8631P",
+    "TP-Link TL-PA7017P"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "HomePlug AV2 / G.hn Power Saving",
+    "coverageArea": "Adaptadores PLC Ethernet y WiFi",
+    "portsSpec": "Software tpPLC / FRITZ!Powerline / Cockpit",
+    "keyAlert": "El modo de ahorro energético apaga el puerto Ethernet tras unos minutos de inactividad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1161,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu adaptador PLC pierde la conexión justo cuando dejas el ordenador quieto o al arrancar una videollamada, casi siempre se debe al modo de ahorro de energía (Power Saving Mode) activado de fábrica por normativa europea. Este ajuste reduce la potencia del enlace eléctrico o apaga el puerto Ethernet tras unos minutos sin tráfico, tardando varios segundos en despertar. Desactivarlo mediante la aplicación tpPLC (en modelos TP-Link) o FRITZ!Powerline elimina esos microcortes de raíz.",
+  "sections": [
+    {
+      "id": "como-funciona-el-power-saving-mode-en-adaptadores-plc",
+      "heading": "Qué hace exactamente el modo Power Saving en tu adaptador PLC",
+      "level": 2,
+      "paragraphs": [
+        "Por directivas de eficiencia energética (ErP), prácticamente todos los adaptadores PLC HomePlug AV2 y G.hn vendidos en Europa incluyen una función de suspensión automática llamada Power Saving Mode o Green Mode. Cuando detecta que el ordenador, consola o televisor conectado al puerto Ethernet está apagado o en reposo prolongado sin enviar paquetes durante 5 a 15 minutos, el adaptador entra en estado de bajo consumo.",
+        "El problema llega por falsos positivos: durante una lectura larga en pantalla, cuando el PC entra en suspensión de red o entre reuniones de Teams y Zoom, el PLC interpreta ausencia de actividad y duerme el enlace por el cableado eléctrico. Al reactivar la cámara o abrir una web, el PLC tarda entre 5 y 20 segundos en renegociar la portadora, provocando la temida caída de red."
+      ],
+      "callout": {
+        "label": "Señal del LED Powerline",
+        "text": "Fíjate en el icono de la casa o del enlace Powerline del adaptador remoto: si parpadea lento o cambia a color naranja/apagado cuando dejas de navegar y vuelve a verde sólido al abrir el navegador, el modo ahorro es el culpable."
+      }
+    },
+    {
+      "id": "como-desactivar-ahorro-energia-segun-marca",
+      "heading": "Cómo desactivar el ahorro de energía por marca (tpPLC, FRITZ! y devolo)",
+      "level": 2,
+      "paragraphs": [
+        "Deshabilitar el modo reposo requiere usar la utilidad oficial de escritorio o móvil de cada fabricante, ya que no existe ningún botón físico en la carcasa para anularlo. Conviene aplicar el cambio conectado por cable directo al PLC para garantizar que la orden se guarde tanto en el emisor como en el receptor."
+      ],
+      "table": {
+        "caption": "Rutas exactas para desactivar el modo de suspensión en los principales software PLC",
+        "headers": [
+          "Fabricante / Gama",
+          "Aplicación oficial",
+          "Opción exacta a desactivar",
+          "Modelos habituales"
+        ],
+        "rows": [
+          [
+            "TP-Link (AV600 / AV1000 / AV1300)",
+            "Utilidad tpPLC (Windows/macOS) o App tpPLC",
+            "Ajustes avanzados > Modo de ahorro de energía (Power Saving) > Desactivar",
+            "TP-Link TL-PA7017P, TL-WPA8631P"
+          ],
+          [
+            "AVM FRITZ!Powerline",
+            "FRITZ!Powerline software o interfaz FRITZ!OS",
+            "Propiedades del adaptador > Power Save Mode / Modo eco > Desactivar",
+            "FRITZ!Powerline 1220E, 1260E"
+          ],
+          [
+            "devolo (Magic / dLAN)",
+            "devolo Cockpit / App Home Network",
+            "Configuración del dispositivo > Modo ahorro de energía > Desactivar",
+            "devolo Magic 2 WiFi, dLAN 1200+"
+          ],
+          [
+            "Tenda / Strong / Mercusys",
+            "Herramienta Powerline Utility de PC",
+            "QoS / System > Standby / Power Saving > Disable",
+            "Tenda PH3, Strong Powerline 1000"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-en-tpplc-y-otros-ajustes-utiles",
+      "heading": "Pasos rápidos en la utilidad tpPLC para dejar el enlace fijo",
+      "level": 2,
+      "paragraphs": [
+        "En modelos muy extendidos como el kit de cable puro TP-Link TL-PA7017P o el kit WiFi AC1350 TP-Link TL-WPA8631P, el proceso en ordenador lleva menos de dos minutos. Descarga la última versión de la utilidad tpPLC desde la web de soporte de TP-Link (en el TL-WPA8631P también puedes entrar por navegador web a su IP local o mediante la app tpPLC del móvil).",
+        "Una vez dentro, verás el mapa topológico con tus adaptadores unidos por líneas de color verde o naranja. Haz clic sobre cada unidad (empezando por el adaptador remoto del despacho y luego el principal junto al router), abre su icono de engranaje o configuración avanzada y desmarca la casilla Modo de ahorro de energía. Aprovecha esa misma ventana para revisar si hay una actualización de firmware disponible, ya que varias revisiones recientes suavizan los tiempos de espera antes de dormir el puerto."
+      ],
+      "bullets": [
+        "Desactiva también el ahorro de energía del propio puerto de red en Windows: Administrador de dispositivos > Adaptadores de red > Propiedades > Administración de energía > desmarcar 'Permitir que el equipo apague este dispositivo'.",
+        "En adaptadores con WiFi integrado como el TL-WPA8631P, revisa que no tengas activada una programación horaria de apagado WiFi en la app.",
+        "Guarda la configuración antes de reiniciar; el consumo eléctrico adicional al anular Power Saving suele ser de apenas 1,5 a 2 W por adaptador."
+      ]
+    },
+    {
+      "id": "cuando-no-es-power-saving-sino-ruido-electrico-o-regleta",
+      "heading": "Si sigue cayéndose cada hora: diferenciar modo ahorro de ruido eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "Si tras desactivar el modo de ahorro tanto en el software PLC como en la tarjeta de red del ordenador sigues sufriendo desconexiones periódicas —por ejemplo, justo a las horas en punto o cuando arranca el compresor del frigorífico—, el culpable ya no es el reposo automático sino la pérdida de sincronización eléctrica.",
+        "Las fuentes conmutadas baratas de cargadores de portátil, tiras LED con regulador, placas de inducción y regletas con filtro de protección contra sobretensiones inyectan ruido de alta frecuencia en el cableado de 230 V, tumbando la señal portadora del PLC durante unos segundos mientras intenta reenganchar en otras frecuencias."
+      ]
+    },
+    {
+      "id": "elegir-hardware-plc-estable-para-teletrabajo",
+      "heading": "Cómo asegurar estabilidad total para teletrabajo y videollamadas",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar microcortes en reuniones críticas, enchufa siempre los dos adaptadores directamente a la toma de corriente de la pared, nunca en ladrones múltiples ni en regletas con botón luminoso. Si necesitas conectar más dispositivos en ese mismo enchufe, elige modelos con toma pasante integrada y filtro eléctrico incorporado (passthrough) como el TP-Link TL-PA7017P para enlaces por cable o el TP-Link TL-WPA8631P si además necesitas WiFi doble banda en esa habitación.",
+        "Al enchufar la regleta de tus ordenadores y monitores sobre el enchufe frontal del propio PLC, el filtro interno aísla el ruido generado por las fuentes de alimentación del escritorio para que no ensucie la línea eléctrica hacia el router."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Consume mucha electricidad el PLC si desactivo el modo de ahorro de energía?",
+      "answer": "El incremento en la factura eléctrica es mínimo. Un adaptador PLC activo consume de media entre 2,5 y 4 vatios frente a 0,5 o 1 vatio en estado de suspensión profunda. Mantener una pareja de PLC encendida sin modo ahorro las 24 horas supone apenas 4 a 6 euros al año en electricidad, una cifra insignificante a cambio de eliminar los cortes en videollamadas."
+    },
+    {
+      "question": "¿Por qué no me aparece la opción de Power Saving en la app tpPLC del móvil?",
+      "answer": "Algunos kits antiguos de gama básica (como los modelos AV600 sencillos sin WiFi) no exponen el interruptor de ahorro energético en la app móvil simplificada o no soportan gestión completa por WiFi. En esos casos, instala la utilidad de escritorio tpPLC en un ordenador Windows o macOS conectado por cable Ethernet al adaptador para acceder al ajuste completo del firmware."
+    },
+    {
+      "question": "¿Sirve usar el botón Pair del adaptador para solucionar las desconexiones?",
+      "answer": "Pulsar el botón Pair únicamente vuelve a emparejar los adaptadores con una nueva clave de cifrado privada, lo cual no desactiva el modo de ahorro energético ni limpia las interferencias eléctricas. Solo es útil si has añadido un tercer adaptador a la red o si los PLC perdieron por completo el emparejamiento tras una subida de tensión."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

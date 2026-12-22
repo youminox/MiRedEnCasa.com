@@ -1,0 +1,154 @@
+{
+  "id": 158,
+  "slug": "wifi-desaparece-se-desconecta-windows-11",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "adaptadores-tarjetas-red",
+  "title": "Solución a 'El WiFi desaparece o se desconecta solo' en Windows 11",
+  "metaDescription": "Desactiva la suspensión selectiva USB, el ahorro de energía PCIe ASPM y limpia la caché Winsock para eliminar desconexiones tras suspender el PC.",
+  "primaryKeyword": "wifi desaparece desconecta solo windows 11",
+  "secondaryKeywords": [
+    "wifi desaparece desconecta solo windows 11 amazon",
+    "wifi desaparece desconecta solo windows 11 espana latinoamerica",
+    "tp-link archer txe75e",
+    "tp-link archer tx20u plus"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver wifi desaparece desconecta solo windows 11 paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer TXE75E",
+    "TP-Link Archer TX20U Plus"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 / 6E (PCIe & USB 3.0)",
+    "coverageArea": "Windows 11 23H2 / 24H2",
+    "portsSpec": "Intel AX210 / Realtek / MediaTek",
+    "keyAlert": "La suspensión selectiva USB y PCIe ASPM apagan la tarjeta al entrar en reposo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1138,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando el WiFi desaparece o se desconecta solo en Windows 11 —especialmente al despertar de suspensión o durante descargas intensas— en más del 80 % de los casos el responsable es el ahorro de energía agresivo del sistema (suspensión selectiva USB y PCIe ASPM) o un controlador genérico sobrescrito por Windows Update. Desactivar la gestión energética del adaptador, fijar el plan PCIe y reinstalar un driver limpio del fabricante resuelve el fallo definitivamente.",
+  "sections": [
+    {
+      "id": "desactivar-ahorro-energia-adaptador-usb-y-pcie",
+      "heading": "Paso 1: Desactivar el ahorro de energía en adaptadores USB y PCIe",
+      "level": 2,
+      "paragraphs": [
+        "El síntoma típico de wifi desaparece desconecta solo windows 11 ocurre al volver de suspensión (Modern Standby) o tras varios minutos de inactividad: el sistema corta la alimentación del bus para ahorrar batería y el adaptador no despierta correctamente, haciendo desaparecer el icono de WiFi de la barra de tareas.",
+        "Este fallo afecta por igual a portátiles con tarjetas M.2 integradas, ordenadores de sobremesa con tarjetas PCIe como la TP-Link Archer TXE75E y dongles externos como el TP-Link Archer TX20U Plus. Ajustar tres interruptores de energía en Windows 11 elimina la causa raíz en dos minutos."
+      ],
+      "bullets": [
+        "Administrador de dispositivos -> Adaptadores de red -> clic derecho en tu WiFi -> Propiedades -> pestaña Administración de energía -> desmarca 'Permitir que el equipo apague este dispositivo para ahorrar energía'.",
+        "Opciones de energía avanzadas (ejecuta powercfg.cpl) -> Configuración de USB -> Configuración de suspensión selectiva de USB -> ponlo en 'Deshabilitado'.",
+        "En la misma ventana -> PCI Express -> Administración de energía del estado de vínculos -> cambia a 'Desactivado' (crucial en tarjetas PCIe como la Archer TXE75E)."
+      ]
+    },
+    {
+      "id": "tabla-diagnostico-sintoma-causa-y-solucion",
+      "heading": "Diagnóstico rápido según cómo falla tu conexión en Windows 11",
+      "level": 2,
+      "paragraphs": [
+        "No todas las caídas inalámbricas responden al mismo origen. Observar si el icono de globo terráqueo sustituye al de WiFi, si desaparece directamente la opción WiFi de Configuración o si aparece un triángulo amarillo en el Administrador de dispositivos te ahorrará horas de pruebas a ciegas."
+      ],
+      "table": {
+        "caption": "Guía de síntomas habituales y acción recomendada en Windows 11",
+        "headers": [
+          "Síntoma exacto",
+          "Causa habitual",
+          "Solución prioritaria"
+        ],
+        "rows": [
+          [
+            "Desaparece la opción WiFi tras suspender",
+            "Suspensión selectiva / fallo S0 Modern Standby",
+            "Desactivar ahorro de energía en dispositivo + reiniciar servicio WLAN AutoConfig"
+          ],
+          [
+            "Se desconecta cada 5–15 min bajo descargas",
+            "Driver genérico de Windows Update o fallo MIMO Power Save",
+            "Reinstalar driver limpio del fabricante y desactivar U-APSD / MIMO Power Save"
+          ],
+          [
+            "Código 10 o 43 en Administrador de dispositivos",
+            "Puerto USB sin energía suficiente o tarjeta M.2/PCIe floja",
+            "Conectar adaptador USB atrás (placa base) o reasentar tarjeta y descargar estática"
+          ],
+          [
+            "WiFi conectado pero 'Sin acceso a internet'",
+            "Caché Winsock corrupta o conflicto IPv6/DNS",
+            "Ejecutar netsh winsock reset, vaciar DNS y fijar DNS 1.1.1.1 / 8.8.8.8"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reinstalar-drivers-limpios-y-frenar-windows-update",
+      "heading": "Paso 2: Limpiar controladores corruptos sin que Windows Update los pise",
+      "level": 2,
+      "paragraphs": [
+        "Muchas compilaciones de Windows 11 (23H2 y 24H2) instalan controladores antiguos desde Windows Update que entran en conflicto con chips Realtek, MediaTek o Intel AX210. Si solo pulsas 'Actualizar controlador', Windows mantiene los archivos defectuosos en el almacén.",
+        "Descarga primero el instalador oficial del fabricante de tu portátil, de Intel (para chips AX200/AX210 como el integrado en la TP-Link Archer TXE75E) o el paquete específico de TP-Link si usas el Archer TX20U Plus. Después, realiza una desinstalación completa marcando la casilla de eliminación de software."
+      ],
+      "bullets": [
+        "En Administrador de dispositivos -> Desinstalar el dispositivo -> marca 'Intentar quitar el controlador de este dispositivo'.",
+        "Reinicia el equipo sin conexión y ejecuta el instalador oficial previamente descargado.",
+        "Para evitar que Windows vuelva a degradar tu driver, abre 'Cambiar la configuración de instalación de dispositivos' en el buscador y selecciona 'No'."
+      ],
+      "callout": {
+        "label": "Tip para el código 10/43",
+        "text": "Si tu tarjeta interna desapareció tras un corte de luz, apaga el PC, desenchufa el cable de corriente y mantén pulsado el botón de encendido 20 segundos para descargar los condensadores de la placa base."
+      }
+    },
+    {
+      "id": "reset-pila-red-winsock-y-ajustes-avanzados",
+      "heading": "Paso 3: Reiniciar la pila de red y ajustar las propiedades avanzadas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el fallo viene acompañado de cortes breves al cambiar de habitación o páginas que dejan de cargar mientras el indicador sigue marcando cobertura, conviene regenerar los catálogos de red de Windows 11 y moderar la agresividad de roaming del adaptador.",
+        "Abre Símbolo del sistema (CMD) como Administrador y ejecuta en orden: `netsh winsock reset`, `netsh int ip reset` e `ipconfig /flushdns`, seguido de un reinicio completo. Acto seguido, revisa las opciones avanzadas dentro de las propiedades del adaptador WiFi."
+      ],
+      "bullets": [
+        "Agresividad de itinerancia (Roaming Aggressiveness): bájala a 'Media-Baja' si estás en un piso con un único router para que no suelte la señal al detectar redes vecinas.",
+        "Banda preferida (Preferred Band): selecciona 'Preferir banda de 5 GHz' (o 6 GHz en routers compatibles) para evitar caídas hacia 2.4 GHz saturado.",
+        "Deshabilita 'MIMO Power Save Mode' (ponlo en 'No SMPS') y 'U-APSD Support' si notas microcortes jugando o en videollamadas."
+      ]
+    },
+    {
+      "id": "problemas-fisicos-interferencia-usb3-y-cuando-cambiar-adaptador",
+      "heading": "Cuándo el problema es físico: interferencia USB 3.0 y hardware dañado",
+      "level": 2,
+      "paragraphs": [
+        "En PCs de sobremesa, conectar un adaptador WiFi USB directamente a un puerto trasero azul (USB 3.0) pegado a la chapa metálica de la torre genera dos problemas: la caja hace de jaula de Faraday bloqueando la señal del router y los puertos USB 3.0 activos irradian ruido electromagnético en la banda de 2.4 GHz.",
+        "Si utilizas un adaptador como el TP-Link Archer TX20U Plus, emplea siempre su cable extensor USB para sacarlo encima del escritorio, lejos de memorias USB conectadas al lado. Si tras aplicar todos los pasos de software una tarjeta integrada antigua sigue desconectándose por degradación térmica, sustituirla por una tarjeta PCIe dedicada con disipador y base magnética externa como la TP-Link Archer TXE75E suele zanjar el problema de raíz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué desaparece por completo el icono de WiFi tras suspender mi portátil con Windows 11?",
+      "answer": "Al entrar en suspensión moderna (Modern Standby), Windows 11 corta la tensión del bus PCIe o USB y algunos controladores antiguos no reinicializan el chip WiFi al despertar. Desactivar 'Permitir que el equipo apague este dispositivo' en el Administrador de dispositivos y deshabilitar PCIe ASPM en Opciones de energía evita que la tarjeta pierda energía."
+    },
+    {
+      "question": "¿Reiniciar la red desde Configuración de Windows 11 borra mis contraseñas WiFi?",
+      "answer": "Sí. La función 'Restablecimiento de red' en Configuración -> Red e internet elimina todos los perfiles WiFi guardados y reinstala adaptadores virtuales VPN. En cambio, ejecutar `netsh winsock reset` desde CMD limpia los sockets de red corruptos sin borrar tus contraseñas WiFi almacenadas."
+    },
+    {
+      "question": "¿Conviene más un adaptador USB o una tarjeta PCIe si mi WiFi integrado falla?",
+      "answer": "Para un ordenador de sobremesa fijo, una tarjeta PCIe como la TP-Link Archer TXE75E ofrece mejor disipación térmica, menor latencia y estabilidad frente a desconexiones por energía USB. Un adaptador USB con base como el TP-Link Archer TX20U Plus es excelente en portátiles o cuando no quieres abrir la torre."
+    }
+  ],
+  "relatedSlugs": [
+    "tarjeta-wifi-pcie-vs-adaptador-wifi-usb",
+    "por-que-pc-wifi-va-mas-lento-que-movil",
+    "saber-si-tarjeta-red-pc-es-gigabit-o-25g",
+    "mejores-cables-ethernet-rj45-cobre-puro"
+  ]
+}

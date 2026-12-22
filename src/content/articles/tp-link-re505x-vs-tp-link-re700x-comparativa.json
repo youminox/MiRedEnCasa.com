@@ -1,0 +1,254 @@
+{
+  "id": 131,
+  "slug": "tp-link-re505x-vs-tp-link-re700x-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "repetidores-plc",
+  "title": "TP-Link RE505X vs RE700X: ¿qué repetidor WiFi 6 conviene?",
+  "metaDescription": "Duelo directo entre TP-Link RE505X (AX1500) y RE700X (AX3000 con canal 160 MHz): velocidad real, diseño con antenas internas y diferencia de precio.",
+  "primaryKeyword": "tp-link re505x vs re700x",
+  "secondaryKeywords": [
+    "tp-link re505x vs re700x amazon",
+    "tp-link re505x vs re700x espana latinoamerica",
+    "tp-link re700x",
+    "tp-link re505x"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) en español para tp-link re505x vs re700x con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link RE700X",
+    "TP-Link RE505X",
+    "TP-Link RE605X"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 AX1500 vs AX3000 (160 MHz)",
+    "coverageArea": "Ampliación de 45–90 m² adicionales",
+    "portsSpec": "1× puerto Gigabit RJ45 (modo AP o cliente)",
+    "keyAlert": "El RE505X usa WiFi 4 en 2,4 GHz; el RE700X duplica la banda de 5 GHz con 160 MHz"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1403,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TP-Link RE700X supera con claridad al RE505X y merece pagar los 15–25 € de diferencia si tienes fibra superior a 300 Mbps o un router de 160 MHz. El RE700X entrega AX3000 real (WiFi 6 completo en ambas bandas y 2402 Mbps en 5 GHz) en un cuerpo limpio sin antenas externas frágiles. El RE505X solo compensa con presupuesto muy ajustado o uso en modo Punto de Acceso básico.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: TP-Link RE505X vs RE700X y alternativas",
+    "headers": [
+      "Especificación",
+      "TP-Link RE505X",
+      "TP-Link RE700X",
+      "TP-Link RE605X",
+      "TP-Link RE815XE"
+    ],
+    "rows": [
+      [
+        "Clase WiFi",
+        "AX1500 (1201 + 300)",
+        "AX3000 (2402 + 574)",
+        "AX1800 (1201 + 574)",
+        "AXE5400 (tribanda)"
+      ],
+      [
+        "WiFi 6 en 2,4 GHz",
+        "No (WiFi 4)",
+        "Sí (WiFi 6)",
+        "Sí (WiFi 6)",
+        "Sí (WiFi 6)"
+      ],
+      [
+        "Canal 5 GHz",
+        "80 MHz",
+        "Hasta 160 MHz",
+        "80 MHz",
+        "160 MHz + 6 GHz"
+      ],
+      [
+        "Antenas",
+        "2 externas",
+        "2 internas",
+        "2 externas",
+        "4 externas"
+      ],
+      [
+        "Puerto Ethernet",
+        "1× Gigabit",
+        "1× Gigabit",
+        "1× Gigabit",
+        "1× Gigabit"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link RE700X",
+      "badge": "🏆 Ganador Calidad-Precio",
+      "bestFor": "Fibras de 500–1000 Mbps, teletrabajo, consolas por cable y pasillos estrechos",
+      "wifiStandard": "WiFi 6 AX3000 (160 MHz)",
+      "coverageArea": "Hasta 80–90 m² extra",
+      "portsSpec": "1× Gigabit RJ45",
+      "priceRange": "55–75 € / $60–$85",
+      "keySpecs": [
+        "2402 Mbps en 5 GHz (160 MHz) y 574 Mbps WiFi 6 en 2,4 GHz",
+        "Cuerpo discreto con dos antenas internas de alta ganancia",
+        "Puerto Gigabit para modo Punto de Acceso o equipo cableado",
+        "Compatible con TP-Link OneMesh, EasyMesh y cualquier router"
+      ],
+      "pros": [
+        "Duplica el caudal en 5 GHz para compensar la pérdida por repetición",
+        "WiFi 6 real también en 2,4 GHz para domótica estable",
+        "Sin antenas externas expuestas a golpes"
+      ],
+      "cons": [
+        "Solo incluye un puerto Gigabit en la base",
+        "LED indicador visible en dormitorios oscuros (apagable en app)"
+      ],
+      "analysis": "El TP-Link RE700X corrige la mayor debilidad de los repetidores de enchufe: la pérdida de velocidad al recibir y retransmitir sobre la misma radio. Gracias a su canal de 160 MHz (2402 Mbps en 5 GHz), logra entregar 320–480 Mbps reales a una habitación alejada junto a routers WiFi 6 compatibles. Además moderniza la banda de 2,4 GHz a WiFi 6 real, evitando congestiones cuando conviven móviles y enchufes inteligentes, todo en un bloque limpio que no estorba.",
+      "queryES": "TP-Link RE700X AX3000",
+      "queryUS": "TP-Link RE700X AX3000"
+    },
+    {
+      "name": "TP-Link RE505X",
+      "badge": "💶 Opción Económica",
+      "bestFor": "Pisos pequeños, conexiones de 100–300 Mbps y presupuestos ajustados",
+      "wifiStandard": "WiFi 6 AX1500 (80 MHz)",
+      "coverageArea": "Hasta 50–65 m² extra",
+      "portsSpec": "1× Gigabit RJ45",
+      "priceRange": "35–48 € / $40–$55",
+      "keySpecs": [
+        "1201 Mbps en 5 GHz (WiFi 6) y 300 Mbps en 2,4 GHz (WiFi 4)",
+        "Dos antenas externas abatibles y puerto Gigabit",
+        "Modo Punto de Acceso (AP) y soporte OneMesh / EasyMesh"
+      ],
+      "pros": [
+        "Precio muy accesible en ofertas frecuentes de Amazon",
+        "Puerto Gigabit útil para consola, Smart TV o PC"
+      ],
+      "cons": [
+        "La banda de 2,4 GHz sigue usando tecnología WiFi 4 antigua",
+        "En repetición inalámbrica suele rondar 140–230 Mbps reales"
+      ],
+      "analysis": "El TP-Link RE505X recorta costes combinando WiFi 6 en 5 GHz (80 MHz) con un chip WiFi 4 clásico de 300 Mbps en 2,4 GHz. En uso inalámbrico tras un par de paredes ofrece entre 140 y 230 Mbps reales, suficientes para streaming 4K o navegación, aunque lejos de exprimir fibras de 600–1000 Mbps. Mejora notablemente si lo conectas por cable en modo Punto de Acceso, pero con la pequeña diferencia frente al RE700X solo compensa en ofertas por debajo de 38 €.",
+      "queryES": "TP-Link RE505X AX1500",
+      "queryUS": "TP-Link RE505X AX1500"
+    },
+    {
+      "name": "TP-Link RE605X",
+      "badge": "⚖️ Intermedio AX1800",
+      "bestFor": "Quienes buscan antenas orientables y WiFi 6 en 2,4 GHz sin pagar 160 MHz",
+      "wifiStandard": "WiFi 6 AX1800 (80 MHz)",
+      "coverageArea": "Hasta 60–75 m² extra",
+      "portsSpec": "1× Gigabit RJ45",
+      "priceRange": "45–60 € / $50–$69",
+      "keySpecs": [
+        "1201 Mbps en 5 GHz y 574 Mbps WiFi 6 completo en 2,4 GHz",
+        "Antenas externas orientables, puerto Gigabit y modo AP"
+      ],
+      "pros": [
+        "Actualiza la banda de 2,4 GHz a WiFi 6 respecto al RE505X",
+        "Antenas orientables útiles tras muebles o esquinas"
+      ],
+      "cons": [
+        "Cuesta casi lo mismo que el RE700X pero sigue limitado a 80 MHz",
+        "Más aparatoso con las antenas desplegadas"
+      ],
+      "analysis": "El RE605X cubre el hueco entre ambos protagonistas: mantiene los 1201 Mbps a 80 MHz en 5 GHz del RE505X pero añade WiFi 6 auténtico de 574 Mbps en 2,4 GHz. Es estable si la señal de 5 GHz no llega lejos y tus equipos saltan a 2,4 GHz, aunque su precio en Amazon suele quedarse a apenas cinco o diez euros del RE700X, haciendo al AX3000 mucha mejor compra.",
+      "queryES": "TP-Link RE605X AX1800",
+      "queryUS": "TP-Link RE605X AX1800"
+    },
+    {
+      "name": "TP-Link RE815XE",
+      "badge": "🚀 Tribanda 6 GHz",
+      "bestFor": "Routers WiFi 6E/7 que necesitan una banda dedicada para repetir sin perder velocidad",
+      "wifiStandard": "WiFi 6E AXE5400 (tribanda)",
+      "coverageArea": "Hasta 100 m² extra",
+      "portsSpec": "1× Gigabit RJ45",
+      "priceRange": "120–155 € / $130–$160",
+      "keySpecs": [
+        "Tres bandas: 6 GHz (2402) + 5 GHz (2402) + 2,4 GHz (574 Mbps)",
+        "Cuatro antenas externas y enlace troncal limpio en 6 GHz"
+      ],
+      "pros": [
+        "Evita la caída de velocidad a la mitad al usar tercera radio",
+        "Banda de 6 GHz libre de saturación vecinal"
+      ],
+      "cons": [
+        "Casi tan caro como un sistema WiFi Mesh completo de 2 nodos",
+        "Chasis grande que ocupa bastante espacio en regletas"
+      ],
+      "analysis": "Si ya tienes router WiFi 6E o WiFi 7 y te preocupa la penalización propia de cualquier repetidor doble banda, el RE815XE usa tres radios para recibir por una banda despejada y reemitir por otra. Ofrece gran caudal, aunque por unos 130–150 € conviene compararlo frente a comprar un kit Mesh de dos nodos.",
+      "queryES": "TP-Link RE815XE AXE5400",
+      "queryUS": "TP-Link RE815XE AXE5400"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-tecnicas-reales",
+      "heading": "160 MHz y banda de 2,4 GHz: donde se decide el duelo",
+      "level": 2,
+      "paragraphs": [
+        "Pasar de AX1500 (RE505X) a AX3000 (RE700X) implica dos mejoras tangibles. Primero, el RE700X abre canales de 160 MHz en 5 GHz. Como un repetidor recibe y reenvía por la misma banda reduciendo el caudal neto aproximadamente a la mitad, partir de 2402 Mbps en lugar de 1201 Mbps marca la diferencia entre quedarte en ~180 Mbps o superar 400 Mbps reales.",
+        "Segundo, el RE505X recicla WiFi 4 antiguo en 2,4 GHz, mientras el RE700X emplea WiFi 6 completo con OFDMA y 1024-QAM, reduciendo la latencia cuando hay múltiples dispositivos IoT conectados."
+      ],
+      "callout": {
+        "label": "Requisito para aprovechar los 160 MHz",
+        "text": "Tu router principal también debe admitir canales de 160 MHz en 5 GHz; si es un router WiFi 5 antiguo, el RE700X seguirá siendo superior en 2,4 GHz y diseño, pero igualará techo en 5 GHz hasta que cambies de router."
+      }
+    },
+    {
+      "id": "diseno-antenas-y-puerto-ethernet",
+      "heading": "Antenas internas frente a externas y usos del puerto Gigabit",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las antenas externas del RE505X parezcan más potentes, las internas calibradas del RE700X ofrecen un patrón omnidireccional uniforme y no sufren golpes en enchufes de pasillos.",
+        "El puerto RJ45 Gigabit inferior sirve en ambos modelos para dos escenarios clave:"
+      ],
+      "bullets": [
+        "Puente inalámbrico a cable: da conexión estable a una PS5, PC de sobremesa o tele sin WiFi.",
+        "Modo Punto de Acceso (AP): si ya tienes cable de red en esa habitación, conéctalo al puerto para emitir WiFi 6 sin pérdidas."
+      ]
+    },
+    {
+      "id": "onemesh-easymesh-y-cuando-elegir-mesh",
+      "heading": "OneMesh, EasyMesh y cuándo dar el salto a un Mesh",
+      "level": 2,
+      "paragraphs": [
+        "Ambos equipos soportan OneMesh y EasyMesh. Si tu router es compatible, compartirán un único nombre WiFi y contraseña con cambio automático de nodo al desplazarte por la vivienda.",
+        "No obstante, si necesitas cubrir tres plantas o encadenar varios repetidores, detente: un kit Mesh de dos o tres unidades gestiona el retorno entre nodos con mucha mayor eficiencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿RE505X o RE700X?",
+    "paragraphs": [
+      "Para la mayoría de hogares con fibra de 500 Mbps o 1 Gbps, el TP-Link RE700X es la compra ganadora. La brecha de precio frente al RE505X rara vez supera los 20 € en Amazon, y a cambio te llevas el doble de ancho de banda en 5 GHz (160 MHz), WiFi 6 en 2,4 GHz y un diseño limpio sin antenas expuestas.",
+      "Elige el TP-Link RE505X únicamente si tu conexión no supera 300 Mbps, buscas gastar menos de 40 € o vas a conectarlo por cable Ethernet en modo Punto de Acceso para una estancia secundaria.",
+      "Instala cualquiera de los dos a medio camino entre el router y la zona sin señal usando el indicador LED de la app Tether; nunca lo enchufes dentro de la habitación donde ya no llega cobertura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El RE700X o RE505X funcionan con routers de Movistar, Digi, Orange o Telmex?",
+      "answer": "Sí, ambos son repetidores universales compatibles con cualquier router del mercado. Si además tu router de operadora soporta EasyMesh, podrás integrarlos bajo una sola red unificada."
+    },
+    {
+      "question": "¿Puedo conectar un ordenador o consola por cable al repetidor?",
+      "answer": "Sí. Ambos cuentan con un puerto Ethernet Gigabit inferior que entrega conexión cableada estable a cualquier PC, consola o televisor incluso cuando el repetidor recibe internet por WiFi."
+    },
+    {
+      "question": "¿Consumen mucha electricidad conectados las 24 horas?",
+      "answer": "No. Su consumo habitual oscila entre 7 y 11 vatios según tráfico de red, similar al de una bombilla LED doméstica, con un impacto mínimo en la factura anual."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

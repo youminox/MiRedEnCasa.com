@@ -1,0 +1,154 @@
+{
+  "id": 240,
+  "slug": "seguridad-camaras-ip-enchufes-smart-home",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "Seguridad en cámaras IP y domótica barata: cómo proteger tu red",
+  "metaDescription": "Guía práctica para desactivar UPnP en cámaras, bloquear tráfico saliente innecesario y evitar que dispositivos IoT sin actualizaciones comprometan tu PC.",
+  "primaryKeyword": "seguridad camaras ip domotica red domestica",
+  "secondaryKeywords": [
+    "seguridad camaras ip domotica red domestica amazon",
+    "seguridad camaras ip domotica red domestica espana latinoamerica",
+    "ubiquiti cloud gateway ultra",
+    "asus rt-ax86u pro"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver seguridad camaras ip domotica red domestica paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Ubiquiti Cloud Gateway Ultra",
+    "ASUS RT-AX86U Pro"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "VLAN IoT / Aislamiento AP / Firewall",
+    "coverageArea": "Hogares con 5–40 dispositivos smart",
+    "portsSpec": "Red principal separada + DNS filtrante",
+    "keyAlert": "Desactiva UPnP en el router y no abras puertos directamente a cámaras IP."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "5 min de lectura",
+  "wordCount": 1013,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cámaras IP económicas y los enchufes smart home suelen dejar de recibir parches de seguridad pocos meses después de su compra, convirtiéndose en el punto más débil de una red doméstica. Para blindar tu PC y tu NAS frente a estos dispositivos IoT, desactiva UPnP en el router, evita abrir puertos hacia internet, aísla toda la domótica en una red de invitados o VLAN independiente y filtra sus conexiones salientes mediante DNS o reglas de firewall.",
+  "sections": [
+    {
+      "id": "por-que-camaras-ip-y-domotica-barata-son-un-riesgo",
+      "heading": "Por qué una cámara de 25 euros puede comprometer tu ordenador principal",
+      "level": 2,
+      "paragraphs": [
+        "Al conectar una cámara WiFi económica o un enchufe genérico en la misma red local que tu portátil de trabajo o tu servidor NAS, todos comparten el mismo segmento IP. Si alguien explota un fallo en el firmware de la cámara, obtiene acceso interno para escanear carpetas compartidas, interceptar tráfico o usar tu fibra en redes de bots.",
+        "Muchos fabricantes de bajo coste emplean servidores P2P opacos y módulos Linux antiguos que jamás reciben actualizaciones. Que la aplicación móvil pida contraseña no impide que el dispositivo realice conexiones salientes sospechosas ni que intente alcanzar la interfaz web del router desde dentro."
+      ],
+      "bullets": [
+        "Firmwares abandonados: muchos equipos IoT baratos dejan de recibir parches tras 12 o 18 meses.",
+        "Movimiento lateral: sin aislamiento, una bombilla comprometida puede comunicarse con tu ordenador.",
+        "Telemetría constante: varios enchufes y cámaras contactan con servidores externos aunque no abras la app."
+      ]
+    },
+    {
+      "id": "desactivar-upnp-y-cerrar-puertos-en-el-router",
+      "heading": "Primer paso obligatorio: desactivar UPnP y eliminar puertos abiertos",
+      "level": 2,
+      "paragraphs": [
+        "UPnP (Universal Plug and Play) permite que cualquier aparato conectado a tu WiFi abra puertos desde internet sin pedir permiso. Numerosas cámaras IP lo activan por defecto para simplificar la vista remota, dejando su flujo RTSP o su panel web expuestos a bots que rastrean IPs públicas continuamente.",
+        "Entra en los ajustes avanzados de tu router (apartado WAN, NAT o Red Local), desmarca UPnP y borra reglas de reenvío de puertos que no hayas creado manualmente. Si quieres ver grabaciones desde fuera de casa sin depender de nubes ajenas, configura un servidor VPN WireGuard en el propio router."
+      ],
+      "callout": {
+        "label": "Regla de oro para acceso remoto",
+        "text": "Nunca abras los puertos 80, 554 (RTSP) u 8000 hacia una cámara IP en tu router. Para acceso privado a grabaciones locales, conéctate siempre mediante WireGuard o Tailscale."
+      }
+    },
+    {
+      "id": "aislar-dispositivos-iot-red-invitados-o-vlan",
+      "heading": "Cómo aislar cámaras y enchufes con red de invitados o VLAN dedicada",
+      "level": 2,
+      "paragraphs": [
+        "La defensa más efectiva es impedir que la domótica hable con tus ordenadores y teléfonos. Con un router básico o el de tu operadora, crea un SSID exclusivo en 2.4 GHz usando la Red de Invitados y activa el aislamiento de clientes (AP Isolation) para separarla de la red principal.",
+        "Si manejas más de diez dispositivos smart o servidores como Home Assistant, conviene usar hardware con segmentación avanzada. El ASUS RT-AX86U Pro facilita crear una subred IoT separada con Guest Network Pro, mientras que el Ubiquiti Cloud Gateway Ultra permite configurar VLANs 802.1Q con reglas de firewall precisas entre zonas."
+      ],
+      "table": {
+        "caption": "Niveles de aislamiento IoT según el router de tu casa",
+        "headers": [
+          "Nivel de seguridad",
+          "Hardware necesario",
+          "Qué bloquea exactamente",
+          "Dificultad"
+        ],
+        "rows": [
+          [
+            "Básico (Red de Invitados)",
+            "Router de operadora o estándar",
+            "Impide que el IoT vea tu PC y el router",
+            "Baja (5 min)"
+          ],
+          [
+            "Intermedio (Subred IoT)",
+            "ASUS RT-AX86U Pro (Guest Network Pro)",
+            "Subred dedicada 2.4 GHz + bloqueo AiProtection",
+            "Media-Baja (15 min)"
+          ],
+          [
+            "Avanzado (VLAN + Firewall)",
+            "Ubiquiti Cloud Gateway Ultra",
+            "Control granular de puertos y tráfico saliente",
+            "Media (30 min)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bloquear-trafico-saliente-y-filtrar-dns",
+      "heading": "Bloquear tráfico saliente innecesario y vigilar peticiones DNS",
+      "level": 2,
+      "paragraphs": [
+        "Con la red IoT aislada, el siguiente paso es observar hacia dónde salen tus cámaras y enchufes. Instalar un filtro DNS como AdGuard Home, Pi-hole o NextDNS revela rápidamente si un dispositivo envía peticiones constantes a dominios de telemetría o servidores desconocidos.",
+        "Con firewalls dedicados como el del Ubiquiti Cloud Gateway Ultra o reglas en OpenWrt, puedes cortar por completo la salida a internet de tus cámaras locales mientras siguen enviando vídeo a tu grabador NVR o Home Assistant dentro de casa. Aunque la cámara tenga fallos sin parchear, no podrá filtrar imágenes al exterior."
+      ],
+      "bullets": [
+        "Asigna IPs fijas por MAC en el DHCP para identificar cada cámara al instante.",
+        "Intercepta el puerto DNS 53 en la red IoT para evitar que equipos con DNS fijos esquiven tu filtro.",
+        "Vigila el tráfico de subida: una cámara en reposo apenas debe enviar datos."
+      ]
+    },
+    {
+      "id": "checklist-mantenimiento-smart-home-seguro",
+      "heading": "Lista práctica antes de comprar o instalar más domótica",
+      "level": 2,
+      "paragraphs": [
+        "Al ampliar tu hogar conectado, prioriza sensores y enchufes Zigbee, Thread o Matter local frente a modelos WiFi dependientes de la nube, ya que los primeros ni siquiera obtienen una dirección IP enrutada hacia internet.",
+        "Para los equipos WiFi que mantengas activos, aplica estas medidas básicas de higiene de red:"
+      ],
+      "bullets": [
+        "Cambia claves por defecto y activa verificación en dos pasos (2FA) en apps de marca (Tapo, Reolink, Aqara, Ezviz).",
+        "Desactiva RTSP u ONVIF si no usas grabador local, o protégelos con credenciales exclusivas.",
+        "Mueve cualquier cámara sin actualizaciones recientes a una VLAN sin acceso a internet."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si pongo mis cámaras IP en la red de invitados pierdo acceso desde el móvil?",
+      "answer": "No si usas la app oficial en la nube del fabricante, ya que la cámara solo necesita salida a internet para transmitir vídeo cifrado y tu móvil se conecta desde el exterior. Solo perderás el acceso local directo por IP (como RTSP) salvo que crees una regla específica."
+    },
+    {
+      "question": "¿Es seguro usar enchufes chinos con la app Smart Life o Tuya?",
+      "answer": "Resultan razonablemente seguros si los conectas en una red de invitados aislada de tus ordenadores, activas 2FA en la app y desactivas UPnP. Para privacidad total sin nube externa, muchos usuarios migran a enchufes Zigbee o flashean firmware libre como ESPHome."
+    },
+    {
+      "question": "¿Qué ventaja aporta el Ubiquiti Cloud Gateway Ultra frente a un router ASUS?",
+      "answer": "El ASUS RT-AX86U Pro crea una subred IoT rápida en minutos con Guest Network Pro y protección AiProtection sin cuotas. El Ubiquiti Cloud Gateway Ultra añade VLANs 802.1Q reales y firewall por zonas para bloquear internet a cámaras mientras siguen grabando en un NAS local."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

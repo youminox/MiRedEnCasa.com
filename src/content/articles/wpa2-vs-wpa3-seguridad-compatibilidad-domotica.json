@@ -1,0 +1,147 @@
+{
+  "id": 121,
+  "slug": "wpa2-vs-wpa3-seguridad-compatibilidad-domotica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "routers-wifi",
+  "title": "WPA2 vs WPA3: seguridad WiFi y fallos con domótica antigua",
+  "metaDescription": "Descubre cómo protege WPA3 tu red frente a ataques de diccionario y por qué el modo mixto WPA2/WPA3 a veces impide conectar enchufes e impresoras antiguas.",
+  "primaryKeyword": "wpa2 vs wpa3 diferencias compatibilidad",
+  "secondaryKeywords": [
+    "wpa2 vs wpa3 diferencias compatibilidad amazon",
+    "wpa2 vs wpa3 diferencias compatibilidad espana latinoamerica",
+    "asus rt-ax58u v2",
+    "tp-link archer ax55"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver wpa2 vs wpa3 diferencias compatibilidad paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "ASUS RT-AX58U V2",
+    "TP-Link Archer AX55"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WPA2-AES vs WPA3-SAE (802.11w)",
+    "coverageArea": "Redes domésticas con IoT y domótica",
+    "portsSpec": "WiFi 5 / WiFi 6 / WiFi 6E / WiFi 7",
+    "keyAlert": "El modo mixto WPA2/WPA3 activa PMF opcional y rompe la conexión en muchos enchufes Tuya, ESP8266 e impresoras de más de 6 años."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1077,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "WPA3 mejora drásticamente la seguridad frente a WPA2 porque sustituye el intercambio de claves vulnerable a diccionarios offline por el protocolo SAE (Simultaneous Authentication of Equals) y hace obligatorio el cifrado de tramas de gestión (PMF). Sin embargo, activar WPA3 o el modo mixto WPA2/WPA3 en tu red principal suele bloquear enchufes inteligentes antiguos, bombillas WiFi económicas e impresoras viejas. La solución óptima es usar WPA3 en 5 GHz y crear un SSID IoT separado en 2,4 GHz con WPA2-PSK (AES).",
+  "sections": [
+    {
+      "id": "diferencias-tecnicas-wpa2-psk-vs-wpa3-sae",
+      "heading": "Qué cambia realmente entre WPA2-PSK y WPA3-Personal",
+      "level": 2,
+      "paragraphs": [
+        "Durante casi veinte años, WPA2-PSK con cifrado AES-CCMP fue el estándar fiable de las redes domésticas. Su punto débil reside en el saludo inicial de cuatro pasos (4-way handshake): cualquiera que capture esos paquetes en el aire —o fuerce una desconexión rápida para provocarlos— puede llevarse el archivo a un ordenador potente y probar millones de contraseñas offline sin volver a acercarse a tu casa.",
+        "WPA3-Personal reemplaza ese mecanismo por SAE (Simultaneous Authentication of Equals), conocido como Dragonfly handshake. Con SAE cada intento de autenticación requiere interactuar en tiempo real con el router, lo que inutiliza los ataques de diccionario offline. Además, garantiza confidencialidad directa (Forward Secrecy): aunque alguien descubriera hoy tu contraseña del WiFi, no podría descifrar tráfico antiguo que hubiera grabado meses atrás."
+      ],
+      "callout": {
+        "label": "Obligatorio en WiFi 6E y WiFi 7",
+        "text": "Si activas la banda de 6 GHz en routers modernos, la Wi-Fi Alliance prohíbe usar WPA2: la banda de 6 GHz exige WPA3-Personal (o OWE) de forma obligatoria."
+      }
+    },
+    {
+      "id": "por-que-modo-mixto-wpa2-wpa3-rompe-domotica",
+      "heading": "Por qué el modo transicional WPA2/WPA3 falla con enchufes e impresoras antiguas",
+      "level": 2,
+      "paragraphs": [
+        "Para facilitar la migración, casi todos los routers actuales incluyen una opción llamada WPA2/WPA3-Personal o modo mixto. En teoría, los móviles nuevos negocian WPA3 y los aparatos antiguos retroceden automáticamente a WPA2. En la práctica, este modo es la causa número uno de desconexiones misteriosas tras cambiar de router.",
+        "El culpable suele ser el parámetro PMF (Protected Management Frames, estándar 802.11w), que protege contra ataques de desautenticación. WPA3 exige PMF obligatorio y el modo mixto lo anuncia como compatible/opcional en las tramas beacon del SSID. Muchos chips WiFi de bajo coste presentes en enchufes Tuya, regletas ESP8266, termostatos de caldera o impresoras láser de hace ocho años tienen drivers mal programados que no saben interpretar ese campo PMF y rechazan asociarse, quedando atascados en bucles de contraseña incorrecta."
+      ],
+      "bullets": [
+        "Síntoma típico: el enchufe o la impresora detecta el nombre de la red, intenta conectar durante 30 segundos y falla como si la clave estuviera mal.",
+        "Dispositivos más afectados: chips ESP8266 antiguos, cámaras IP económicas, consolas Nintendo DS/Wii, Kindle viejos e impresoras HP/Brother anteriores a 2018.",
+        "Trampa del fabricante: algunos routers ocultan el ajuste de PMF dentro del menú avanzado y lo fuerzan al activar WPA2/WPA3."
+      ]
+    },
+    {
+      "id": "comparativa-modos-seguridad-wifi",
+      "heading": "Comparativa de seguridad y compatibilidad por modo WiFi",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el nivel de cifrado correcto depende de equilibrar la protección de tus ordenadores y teléfonos con el soporte físico de los sensores repartidos por casa. Nunca uses WEP ni WPA/TKIP, pues degradan incluso la velocidad de WiFi 5 y WiFi 6 a 54 Mbps por normativa IEEE."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre modos de seguridad en routers domésticos",
+        "headers": [
+          "Modo de cifrado",
+          "Protección diccionario offline",
+          "PMF (802.11w)",
+          "Compatibilidad domótica",
+          "Recomendación de uso"
+        ],
+        "rows": [
+          [
+            "WPA2-PSK (AES / CCMP)",
+            "No (vulnerable si clave débil)",
+            "Opcional (desactivado por defecto)",
+            "Universal (99,9 % de equipos)",
+            "Red IoT aislada en 2,4 GHz"
+          ],
+          [
+            "WPA2 / WPA3-Personal (Mixto)",
+            "Parcial (solo clientes WPA3)",
+            "Habilitado (opcional)",
+            "Media (falla en IoT antiguo)",
+            "Solo si todo tu IoT tiene < 4 años"
+          ],
+          [
+            "WPA3-Personal (SAE)",
+            "Sí (resistente offline)",
+            "Obligatorio",
+            "Baja en domótica antigua",
+            "Red principal 5 GHz y 6 GHz"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucion-definitiva-red-iot-separada-wpa2-wpa3",
+      "heading": "La arquitectura recomendada: WPA3 en 5 GHz y red IoT WPA2 en 2,4 GHz",
+      "level": 2,
+      "paragraphs": [
+        "No tienes que renunciar a WPA3 en tus portátiles y móviles por culpa de una bombilla antigua ni tirar tu domótica para proteger tu red. La solución limpia consiste en desdoblar la red inalámbrica aprovechando las funciones de red de invitados o red IoT que integran routers modernos como el ASUS RT-AX58U V2 o el TP-Link Archer AX55.",
+        "Deja tu red principal de 5 GHz (y 6 GHz si tienes WiFi 6E/7) configurada exclusivamente en WPA3-Personal para teléfonos, ordenadores y tabletas recientes. Paralelamente, habilita una red secundaria exclusiva en 2,4 GHz llamada por ejemplo Casa-IoT con cifrado WPA2-PSK (AES), PMF desactivado y aislamiento de clientes (AP Isolation) si no necesitas comunicarte en local con ellos."
+      ]
+    },
+    {
+      "id": "consejos-contrasenas-seguras-wpa2-y-wpa3",
+      "heading": "Cómo blindar WPA2 si necesitas mantenerlo por compatibilidad",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un router básico de operadora que no permite separar bandas ni crear una red IoT independiente y te ves obligado a dejar WPA2-PSK (AES), el riesgo real de ataque de diccionario offline depende casi por completo de la longitud de tu clave.",
+        "Una contraseña corta de 8 caracteres basada en palabras o fechas de nacimiento cae en minutos en una tarjeta gráfica moderna. En cambio, una frase de paso aleatoria de al menos 16 caracteres combinando letras mayúsculas, minúsculas y números vuelve inviable cualquier ataque por fuerza bruta práctico aunque el handshake haya sido capturado. Y desactiva siempre WPS (Wi-Fi Protected Setup) mediante PIN, ya que anula tanto la seguridad de WPA2 como la de muchas implementaciones domésticas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿WPA3 hace que mi conexión WiFi vaya más lenta?",
+      "answer": "No. Tanto WPA2-AES como WPA3-SAE utilizan cifrado acelerado por hardware en el procesador del router y de los clientes modernos. La velocidad máxima de transferencia en Mbps y la latencia en juegos online son idénticas una vez completada la autenticación inicial."
+    },
+    {
+      "question": "¿Por qué no funciona mi enchufe WiFi cuando pongo el modo WPA2/WPA3 en el TP-Link Archer AX55?",
+      "answer": "Porque el modo mixto activa los tramas de gestión protegidas (PMF) en modo compatible, un campo que muchos módulos WiFi económicos en 2,4 GHz no reconocen. La solución es crear una red IoT separada en el Archer AX55 usando solo 2,4 GHz con seguridad WPA2-PSK (AES) y dejar WPA3 o mixto para el resto de la casa."
+    },
+    {
+      "question": "¿Es seguro activar la red de invitados para meter ahí la domótica con WPA2?",
+      "answer": "Sí, es incluso más seguro que meterla en la red principal. Si activas el aislamiento de red local en la red de invitados o IoT de un router como el ASUS RT-AX58U V2, los enchufes conectados con WPA2 tendrán salida a Internet para su app en la nube pero no podrán ver ni atacar tu ordenador o NAS."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": 114,
+  "slug": "sistemas-mesh-amazon-eero-comparativa-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "sistemas-mesh",
+  "title": "Amazon eero: comparativa entre eero 6, 6+, Pro 6E y Pro 7",
+  "metaDescription": "Comparamos todos los modelos Amazon eero actuales: diferencias de puertos, velocidad real, hub Zigbee/Thread integrado y qué incluye o no eero Plus.",
+  "primaryKeyword": "amazon eero comparativa modelos",
+  "secondaryKeywords": [
+    "amazon eero comparativa modelos amazon",
+    "amazon eero comparativa modelos espana latinoamerica",
+    "amazon eero 6",
+    "amazon eero 6+"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) en español para amazon eero comparativa modelos con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Amazon eero 6",
+    "Amazon eero 6+",
+    "Amazon eero Pro 6E",
+    "Amazon eero Pro 7",
+    "Amazon eero Max 7"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 / WiFi 6E / WiFi 7 (Tri-Banda)",
+    "coverageArea": "Viviendas 140–560 m² (packs 2–3)",
+    "portsSpec": "2× 1G hasta 2× 5GbE por nodo",
+    "keyAlert": "Los filtros parentales avanzados requieren eero Plus; casi todos los nodos tienen solo 2 puertos Ethernet."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "8 min de lectura",
+  "wordCount": 1540,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Amazon eero 6+ es la compra más equilibrada para fibra hasta 1 Gbps gracias a su canal de 160 MHz y puertos Gigabit en todos los nodos. El eero 6 se queda corto en ~500 Mbps, el eero Pro 6E aporta banda de 6 GHz pero solo trae un puerto 2.5G, y el eero Pro 7 corrige esa limitación con WiFi 7 tribanda y doble puerto de 5 Gbps por nodo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de la gama Amazon eero por nodo",
+    "headers": [
+      "Modelo Amazon eero",
+      "Estándar y bandas",
+      "Velocidad máx.",
+      "Puertos por nodo",
+      "Domótica"
+    ],
+    "rows": [
+      [
+        "Amazon eero 6",
+        "WiFi 6 Doble Banda (80 MHz)",
+        "~500 Mbps WiFi",
+        "2× 1GbE (extensor 0)",
+        "Zigbee + Thread"
+      ],
+      [
+        "Amazon eero 6+",
+        "WiFi 6 Doble Banda (160 MHz)",
+        "~940 Mbps WiFi",
+        "2× 1GbE por nodo",
+        "Zigbee + Thread + Matter"
+      ],
+      [
+        "Amazon eero Pro 6E",
+        "WiFi 6E Tri-Banda (6 GHz)",
+        "~1,3 Gbps WiFi",
+        "1× 2.5GbE + 1× 1GbE",
+        "Zigbee + Thread + Matter"
+      ],
+      [
+        "Amazon eero Pro 7",
+        "WiFi 7 Tri-Banda (320 MHz)",
+        "~3,9 Gbps WiFi",
+        "2× 5GbE por nodo",
+        "Zigbee + Thread + Matter"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazon eero 6+",
+      "badge": "🏆 Mejor Equilibrio",
+      "bestFor": "Casas de hasta 280–420 m² con fibra de 600 Mbps o 1 Gbps",
+      "wifiStandard": "WiFi 6 AX3000 (160 MHz)",
+      "coverageArea": "280 m² (pack 2) / 420 m² (pack 3)",
+      "portsSpec": "2× 1GbE RJ45 por nodo",
+      "priceRange": "219–299 € / $199–$299",
+      "keySpecs": [
+        "Canal de 160 MHz en 5 GHz (doble velocidad vs eero 6)",
+        "2 puertos Gigabit en cada unidad del pack",
+        "Hub Zigbee, Thread y Matter integrado con Alexa",
+        "Enrutado dinámico TrueMesh"
+      ],
+      "pros": [
+        "Exprime tarifas de 1 Gbps sin pagar gama Pro",
+        "Backhaul Ethernet posible en todos los nodos",
+        "Diseño compacto en blanco mate sin antenas externas"
+      ],
+      "cons": [
+        "Sin tercera banda para enlaces largos sin cable",
+        "Solo 2 puertos por unidad (1 libre si lo cableas)"
+      ],
+      "analysis": "El Amazon eero 6+ es el punto óptimo del catálogo porque corrige el límite de velocidad del eero 6 básico. Al incorporar canales de 160 MHz en 5 GHz y dos puertos Gigabit en todos los nodos del pack, alcanza más de 800 Mbps inalámbricos cerca del nodo principal y permite cablear cualquier satélite si tienes tomas de pared. En casas de dos plantas ofrece itinerancia fluida para videollamadas y añade controlador Zigbee, Thread y Matter para domótica sin puentes extra. Su límite aparece si tienes fibra superior a 1 Gbps o tres plantas sin cable de red.",
+      "queryES": "Amazon eero 6+ pack",
+      "queryUS": "Amazon eero 6+ mesh"
+    },
+    {
+      "name": "Amazon eero 6",
+      "badge": "💶 Opción Económica",
+      "bestFor": "Tarifas de fibra de 100 a 500 Mbps con presupuesto ajustado",
+      "wifiStandard": "WiFi 6 AX1800 (80 MHz)",
+      "coverageArea": "280 m² (pack 2) / 420 m² (pack 3)",
+      "portsSpec": "2× 1GbE en router (0 en extensores)",
+      "priceRange": "139–199 € / $139–$199",
+      "keySpecs": [
+        "WiFi 6 AX1800 limitado a 80 MHz en 5 GHz",
+        "Hub Zigbee y Thread en el nodo router",
+        "Configuración guiada en menos de 10 minutos",
+        "Compatible con modelos eero más recientes"
+      ],
+      "pros": [
+        "Acceso más barato al ecosistema Amazon eero",
+        "Suficiente para streaming 4K y teletrabajo ≤ 500 Mbps",
+        "Rebajas frecuentes muy agresivas en Amazon"
+      ],
+      "cons": [
+        "Tope real de ~450–520 Mbps por WiFi",
+        "Muchos kits incluyen extensores sin puertos RJ45"
+      ],
+      "analysis": "El Amazon eero 6 básico aporta cobertura estable para tareas cotidianas, pero conviene revisar dos recortes antes de comprarlo. Su radio de 5 GHz se limita a 80 MHz (AX1800), por lo que incluso con fibra de 1 Gbps rara vez superarás los 500 Mbps inalámbricos. Además, varios kits económicos mezclan un router con dos puertos Ethernet junto a satélites extensores sin ninguna toma RJ45, impidiendo cablear el backhaul o conectar una consola. Solo compensa frente al eero 6+ cuando baja mucho de precio en oferta.",
+      "queryES": "Amazon eero 6 sistema wifi",
+      "queryUS": "Amazon eero 6 mesh"
+    },
+    {
+      "name": "Amazon eero Pro 6E",
+      "badge": "📡 Tribanda WiFi 6E",
+      "bestFor": "Casas grandes sin cable Ethernet que buscan banda limpia de 6 GHz",
+      "wifiStandard": "WiFi 6E AXE5400 Tri-Banda",
+      "coverageArea": "370 m² (pack 2) / 560 m² (pack 3)",
+      "portsSpec": "1× 2.5GbE + 1× 1GbE por nodo",
+      "priceRange": "349–489 € / $349–$499",
+      "keySpecs": [
+        "Tercera banda de 6 GHz con canales de 160 MHz",
+        "Un puerto de 2,5 Gbps y otro de 1 Gbps por unidad",
+        "Soporte para más de 100 clientes por nodo",
+        "Hub Zigbee, Thread y Matter integrado"
+      ],
+      "pros": [
+        "Banda de 6 GHz libre de interferencias vecinales",
+        "Mayor caudal tras saltos inalámbricos que el eero 6+",
+        "Funcionamiento silencioso sin ventiladores"
+      ],
+      "cons": [
+        "Un único puerto 2.5G impide enlazar entrada y salida a 2,5 Gbps",
+        "Radio de 5 GHz recortada a 2×2 flujos"
+      ],
+      "analysis": "El Amazon eero Pro 6E estrenó la banda de 6 GHz en la familia para aliviar pisos saturados de redes vecinas y mejorar el enlace troncal inalámbrico en viviendas de varias plantas sin cableado Ethernet. No obstante, su diseño de puertos resulta asimétrico: incorpora un solo puerto 2.5GbE junto a otro Gigabit de 1 Gbps. Si conectas fibra de 2 Gbps en la entrada 2.5G, las salidas cableadas quedan limitadas a 1 Gbps. Con el Pro 7 ya en el mercado, el Pro 6E solo interesa si lo encuentras fuertemente rebajado.",
+      "queryES": "Amazon eero Pro 6E",
+      "queryUS": "Amazon eero Pro 6E"
+    },
+    {
+      "name": "Amazon eero Pro 7",
+      "badge": "🚀 Tribanda WiFi 7",
+      "bestFor": "Fibra de 2 a 5 Gbps, backhaul cableado rápido y renovación a largo plazo",
+      "wifiStandard": "WiFi 7 BE10800 Tri-Banda (320 MHz)",
+      "coverageArea": "370 m² (pack 2) / 560 m² (pack 3)",
+      "portsSpec": "2× 5GbE autodetección por nodo",
+      "priceRange": "549–799 € / $549–$699",
+      "keySpecs": [
+        "Canales de 320 MHz en 6 GHz, MLO y 4K-QAM",
+        "Doble puerto Ethernet de 5 Gbps por unidad",
+        "Hasta 3,9 Gbps reales en clientes WiFi 7",
+        "Refrigeración pasiva silenciosa y Matter/Thread/Zigbee"
+      ],
+      "pros": [
+        "Soluciona el límite del Pro 6E con dos puertos 5GbE",
+        "Menor latencia mediante enlace multi-banda MLO",
+        "Mucho más compacto y asequible que el eero Max 7"
+      ],
+      "cons": [
+        "Inversión alta si tienes fibra de 300–600 Mbps",
+        "Sin interfaz web avanzada fuera de la app móvil"
+      ],
+      "analysis": "El Amazon eero Pro 7 es la actualización más completa de la gama. Traslada lo esencial de WiFi 7 tribanda —canales de 320 MHz en 6 GHz y operación multienlace MLO— a un chasis compacto y silencioso frente al gigantesco eero Max 7. Su mayor avance está en los dos puertos de 5 Gbps por nodo, que permiten recibir fibra de 2,5 o 5 Gbps y mantener esa velocidad hacia un switch o hacia el satélite cableado. Es la apuesta ideal si buscas red para muchos años.",
+      "queryES": "Amazon eero Pro 7",
+      "queryUS": "Amazon eero Pro 7"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-incluye-gratis-y-que-cobra-eero-plus",
+      "heading": "Qué funciones son gratis y qué exige la suscripción eero Plus",
+      "level": 2,
+      "paragraphs": [
+        "Sin suscripción obtienes las funciones de red esenciales: red de invitados, WPA3, IPv6, reservas DHCP, apertura de puertos, perfiles de dispositivos y pausa manual de internet.",
+        "Para activar bloqueo de publicidad, antimalware en la nube, filtros parentales por contenido, historial de uso o DDNS necesitas eero Plus (unos 10,99 €/mes o 109,99 €/año), que también suma 1Password y VPN Guardian."
+      ],
+      "callout": {
+        "label": "Truco gratuito",
+        "text": "Puedes configurar DNS filtrados gratuitos como Cloudflare 1.1.1.3 o NextDNS en Ajustes de Red sin contratar eero Plus."
+      }
+    },
+    {
+      "id": "domotica-alexa-zigbee-thread-y-modo-puente",
+      "heading": "Hub domótico integrado, modo Puente y compatibilidad con operadoras",
+      "level": 2,
+      "paragraphs": [
+        "Todos los modelos actuales integran radio Zigbee y router de borde Thread/Matter, ahorrando concentradores externos si gestionas bombillas o sensores desde Amazon Alexa.",
+        "Ten en cuenta que eero no soporta etiquetas VLAN ni perfiles IPTV complejos: en operadoras como Movistar u Orange con fibra indirecta deberás mantener el router de la compañía con su WiFi apagado y poner los eero en Modo Puente."
+      ]
+    },
+    {
+      "id": "interoperabilidad-y-cuando-saltar-al-max-7",
+      "heading": "Mezclar modelos eero y cuándo valorar el eero Max 7",
+      "level": 2,
+      "paragraphs": [
+        "El ecosistema eero permite combinar generaciones: puedes colocar un eero Pro 7 como nodo principal y reutilizar unidades eero 6+ antiguas como satélites manteniendo una sola red.",
+        "Por encima del Pro 7 queda el Amazon eero Max 7 (WiFi 7 4×4 con puertos de 10G y 2.5G), enfocado casi en exclusiva a viviendas con fibra de 10 Gbps y servidores locales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu pack Amazon eero sin gastar de más",
+    "paragraphs": [
+      "Si tu tarifa de fibra es de hasta 1 Gbps y vives en un piso o casa de dos plantas con cableado parcial, el Amazon eero 6+ ofrece la mejor relación entre velocidad real, puertos Gigabit en cada nodo y precio. Descarta el eero 6 básico salvo que encuentres una oferta muy agresiva y no superes 500 Mbps.",
+      "Para viviendas amplias de dos o tres plantas sin cable Ethernet y con mucha congestión de vecinos en 5 GHz, merece la pena pasar a un tribanda: el eero Pro 6E cumple si está rebajado, pero los dos puertos de 5 Gbps y el WiFi 7 del eero Pro 7 ofrecen mucha mayor vigencia.",
+      "Recuerda prever un pequeño switch Gigabit o 2.5G de 5 puertos si planeas conectar televisor, consola y PC en el mismo punto, ya que casi todos los eero solo incluyen dos tomas RJ45."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funcionan los Amazon eero si no pago eero Plus?",
+      "answer": "Sí. La red Mesh, las actualizaciones automáticas, la app móvil, el modo Puente, la red de invitados y el hub domótico Zigbee/Thread funcionan gratis. Solo pierdes el bloqueo de anuncios, los filtros web por edad y las métricas históricas."
+    },
+    {
+      "question": "¿Puedo conectar un eero directo al ONT sin el router de mi operador?",
+      "answer": "Solo si tu operador usa DHCP directo sin etiqueta VLAN. Cuando tu compañía exige etiquetado VLAN (como Movistar o fibra indirecta de Orange), debes dejar el router del operador o usar los eero en Modo Puente."
+    },
+    {
+      "question": "¿Cuántos nodos eero necesito según el tamaño de mi casa?",
+      "answer": "Para pisos de hasta 100 m² en una planta suele bastar 1 o 2 unidades si hay pasillo largo. Para viviendas de 130 a 240 m² en dos o tres alturas funciona mejor un pack de 2 o 3 nodos colocados a media distancia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-wifi-mesh-casa-dos-tres-plantas",
+    "amazon-eero-6-plus-vs-tp-link-deco-x50",
+    "tp-link-deco-x50-analisis-opiniones",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

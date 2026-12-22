@@ -1,0 +1,151 @@
+{
+  "id": 284,
+  "slug": "alimentar-punto-acceso-sin-enchufe-inyector-poe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Cómo instalar un punto de acceso donde no hay enchufe eléctrico",
+  "metaDescription": "Esquema completo de conexión de un inyector PoE+ desde el router hasta el techo o pasillo usando un único cable Ethernet hasta 100 metros.",
+  "primaryKeyword": "instalar punto acceso sin enchufe inyector poe",
+  "secondaryKeywords": [
+    "instalar punto acceso sin enchufe inyector poe amazon",
+    "instalar punto acceso sin enchufe inyector poe espana latinoamerica",
+    "ubiquiti u-poe-at",
+    "tp-link tl-poe160s"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver instalar punto acceso sin enchufe inyector poe paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Ubiquiti U-POE-at",
+    "TP-Link TL-POE160S"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "IEEE 802.3at (PoE+ hasta 30W) / 802.3af",
+    "coverageArea": "Hasta 100 m por cable Cat 5e / Cat 6",
+    "portsSpec": "Inyector PoE+ Gigabit o 2.5GbE cerca del router",
+    "keyAlert": "Usa cable 100% cobre puro (evita CCA) y verifica si tu AP pide PoE o PoE+."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1123,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar un punto de acceso WiFi en el techo o en un pasillo donde no existe toma de corriente eléctrica, debes usar tecnología PoE (Power over Ethernet) mediante un inyector PoE+ colocado junto a tu router. El inyector mezcla los datos de red del router con alimentación eléctrica segura de 48V sobre el mismo cable Ethernet Cat 5e o Cat 6, llevando internet y corriente hasta a 100 metros de distancia sin necesidad de electricista.",
+  "sections": [
+    {
+      "id": "como-funciona-el-inyector-poe-sin-enchufe",
+      "heading": "Cómo viajan datos y electricidad por el mismo cable Ethernet",
+      "level": 2,
+      "paragraphs": [
+        "Los puntos de acceso profesionales o semiprofesionales —como los Ubiquiti UniFi, TP-Link Omada o Aruba Instant On— están diseñados específicamente para colocarse en falso techo o pared alta lejos de cualquier enchufe. En lugar de llevar cable de luz paralelo, reciben energía continua a través de los pares de cobre del propio cable de red.",
+        "Como los routers de operadora y los switches domésticos baratos no entregan energía por sus puertos, intercalamos un pequeño transformador llamado inyector PoE al principio del recorrido, justo al lado del router donde sí tienes regleta eléctrica. Es totalmente seguro: los estándares activos negocian el voltaje antes de enviar corriente, por lo que no queman un ordenador si lo enchufas por error."
+      ],
+      "callout": {
+        "label": "Alternativa cuando instalas varios puntos de acceso",
+        "text": "Si vas a instalar dos, tres o cuatro puntos de acceso (y quizá cámaras IP) en distintas zonas de la casa, resulta más ordenado y económico comprar un switch PoE+ de 5 u 8 puertos que llenar la mesa del router con cuatro inyectores individuales y cuatro cables de corriente."
+      }
+    },
+    {
+      "id": "estandares-poe-af-at-bt-y-pasivo",
+      "heading": "Qué estándar necesitas: diferencia entre PoE (af), PoE+ (at) y PoE pasivo",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual al comprar un inyector es quedarse corto de potencia o confundir el estándar activo IEEE con el PoE pasivo antiguo. Los puntos de acceso WiFi 6 y WiFi 7 modernos con múltiples antenas consumen entre 15W y 25W a plena carga, superando el límite del PoE básico (802.3af).",
+        "Por eso hoy la recomendación segura es comprar directamente un inyector PoE+ (802.3at de 30W) como el Ubiquiti U-POE-at o el TP-Link TL-POE160S. Son retrocompatibles hacia abajo con equipos 802.3af de 15,4W y evitan reinicios cuando muchos dispositivos descargan a la vez."
+      ],
+      "table": {
+        "caption": "Estándares PoE compatibles y potencia real disponible para el punto de acceso",
+        "headers": [
+          "Estándar PoE",
+          "Potencia en inyector",
+          "Potencia útil tras 100 m",
+          "Equipos típicos compatibles"
+        ],
+        "rows": [
+          [
+            "PoE (IEEE 802.3af)",
+            "15,4 W",
+            "12,95 W",
+            "APs WiFi 5 básicos, cámaras IP fijas, teléfonos VoIP"
+          ],
+          [
+            "PoE+ (IEEE 802.3at)",
+            "30 W",
+            "25,5 W",
+            "APs WiFi 6 / 6E / 7 estándar (UniFi U6+, U6 Pro, Omada EAP650)"
+          ],
+          [
+            "PoE++ (IEEE 802.3bt)",
+            "60–90 W",
+            "51–71 W",
+            "APs WiFi 7 tribanda de alta potencia (U7 Pro Max), cámaras PTZ"
+          ],
+          [
+            "PoE Pasivo (24V)",
+            "12–24 W sin negociar",
+            "Variable",
+            "Antenas enlace punto a punto antiguas; NO usar en APs 802.3at"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "esquema-conexion-paso-a-paso",
+      "heading": "Esquema completo de conexión desde el router hasta el techo",
+      "level": 2,
+      "paragraphs": [
+        "Conectar un inyector PoE requiere identificar únicamente dos puertos RJ45 marcados en su carcasa: uno etiquetado como DATA / LAN IN y otro etiquetado como POE / DATA+POWER OUT. Invertirlos no suele dañar hardware moderno con estándar activo, pero el punto de acceso simplemente no encenderá.",
+        "La distancia total del enlace (sumando el latiguillo corto del router al inyector más el cable largo hasta el punto de acceso) no debe superar los 100 metros para cumplir la normativa Ethernet y garantizar la llegada correcta de datos Gigabit."
+      ],
+      "bullets": [
+        "Paso 1: Enchufa el inyector (por ejemplo, TP-Link TL-POE160S o Ubiquiti U-POE-at) a una toma de corriente junto a tu router.",
+        "Paso 2: Conecta un latiguillo corto Cat 6 desde cualquier puerto LAN del router hasta el puerto 'LAN / DATA IN' del inyector.",
+        "Paso 3: Conecta el cable largo Cat 6 que viaja por falso techo, tubo corrugado o canaleta hasta el puerto 'POE / OUT' del inyector.",
+        "Paso 4: En el extremo del pasillo o techo, conecta ese cable directo al puerto Ethernet del punto de acceso. Su LED de encendido se iluminará en segundos."
+      ]
+    },
+    {
+      "id": "que-cable-ethernet-usar-cobre-vs-cca",
+      "heading": "Por qué debes evitar cable CCA barato si vas a pasar electricidad",
+      "level": 2,
+      "paragraphs": [
+        "En aplicaciones de solo datos a corta distancia, un cable barato CCA (aluminio recubierto de cobre) a veces pasa desapercibido. En instalaciones PoE, usar cable CCA es un error grave: el aluminio tiene mucha mayor resistencia eléctrica que el cobre puro, lo que provoca caída de tensión en tiradas largas y calentamiento innecesario dentro de los tubos.",
+        "Exige siempre cable Cat 5e o preferiblemente Cat 6 certificado como 100% cobre sólido (Pure Bare Copper), especialmente si la tirada supera los 20 o 30 metros o si vas a alimentar puntos de acceso PoE+ cercanos a los 20–25W."
+      ]
+    },
+    {
+      "id": "y-si-mi-dispositivo-no-es-poe-splitter",
+      "heading": "Solución extra: cómo alimentar un router o cámara que no es PoE",
+      "level": 2,
+      "paragraphs": [
+        "Si el equipo que quieres colgar en un pasillo sin enchufe no es un punto de acceso profesional sino un repetidor WiFi doméstico, un nodo Mesh con alimentación USB-C o una cámara con conector redondo DC de 12V, también puedes aprovechar un inyector PoE añadiendo en el destino un pequeño splitter PoE activo.",
+        "El splitter PoE recibe el cable Ethernet alimentado a 48V por un lado y separa por el otro un latiguillo RJ45 solo de datos más un conector de corriente continua (5V USB-C o 12V jack) para el equipo, permitiendo colocar casi cualquier dispositivo sin enchufes cercanos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un inyector PoE+ consume los 30W constantemente de la factura de la luz?",
+      "answer": "No. Los 30W del estándar 802.3at indican la potencia máxima que el inyector es capaz de suministrar si el equipo conectado se lo pide. En reposo, un punto de acceso WiFi 6 moderno suele consumir apenas entre 6W y 11W reales, exactamente igual que si estuviera enchufado con su propio adaptador de pared."
+    },
+    {
+      "question": "¿Puedo conectar un router o un ordenador portátil al cable que sale del puerto PoE?",
+      "answer": "Sí, siempre que utilices un inyector PoE activo estándar IEEE 802.3af o 802.3at como el TP-Link TL-POE160S o el Ubiquiti U-POE-at. Estos inyectores realizan una comprobación electrónica previa de baja tensión y solo envían los 48V si el equipo al otro extremo responde que es compatible con PoE. Nunca conectes un PC a un inyector PoE pasivo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Ubiquiti U-POE-at y el TP-Link TL-POE160S?",
+      "answer": "Ambos cumplen el estándar PoE+ IEEE 802.3at de 30W a velocidad Gigabit (1000 Mbps) y son intercambiables entre marcas de puntos de acceso. El Ubiquiti U-POE-at es muy compacto con cable de alimentación desmontable, mientras que el TP-Link TL-POE160S destaca por su facilidad de montaje en pared y precio ligeramente inferior en Amazon. Si tu AP tiene puerto 2.5GbE (como un UniFi U7 Pro), conviene elegir la versión PoE+ de 2.5G."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

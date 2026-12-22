@@ -1,0 +1,161 @@
+{
+  "id": 49,
+  "slug": "por-que-pc-wifi-va-mas-lento-que-movil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "adaptadores-tarjetas-red",
+  "title": "Por qué tu PC por WiFi va mucho más lento que el móvil al lado",
+  "metaDescription": "Las 6 causas técnicas reales (caja metálica haciendo efecto jaula de Faraday, puerto USB 2.0, tarjeta 1x1 antigua o ahorro de energía) y cómo solucionarlo.",
+  "primaryKeyword": "pc wifi mas lento que movil misma habitacion",
+  "secondaryKeywords": [
+    "pc wifi mas lento que movil misma habitacion amazon",
+    "pc wifi mas lento que movil misma habitacion espana latinoamerica",
+    "tp-link archer txe75e",
+    "tp-link archer tx20u plus"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver pc wifi mas lento que movil misma habitacion paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer TXE75E",
+    "TP-Link Archer TX20U Plus"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 5 / WiFi 6 / WiFi 6E",
+    "coverageArea": "Diagnóstico en misma habitación",
+    "portsSpec": "PCIe ×1 / USB 3.0 / Antenas externas",
+    "keyAlert": "Una torre metálica pegada a la pared atenúa la señal hasta 15 dB."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1075,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un ordenador por WiFi rinde mucho menos que un móvil en la misma mesa, la culpa rara vez es de la operadora. Las causas habituales son la torre metálica pegada a la pared creando un efecto jaula de Faraday, una tarjeta 1×1 antigua anclada a 2,4 GHz, un adaptador enchufado a un puerto USB 2.0 negro o los perfiles de ahorro de energía de Windows reduciendo la potencia de transmisión.",
+  "sections": [
+    {
+      "id": "caja-metalica-efecto-faraday",
+      "heading": "1. La caja metálica del PC y el efecto jaula de Faraday",
+      "level": 2,
+      "paragraphs": [
+        "Los teléfonos actuales integran varias antenas MIMO en un chasis de vidrio o aluminio con ranuras de radiación limpia y se sostienen sobre la mesa con visión despejada hacia el router. Una torre de sobremesa, en cambio, suele quedar encajonada bajo el escritorio, pegada a un muro de ladrillo u hormigón y rodeada de chapa de acero.",
+        "Si las antenas WiFi están enroscadas directamente detrás de la placa base o la tarjeta PCIe, el propio chasis bloquea las ondas de 5 GHz y 6 GHz procedentes del salón. Esa obstrucción física resta entre 10 y 18 dBm de señal recibida (RSSI), obligando al adaptador a bajar la modulación y perder más del 60 % del caudal disponible aunque el teléfono de al lado marque cobertura completa."
+      ],
+      "bullets": [
+        "Separa la torre al menos 15 cm de la pared trasera para no aplastar ni apantallar las antenas.",
+        "Orienta las dos antenas formando una V a 45 grados, nunca tumbadas en paralelo al metal.",
+        "Usa una base magnética con cable alargador RP-SMA para sacar las antenas encima del escritorio, como incluye la TP-Link Archer TXE75E."
+      ],
+      "callout": {
+        "label": "Diagnóstico rápido",
+        "text": "Si giras la torre 90 grados hacia el pasillo y el test de velocidad sube al instante, tienes un problema físico de apantallamiento, no de configuración."
+      }
+    },
+    {
+      "id": "adaptador-1x1-vs-movil-2x2",
+      "heading": "2. Tarjeta WiFi antigua 1×1 o banda 2,4 GHz frente a un móvil 2×2",
+      "level": 2,
+      "paragraphs": [
+        "Cualquier smartphone reciente monta un módulo WiFi 6 o 6E con configuración 2×2 MIMO y canales de 80 o 160 MHz. Por el contrario, muchos portátiles económicos y placas base básicas montan tarjetas Realtek o MediaTek 1×1 o estándares WiFi 4/5 antiguos incapaces de negociar enlaces rápidos.",
+        "Además, Windows suele quedarse anclado a la banda de 2,4 GHz si el router usa un único SSID compartido y la señal de 5 GHz llega algo atenuada bajo la mesa. Mientras el móvil negocia 1.200 Mbps en 5 GHz, el ordenador queda atrapado en 72–144 Mbps teóricos en 2,4 GHz (35–60 Mbps reales)."
+      ],
+      "table": {
+        "caption": "Causas habituales del cuello de botella WiFi en PC y solución directa",
+        "headers": [
+          "Causa técnica",
+          "Síntoma en Windows / macOS",
+          "Velocidad bloqueada",
+          "Solución directa"
+        ],
+        "rows": [
+          [
+            "Antenas tras torre metálica",
+            "Señal débil (-72 dBm o peor) en la misma sala",
+            "40 – 120 Mbps",
+            "Base magnética externa sobre la mesa"
+          ],
+          [
+            "Conectado en 2,4 GHz",
+            "Protocolo 802.11n / vínculo 72–144 Mbps",
+            "30 – 75 Mbps",
+            "Forzar banda preferida 5 GHz"
+          ],
+          [
+            "Adaptador en puerto USB 2.0",
+            "Tope plano clavado en 280–320 Mbps",
+            "150 – 310 Mbps",
+            "Mover a puerto USB 3.0 azul o USB-C"
+          ],
+          [
+            "Tarjeta interna 1×1 antigua",
+            "Velocidad de vínculo máxima 433 Mbps",
+            "120 – 220 Mbps",
+            "Actualizar a PCIe WiFi 6E o USB 3.0 2×2"
+          ],
+          [
+            "Ahorro de energía agresivo",
+            "Picos, caídas bruscas y latencia alta",
+            "Variable",
+            "Desactivar suspensión y ahorro WiFi"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "puerto-usb-20-cuello-botella",
+      "heading": "3. Conectar el adaptador WiFi a un puerto USB 2.0 o al frontal",
+      "level": 2,
+      "paragraphs": [
+        "El estándar USB 2.0 (conector negro) ofrece 480 Mbps teóricos compartidos entre varios puertos, dejando un techo real cercano a 280–320 Mbps aunque tengas fibra de 1 Gbps y router WiFi 6.",
+        "Evita también los puertos frontales de la caja o hubs sin alimentación externa: su cableado interno mal apantallado genera caídas de voltaje e interferencias en 2,4 GHz al desconectarse bajo carga. Conecta siempre un modelo con cable USB 3.0 apantallado directamente a un puerto azul trasero de la placa base, como el TP-Link Archer TX20U Plus."
+      ]
+    },
+    {
+      "id": "ahorro-energia-drivers-qos",
+      "heading": "4. Ahorro de energía en Windows y controladores genéricos",
+      "level": 2,
+      "paragraphs": [
+        "Windows 10 y 11 aplican por defecto perfiles heredados de portátil que reducen la potencia de transmisión y activan la suspensión selectiva USB, obligando a la tarjeta a bajar a canales de 20 MHz.",
+        "Verifica también el controlador en el Administrador de dispositivos: los drivers genéricos de Windows Update suelen capar MU-MIMO y canales de 160 MHz. Instalar el controlador oficial del fabricante recupera a menudo un 30 %–50 % de velocidad."
+      ],
+      "bullets": [
+        "En Administrador de dispositivos > Propiedades del adaptador WiFi > Administración de energía, desmarca 'Permitir que el equipo apague este dispositivo'.",
+        "En Opciones avanzadas, ajusta 'Banda preferida' a '5 GHz primero' y deja el ancho de canal en Automático.",
+        "En Opciones de energía de Windows > Configuración de adaptador inalámbrico, selecciona 'Rendimiento máximo'."
+      ]
+    },
+    {
+      "id": "cuando-cambiar-hardware",
+      "heading": "5. Cómo saber si toca cambiar de tarjeta o tirar cable",
+      "level": 2,
+      "paragraphs": [
+        "Tras ajustar Windows y liberar las antenas, repite el test de velocidad justo al lado del móvil. Si el teléfono marca 650 Mbps y el ordenador sigue por debajo de 200 Mbps con una velocidad de vínculo de 433 Mbps en Configuración > Red e Internet > Propiedades, el límite es puramente de hardware antiguo.",
+        "En torres con ranura libre, una tarjeta PCIe como la TP-Link Archer TXE75E (chip Intel AX210, soporte 6 GHz y base externa) iguala al mejor móvil. En portátiles cerrados, el TP-Link Archer TX20U Plus por USB 3.0 elimina el cuello de botella al instante, aunque para gaming competitivo un cable Ethernet Cat 6 seguirá siendo imbatible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el test del PC empieza alto y luego cae en picado?",
+      "answer": "Ocurre por sobrecalentamiento en adaptadores USB miniatura (thermal throttling) o por interferencia de un disco USB 3.0 cercano. Si el pincho arde tras dos minutos descargando, cámbialo por un modelo con cable y antenas externas o una tarjeta PCIe con disipador."
+    },
+    {
+      "question": "¿Mejora la velocidad cambiar las DNS o desactivar IPv6?",
+      "answer": "Las DNS rápidas (1.1.1.1 u 8.8.8.8) agilizan la carga inicial de webs, pero no aumentan la velocidad bruta del enlace WiFi ni arreglan una señal pobre. Desactivar IPv6 tampoco acelera las descargas y puede romper servicios modernos de tu operadora."
+    },
+    {
+      "question": "¿Puedo usar el móvil por USB como antena WiFi temporal para el PC?",
+      "answer": "Sí. Android y iPhone permiten compartir su conexión WiFi mediante anclaje a red USB. Con un cable de datos USB 3.0 aprovecharás las antenas 2×2 MIMO del móvil para confirmar si la tarjeta interna del PC es la culpable."
+    }
+  ],
+  "relatedSlugs": [
+    "saber-si-tarjeta-red-pc-es-gigabit-o-25g",
+    "mejores-adaptadores-wifi-usb-pc-portatil",
+    "mejores-tarjetas-red-wifi-6e-7-pcie",
+    "mejores-cables-ethernet-rj45-cobre-puro"
+  ]
+}

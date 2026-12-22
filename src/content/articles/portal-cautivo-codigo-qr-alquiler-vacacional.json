@@ -1,0 +1,154 @@
+{
+  "id": 220,
+  "slug": "portal-cautivo-codigo-qr-alquiler-vacacional",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Portal cautivo y acceso WiFi por QR para alquiler vacacional",
+  "metaDescription": "Configura límites de velocidad, aislamiento de huéspedes y páginas de bienvenida limpias en viviendas turísticas sin exponer tu router ni domótica.",
+  "primaryKeyword": "portal cautivo wifi alquiler vacacional airbnb",
+  "secondaryKeywords": [
+    "portal cautivo wifi alquiler vacacional airbnb amazon",
+    "portal cautivo wifi alquiler vacacional airbnb espana latinoamerica",
+    "tp-link omada eap650",
+    "ubiquiti cloud gateway ultra"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver portal cautivo wifi alquiler vacacional airbnb paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Omada EAP650",
+    "Ubiquiti Cloud Gateway Ultra"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 / VLAN 802.1Q",
+    "coverageArea": "Viviendas y apartahoteles",
+    "portsSpec": "Red Guest aislada + QoS",
+    "keyAlert": "Sin aislamiento de clientes (Client Isolation), un huésped puede ver tu Chromecast, cerradura o NAS."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1151,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Montar un portal cautivo WiFi en un alquiler vacacional o Airbnb exige separar físicamente el tráfico de los inquilinos mediante una VLAN dedicada con aislamiento de clientes, aplicar un límite de ancho de banda por dispositivo (por ejemplo, 50–100 Mbps) y entregar el acceso mediante código QR o bono temporal. Así proteges tus cerraduras inteligentes y cámaras, evitas que un solo huésped sature la línea descargando archivos y ofreces una conexión profesional sin compartir contraseñas maestras.",
+  "sections": [
+    {
+      "id": "por-que-router-operadora-no-basta-airbnb",
+      "heading": "Por qué el router de la operadora falla en un alojamiento turístico",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al equipar un apartamento turístico en España o Latinoamérica es dejar el router básico de la operadora con una simple red de invitados activada. Muchos equipos domésticos desactivan la red Guest tras un reinicio eléctrico, carecen de limitador de velocidad por cliente y, lo más grave, permiten que los dispositivos conectados en el mismo rango IP escaneen cerraduras WiFi, termostatos o televisores de la vivienda.",
+        "Cuando buscas implementar un portal cautivo wifi alquiler vacacional airbnb estable, necesitas hardware prosumer que gestione VLANs reales (etiquetado 802.1Q), aislamiento de capa 2 entre clientes y autenticación centralizada sin depender de un ordenador encendido las 24 horas."
+      ],
+      "bullets": [
+        "Riesgo de privacidad: sin Client Isolation, un huésped curioso puede enviar contenido al televisor de otra habitación o consultar dispositivos IoT locales.",
+        "Acaparamiento de banda: una consola actualizando juegos a 600 Mbps deja sin videollamadas al resto de ocupantes en pisos compartidos o casas rurales.",
+        "Responsabilidad legal: conservar un registro básico de aceptación de condiciones de uso protege al anfitrión ante usos indebidos de la línea."
+      ]
+    },
+    {
+      "id": "arquitectura-vlan-domotica-vs-huespedes",
+      "heading": "Arquitectura de red ideal: tres VLANs para domótica, anfitrión y huéspedes",
+      "level": 2,
+      "paragraphs": [
+        "Antes de diseñar la pantalla de bienvenida o imprimir el cartel del código QR, conviene estructurar la red en tres compartimentos estancos. De este modo, si cambias la clave de los viajeros cada semana o usas códigos temporales, tus bombillas, cámaras exteriores y cerraduras electrónicas jamás perderán la conexión.",
+        "Ecosistemas como el controlador integrado en un Ubiquiti Cloud Gateway Ultra o un punto de acceso de techo como el TP-Link Omada EAP650 gestionado por Omada Cloud permiten desplegar estas redes virtuales en menos de veinte minutos."
+      ],
+      "table": {
+        "caption": "Segmentación recomendada por VLAN para una vivienda de alquiler vacacional",
+        "headers": [
+          "Red / VLAN",
+          "Uso principal",
+          "Aislamiento de clientes",
+          "Límite de velocidad",
+          "Método de acceso"
+        ],
+        "rows": [
+          [
+            "VLAN 10 (Gestión)",
+            "Router, switch PoE y puntos de acceso",
+            "Acceso restringido al admin",
+            "Sin límite",
+            "Oculta / Solo cable o clave larga"
+          ],
+          [
+            "VLAN 20 (Domótica IoT)",
+            "Cerraduras, termostato, cámaras y TV",
+            "Bloqueado hacia VLAN Huéspedes",
+            "15–20 Mbps por equipo",
+            "SSID oculto o WPA2 dedicado"
+          ],
+          [
+            "VLAN 30 (Huéspedes)",
+            "Móviles, portátiles y tablets de viajeros",
+            "Activado (Client Isolation total)",
+            "50–100 Mbps bajada / 25 subida",
+            "Código QR + Portal cautivo o bono"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "codigo-qr-vs-portal-cautivo-cuando-elegir",
+      "heading": "Código QR directo frente a portal cautivo con página de bienvenida",
+      "level": 2,
+      "paragraphs": [
+        "No todas las viviendas turísticas necesitan exactamente el mismo flujo de entrada. Un código QR estándar en formato `WIFI:T:WPA;S:NombreRed;P:Clave;;` conecta el teléfono al instante escaneando con la cámara, sin fricciones ni ventanas emergentes que a veces fallan en televisores portátiles o consolas.",
+        "En cambio, un portal cautivo sí aporta valor real cuando gestionas varias unidades, apartamentos colindantes o casas rurales donde quieres mostrar las normas de la casa, enlaces a tu guía local, botón de aceptación de términos legales o cupones con caducidad automática tras el check-out."
+      ],
+      "callout": {
+        "label": "Truco de compatibilidad",
+        "text": "Combina ambos mundos: entrega un QR que conecte a una red abierta o con clave sencilla y abra automáticamente tu portal cautivo con un solo toque en «Aceptar términos y navegar»."
+      }
+    },
+    {
+      "id": "configuracion-paso-a-paso-omada-unifi",
+      "heading": "Cómo configurar el portal cautivo y los límites paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un router neutro avanzado como el Ubiquiti Cloud Gateway Ultra conectado a puntos de acceso PoE, o un TP-Link Omada EAP650 con controlador Omada, el procedimiento sigue siempre cuatro bloques lógicos que conviene revisar tras cualquier actualización de firmware.",
+        "Evita imponer topes demasiado bajos (como 10 Mbps) si recibes teletrabajadores o nómadas digitales; con fibras actuales de 300 a 1.000 Mbps, limitar cada cliente a 80 o 100 Mbps resulta imperceptible en streaming 4K y evita saturaciones."
+      ],
+      "bullets": [
+        "Paso 1: Crea la VLAN de invitados (por ejemplo, subred 192.168.30.0/24) y marca la casilla de Guest Network o bloqueo entre subredes RFC 1918 para impedir el acceso a 192.168.1.0/24.",
+        "Paso 2: Activa Client Isolation / AP Isolation en el SSID de huéspedes para que dos teléfonos en la misma red no puedan comunicarse entre sí.",
+        "Paso 3: Configura un perfil de ancho de banda (Rate Limit) de 80 Mbps de descarga y 30 Mbps de subida por cliente conectado.",
+        "Paso 4: Activa el Portal Cautivo (Hotspot) en modo clic simple (Simple Password o Terms of Service) o con bonos temporales de 3, 7 o 14 días según la estancia media."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-portales-cautivos-iphone-android",
+      "heading": "Fallos habituales en móviles y cómo evitar reseñas negativas por el WiFi",
+      "level": 2,
+      "paragraphs": [
+        "Incluso un portal bien diseñado puede generar llamadas de huéspedes si el certificado HTTPS falla o si el teléfono tarda en detectar la ventana de inicio de sesión (CNA en iOS o Captive Portal Login en Android). Estos sistemas operativos hacen una petición HTTP sin cifrar al conectarse para comprobar si hay redirección.",
+        "Si el portal cautivo fuerza HTTPS con un certificado autofirmado o bloquea las consultas DNS antes de autenticar, el móvil mostrará «Conectado sin Internet» y el viajero pensará que el WiFi está caído. Asegúrate de dejar las redirecciones HTTP estándar habilitadas y coloca el código QR plastificado en la entrada y junto al televisor, acompañado siempre de la contraseña escrita en texto claro por si falla la cámara."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito un ordenador encendido todo el día para que funcione el portal cautivo?",
+      "answer": "No si eliges el controlador adecuado. En el ecosistema UniFi, equipos como el Ubiquiti Cloud Gateway Ultra ejecutan el controlador y el portal cautivo directamente en el router las 24 horas. En TP-Link Omada puedes usar un controlador hardware compacto (OC200) o el modo Omada Cloud basado en la nube sin mantener ningún PC encendido en el piso."
+    },
+    {
+      "question": "¿Los códigos QR de WiFi funcionan si cambio la contraseña cada mes?",
+      "answer": "Si imprimes un código QR estático con la contraseña embebida, tendrás que reimprimir el cartel cada vez que cambies la clave. La alternativa más limpia es usar un código QR que apunte a una red con portal cautivo basado en bonos temporales o mantener el mismo QR en la red de invitados activando caducidad de sesión cada 24 horas."
+    },
+    {
+      "question": "¿Qué velocidad mínima debo dar a cada huésped para evitar quejas en Airbnb?",
+      "answer": "Con un límite de entre 50 y 100 Mbps simétricos por dispositivo garantizas reproducción en 4K, videollamadas estables por Teams o Zoom y carga rápida de copias en la nube sin que ningún huésped note restricción. Solo conviene bajar a 25–30 Mbps si compartes una conexión ADSL o 4G/5G rural con ancho de banda total limitado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

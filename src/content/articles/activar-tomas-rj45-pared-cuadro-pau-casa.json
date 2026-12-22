@@ -1,0 +1,154 @@
+{
+  "id": 189,
+  "slug": "activar-tomas-rj45-pared-cuadro-pau-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "switches-red-local",
+  "title": "Por qué las tomas Ethernet de pared no tienen internet y cómo activarlas",
+  "metaDescription": "Guía ilustrada para viviendas nuevas: cómo localizar los latiguillos del registro ICT/PAU, conectar el switch al router y dar Gigabit a cada habitación.",
+  "primaryKeyword": "activar tomas ethernet pared cuadro pau",
+  "secondaryKeywords": [
+    "activar tomas ethernet pared cuadro pau amazon",
+    "activar tomas ethernet pared cuadro pau espana latinoamerica",
+    "tp-link tl-sg108",
+    "noyafa nf-468"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver activar tomas ethernet pared cuadro pau paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG108",
+    "Noyafa NF-468"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Cableado Cat 6 / Registro PAU-ICT",
+    "coverageArea": "Viviendas nuevas y reformas",
+    "portsSpec": "Switch Gigabit 5–8 puertos en cuadro",
+    "keyAlert": "Los enchufes de pared nacen desconectados en el PAU por defecto."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1279,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las tomas Ethernet de pared en una casa nueva no tienen internet al mudarte porque los cables que llegan a cada habitación terminan sueltos —o en un panel pasivo— dentro del cuadro de comunicaciones (PAU/ICT en España o tablero de red en Latinoamérica) sin nada conectado al otro extremo. Para activarlas, debes llevar señal desde un puerto LAN de tu router hasta el cuadro PAU y conectar allí todos los cables de las habitaciones a un switch Gigabit como el TP-Link TL-SG108.",
+  "sections": [
+    {
+      "id": "como-funciona-el-cuadro-pau-y-por-que-estan-muertas",
+      "heading": "Por qué las rosetas de pared vienen desconectadas de fábrica",
+      "level": 2,
+      "paragraphs": [
+        "En las viviendas nuevas en España (normativa ICT-2) y en edificios modernos de Latinoamérica, el constructor tiende un cable UTP desde cada dormitorio y el salón hasta una caja empotrada en la entrada, llamada PAU (Punto de Acceso al Usuario) o registro de red.",
+        "Esas rosetas RJ45 no funcionan en serie como los enchufes eléctricos: cada toma tiene su cable independiente en estrella que termina en ese armario. Como el router suele instalarse en el salón por cobertura WiFi y no dentro de la caja de entrada, las demás tomas quedan sin señal hasta cerrar el circuito."
+      ],
+      "callout": {
+        "label": "Ojo con los falsos conectores de teléfono",
+        "text": "En viviendas algo más antiguas, la toma de la pared puede parecer Ethernet pero ser RJ11 de teléfono (más estrecha, de 4 o 6 contactos) o estar cableada solo con 2 hilos. Un RJ45 válido de red tiene 8 contactos dorados."
+      }
+    },
+    {
+      "id": "dos-formas-de-llevar-internet-del-router-al-cuadro-pau",
+      "heading": "Cómo conectar el router del salón con el cuadro de comunicaciones",
+      "level": 2,
+      "paragraphs": [
+        "El primer paso es localizar dónde está tu router de fibra y cuántos cables Ethernet llegan desde la caja PAU hasta ese punto. Muchos salones modernos traen dos tomas RJ45 juntas precisamente pensadas para hacer el circuito de ida y vuelta sin cables por el suelo.",
+        "Según la distribución de tu vivienda y la cantidad de habitaciones que necesites activar, existen tres esquemas físicos habituales para resolver el puente entre el router y el resto de la casa."
+      ],
+      "table": {
+        "caption": "Esquemas de conexión según la ubicación del router y tomas disponibles en el salón",
+        "headers": [
+          "Situación en casa",
+          "Cómo hacer el puente",
+          "Hardware necesario",
+          "Resultado en habitaciones"
+        ],
+        "rows": [
+          [
+            "Router dentro del propio cuadro PAU",
+            "Conectar los latiguillos del PAU directo a los LAN del router",
+            "Ninguno si te bastan 4 puertos, o un switch TP-Link TL-SG108",
+            "Todas las tomas a 1 Gbps (o 2,5 Gbps según switch)"
+          ],
+          [
+            "Router en el salón con 2 tomas RJ45 en la pared",
+            "Toma 1 trae la fibra/WAN del PAU; Toma 2 devuelve LAN del router hacia el switch en el PAU",
+            "1 switch Gigabit en el PAU + 2 latiguillos cortos Cat 6",
+            "WiFi en salón + todas las tomas de pared a 1 Gbps"
+          ],
+          [
+            "Router en el salón con 1 sola toma RJ45 (usada para otra cosa o libre)",
+            "Usar la toma libre para devolver LAN al switch del PAU (si la ONT va por fibra directa al salón)",
+            "1 switch Gigabit en el PAU (TP-Link TL-SG108)",
+            "Todo cableado sin pérdida de velocidad"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "instalar-un-switch-en-el-pau-paso-a-paso",
+      "heading": "Pasos para activar todas las habitaciones con un switch en el PAU",
+      "level": 2,
+      "paragraphs": [
+        "Si tu router está en el salón y tiene una roseta que vuelve al armario PAU, activar la red cableada lleva menos de diez minutos. Solo necesitas una toma de corriente dentro del registro de comunicaciones (casi todos los PAU modernos incluyen enchufe interior).",
+        "Un switch metálico compacto y sin ventiladores como el TP-Link TL-SG108 de 8 puertos cabe dentro de casi cualquier caja ICT sin calentarse ni hacer ruido."
+      ],
+      "bullets": [
+        "Paso 1: En el salón, conecta un latiguillo Cat 6 desde un puerto LAN amarillo del router hasta la toma RJ45 de pared que vuelve hacia el PAU.",
+        "Paso 2: Abre el armario PAU, enchufa el adaptador de corriente del switch TP-Link TL-SG108 y fíjalo dentro de la caja dejando margen para doblar cables sin forzarlos.",
+        "Paso 3: Conecta los cables Ethernet que llegan desde los dormitorios y desde el salón a cualquiera de los puertos del switch (no importa el orden; todos los puertos negocian automáticamente).",
+        "Paso 4: Verifica que las luces LED de cada puerto del switch encienden en verde (1000 Mbps) y no en ámbar (100 Mbps) al conectar un ordenador en las habitaciones."
+      ]
+    },
+    {
+      "id": "que-hacer-si-los-cables-del-pau-no-tienen-conector-o-fallan",
+      "heading": "Cómo diagnosticar cables sin conector o enlaces clavados a 100 Mbps",
+      "level": 2,
+      "paragraphs": [
+        "En más de una entrega de llaves los electricistas dejan los cables en el PAU pelados sin crimpar el conector RJ45, o bien dejan un hilo mal pinchado en la roseta de la pared siguiendo un código de colores distinto al estándar T568B. Cuando ocurre esto último, la toma parece funcionar pero se queda limitada a 100 Mbps en lugar de 1 Gbps.",
+        "Para localizar qué cable corresponde a cada habitación y detectar pares cortados o cruzados en segundos, resulta imprescindible usar un comprobador básico de continuidad como el Noyafa NF-468."
+      ],
+      "bullets": [
+        "Conecta la unidad emisora del Noyafa NF-468 en la toma de la habitación y prueba uno a uno los latiguillos del PAU en la unidad receptora hasta ver que los LEDs del 1 al 8 corren en secuencia exacta.",
+        "Si un número del 1 al 8 no se enciende o salta de orden (por ejemplo 1-2-3-6 en vez de 1 al 8), hay un hilo suelto o mal crimpado: Gigabit Ethernet exige los 8 hilos íntegros.",
+        "Si los cables en el PAU están sin cabeza RJ45, puedes crimpar conectores macho estándar T568B o instalar conectores Keystone hembra sin herramientas y unirlos al switch con latiguillos cortos flexibles."
+      ],
+      "callout": {
+        "label": "Por qué evitar poner el router cerrado dentro del PAU",
+        "text": "Si colocas tu router WiFi dentro de un cuadro PAU metálico empotrado junto a la puerta, la señal inalámbrica perderá gran parte de su fuerza antes de llegar al salón. Es mucho mejor dejar el switch dentro del PAU y mantener el router (o un punto de acceso) en una zona abierta."
+      }
+    },
+    {
+      "id": "etiquetar-y-aprovechar-las-tomas-para-mesh-o-teletrabajo",
+      "heading": "Cómo etiquetar el cuadro y aprovechar las tomas para puntos de acceso",
+      "level": 2,
+      "paragraphs": [
+        "Una vez verificado cada cable y encendidos los LEDs Gigabit, etiqueta cada latiguillo del PAU con cinta y rotulador indicando la estancia («Salón», «Despacho», «Dormitorio 1»). Te ahorrará pruebas futuras si amplías la red.",
+        "A partir de ese momento, cualquier toma activada sirve para enchufar un PC, consola o televisor sin latencia, o para conectar nodos WiFi Mesh por cable y puntos de acceso PoE."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito un switch gestionable o vale uno normal para activar el PAU?",
+      "answer": "Para casi cualquier vivienda basta un switch Gigabit no gestionable plug-and-play como el TP-Link TL-SG108. No requiere configuración ni IP propia: basta enchufarlo y conectar los cables. Solo necesitarías uno gestionable para pasar VLANs separadas de IPTV por un único cable."
+    },
+    {
+      "question": "¿Qué hago si mi toma de pared va a 100 Mbps en vez de 1000 Mbps?",
+      "answer": "Cuando un cable Cat 5e o Cat 6 negocia solo a 100 Mbps (Fast Ethernet), casi siempre se debe a que uno de los 8 hilos interiores (habitualmente los pares azul o marrón, pines 4, 5, 7 u 8) está flojo en la roseta de la pared o mal crimpado en el conector del PAU. Revisa ambas puntas con un comprobador Noyafa NF-468 y vuelve a insertar los hilos."
+    },
+    {
+      "question": "¿Puedo usar un ladrón o duplicador RJ45 pasivo para no poner un switch?",
+      "answer": "No es recomendable. Los divisores RJ45 pasivos dividen los 8 hilos del cable en dos enlaces de 4 hilos cada uno, lo que limita ambas conexiones a un máximo de 100 Mbps y provoca problemas frecuentes si ambos dispositivos no están conectados en los dos extremos con pareja de adaptadores. Un switch Gigabit de 5 u 8 puertos cuesta poco y mantiene 1.000 Mbps reales."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

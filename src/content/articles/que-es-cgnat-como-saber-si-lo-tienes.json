@@ -1,0 +1,143 @@
+{
+  "id": 153,
+  "slug": "que-es-cgnat-como-saber-si-lo-tienes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "routers-wifi",
+  "title": "Qué es CGNAT, cómo detectarlo y cuándo pedir salir de él",
+  "metaDescription": "Comprueba en 1 minuto si tu operadora usa CGNAT, por qué bloquea servidores VPN, cámaras IP o abrir puertos y cómo solicitar IP pública sin errores.",
+  "primaryKeyword": "que es cgnat como saber si tengo",
+  "secondaryKeywords": [
+    "que es cgnat como saber si tengo amazon",
+    "que es cgnat como saber si tengo espana latinoamerica",
+    "gl.inet gl-mt6000 flint 2",
+    "asus rt-ax86u pro"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver que es cgnat como saber si tengo paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "GL.iNet GL-MT6000 Flint 2",
+    "ASUS RT-AX86U Pro"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "RFC 6598 (100.64.0.0/10)",
+    "coverageArea": "Fibra óptica, 4G/5G y Starlink",
+    "portsSpec": "Apertura de puertos, VPN y NAT",
+    "keyAlert": "Si tu IP WAN en el router empieza por 100.64–100.127 o no coincide con tu IP web, estás tras CGNAT."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "5 min de lectura",
+  "wordCount": 978,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El CGNAT (Carrier-Grade NAT) es una técnica que utilizan muchas operadoras para compartir una misma dirección IPv4 pública entre decenas de clientes al mismo tiempo. Puedes saber si lo tienes en 30 segundos comparando la dirección IP WAN dentro del menú de tu router con la que aparece en una web como cual-es-mi-ip. Si son distintas, o tu IP WAN empieza entre 100.64.0.0 y 100.127.255.255, estás bajo CGNAT.",
+  "sections": [
+    {
+      "id": "que-es-cgnat-explicado-facil",
+      "heading": "Qué es exactamente el CGNAT y por qué lo usan las operadoras",
+      "level": 2,
+      "paragraphs": [
+        "Las direcciones IPv4 tradicionales (como 88.14.x.x) se agotaron a nivel mundial hace años y comprar bloques adicionales resulta costoso para los proveedores de internet. Para ahorrar direcciones, la operadora coloca un gran router intermedio en su red troncal que agrupa a decenas o cientos de hogares detrás de una única dirección IP pública compartida.",
+        "Para navegar por páginas web, reproducir vídeo en streaming, descargar archivos o trabajar por videollamada funciona con total normalidad. El conflicto aparece cuando necesitas que una conexión entrante desde fuera encuentre tu casa directamente, porque la operadora no sabe a cuál de todos los abonados que comparten esa misma IP debe reenviar los paquetes."
+      ],
+      "callout": {
+        "label": "Rango reservado oficial",
+        "text": "El estándar RFC 6598 reservó el bloque 100.64.0.0/10 (desde 100.64.0.0 hasta 100.127.255.255) exclusivamente para redes CGNAT de operadoras."
+      }
+    },
+    {
+      "id": "como-saber-si-tienes-cgnat-paso-a-paso",
+      "heading": "Cómo comprobar en 1 minuto si tu conexión tiene CGNAT",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas instalar programas especiales ni llamar a atención al cliente para confirmarlo. Existen tres comprobaciones rápidas que revelan al instante si tu fibra, conexión 5G o enlace satelital está pasando por un doble NAT de operadora."
+      ],
+      "table": {
+        "caption": "Métodos de diagnóstico rápido para detectar CGNAT en cualquier router",
+        "headers": [
+          "Método de prueba",
+          "Qué debes mirar",
+          "Resultado: SIN CGNAT (IP Pública)",
+          "Resultado: CON CGNAT"
+        ],
+        "rows": [
+          [
+            "1. Comparar IP WAN vs Web",
+            "IP WAN del router frente a web «cuál es mi IP»",
+            "Son exactamente iguales",
+            "Son diferentes"
+          ],
+          [
+            "2. Rango IP en el router",
+            "Primeros dos bloques de la IP WAN",
+            "IP pública normal (ej. 79.x, 83.x, 181.x)",
+            "Empieza entre 100.64.x.x y 100.127.x.x"
+          ],
+          [
+            "3. Comando tracert / traceroute",
+            "Número de saltos hasta tu IP pública web",
+            "1 único salto desde tu router",
+            "2 o más saltos (aparece IP 100.64.x.x)"
+          ]
+        ]
+      },
+      "bullets": [
+        "Entra en tu router (192.168.1.1 o 192.168.0.1), busca «Estado WAN» o «Internet» y anota la dirección IPv4 asignada.",
+        "Abre una pestaña del navegador en cualquier buscador de IP pública y compara si ambas cifras coinciden exactamente.",
+        "En Windows también puedes abrir CMD y ejecutar «tracert -d TU_IP_PUBLICA»: si ves dos o más saltos de red, hay CGNAT."
+      ]
+    },
+    {
+      "id": "problemas-reales-y-cuando-afecta",
+      "heading": "En qué situaciones te perjudica el CGNAT (y cuándo da igual)",
+      "level": 2,
+      "paragraphs": [
+        "Para el usuario promedio que solo consume contenido, juega en servidores dedicados o usa mensajería y correo, permanecer en CGNAT es completamente inofensivo e incluso aporta una ligera capa de aislamiento frente a escaneos automáticos de puertos desde internet.",
+        "Por el contrario, te perjudica directamente si montas un servidor VPN WireGuard u OpenVPN en casa, quieres acceder a tu NAS o cámaras IP sin depender de nubes de terceros, hospedas partidas privadas en consolas con NAT estricta o necesitas abrir puertos TCP/UDP para domótica local (Home Assistant) y acceso remoto por SSH."
+      ]
+    },
+    {
+      "id": "como-salir-del-cgnat-espana-latam",
+      "heading": "Cómo solicitar salir del CGNAT en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de operadoras en España (como Digi, Pepephone, MasMovil, O2 o Lowi) activan CGNAT por defecto en nuevas altas, pero permiten desactivarlo gratis o por 1 euro al mes mediante su servicio Conexión Plus con solo solicitarlo por teléfono, chat o área de clientes indicando que necesitas abrir puertos para cámaras de vigilancia o teletrabajo VPN.",
+        "En gran parte de Latinoamérica (Telmex, Totalplay, Claro, Movistar o Megacable) y en conexiones rurales 4G/5G o Starlink residencial, muchas tarifas domésticas no permiten retirar el CGNAT sin contratar un plan empresarial o IP fija de pago. En esos casos, la alternativa técnica más limpia es crear un túnel inverso mediante Tailscale, ZeroTier o un pequeño servidor VPS externo."
+      ]
+    },
+    {
+      "id": "routers-compatibles-vpn-sin-cgnat",
+      "heading": "Hardware recomendado si necesitas VPN, DDNS o túneles sin CGNAT",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que te asignan IP pública o decides saltar el CGNAT con un túnel en malla, los routers básicos entregados por las operadoras suelen quedarse cortos por falta de memoria RAM, ausencia de clientes VPN modernos y bloqueos de firmware.",
+        "Modelos como el GL.iNet GL-MT6000 Flint 2 destacan precisamente en este escenario porque integran WireGuard, OpenVPN y Tailscale de serie en su panel basado en OpenWrt, alcanzando velocidades altísimas en túneles cifrados. Otra opción sobresaliente en potencia de firewall, servicio DDNS gratuito de por vida y servidor VPN propio es el ASUS RT-AX86U Pro, capaz de gestionar conexiones entrantes seguras hacia toda tu red local sin cuotas mensuales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El CGNAT aumenta el ping o reduce la velocidad de descarga?",
+      "answer": "En una red bien dimensionada de fibra óptica, el impacto en velocidad y latencia suele ser inapreciable (menos de 1 o 2 milisegundos adicionales). Sin embargo, en juegos P2P o consolas como PlayStation, Xbox o Nintendo Switch puede provocar NAT tipo 3 (estricta), impidiendo unirte a ciertos chats de voz o ser anfitrión."
+    },
+    {
+      "question": "¿Cambiar de router por uno propio quita el CGNAT?",
+      "answer": "No. El CGNAT se aplica en los servidores centrales de tu proveedor de internet antes de que la señal llegue a tu casa. Aunque compres el router neutro más caro del mercado o pongas el router de la operadora en modo bridge, seguirás recibiendo una IP privada compartida hasta que la compañía te asigne una IP pública."
+    },
+    {
+      "question": "¿Cómo puedo acceder a mi NAS o cámaras si mi operadora no quita el CGNAT?",
+      "answer": "La forma más segura y gratuita es usar una red privada en malla como Tailscale o Cloudflare Tunnel instalada en el NAS, en una Raspberry Pi o directamente en un router compatible como el GL.iNet Flint 2. Al ser conexiones salientes cifradas, atraviesan el CGNAT sin abrir ningún puerto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

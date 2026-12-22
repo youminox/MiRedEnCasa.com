@@ -1,0 +1,160 @@
+{
+  "id": 300,
+  "slug": "montaje-red-prosumer-silenciosa-cuadro-entrada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Cómo diseñar una red prosumer silenciosa (0 dB) en casa",
+  "metaDescription": "Selección de gateways, switches PoE fanless y puntos de acceso sin ventiladores molestos para instalar dentro de armarios o recibidores domésticos.",
+  "primaryKeyword": "red domestica prosumer silenciosa sin ventilador",
+  "secondaryKeywords": [
+    "red domestica prosumer silenciosa sin ventilador amazon",
+    "red domestica prosumer silenciosa sin ventilador espana latinoamerica",
+    "ubiquiti cloud gateway ultra",
+    "ubiquiti lite 8 poe"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver red domestica prosumer silenciosa sin ventilador paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Ubiquiti Cloud Gateway Ultra",
+    "Ubiquiti Lite 8 PoE"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6/6E + Gateway 2.5G fanless",
+    "coverageArea": "Pisos y casas 90–250 m²",
+    "portsSpec": "Switches PoE 0 dB (52–60 W pasivos)",
+    "keyAlert": "Evita switches de rack con ventiladores de 40 mm en el recibidor."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1254,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para montar una red doméstica prosumer silenciosa (0 dB) dentro de un cuadro de entrada o armario de recibidor, debes separar el enrutamiento, la conmutación PoE y el WiFi usando equipos pasivos sin ventiladores (fanless). Una arquitectura probada combina la ONT del operador en modo puente, un router cableado compacto como el Ubiquiti Cloud Gateway Ultra, un switch pasivo como el Ubiquiti Lite 8 PoE y puntos de acceso de techo o pared repartidos por la vivienda.",
+  "sections": [
+    {
+      "id": "por-que-el-hardware-rack-ruidoso-no-sirve-en-viviendas",
+      "heading": "Por qué los racks empresariales arruinan el silencio en un piso",
+      "level": 2,
+      "paragraphs": [
+        "Quienes dan el salto desde el router de la operadora hacia redes prosumer suelen cometer un error clásico: comprar switches de 24 puertos o routers en rack 1U con ventiladores de 40 mm. Esos ventiladores giran entre 4.000 y 9.000 rpm, emitiendo un zumbido agudo de 35 a 48 dBA que atraviesa la puerta de un armario en el recibidor.",
+        "Incluso los equipos etiquetados como «silenciosos» están pensados para salas de servidores, no para estar junto a un dormitorio. La solución pasa por electrónica con disipación pasiva, carcasas ventiladas por convección y fuentes externas sin turbina."
+      ],
+      "callout": {
+        "label": "Cuidado con el presupuesto PoE en equipos sin ventilador",
+        "text": "Un switch fanless disipa el calor por su chasis, por lo que suele limitar su potencia PoE total a 50–65 W. Es suficiente para 2 o 3 puntos de acceso WiFi 6 y un par de cámaras, pero insuficiente si conectas muchos dispositivos de alto consumo."
+      }
+    },
+    {
+      "id": "arquitectura-modular-cero-decibelios-cuadro-entrada",
+      "heading": "Arquitectura modular de 0 dB para el cuadro de comunicaciones",
+      "level": 2,
+      "paragraphs": [
+        "En lugar de concentrar WiFi, router y alimentación en un único bloque caliente y ruidoso, una red prosumer doméstica divide el trabajo en tres capas independientes. Dentro del cuadro de entrada (PAU/ICT en España o gabinete de red en Latinoamérica) solo permanecen la ONT de fibra, el gateway cableado y el switch PoE.",
+        "Esta separación permite apagar por completo la radio inalámbrica dentro de la caja metálica empotrada, reducir el calor acumulado y ubicar los puntos de acceso WiFi en zonas despejadas del salón y los dormitorios aprovechando un único cable Ethernet que lleva datos y corriente eléctrica."
+      ],
+      "table": {
+        "caption": "Componentes recomendados para una red doméstica prosumer 100 % silenciosa",
+        "headers": [
+          "Capa de red",
+          "Modelo o perfil recomendado",
+          "Nivel acústico",
+          "Consumo típico y función"
+        ],
+        "rows": [
+          [
+            "Gateway / Firewall",
+            "Ubiquiti Cloud Gateway Ultra (UCG-Ultra)",
+            "0 dB (pasivo)",
+            "6,2 W máximo; gestiona VLANs, IPS/IDS a 1 Gbps y controlador UniFi integrado"
+          ],
+          [
+            "Switch PoE principal",
+            "Ubiquiti Lite 8 PoE (USW-Lite-8-PoE)",
+            "0 dB (pasivo)",
+            "52 W de presupuesto PoE+ (4 puertos PoE+ y 4 puertos Gigabit estándar)"
+          ],
+          [
+            "Puntos de acceso WiFi",
+            "APs de techo o pared WiFi 6/6E alimentados por PoE",
+            "0 dB (pasivo)",
+            "9–13 W por unidad; instalados fuera del cuadro para máxima cobertura"
+          ],
+          [
+            "Respaldo eléctrico",
+            "Mini-SAI de litio 12V o SAI compacto offline sin ventilador",
+            "0 dB en reposo",
+            "Mantiene la red activa en microcortes sin emitir ruido constante de inversor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "seleccion-gateway-switch-poe-sin-ventilador",
+      "heading": "Cómo elegir el gateway y el switch PoE adecuados sin pasarse de temperatura",
+      "level": 2,
+      "paragraphs": [
+        "El Ubiquiti Cloud Gateway Ultra se ha convertido en la pieza central favorita para viviendas de hasta 1 Gbps simétrico porque integra la consola de gestión UniFi Network, un puerto WAN de 2,5 GbE y cuatro puertos LAN Gigabit en un bloque de apenas 14 cm sin ventilador. No necesitas un servidor externo ni una Raspberry Pi encendida aparte.",
+        "Para alimentar los puntos de acceso y repartir Ethernet hacia las habitaciones, el Ubiquiti Lite 8 PoE ofrece cuatro bocas PoE+ (802.3at) con hasta 52 W disponibles y otras cuatro bocas Gigabit convencionales. Su chasis compacto incluye un soporte para colgarlo verticalmente en la pared interior del armario, favoreciendo el tiro de aire natural."
+      ],
+      "bullets": [
+        "Verifica antes de comprar cuántos vatios consumen tus puntos de acceso: dos AP WiFi 6 estándar rondan los 20–24 W en conjunto, dejando margen de sobra en los 52 W del Ubiquiti Lite 8 PoE.",
+        "Si necesitas puertos de 2,5 Gbps para un NAS silencioso con discos SSD en el despacho, busca switches 2.5GbE fanless de 5 u 8 puertos con chasis de aluminio y sepáralos unos centímetros del gateway.",
+        "Utiliza latiguillos cortos Cat 6 flexibles de 15 a 30 cm en el cuadro para evitar madejas que bloqueen el flujo de aire alrededor de las rejillas pasivas."
+      ]
+    },
+    {
+      "id": "gestion-termica-dentro-armarios-cerrados",
+      "heading": "Gestión térmica en armarios cerrados y cuadros PAU empotrados",
+      "level": 2,
+      "paragraphs": [
+        "Que un dispositivo carezca de ventilador no significa que no genere calor. Cuando encierras una ONT, un Ubiquiti Cloud Gateway Ultra, un Ubiquiti Lite 8 PoE y sus transformadores dentro de un registro PAU estrecho y sin rendijas, la temperatura interior puede superar fácilmente los 48 °C en verano, acortando la vida de los condensadores.",
+        "Para mantener la estabilidad sin romper la estética ni añadir turbinas ruidosas, conviene aplicar medidas pasivas sencillas durante el montaje."
+      ],
+      "bullets": [
+        "Monta los equipos en vertical usando los anclajes traseros: las ranuras disipan mejor por convección que apilando una caja encima de otra.",
+        "Nunca apiles el switch PoE sobre el gateway ni pegues las fuentes entre sí; deja al menos 3 cm de separación entre carcasas.",
+        "Si la puerta del registro PAU es ciega, cámbiala por una tapa con rejillas o añade separadores de goma de 5 mm para dejar una rendija invisible.",
+        "Evita instalar discos duros mecánicos de 3,5 pulgadas (HDD) dentro del armario: generan vibraciones constantes y elevan la temperatura interior."
+      ]
+    },
+    {
+      "id": "segmentacion-vlan-cableado-estructurado-sin-ruido",
+      "heading": "Configuración lógica recomendada: VLANs, IP fija y mantenimiento nulo",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja clara del hardware prosumer frente a sistemas Mesh convencionales es aislar el tráfico de dispositivos IoT, cámaras y televisores del PC de trabajo o el NAS. Desde el Ubiquiti Cloud Gateway Ultra puedes crear una red principal, una VLAN exclusiva para domótica sin acceso a tus equipos y una red de invitados en minutos.",
+        "Además, al alimentar los puntos de acceso desde el Ubiquiti Lite 8 PoE, si un nodo inalámbrico se quedara bloqueado tras actualizarse, puedes reiniciar su puerto eléctrico en remoto desde la app móvil sin caminar por la casa desenchufando transformadores."
+      ],
+      "callout": {
+        "label": "Modo puente en el router del operador",
+        "text": "Para evitar doble NAT y aprovechar el firewall del gateway prosumer, pide a tu operadora las credenciales PPPoE o pon su router en modo bridge (monopuesto) conectado al puerto WAN del gateway."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se calienta demasiado el Ubiquiti Cloud Gateway Ultra dentro de un cuadro PAU?",
+      "answer": "Al ser un equipo pasivo con un consumo bajo de unos 6 W, su carcasa se nota tibia al tacto, alrededor de 40–45 °C al aire libre. Dentro de un cuadro PAU cerrado con más aparatos puede subir por encima de 50 °C si no hay ventilación, por lo que conviene dejar espacio libre alrededor, no apilar otros equipos encima y usar una tapa con rejilla."
+    },
+    {
+      "question": "¿Cuántos puntos de acceso puedo conectar al Ubiquiti Lite 8 PoE sin problemas?",
+      "answer": "El Ubiquiti Lite 8 PoE entrega hasta 52 W totales repartidos en sus 4 puertos PoE+. Puedes conectar sin dificultad hasta 3 puntos de acceso WiFi 6 convencionales (que consumen entre 9 y 13 W cada uno en carga) o 2 puntos de acceso WiFi 6E de mayor consumo junto con una cámara IP o un controlador domótico PoE."
+    },
+    {
+      "question": "¿Necesito conocimientos avanzados de redes para mantener este montaje?",
+      "answer": "No necesariamente. Aunque ofrece funciones prosumer como VLANs, VPN WireGuard y análisis de tráfico, la puesta en marcha inicial se realiza mediante un asistente guiado desde el navegador o la app móvil. Una vez configurado con IP fija para los equipos clave y actualizaciones programadas de madrugada, funciona de forma estable durante meses sin intervención."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": 319,
+  "slug": "fibra-optica-plastica-casa-vs-cable-cat6a",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "Fibra óptica plástica (POF) en casa vs cable de cobre Cat 6A",
+  "metaDescription": "Comparamos coste, facilidad de paso por tubos llenos con electricidad, latencia y consumo entre kits de fibra plástica y cable Ethernet tradicional.",
+  "primaryKeyword": "fibra optica plastica pof vs cable cat 6a",
+  "secondaryKeywords": [
+    "fibra optica plastica pof vs cable cat 6a amazon",
+    "fibra optica plastica pof vs cable cat 6a espana latinoamerica",
+    "cable matters bobina cat 6a",
+    "tp-link tl-sg108"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver fibra optica plastica pof vs cable cat 6a paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Cable Matters Bobina Cat 6A",
+    "TP-Link TL-SG108"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "POF (1 Gbps) vs Cobre Cat 6A (10 Gbps)",
+    "coverageArea": "Canalizaciones estrechas o compartidas",
+    "portsSpec": "Conversores ópticos vs RJ45 / PoE",
+    "keyAlert": "La fibra plástica permite compartir tubo eléctrico sin interferencias, pero no transporta PoE y se limita a 1 Gbps."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1194,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cable Ethernet de cobre puro Cat 6A (como una bobina Cable Matters Cat 6A combinada con un switch TP-Link TL-SG108) gana en precio por metro, velocidad hasta 10 Gbps y soporte de alimentación PoE para puntos de acceso y cámaras. La fibra óptica plástica (POF) solo compensa cuando necesitas atravesar tubos corrugados muy estrechos o compartir conductos eléctricos sin sufrir interferencias electromagnéticas ni hacer rozas en pared.",
+  "sections": [
+    {
+      "id": "que-es-fibra-optica-plastica-y-en-que-se-diferencia",
+      "heading": "Cómo funciona la fibra óptica plástica (POF) frente al cobre Cat 6A",
+      "level": 2,
+      "paragraphs": [
+        "La fibra óptica plástica doméstica (POF, Plastic Optical Fiber) utiliza un núcleo polimérico de PMMA de aproximadamente 1 mm de grosor que transmite luz roja visible a 650 nm en lugar de pulsos eléctricos. El cable estándar dúplex mide alrededor de 2,2 mm × 4,4 mm o 2,2 mm de diámetro en formato redondo fino, se corta con una simple cuchilla suministrada en el kit y no requiere fusionadora ni crimpadora RJ45.",
+        "Por el contrario, una bobina de cable Ethernet Cat 6A de cobre puro (por ejemplo, Cable Matters Cat 6A de calibre 23 AWG) contiene ocho conductores trenzados por pares y suele alcanzar un diámetro exterior de 7 a 8 mm. Es más rígido en curvas cerradas, pero representa el estándar universal de la industria para redes locales de hasta 10 Gbps y alimentación eléctrica por cable."
+      ],
+      "table": {
+        "caption": "Comparativa directa entre instalación con Fibra Óptica Plástica (POF) y Cable Ethernet Cat 6A",
+        "headers": [
+          "Criterio técnico",
+          "Fibra Óptica Plástica (POF)",
+          "Cable Cobre Puro Cat 6A"
+        ],
+        "rows": [
+          [
+            "Velocidad máxima práctica",
+            "1 Gbps (hasta ~50 metros)",
+            "10 Gbps (hasta 100 metros)"
+          ],
+          [
+            "Diámetro del cable",
+            "2,2 mm (muy flexible)",
+            "7,0 – 8,2 mm (rígido)"
+          ],
+          [
+            "Inmunidad eléctrica (EMI)",
+            "100 % inmune (dieléctrico)",
+            "Requiere separación o apantallado"
+          ],
+          [
+            "Soporte PoE / PoE+",
+            "No (requiere enchufe en destino)",
+            "Sí (alimenta APs y cámaras)"
+          ],
+          [
+            "Coste de 2 puntos de red",
+            "110 – 170 € (conversores activos)",
+            "35 – 65 € (cable + conectores + switch)"
+          ],
+          [
+            "Consumo eléctrico extra",
+            "2 conversores (~3–5 W continuos)",
+            "Solo el switch (ej. TP-Link TL-SG108)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasar-por-tubos-electricos-normativa-e-interferencias",
+      "heading": "Pasar por tubos llenos con electricidad: seguridad e inmunidad electromagnética",
+      "level": 2,
+      "paragraphs": [
+        "La razón principal por la que muchos propietarios consideran la POF es la falta de canalizaciones de telecomunicaciones en viviendas antiguas. Al ser un material completamente dieléctrico sin conductores metálicos, la fibra plástica es inmune al ruido electromagnético de los cables de 220/110 V y no induce corrientes parásitas ni presenta riesgo de derivación eléctrica si el aislamiento sufriera algún roce.",
+        "Con el cable de cobre Cat 6A UTP está desaconsejado compartir tubo con líneas de fuerza eléctrica: además de sufrir interferencias al arrancar electrodomésticos con motor, muchas normativas de instalaciones eléctricas en España y Latinoamérica prohíben mezclar conductores de cobre de baja tensión con cableado eléctrico sin aislamiento reforzado equivalente. Si tienes tubo libre de antena coaxial o teléfono, en cambio, pasar cobre Cat 6 o Cat 6A siempre será más rápido, barato y fiable."
+      ],
+      "callout": {
+        "label": "Advertencia sobre PoE",
+        "text": "Si planeas instalar puntos de acceso WiFi en el techo o cámaras de seguridad sin enchufe cercano, descarta la fibra plástica: la luz no transporta electricidad y te obligará a llevar corriente alterna hasta cada punto."
+      }
+    },
+    {
+      "id": "velocidad-latencia-y-equipos-activos-pof",
+      "heading": "Rendimiento real, latencia y dependencia de conversores activos",
+      "level": 2,
+      "paragraphs": [
+        "A nivel de latencia en casa, tanto un enlace POF Gigabit como un enlace Ethernet Cat 6A Gigabit ofrecen tiempos de respuesta inferiores a 1 milisegundo entre habitaciones. La diferencia surge en la escalabilidad y en los puntos de fallo.",
+        "Un kit POF necesita obligatoriamente un conversor optoelectrónico activo enchufado a la corriente eléctrica en el router y otro conversor (muchas veces con un pequeño switch de 2 a 4 puertos integrado) en la habitación de destino. Esos conversores consumen electricidad las 24 horas y limitan el troncal doméstico a 1 Gbps comercial (~940 Mbps efectivos). Con una tirada de cobre Cat 6A conectada a un switch metálico sencillo como el TP-Link TL-SG108 en el registro, los cables de pared quedan pasivos para los próximos veinte años y listos para saltar a 2.5 Gbps o 10 Gbps simplemente cambiando el switch en los extremos."
+      ]
+    },
+    {
+      "id": "comparativa-economica-instalacion-domestica",
+      "heading": "Coste real para cablear una o tres habitaciones en casa",
+      "level": 2,
+      "paragraphs": [
+        "Para un único enlace puntual de 20 metros donde no cabe un cable RJ45 y quieres evitar albañilería, un kit básico de fibra óptica plástica resuelve el problema en una tarde por algo más de cien euros sin comprar herramientas especializadas.",
+        "Sin embargo, cuando necesitas llevar red a tres o cuatro dormitorios, el presupuesto se dispara porque cada extremo adicional exige otro transceptor óptico activo. En ese escenario, adquirir una bobina de cobre puro Cable Matters Cat 6A, unas tomas de pared keystone y un switch Gigabit de ocho puertos como el TP-Link TL-SG108 cuesta menos de la mitad por punto instalado y ofrece diez veces más capacidad futura."
+      ],
+      "bullets": [
+        "Elige Cable Cat 6A siempre que exista conducto independiente (teléfono, coaxial libre o rodapié discreto).",
+        "Usa POF únicamente en pasos bloqueados donde un cable de 7 mm no avanza ni con guía pasacables y lubricante.",
+        "Si el conducto admite un cable redondo fino pero no requiere fibra, recuerda que el Cat 6 UTP de cobre puro mide unos 5,8–6,2 mm y resulta más sencillo de pasar que el Cat 6A apantallado."
+      ]
+    },
+    {
+      "id": "veredicto-practico-cuando-elegir-cada-uno",
+      "heading": "Guía rápida de decisión según el estado de las canalizaciones de tu vivienda",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidirte, abre dos cajas de registro y comprueba con una guía pasacables de nylon por dónde discurren los tubos actuales. En muchas viviendas de más de quince años, el antiguo tubo de par telefónico RJ11 está casi vacío y admite perfectamente cable Ethernet de cobre.",
+        "Reserva la fibra óptica plástica para casos quirúrgicos: pisos en alquiler donde no puedes perforar paredes, paredes maestras de hormigón sin canalización de datos o tramos con curvas de 90 grados muy cerradas compartidos con cableado eléctrico. En cualquier reforma o vivienda con tubos dedicados, el cobre puro Cat 6A sigue siendo la inversión técnica más inteligente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La fibra óptica plástica (POF) ofrece la misma velocidad que la fibra de vidrio de la operadora?",
+      "answer": "No. Aunque ambas transmiten datos mediante luz, la fibra de vidrio monomodo de tu operadora admite decenas de gigabits a lo largo de kilómetros, mientras que la fibra plástica doméstica sufre mayor atenuación y los kits comerciales se limitan a 1 Gbps hasta un máximo aproximado de 50 metros por tramo."
+    },
+    {
+      "question": "¿Puedo conectar directamente la fibra óptica plástica a un switch normal o al router?",
+      "answer": "No de forma directa, porque los routers y switches domésticos como el TP-Link TL-SG108 utilizan puertos eléctricos RJ45 (o ranuras SFP en modelos avanzados). Siempre necesitas el conversor óptico activo del kit POF enchufado a la corriente en cada extremo para transformar la señal luminosa en Ethernet estándar."
+    },
+    {
+      "question": "¿Es muy difícil crimpar cable Cat 6A frente a cortar fibra óptica plástica?",
+      "answer": "La fibra plástica es más sencilla porque solo requiere cortar a escuadra con la cuchilla incluida e insertar la punta a presión en el transceptor. El cable Cat 6A es algo más rígido y grueso para conectores RJ45 machos directos, pero si lo terminas en rosetas o conectores hembra keystone de inserción sin herramientas resulta muy fiable y limpio."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": 50,
+  "slug": "saber-si-tarjeta-red-pc-es-gigabit-o-25g",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "adaptadores-tarjetas-red",
+  "title": "Cómo saber si la tarjeta de red de tu PC es 100M, Gigabit o 2.5G",
+  "metaDescription": "Comprueba en 30 segundos desde Windows 11, macOS o Linux la velocidad máxima de enlace de tu tarjeta Ethernet o WiFi antes de culpar a tu operadora.",
+  "primaryKeyword": "saber si tarjeta red pc es gigabit",
+  "secondaryKeywords": [
+    "saber si tarjeta red pc es gigabit amazon",
+    "saber si tarjeta red pc es gigabit espana latinoamerica",
+    "tp-link tx201",
+    "ugreen usb-c a ethernet 2.5g"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver saber si tarjeta red pc es gigabit paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TX201",
+    "UGREEN USB-C a Ethernet 2.5G"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "100 Mbps / 1 Gbps / 2.5 Gbps",
+    "coverageArea": "Diagnóstico Windows 11 / macOS / Linux",
+    "portsSpec": "RJ45 GbE / 2.5GbE / PCIe / USB-C",
+    "keyAlert": "Un cable dañado fuerza un puerto Gigabit a bajar a 100 Mbps."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1254,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar la velocidad de tu tarjeta de red en menos de 30 segundos, abre la configuración de red del sistema operativo y busca la 'Velocidad de vínculo (recepción/transmisión)' en Windows 11, 'Velocidad' en Ajustes del Sistema de macOS o ejecuta ethtool en Linux. Ten en cuenta que este valor muestra el enlace negociado con el router actual: si ves 100 Mbps teniendo fibra de 600 o 1000 Mbps, puede deberse tanto a una tarjeta Fast Ethernet antigua como a un cable Ethernet defectuoso.",
+  "sections": [
+    {
+      "id": "diferencia-velocidad-enlace-y-capacidad",
+      "heading": "Velocidad negociada actual frente a capacidad máxima del hardware",
+      "level": 2,
+      "paragraphs": [
+        "Al consultar la velocidad de red en tu ordenador debes distinguir dos conceptos diferentes. Por un lado está la capacidad física máxima del chip de red integrado en la placa base (por ejemplo 100 Mbps, 1.000 Mbps o 2.500 Mbps). Por otro lado está la velocidad de enlace negociada en tiempo real mediante autonegociación con el puerto del router o switch al que te conectas.",
+        "Incluso si tu placa base incorpora un controlador Gigabit o 2.5G moderno, el enlace bajará automáticamente a 100 Mbps si el cable Ethernet tiene un hilo cortado, está crimpado con solo cuatro hilos (dos pares) o va conectado a un puerto Fast Ethernet antiguo de un router viejo o PLC básico. Por eso conviene verificar tanto el enlace actual como el modelo exacto del chip."
+      ],
+      "table": {
+        "caption": "Identificación de tarjetas de red por velocidad negociada y techo real de descarga",
+        "headers": [
+          "Estándar Ethernet",
+          "Valor mostrado en SO",
+          "Velocidad real máxima",
+          "Nombres típicos de chip / controlador"
+        ],
+        "rows": [
+          [
+            "Fast Ethernet (100BASE-TX)",
+            "100 / 100 Mbps",
+            "~94 Mbps",
+            "Realtek PCIe FE Family / Intel 10/100"
+          ],
+          [
+            "Gigabit Ethernet (1000BASE-T)",
+            "1000 / 1000 Mbps (1 Gbps)",
+            "~940 Mbps",
+            "Realtek PCIe GbE / Intel I211 / I219-V"
+          ],
+          [
+            "2.5G Multi-Gigabit (2.5GBASE-T)",
+            "2500 / 2500 Mbps (2,5 Gbps)",
+            "~2.350 Mbps",
+            "Realtek RTL8125 / Intel I225-V / I226-V"
+          ],
+          [
+            "10GBASE-T",
+            "10000 / 10000 Mbps",
+            "~9.400 Mbps",
+            "Marvell AQtion AQC107 / Intel X550"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "comprobar-en-windows-11-y-10",
+      "heading": "Cómo comprobarlo paso a paso en Windows 11 y Windows 10",
+      "level": 2,
+      "paragraphs": [
+        "En Windows 11 puedes ver el dato en cuatro clics: pulsa las teclas Windows + I para abrir Configuración, entra en Red e Internet y selecciona Ethernet (o Wi-Fi si vas sin cable). En la parte inferior verás el campo 'Velocidad de vínculo (recepción/transmisión)', donde aparecerá 100/100 Mbps, 1000/1000 Mbps o 2500/2500 Mbps.",
+        "Si necesitas saber la capacidad máxima real del adaptador incluso cuando está desenchufado o bajado a 100 Mbps por culpa de un cable, abre el Administrador de dispositivos (clic derecho en el botón Inicio), despliega 'Adaptadores de red' y lee el nombre comercial. Las siglas 'FE' indican Fast Ethernet (100 Mbps), 'GbE' o 'Gigabit' confirman 1.000 Mbps, y '2.5GbE' o '2.5G' acreditan soporte Multi-Gigabit."
+      ],
+      "bullets": [
+        "Método rápido por PowerShell: ejecuta `Get-NetAdapter | Select Name, InterfaceDescription, LinkSpeed` para ver al instante el nombre del controlador y el enlace actual.",
+        "En propiedades avanzadas del controlador (pestaña Opciones avanzadas > Velocidad y dúplex), comprueba si el menú desplegable ofrece opciones como '1.0 Gbps Dúplex completo' o '2.5 Gbps Full Duplex'.",
+        "Nunca fijes manualmente una velocidad inferior; deja 'Negociación automática' activa para que Gigabit y 2.5G funcionen correctamente."
+      ]
+    },
+    {
+      "id": "comprobar-en-macos-y-linux",
+      "heading": "Cómo verificar la tarjeta Ethernet o adaptador USB-C en macOS y Linux",
+      "level": 2,
+      "paragraphs": [
+        "En macOS (Ventura, Sonoma o Sequoia), la mayoría de los MacBook actuales carecen de puerto RJ45 integrado y dependen de un adaptador USB-C o dock Thunderbolt. Para comprobar a qué velocidad ha negociado ese adaptador, entra en Ajustes del Sistema > Red > selecciona tu interfaz Ethernet > Detalles > Hardware. En 'Velocidad' podrás cambiar temporalmente de 'Automáticamente' a 'Manualmente' solo para observar en la lista si admite 1000baseT o 2500baseT, y luego vuelve a dejarlo en Automático.",
+        "En Linux (Ubuntu, Debian, Fedora o servidores domésticos), abre una terminal y ejecuta `ethtool eth0` (sustituyendo `eth0` por el nombre de tu interfaz listado con `ip link`). El apartado `Supported link modes` enumera todas las velocidades que soporta el hardware físicamente, mientras que `Speed:` indica el enlace activo en ese momento con tu router o switch."
+      ],
+      "callout": {
+        "label": "Ojo con los puertos USB-C y hubs antiguos",
+        "text": "En MacBook y ultrabooks Windows, muchos hubs multipuerto baratos con HDMI integran un chip Ethernet 100 Mbps oculto o uno Gigabit capado por compartir ancho de banda. Revisa siempre la ficha técnica antes de comprar."
+      }
+    },
+    {
+      "id": "por-que-marca-100-mbps-si-es-gigabit",
+      "heading": "Qué revisar si tu tarjeta es Gigabit pero marca 100/100 Mbps",
+      "level": 2,
+      "paragraphs": [
+        "Si el Administrador de dispositivos o `ethtool` confirman que tienes una tarjeta Gigabit (1000BASE-T), pero el enlace activo marca 100 Mbps, existe un fallo físico en la cadena entre el PC y el router. Gigabit y 2.5G requieren obligatoriamente que los 8 hilos (4 pares trenzados) del cable Ethernet tengan continuidad perfecta; con que uno solo de los pines 4, 5, 7 u 8 falle en una roseta de pared o conector RJ45, la conexión cae silenciosamente a 100 Mbps.",
+        "Prueba a conectar el PC directamente al router con un latiguillo corto certificado Cat 5e o Cat 6 nuevo. También verifica que no estés enchufando el cable en un puerto etiquetado como '10/100' en un switch viejo o en un router de operadora antiguo, aunque casi todos los routers de fibra actuales ya traen cuatro puertos LAN Gigabit y al menos uno 2.5G en planes superiores."
+      ]
+    },
+    {
+      "id": "como-actualizar-a-gigabit-o-25g",
+      "heading": "Cómo actualizar un PC de 100M o 1G a 2.5G sin cambiar de placa base",
+      "level": 2,
+      "paragraphs": [
+        "Si confirmas que tu ordenador antiguo solo alcanza 100 Mbps o quieres aprovechar una tarifa de fibra de 1,5 o 2,5 Gbps y un NAS rápido en red local, actualizar la tarjeta de red es barato y sencillo. En equipos de sobremesa con una ranura PCIe ×1 libre, una tarjeta interna como la TP-Link TX201 añade un puerto 2.5GBASE-T nativo con disipador incluido y baja latencia por menos de 30 euros.",
+        "Para portátiles modernos, mini PC o MacBook sin puerto RJ45 o limitados a Gigabit, la opción más limpia es un adaptador externo USB 3.0 o USB-C compatible con 2.5G, como el UGREEN USB-C a Ethernet 2.5G (basado en chip Realtek RTL8156B). Recuerda que para ver más de 1.000 Mbps en los tests también necesitarás que el router o switch al otro lado del cable disponga de puertos 2.5G."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve un cable Cat 5e normal para velocidades de 2.5 Gbps en casa?",
+      "answer": "Sí, en tiradas domésticas habituales de hasta 30 o 50 metros, un cable Cat 5e de cobre puro bien crimpado negocia perfectamente 2.5GBASE-T sin pérdida de paquetes. No obstante, para instalaciones nuevas o tiradas largas cerca de cables eléctricos se recomienda instalar Cat 6 o Cat 6A para mayor margen frente a interferencias."
+    },
+    {
+      "question": "Si tengo fibra de 600 Mbps o 1 Gbps, ¿necesito tarjeta de red 2.5G?",
+      "answer": "Para fibra de 600 Mbps es suficiente con una tarjeta Gigabit estándar. Con fibra de 1 Gbps, una tarjeta Gigabit real alcanza unos 940 Mbps por la sobrecarga de los protocolos TCP/IP; cambiar a una tarjeta 2.5G junto a un puerto 2.5G en el router te permite rascar esos últimos 60–90 Mbps extra si tu operadora sobreaprovisiona la línea."
+    },
+    {
+      "question": "¿Por qué mi tarjeta WiFi marca 1.200 Mbps en Windows pero solo descargo a 550 Mbps?",
+      "answer": "En WiFi la velocidad de vínculo muestra la tasa bruta de radiofrecuencia (PHY rate), no el tráfico útil. Debido a la naturaleza half-duplex del medio inalámbrico, la corrección de errores y las cabeceras de protocolo, el rendimiento real neto por WiFi suele equivaler al 50 %–65 % de la velocidad de enlace indicada por el sistema."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adaptadores-wifi-usb-pc-portatil",
+    "mejores-tarjetas-red-wifi-6e-7-pcie",
+    "mejores-adaptadores-usb-c-ethernet-25g-macbook",
+    "mejores-cables-ethernet-rj45-cobre-puro"
+  ]
+}

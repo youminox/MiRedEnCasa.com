@@ -1,0 +1,253 @@
+{
+  "id": 291,
+  "slug": "tp-link-pg2400p-kit-analisis-plc-ghn",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "repetidores-plc",
+  "title": "TP-Link PG2400P Kit: análisis del PLC G.hn 2400 de nueva gen",
+  "metaDescription": "Análisis técnico del kit PLC G.hn TP-Link PG2400P: ventajas del estándar G.hn frente a HomePlug AV2, 2 puertos Gigabit por unidad e incompatibilidad cruzada.",
+  "primaryKeyword": "tp-link pg2400p analisis g.hn",
+  "secondaryKeywords": [
+    "tp-link pg2400p analisis g.hn amazon",
+    "tp-link pg2400p analisis g.hn espana latinoamerica",
+    "tp-link pg2400p",
+    "tp-link tl-pa7017p"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para tp-link pg2400p analisis g.hn con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link PG2400P",
+    "TP-Link TL-PA7017P",
+    "TP-Link Deco PX50",
+    "Devolo Magic 2 WiFi 6"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "PLC G.hn Wave 2 (2400 Mbps) sin WiFi",
+    "coverageArea": "Hasta 300 m de circuito eléctrico",
+    "portsSpec": "2× Gigabit RJ45 + enchufe passthrough",
+    "keyAlert": "El estándar G.hn NO es compatible con PLC HomePlug AV/AV2 antiguos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1442,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TP-Link PG2400P Kit lleva el estándar G.hn Wave 2 a los adaptadores PLC cableados puros, ofreciendo mayor resistencia al ruido eléctrico que los clásicos HomePlug AV2. Sus dos puertos Gigabit por adaptador y el enchufe filtrado integrado lo convierten en la mejor opción para llevar red por cable a un despacho o salón sin tirar Ethernet, siempre que no intentes mezclarlo con PLCs HomePlug antiguos.",
+  "comparisonTable": {
+    "caption": "TP-Link PG2400P Kit frente a otros PLC y sistemas híbridos en Amazon",
+    "headers": [
+      "Modelo",
+      "Estándar PLC",
+      "WiFi integrado",
+      "Puertos",
+      "Passthrough"
+    ],
+    "rows": [
+      [
+        "TP-Link PG2400P Kit",
+        "G.hn 2400 MIMO 2×2",
+        "No (solo cable)",
+        "2× Gigabit",
+        "Sí (16A)"
+      ],
+      [
+        "TP-Link TL-PA7017P Kit",
+        "HomePlug AV2 (AV1000)",
+        "No (solo cable)",
+        "1× Gigabit",
+        "Sí (16A)"
+      ],
+      [
+        "TP-Link Deco PX50",
+        "G.hn 1500 + Mesh",
+        "WiFi 6 AX3000",
+        "3× Gigabit",
+        "No"
+      ],
+      [
+        "Devolo Magic 2 WiFi 6",
+        "G.hn 2400 MIMO 2×2",
+        "WiFi 6 AX1800",
+        "2× Gigabit",
+        "Sí (16A)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link PG2400P Kit",
+      "badge": "🏆 Mejor PLC Cableado G.hn",
+      "bestFor": "Llevar Ethernet estable a PC, consola o punto de acceso sin cablear la casa",
+      "wifiStandard": "PLC G.hn Wave 2 (2400 Mbps MIMO 2×2)",
+      "coverageArea": "Hasta 300 m sobre cableado eléctrico",
+      "portsSpec": "2× Gigabit RJ45 por unidad + enchufe",
+      "priceRange": "109–139 € / $115–$145",
+      "keySpecs": [
+        "Estándar ITU-T G.hn MIMO 2×2 (fase, neutro y tierra)",
+        "2 puertos Gigabit Ethernet en cada adaptador",
+        "Enchufe passthrough filtrado hasta 16 amperios"
+      ],
+      "pros": [
+        "Muy superior frente a interferencias de electrodomésticos",
+        "Dos tomas Gigabit útiles en ambos extremos",
+        "Latencia estable para juego online y videollamadas"
+      ],
+      "cons": [
+        "Incompatible con adaptadores HomePlug AV/AV2 previos",
+        "No emite señal WiFi por sí mismo"
+      ],
+      "analysis": "El TP-Link PG2400P Kit abandona la plataforma HomePlug AV2 en favor de G.hn Wave 2 con modulación MIMO 2×2 sobre los tres hilos de la instalación eléctrica moderna (fase, neutro y tierra). Aunque el límite físico de sus bocas RJ45 es 1 Gbps, la robustez de G.hn frente a cargadores rápidos, neveras o fuentes conmutadas permite sostener entre 360 y 620 Mbps reales en viviendas monofásicas estándar, con apenas 3–5 ms extra de latencia. Incluye dos puertos Gigabit y toma frontal filtrada para no perder el enchufe de pared. No se puede emparejar con modelos antiguos como el TL-PA7017P.",
+      "queryES": "TP-Link PG2400P Kit",
+      "queryUS": "TP-Link PG2400P Kit"
+    },
+    {
+      "name": "TP-Link TL-PA7017P Kit",
+      "badge": "💶 Opción Económica",
+      "bestFor": "Fibras de 100 a 300 Mbps o ampliaciones de redes HomePlug AV2 previas",
+      "wifiStandard": "HomePlug AV2 (AV1000 SISO)",
+      "coverageArea": "Hasta 300 m sobre cableado eléctrico",
+      "portsSpec": "1× Gigabit RJ45 + enchufe",
+      "priceRange": "49–65 € / $55–$69",
+      "keySpecs": [
+        "HomePlug AV2 hasta 1000 Mbps teóricos",
+        "Un puerto Gigabit por adaptador",
+        "Enchufe passthrough integrado"
+      ],
+      "pros": [
+        "Precio muy ajustado para un solo equipo fijo",
+        "Compatible con kits TP-Link TL-PA/TL-WPA antiguos",
+        "Tamaño más compacto que los modelos G.hn"
+      ],
+      "cons": [
+        "Solo un puerto Ethernet por adaptador",
+        "Mayor caída de velocidad (130–250 Mbps) con ruido eléctrico"
+      ],
+      "analysis": "El TP-Link TL-PA7017P Kit sigue siendo la puerta de entrada económica al PLC cableado y la opción obligada si ya tienes adaptadores HomePlug AV o AV2 funcionando en otra habitación. Su enlace SISO entrega entre 130 y 260 Mbps reales en circuitos domésticos normales, suficientes para streaming 4K o teletrabajo básico. Frente al PG2400P pierde velocidad en líneas largas, es más sensible al arranque de electrodomésticos potentes y solo ofrece una boca Gigabit por unidad.",
+      "queryES": "TP-Link TL-PA7017P Kit",
+      "queryUS": "TP-Link TL-PA7017P"
+    },
+    {
+      "name": "TP-Link Deco PX50",
+      "badge": "📶 Mejor Híbrido Mesh + G.hn",
+      "bestFor": "Viviendas con muros gruesos que buscan WiFi 6 Mesh reforzado por PLC G.hn",
+      "wifiStandard": "WiFi 6 AX3000 + PLC G.hn 1500",
+      "coverageArea": "Hasta 600 m² (pack de 3)",
+      "portsSpec": "3× Gigabit RJ45 por nodo",
+      "priceRange": "249–329 € / $239–$299",
+      "keySpecs": [
+        "Backhaul híbrido simultáneo WiFi 6 + G.hn 1500",
+        "WiFi 6 AX3000 con canales de 160 MHz",
+        "3 puertos Gigabit por torre"
+      ],
+      "pros": [
+        "Atraviesa forjados de hormigón combinando señal aérea y cable eléctrico",
+        "Red WiFi única con roaming 802.11k/v/r",
+        "Compatible en la red G.hn con el PG2400P"
+      ],
+      "cons": [
+        "No incluye enchufe passthrough integrado",
+        "Enlace PLC G1500 algo inferior al G2400 del PG2400P"
+      ],
+      "analysis": "Cuando necesitas cobertura WiFi 6 completa en otra planta separada por hormigón armado, el TP-Link Deco PX50 integra en un solo chasis un sistema Mesh AX3000 y un módem PLC G.hn de 1500 Mbps. Sus nodos suman ambos enlaces automáticamente para mantener la velocidad entre plantas, añadiendo tres puertos Gigabit por torre. Ocupa una toma de corriente al carecer de passthrough, pero evita tener que conectar un punto de acceso aparte tras el PLC.",
+      "queryES": "TP-Link Deco PX50",
+      "queryUS": "TP-Link Deco PX50"
+    },
+    {
+      "name": "Devolo Magic 2 WiFi 6",
+      "badge": "🔌 G.hn 2400 con WiFi 6",
+      "bestFor": "Quienes exigen PLC G.hn 2400 y punto de acceso WiFi 6 en el mismo enchufe",
+      "wifiStandard": "PLC G.hn 2400 + WiFi 6 AX1800",
+      "coverageArea": "Hasta 400 m en circuito eléctrico",
+      "portsSpec": "2× Gigabit RJ45 + enchufe",
+      "priceRange": "189–289 € / $219–$299",
+      "keySpecs": [
+        "Backhaul G.hn 2400 Mbps MIMO 2×2",
+        "Punto de acceso WiFi 6 AX1800 en el receptor",
+        "2 puertos Gigabit y enchufe filtrado"
+      ],
+      "pros": [
+        "Une máxima potencia G.hn 2400 y WiFi 6 en un único aparato",
+        "Mantiene el enchufe libre mediante passthrough",
+        "Software con diagnóstico detallado de calidad eléctrica"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el TP-Link PG2400P Kit",
+        "Módulo WiFi limitado a AX1800 (sin 160 MHz)"
+      ],
+      "analysis": "El Devolo Magic 2 WiFi 6 comparte la base G.hn 2400 MIMO 2×2 y el enchufe passthrough del PG2400P, añadiendo WiFi 6 AX1800 en la unidad satélite junto a dos tomas Gigabit. Su interfaz ofrece lecturas precisas de sincronización eléctrica en tiempo real. Si solo quieres cable Ethernet para un escritorio o ya tienes un router reutilizable como punto de acceso, el TP-Link PG2400P resulta mucho más rentable.",
+      "queryES": "Devolo Magic 2 WiFi 6",
+      "queryUS": "Devolo Magic 2 WiFi 6"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-aporta-ghn-frente-homeplug",
+      "heading": "Qué cambia el estándar G.hn del TP-Link PG2400P frente a HomePlug AV2",
+      "level": 2,
+      "paragraphs": [
+        "El estándar ITU-T G.hn Wave 2 emplea un espectro más amplio y corrección de errores avanzada sobre fase, neutro y toma de tierra. En pruebas comparativas sobre el mismo circuito doméstico frente a un kit HomePlug AV2, el PG2400P aporta entre un 45 % y un 70 % más de caudal sostenido.",
+        "La ventaja más práctica es su estabilidad cuando hay cargas conmutadas enchufadas en casa: cargadores USB-C, fuentes de PC o neveras provocan fluctuaciones mucho menores que en los PLC tradicionales."
+      ],
+      "callout": {
+        "label": "Incompatibilidad G.hn vs HomePlug",
+        "text": "El TP-Link PG2400P (G.hn) no enlaza con adaptadores HomePlug AV/AV2 como el TL-PA7017P o TL-WPA8631P. Si conviven en la misma red eléctrica, pueden interferirse mutuamente."
+      }
+    },
+    {
+      "id": "puertos-passthrough-rendimiento-real",
+      "heading": "Doble puerto Gigabit, enchufe passthrough y velocidades reales",
+      "level": 2,
+      "paragraphs": [
+        "Incluir dos tomas Gigabit RJ45 por unidad ahorra comprar un switch auxiliar cuando conectas un ordenador y una consola o un televisor y un decodificador en la misma pared.",
+        "Conecta siempre el PG2400P directo al enchufe de la pared y enchufa después la regleta en su toma frontal filtrada de 16A. Colocar el PLC encima de una regleta con protección contra sobretensiones atenúa gravemente la señal de datos."
+      ],
+      "bullets": [
+        "Mismo circuito moderno con toma de tierra: 500–650 Mbps reales.",
+        "Distinto térmico dentro del mismo cuadro monofásico: 320–470 Mbps.",
+        "Instalación antigua sin toma de tierra (solo 2 hilos): 90–180 Mbps."
+      ]
+    },
+    {
+      "id": "instalacion-veredicto-pg2400p",
+      "heading": "Configuración tpPLC y cuándo elegir el PG2400P Kit",
+      "level": 2,
+      "paragraphs": [
+        "El kit viene emparejado de fábrica para funcionar en medio minuto. Con la utilidad gratuita tpPLC puedes comprobar la velocidad PHY entre enchufes, apagar los LED nocturnos y desactivar el modo ahorro si notas microcortes con un NAS.",
+        "Elige el TP-Link PG2400P Kit cuando necesites máxima estabilidad cableada sin pasar Ethernet por la pared. Si buscas WiFi integrado directo en la habitación lejana, opta por el Deco PX50 o el Devolo Magic 2 WiFi 6."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra para acertar con un PLC G.hn en casa",
+    "paragraphs": [
+      "El rendimiento de cualquier PLC depende antes de tu instalación eléctrica que del número en la caja. En viviendas monofásicas con toma de tierra posterior a 1995, los kits G.hn MIMO 2×2 como el PG2400P rinden de forma excelente; en pisos sin toma de tierra caen a modo SISO reduciendo el caudal a la mitad.",
+      "Verifica también si tu casa tiene suministro trifásico o dos cuadros eléctricos independientes entre plantas o garaje. Cruzar fases distintas o diferenciales separados reduce bastante la velocidad, por lo que conviene probar el kit en tus enchufes reales aprovechando la devolución sencilla de Amazon.",
+      "Por último, recuerda que el PG2400P es un puente cableado puro sin WiFi. Si en el punto remoto necesitas señal inalámbrica para móviles además de cable, añade un punto de acceso WiFi 6 económico o elige el Deco PX50."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El TP-Link PG2400P alcanza 2400 Mbps reales por cable?",
+      "answer": "No. 2400 Mbps es la tasa física teórica bruta del estándar G.hn MIMO 2×2 sumando ambos sentidos, y sus puertos RJ45 son Gigabit (~940 Mbps máximos). En condiciones domésticas buenas suele entregar entre 350 y 620 Mbps reales."
+    },
+    {
+      "question": "¿Puedo combinar el PG2400P con mis antiguos PLC TL-PA4010P o TL-WPA8631P?",
+      "answer": "No. El PG2400P usa el estándar G.hn y las series TL-PA/TL-WPA usan HomePlug AV/AV2. Son protocolos incompatibles que no pueden emparejarse entre sí y compiten por frecuencias similares en el cableado."
+    },
+    {
+      "question": "¿Puedo enchufar el PG2400P en una regleta múltiple?",
+      "answer": "No es aconsejable. Debes conectarlo siempre directamente a la toma de pared y enchufar tu regleta en el enchufe passthrough frontal del adaptador, ya que los filtros antipicos de las regletas bloquean la señal PLC."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "id": 100,
+  "slug": "mejores-puntos-acceso-wifi-7-empresariales-casa",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "puntos-acceso-poe",
+  "title": "Mejores puntos de acceso WiFi 7 PoE para reformas y fibra rápida",
+  "metaDescription": "Análisis de los nuevos APs WiFi 7 con puertos 2.5G/10G PoE+ para viviendas recién cableadas que buscan banda de 6 GHz y rendimiento a 10 años vista.",
+  "primaryKeyword": "puntos de acceso wifi 7 poe",
+  "secondaryKeywords": [
+    "puntos de acceso wifi 7 poe amazon",
+    "puntos de acceso wifi 7 poe espana latinoamerica",
+    "ubiquiti unifi u7 pro",
+    "ubiquiti unifi u7 pro max"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) en español para puntos de acceso wifi 7 poe con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Ubiquiti UniFi U7 Pro",
+    "Ubiquiti UniFi U7 Pro Max",
+    "TP-Link Omada EAP773",
+    "TP-Link Omada EAP772"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 7 (802.11be) Tri-Banda",
+    "coverageArea": "130–185 m² por unidad",
+    "portsSpec": "1× 2.5GbE o 10GbE PoE+ (802.3at)",
+    "keyAlert": "Requiere PoE+ 802.3at real; un PoE 802.3af básico causará reinicios"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1568,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si estás reformando tu vivienda con cableado Cat 6/6A y fibra de 1 a 10 Gbps, los puntos de acceso WiFi 7 PoE de techo garantizan cobertura limpia a largo plazo. El Ubiquiti UniFi U7 Pro ofrece el mejor equilibrio con puerto 2.5GbE y 6 GHz de 320 MHz; el TP-Link Omada EAP773 aporta enlace 10GbE pasivo, y el U7 Pro Max suma radio 4×4 en 5 GHz para viviendas con muros gruesos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de puntos de acceso WiFi 7 PoE para hogar avanzado",
+    "headers": [
+      "Modelo",
+      "Clase WiFi 7",
+      "Puerto",
+      "PoE",
+      "Radios (2.4/5/6 GHz)",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Ubiquiti UniFi U7 Pro",
+        "BE9300 (320 MHz)",
+        "1× 2.5GbE",
+        "PoE+ 802.3at (21 W)",
+        "2×2 / 2×2 / 2×2",
+        "195–225 € / $189–$215"
+      ],
+      [
+        "Ubiquiti UniFi U7 Pro Max",
+        "BE15000 (320 MHz)",
+        "1× 2.5GbE",
+        "PoE+ 802.3at (25 W)",
+        "2×2 / 4×4 / 2×2",
+        "285–320 € / $279–$305"
+      ],
+      [
+        "TP-Link Omada EAP773",
+        "BE11000 / BE9300 EU",
+        "1× 10GbE",
+        "PoE+ / 12V DC",
+        "2×2 / 2×2 / 2×2",
+        "185–220 € / $189–$219"
+      ],
+      [
+        "TP-Link Omada EAP772",
+        "BE11000 / BE9300 EU",
+        "1× 2.5GbE",
+        "PoE+ / 12V DC",
+        "2×2 / 2×2 / 2×2",
+        "160–190 € / $160–$189"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ubiquiti UniFi U7 Pro",
+      "badge": "🏆 Mejor Equilibrio General",
+      "bestFor": "Viviendas reformadas con fibra 1–2.5 Gbps y red UniFi",
+      "wifiStandard": "WiFi 7 Tri-Banda BE9300 (320 MHz)",
+      "coverageArea": "Hasta 140 m²",
+      "portsSpec": "1× 2.5GbE PoE+ (802.3at)",
+      "priceRange": "195–225 € / $189–$215",
+      "keySpecs": [
+        "Canales 320 MHz en 6 GHz y 4096-QAM",
+        "Operación Multi-Link (MLO) simultánea",
+        "Consumo máximo 21 W (PoE+ 802.3at)",
+        "Hasta 300+ clientes y VLANs por SSID"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio en WiFi 7 profesional",
+        "Gestión UniFi Network con roaming rápido 802.11k/v/r",
+        "Diseño discreto de techo con anclaje metálico"
+      ],
+      "cons": [
+        "Radio de 5 GHz 2×2 (no 4×4)",
+        "Incluye ventilador activo interno y sin inyector en caja"
+      ],
+      "analysis": "El Ubiquiti UniFi U7 Pro es la puerta de entrada más equilibrada al WiFi 7 de techo para reformas domésticas. Concentra tres radios (2.4, 5 y 6 GHz) tras un único cable hacia un puerto de 2.5 Gbps. Con clientes compatibles como portátiles Intel BE200 en canales de 320 MHz, alcanza fácilmente 1.800–2.100 Mbps reales a distancia corta, saturando casi por completo su enlace 2.5GbE. Su consumo en carga ronda los 15–21 W, por lo que exige switch o inyector PoE+ (802.3at). Integrado con un Cloud Gateway UniFi permite segmentar domótica IoT y red personal en minutos.",
+      "queryES": "Ubiquiti UniFi U7 Pro punto de acceso WiFi 7",
+      "queryUS": "Ubiquiti UniFi U7 Pro WiFi 7 Access Point"
+    },
+    {
+      "name": "Ubiquiti UniFi U7 Pro Max",
+      "badge": "🚀 Mejor 5 GHz 4×4 y Escáner",
+      "bestFor": "Casas grandes de ladrillo u hormigón con alta densidad",
+      "wifiStandard": "WiFi 7 Tri-Banda BE15000 (4×4 en 5 GHz)",
+      "coverageArea": "Hasta 160–185 m²",
+      "portsSpec": "1× 2.5GbE PoE+ (802.3at)",
+      "priceRange": "285–320 € / $279–$305",
+      "keySpecs": [
+        "Radio 5 GHz 4×4 MIMO de mayor ganancia",
+        "Analizador espectral dedicado en tiempo real",
+        "MLO, 4K-QAM y hasta 500+ clientes",
+        "Consumo máximo 25 W (PoE+ obligatorio)"
+      ],
+      "pros": [
+        "Mayor alcance y velocidad en 5 GHz para equipos WiFi 5/6",
+        "Evita canales saturados automáticamente sin cortes",
+        "Mejor penetración tras múltiples tabiques"
+      ],
+      "cons": [
+        "Mantiene puerto 2.5GbE sin salto a 10GbE",
+        "Coste elevado frente al U7 Pro estándar"
+      ],
+      "analysis": "La banda de 6 GHz se atenúa rápido tras cruzar dos paredes de ladrillo, por lo que la banda de 5 GHz sigue sosteniendo la mayor parte de la casa. Aquí brilla el Ubiquiti UniFi U7 Pro Max al duplicar su radio de 5 GHz a 4×4 MIMO. Tanto un portátil nuevo como un móvil WiFi 6 conservan enlaces más estables y rápidos a varias habitaciones de distancia. Añade una radio auxiliar dedicada a escanear interferencias las 24 horas para reasignar canales limpios sin desconectar clientes. Su único punto mejorable es conservar el puerto de 2.5GbE en lugar de ofrecer 10G.",
+      "queryES": "Ubiquiti UniFi U7 Pro Max punto de acceso",
+      "queryUS": "Ubiquiti UniFi U7 Pro Max WiFi 7"
+    },
+    {
+      "name": "TP-Link Omada EAP773",
+      "badge": "⚡ Uplink 10GbE Silencioso",
+      "bestFor": "Redes locales 10G, NAS rápido o fibra de 10 Gbps",
+      "wifiStandard": "WiFi 7 Tri-Banda BE11000 / BE9300 EU",
+      "coverageArea": "Hasta 140 m²",
+      "portsSpec": "1× 10GbE PoE+ (802.3at) + 12V DC",
+      "priceRange": "185–220 € / $189–$219",
+      "keySpecs": [
+        "Puerto RJ45 10GBASE-T sin cuello de botella",
+        "Ancho de 320 MHz en 6 GHz y MLO",
+        "Chasis fino de 32,5 mm con disipación pasiva",
+        "Modo autónomo web o controlador Omada SDN"
+      ],
+      "pros": [
+        "Enlace 10GbE ideal para exprimir WiFi 7 con MLO",
+        "Cero ruido al prescindir de ventilador interno",
+        "Configuración directa sin controlador obligatorio"
+      ],
+      "cons": [
+        "En Europa opera a 160 MHz en 5 GHz (BE9300)",
+        "Alcanza temperaturas altas trabajando a 10G sostenido"
+      ],
+      "analysis": "El TP-Link Omada EAP773 resuelve la principal carencia del U7 Pro integrando un puerto RJ45 de 10 Gbps por un precio similar. Si dispones de fibra de 10 Gbps o un NAS conectado por 10G, elimina el techo de los 2.4 Gbps del puerto 2.5GbE cuando usas clientes WiFi 7 con MLO a corta distancia. Destaca también por su diseño ultrafino con disipación completamente pasiva sin ventiladores, evitando cualquier zumbido en dormitorios o despachos. Además, permite configurarlo en modo independiente desde navegador web o integrarlo en un controlador Omada SDN si amplías la instalación.",
+      "queryES": "TP-Link Omada EAP773 WiFi 7 10G",
+      "queryUS": "TP-Link Omada EAP773 BE11000 WiFi 7"
+    },
+    {
+      "name": "TP-Link Omada EAP772",
+      "badge": "💶 Mejor Precio WiFi 7",
+      "bestFor": "Desplegar 2 o 3 APs WiFi 7 en chalets o dúplex",
+      "wifiStandard": "WiFi 7 Tri-Banda BE11000 / BE9300 EU",
+      "coverageArea": "Hasta 140 m²",
+      "portsSpec": "1× 2.5GbE PoE+ (802.3at) + 12V DC",
+      "priceRange": "160–190 € / $160–$189",
+      "keySpecs": [
+        "Mismo hardware inalámbrico 320 MHz que el EAP773",
+        "Puerto 2.5GbE optimizado para fibra hasta 2.5 Gbps",
+        "Soporte PoE+ 802.3at o fuente DC 12V",
+        "Compatible con Omada Mesh y Fast Roaming"
+      ],
+      "pros": [
+        "El AP tri-banda WiFi 7 empresarial más económico",
+        "Abarata despliegues multi-planta frente a modelos superiores",
+        "Incluye conector de corriente 12V además de PoE+"
+      ],
+      "cons": [
+        "Sin inyector PoE ni adaptador 12V incluidos",
+        "Cobertura en 6 GHz limitada tras muros portantes"
+      ],
+      "analysis": "En viviendas de varias plantas rinde mucho más instalar dos puntos de acceso bien repartidos que uno solo muy caro. El TP-Link Omada EAP772 recorta únicamente el puerto 10G del EAP773 sustituyéndolo por un conector de 2.5GbE, manteniendo intactas las tres radios WiFi 7, la modulación 4K-QAM y los canales de 320 MHz en 6 GHz. Ahorrar entre 30 y 40 euros por unidad facilita cubrir salón, buhardilla y sótano conectándolos a un switch PoE+ 2.5G económico. Su toma extra de 12V DC aporta flexibilidad si en algún punto concreto falta PoE.",
+      "queryES": "TP-Link Omada EAP772 WiFi 7 2.5G",
+      "queryUS": "TP-Link Omada EAP772 BE11000 WiFi 7"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-cambia-con-wifi-7-en-aps-empresariales",
+      "heading": "Qué aporta realmente WiFi 7 en puntos de acceso de techo domésticos",
+      "level": 2,
+      "paragraphs": [
+        "WiFi 7 (802.11be) introduce canales de 320 MHz en 6 GHz, modulación 4096-QAM y Multi-Link Operation (MLO), permitiendo que dispositivos compatibles sumen o alternen bandas sin microcortes al moverse por casa.",
+        "En viviendas de ladrillo u hormigón conviene ser realista: la banda de 6 GHz cae rápido tras dos paredes. Por eso, en una reforma importa más tirar cable Ethernet al techo de las zonas clave que buscar la máxima cifra comercial."
+      ],
+      "callout": {
+        "label": "Regulación ETSI en Europa",
+        "text": "La banda de 6 GHz en interior (LPI) está limitada a 23 dBm EIRP; un solo AP no cubrirá 250 m² en 6 GHz, por lo que conviene ubicarlo en zonas abiertas de uso intensivo."
+      }
+    },
+    {
+      "id": "requisitos-cableado-y-poe-reforma",
+      "heading": "Requisitos de cableado Cat 6/6A y alimentación PoE+ antes de cerrar paredes",
+      "level": 2,
+      "paragraphs": [
+        "Estos cuatro APs requieren PoE+ IEEE 802.3at (hasta 30 W). Reutilizar un switch PoE 802.3af antiguo de 15,4 W provocará reinicios aleatorios cuando la radio de 6 GHz trabaje a plena carga.",
+        "Usa siempre cable de cobre puro Cat 6 o Cat 6A (nunca aluminio CCA) para evitar caídas de tensión PoE+ y garantizar enlaces estables a 2.5G y 10G durante años."
+      ],
+      "bullets": [
+        "Evita cable CCA: su mayor resistencia eléctrica recalienta los pares bajo carga PoE+.",
+        "Deja 30 cm de margen en cada caja de registro para crimpar RJ45 o keystone cómodamente.",
+        "Centraliza las tiradas en un switch PoE+ 2.5G junto al router en modo bridge."
+      ]
+    },
+    {
+      "id": "unifi-vs-omada-para-hogar-avanzado",
+      "heading": "Ecosistema Ubiquiti UniFi frente a TP-Link Omada en casa",
+      "level": 2,
+      "paragraphs": [
+        "Ubiquiti UniFi destaca por su interfaz pulida y gateways compactos (como Cloud Gateway Ultra o Max) con VPN WireGuard y cortafuegos integrados en un único panel.",
+        "TP-Link Omada ofrece mayor libertad inicial: tanto el EAP772 como el EAP773 funcionan en modo autónomo vía IP local desde el primer minuto, pudiendo añadir un controlador OC200 después si amplías la red."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu punto de acceso WiFi 7 PoE",
+    "paragraphs": [
+      "Valora primero la velocidad de tu fibra y los tabiques de tu vivienda. Para un piso de 90 a 130 m² con fibra de hasta 2.5 Gbps, el Ubiquiti UniFi U7 Pro ofrece la combinación más equilibrada. Si tu casa tiene paredes gruesas y muchos equipos WiFi 5 o 6 en 5 GHz, el U7 Pro Max mejora la estabilidad a media distancia.",
+      "Para instalaciones con fibra de 10 Gbps o servidor NAS de 10GbE, el TP-Link Omada EAP773 elimina cuellos de botella y funciona en silencio absoluto. Si necesitas dos o tres unidades en un chalet, el EAP772 ofrece idéntica velocidad inalámbrica a menor coste por nodo.",
+      "Incluye siempre en el presupuesto un switch o inyector PoE+ (802.3at) de 2.5 Gbps o 10 Gbps; es imprescindible para encenderlos sin limitar la velocidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un AP WiFi 7 PoE al router de mi operadora?",
+      "answer": "Sí, intercalando un inyector PoE+ (802.3at) compatible con 2.5 Gbps entre el router y el punto de acceso, ya que los routers de operadora no suministran PoE. Conviene apagar el WiFi del router original para evitar interferencias."
+    },
+    {
+      "question": "¿Sirve el cable Cat 5e ya pasado en casa para estos puntos de acceso?",
+      "answer": "Si el Cat 5e es de cobre puro y la tirada mide menos de 35 metros, suele negociar 2.5GbE y PoE+ sin problemas. En obra nueva o reforma abierta, instala siempre Cat 6 o Cat 6A."
+    },
+    {
+      "question": "¿Necesito controlador hardware para UniFi o Omada?",
+      "answer": "TP-Link Omada permite configurar el AP directamente desde su IP web sin controlador. En UniFi necesitas ejecutar UniFi Network Server en un PC (solo al configurar), una Raspberry Pi o un gateway UniFi si deseas roaming asistido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

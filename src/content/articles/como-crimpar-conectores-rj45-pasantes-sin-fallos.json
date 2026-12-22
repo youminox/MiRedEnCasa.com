@@ -1,0 +1,156 @@
+{
+  "id": 159,
+  "slug": "como-crimpar-conectores-rj45-pasantes-sin-fallos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "Cómo crimpar conectores RJ45 pasantes (Pass-Through) a la primera",
+  "metaDescription": "Paso a paso técnico para lograr conectores firmes sin pellizcar la camisa, evitar rebabas en las cuchillas y comprobar los 8 hilos con tester.",
+  "primaryKeyword": "como crimpar rj45 pasantes pass through",
+  "secondaryKeywords": [
+    "como crimpar rj45 pasantes pass through amazon",
+    "como crimpar rj45 pasantes pass through espana latinoamerica",
+    "klein tools vdv226-110",
+    "noyafa nf-468"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver como crimpar rj45 pasantes pass through paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Klein Tools VDV226-110",
+    "Noyafa NF-468"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "RJ45 Pass-Through (T568B)",
+    "coverageArea": "Cables Cat 5e / Cat 6 (23–24 AWG)",
+    "portsSpec": "Crimpadora corte frontal + Tester",
+    "keyAlert": "Una cuchilla gastada deja hilos al ras mal cortados que provocan cortos en PoE."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1222,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Crimpar conectores RJ45 pasantes (Pass-Through) elimina casi por completo los errores de orden porque los 8 hilos atraviesan la punta frontal para verificar la norma T568B antes de apretar. Con una crimpadora específica de corte frontal como la Klein Tools VDV226-110, presionas los contactos dorados y cortas el cobre sobrante al ras en un solo movimiento. El secreto para cero fallos es emparejar el conector al calibre del cable, meter la funda dentro de la pestaña trasera y validar los 8 hilos con un tester.",
+  "sections": [
+    {
+      "id": "por-que-elegir-conectores-pasantes-y-su-unico-peligro",
+      "heading": "Por qué facilitan el trabajo los RJ45 pasantes y qué error evitar",
+      "level": 2,
+      "paragraphs": [
+        "Quien busca como crimpar rj45 pasantes pass through suele venir de pelear con conectores cerrados tradicionales, donde al empujar los cables hacia el fondo un hilo se doblaba o quedaba corto sin que pudiera verse. En un conector Pass-Through, los ocho canales están perforados de lado a lado: dejas sobresalir los conductores por delante, confirmas visualmente la secuencia de colores y solo entonces crimpas.",
+        "El único punto crítico de este sistema es la calidad de la cuchilla de la crimpadora. Si utilizas una tenaza estándar sin cuchilla o con una hoja mellada, cortar el sobrante después con alicates deja microsalientes de cobre en la punta que pueden hacer cortocircuito en puertos PoE o impedir que el conector entre bien en la roseta."
+      ],
+      "bullets": [
+        "Usa siempre una crimpadora diseñada para conectores pasantes con cuchilla integrada (como Klein Tools VDV226-110).",
+        "Asegúrate de usar cable de cobre puro 100 %: el cable CCA (aluminio bañado en cobre) se parte al enderezar los pares o pierde contacto con las cuchillas del conector."
+      ]
+    },
+    {
+      "id": "compatibilidad-calibre-cable-y-conector-pasante",
+      "heading": "Elegir el conector adecuado para Cat 5e, Cat 6 y Cat 6A",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo silencioso muy frecuente ocurre al comprar una bolsa de conectores pass-through genéricos etiquetados solo como 'RJ45' e intentar meter un cable rígido Cat 6. Mientras un cable Cat 5e utiliza conductores más finos (24 AWG, ~0,95 mm con aislante), el Cat 6 sólido suele montar hilos de 23 AWG más gruesos (~1,08 mm con aislante) y una cruceta separadora central.",
+        "Si intentas forzar hilos de Cat 6 dentro de un conector estrecho de Cat 5e, aplastarás los aislantes y los contactos metálicos morderán fuera de centro."
+      ],
+      "table": {
+        "caption": "Guía de compatibilidad entre cable Ethernet y conectores RJ45 pasantes",
+        "headers": [
+          "Tipo de cable",
+          "Calibre habitual",
+          "Diámetro del conductor",
+          "Conector Pass-Through necesario"
+        ],
+        "rows": [
+          [
+            "Cat 5e flexible / rígido",
+            "24 AWG",
+            "0,90 – 1,00 mm",
+            "RJ45 pasante Cat 5e estándar (orificio ~1,0 mm)"
+          ],
+          [
+            "Cat 6 sólido (de pared)",
+            "23 AWG",
+            "1,02 – 1,15 mm",
+            "RJ45 pasante específico Cat 6 (orificios escalonados 1,1 mm)"
+          ],
+          [
+            "Cat 6A apantallado (FTP/SFTP)",
+            "23 AWG",
+            "1,15 – 1,35 mm",
+            "Conector pasante Cat 6A metálico con peine guía"
+          ],
+          [
+            "Latiguillos planos o finos",
+            "26 – 28 AWG",
+            "0,70 – 0,85 mm",
+            "Conector específico para cable trenzado fino (3 puntas)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-crimpar-rj45-pasante-t568b",
+      "heading": "Paso a paso técnico para crimpar RJ45 pasantes sin fallos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar, recuerda utilizar la norma T568B en ambos extremos de todo cable directo doméstico (salvo que la instalación existente en tu edificio siga T568A). El orden de izquierda a derecha mirando los contactos dorados hacia ti y la pestaña detrás es: Blanco-Naranja, Naranja, Blanco-Verde, Azul, Blanco-Azul, Verde, Blanco-Marrón, Marrón."
+      ],
+      "bullets": [
+        "1. Pela unos 4 cm de la funda exterior girando suavemente la peladora sin morder los hilos internos; si el cable es Cat 6, corta al ras la cruceta plástica central.",
+        "2. Destrenza los pares, alísalos pasándolos entre los dedos y ordénalos planos siguiendo la norma T568B sin dejar más de 12–13 mm destrenzados fuera de la funda.",
+        "3. Realiza un corte recto y limpio en las puntas (o ligeramente diagonal para facilitar la entrada) e introduce los ocho hilos en el conector manteniendo los pines dorados mirando hacia arriba.",
+        "4. Empuja el cable hasta que la camisa exterior penetre firmemente unos 5–6 mm dentro de la parte trasera del conector, justo debajo de la cuña antitracción.",
+        "5. Verifica visualmente por la cara frontal que los colores salen en el orden T568B exacto y que ningún par se ha cruzado.",
+        "6. Inserta el conector en la boca de la crimpadora (por ejemplo, Klein Tools VDV226-110) y aprieta hasta el tope del trinquete para crimpar los 8 pines, fijar la camisa y guillotinar el sobrante en una sola acción."
+      ]
+    },
+    {
+      "id": "comprobacion-visual-y-test-electrico-con-tester",
+      "heading": "Inspección de rebabas y verificación obligatoria con tester",
+      "level": 2,
+      "paragraphs": [
+        "Nunca conectes un cable recién crimpado directamente a un router o switch sin revisarlo antes. Al sacar el conector de la crimpadora, pasa el dedo por el borde frontal y observa a contraluz: los ocho hilos de cobre deben haber quedado cortados completamente al ras del plástico transparente, sin hilos doblados ni flecos metálicos.",
+        "A continuación, conecta ambos extremos en un comprobador de continuidad como el Noyafa NF-468. Enciende el modo lento para comprobar que las luces del 1 al 8 se iluminan de forma correlativa y al mismo ritmo en la unidad principal y en la remota."
+      ],
+      "callout": {
+        "label": "Por qué un cable 'bien ordenado' se queda en 100 Mbps",
+        "text": "Fast Ethernet (100 Mbps) solo usa los pines 1, 2, 3 y 6. Gigabit Ethernet y 2.5GbE exigen los 8 hilos intactos. Si el pin 4, 5, 7 u 8 no hace contacto en el tester Noyafa NF-468, la red negociará automáticamente a 100 Mbps."
+      }
+    },
+    {
+      "id": "mantenimiento-cuchillas-poe-y-alternativa-keystone",
+      "heading": "Cuidado de cuchillas en redes PoE y cuándo usar conectores Keystone",
+      "level": 2,
+      "paragraphs": [
+        "Si instalas puntos de acceso WiFi o cámaras de seguridad alimentadas por PoE (Power over Ethernet, hasta 48–54 V), la exigencia sobre los conectores pasantes sube. Una cuchilla desgastada tras 300 o 400 crimpados puede dejar hilos ligeramente salientes que al entrar en la hembra RJ45 provocan cortocircuitos entre pines contiguos. Cambia la cuchilla de recambio de tu herramienta en cuanto notes que tira del plástico en lugar de cortar limpio.",
+        "Por último, para tiradas fijas largas dentro de tubos corrugados con cable rígido Cat 6 o Cat 6A, evita crimpar machos RJ45 directamente en los extremos: es mucho más fiable terminar la pared en tomas hembra Keystone sin herramientas o con herramienta de impacto 110, y conectar tus equipos con latiguillos flexibles certificados de fábrica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden crimpar conectores RJ45 pasantes con una crimpadora normal?",
+      "answer": "No es recomendable. Una crimpadora tradicional cerrada tiene un tope frontal que aplastará los hilos sobresalientes en lugar de cortarlos, impidiendo cerrar bien el trinquete o dejando puntas dobladas. Si solo tienes una crimpadora normal, tendrías que cortar el sobrante a ras con un cúter tras crimpar, pero una herramienta específica como la Klein Tools VDV226-110 evita rebabas peligrosas."
+    },
+    {
+      "question": "¿Son seguros los conectores Pass-Through en instalaciones PoE?",
+      "answer": "Sí, siempre que la cuchilla de tu crimpadora esté afilada y corte los extremos de cobre completamente al ras del policarbonato frontal. Inspecciona visualmente la punta antes de enchufar el cable a un switch PoE o considera usar capuchones/conectores cerrados o tomas Keystone en enlaces críticos PoE++."
+    },
+    {
+      "question": "¿Por qué el tester Noyafa NF-468 enciende las luces del 1 al 8 pero el orden salta?",
+      "answer": "Si en la unidad remota los LEDs saltan de orden (por ejemplo, en el emisor marca 1 y en el receptor enciende el 3), has invertido dos hilos o has crimpado un extremo con norma T568A y el otro con T568B creando un cable cruzado. Corta el conector incorrecto y vuelve a crimpar siguiendo T568B en ambos lados."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

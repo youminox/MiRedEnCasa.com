@@ -1,0 +1,145 @@
+{
+  "id": 175,
+  "slug": "instalar-roseta-toma-pared-rj45-keystone",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "Cómo instalar una roseta de pared RJ45 Keystone (con y sin impacto)",
+  "metaDescription": "Aprende a terminar los cables rígidos de tu vivienda en tomas murales elegantes siguiendo el código de colores T568B sin necesidad de soldaduras.",
+  "primaryKeyword": "instalar roseta pared rj45 keystone",
+  "secondaryKeywords": [
+    "instalar roseta pared rj45 keystone amazon",
+    "instalar roseta pared rj45 keystone espana latinoamerica",
+    "vce keystone cat 6a tool-less",
+    "cable matters bobina cat 6a"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver instalar roseta pared rj45 keystone paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "VCE Keystone Cat 6A Tool-Less",
+    "Cable Matters Bobina Cat 6A"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "T568B / Cat 6 & Cat 6A (10 Gbps)",
+    "coverageArea": "Instalación empotrada o de superficie",
+    "portsSpec": "Módulo hembra RJ45 IDC (110 o Tool-Less)",
+    "keyAlert": "Usa siempre cable rígido (Solid) de cobre puro 23 AWG dentro de la pared y respeta el trenzado hasta el bloque IDC."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 950,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar una roseta de pared RJ45 Keystone, pela unos 4 centímetros de la cubierta del cable rígido sin marcar los hilos, sepáralos manteniendo el trenzado casi hasta el contacto y encájalos siguiendo la guía T568B del módulo. Fíjalos con una impactadora 110 o cerrando a presión la tapa de un conector Tool-Less como los VCE Keystone Cat 6A antes de encajarlo en la placa mural.",
+  "sections": [
+    {
+      "id": "material-previo-y-diferencia-keystone",
+      "heading": "Material necesario y por qué elegir conectores Keystone en pared",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pasas cable de red por los tubos de una vivienda —por ejemplo desde una bobina rígida Cable Matters Cat 6A de cobre puro 23 AWG—, evita crimpar un conector macho directamente en el extremo mural. El cable sólido está diseñado para permanecer fijo y morderse en cuchillas IDC de una hembra Keystone.",
+        "Un módulo Keystone estandarizado encaja en cualquier placa frontal compatible, permite sustituir una toma dañada en minutos y garantiza enlaces de 1 Gbps, 2.5 Gbps o 10 Gbps sin fatigar el par trenzado detrás de los muebles."
+      ],
+      "bullets": [
+        "Cable rígido (Solid) 23 AWG de cobre puro en el interior de la pared (nunca CCA).",
+        "Módulo Keystone hembra Cat 6 o Cat 6A (de impacto o Tool-Less).",
+        "Placa embellecedora Keystone mural y cortacables al ras más tester RJ45 de 8 LED."
+      ]
+    },
+    {
+      "id": "keystone-impacto-vs-toolless",
+      "heading": "Keystone con impactadora 110 frente a Keystone Tool-Less",
+      "level": 2,
+      "paragraphs": [
+        "Existen dos familias de tomas RJ45: las de inserción por impacto (tipo 110) y las Tool-Less o sin herramientas. Ambas ofrecen la misma estabilidad eléctrica si se cierran bien, pero cambian en coste inicial y espacio dentro de la caja empotrada.",
+        "Para montar de dos a seis tomas en casa, los módulos VCE Keystone Cat 6A Tool-Less resultan más cómodos: guían los ocho hilos en un peine abatible y perforan el aislante al apretar la carcasa. Si cableas una oficina o un panel de parcheo completo, una impactadora 110 agiliza el montaje en serie."
+      ],
+      "table": {
+        "caption": "Comparativa entre módulos Keystone de impacto 110 y módulos Tool-Less",
+        "headers": [
+          "Criterio",
+          "Keystone de impacto 110",
+          "Keystone Tool-Less"
+        ],
+        "rows": [
+          [
+            "Herramienta",
+            "Insertadora de impacto 110",
+            "Solo alicates de corte al ras"
+          ],
+          [
+            "Curva de aprendizaje",
+            "Media (golpe en ángulo recto)",
+            "Alta facilidad (peine con colores)"
+          ],
+          [
+            "Reutilización",
+            "Limitada tras deformar cuchillas",
+            "Reutilizable si te equivocas"
+          ],
+          [
+            "Fondo en caja pared",
+            "Muy compacto",
+            "Algo más largo; cuida la curvatura"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparar-cable-y-codigo-t568b",
+      "heading": "Preparación del cable y código de colores T568B paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Deja unos 15 centímetros de cable saliendo de la caja para trabajar cómodo. Retira 3,5 centímetros de funda exterior con el pelacables sin dañar el plástico de los cuatro pares; si asoma cobre desnudo, corta y vuelve a pelar.",
+        "En cables Cat 6/6A recorta al ras la cruceta plástica central y, si es apantallado FTP/SFTP, pliega la malla y el hilo de drenaje sobre la cubierta para que contacten con el chasis metálico del Keystone. Alinea los hilos siguiendo la etiqueta T568B impresa en el conector en ambos extremos del tendido."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Deja como máximo 13 mm de cable sin trenzar antes de las cuchillas IDC. Destrenzar demasiado provoca diafonía y puede hacer que un enlace Gigabit caiga a 100 Mbps."
+      }
+    },
+    {
+      "id": "terminacion-con-impacto-y-sin-impacto",
+      "heading": "Cómo fijar los hilos: método Tool-Less vs método con impactadora",
+      "level": 2,
+      "paragraphs": [
+        "En un Keystone Tool-Less, pasa cada hilo por su ranura T568B en el peine guía comprobando dos veces el orden de los pares verde y naranja, recorta el sobrante exactamente a ras de la pieza plástica con unos alicates finos y encaja el peine en el cuerpo principal. Presiona ambas solapas hasta escuchar el clic firme que sella las cuchillas sobre el cobre.",
+        "En un Keystone de impacto 110, aloja los ocho hilos en sus canales dejando un par de centímetros fuera. Apoya la impactadora perpendicular al bloque con la cuchilla de corte mirando hacia el exterior del módulo (nunca hacia dentro, o seccionarías el conductor útil) y presiona hasta que dispare el resorte: clavará el hilo y cortará el sobrante de golpe."
+      ]
+    },
+    {
+      "id": "montaje-mural-y-prueba-final",
+      "heading": "Encaje en la placa mural y verificación a 1 Gbps o 2.5 Gbps",
+      "level": 2,
+      "paragraphs": [
+        "Coloca la tapa guardapolvo trasera sobre el bloque de conexiones e inserta el módulo por la parte posterior de la placa embellecedora: engancha primero la pestaña superior inclinada y empuja abajo hasta escuchar el bloqueo. Recoge el cable sobrante formando un bucle amplio dentro de la caja empotrada sin doblarlo nunca en ángulo cerrado.",
+        "Conecta un latiguillo flexible Cat 6 certificado en la roseta y otro en el extremo opuesto hacia un comprobador RJ45. Deben iluminarse los ocho LED en orden del 1 al 8 en ambas unidades; si falla un solo pin o hay un cruce, el enlace caerá a 100 Mbps porque Gigabit y 2.5GbE exigen los cuatro pares completos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo usar el esquema T568A o el T568B en mi roseta de pared?",
+      "answer": "En la mayoría de instalaciones de España y Latinoamérica se usa T568B. Lo esencial es repetir exactamente el mismo estándar en los dos extremos del cable empotrado para evitar pares cruzados, aunque las tarjetas Gigabit modernas suelen compensarlo con Auto-MDIX."
+    },
+    {
+      "question": "¿Sirve una roseta Keystone Cat 6A para cable Cat 6 normal?",
+      "answer": "Sí, los módulos Keystone Cat 6A son retrocompatibles con cable rígido Cat 6 y Cat 5e de calibre 23 AWG o 24 AWG. Solo vigila que la abrazadera trasera sujete con firmeza la funda si usas cable UTP algo más fino."
+    },
+    {
+      "question": "¿Por qué mi ordenador solo negocia 100 Mbps tras instalar la roseta?",
+      "answer": "Fast Ethernet (100 Mbps) funciona con cuatro hilos (pines 1, 2, 3 y 6), mientras que 1 Gbps exige los ocho activos. Si queda fijado a 100 Mbps, alguno de los hilos azul o marrón no mordió bien en la cuchilla IDC o quedó invertido."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

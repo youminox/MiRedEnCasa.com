@@ -1,0 +1,164 @@
+{
+  "id": 64,
+  "slug": "mantener-wifi-router-encendido-apagon-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "¿Sigue funcionando la fibra óptica si se va la luz en casa?",
+  "metaDescription": "Explicamos por qué las centrales GPON tienen respaldo eléctrico y cómo un Mini UPS 12V mantiene tu ONT y router conectados durante horas en un apagón.",
+  "primaryKeyword": "funciona fibra optica sin luz mini ups",
+  "secondaryKeywords": [
+    "funciona fibra optica sin luz mini ups amazon",
+    "funciona fibra optica sin luz mini ups espana latinoamerica",
+    "marsriva kp3 mini ups",
+    "shanqiu mini ups 12v"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver funciona fibra optica sin luz mini ups paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Marsriva KP3 Mini UPS",
+    "Shanqiu Mini UPS 12V"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "FTTH GPON + Mini UPS DC",
+    "coverageArea": "Autonomía 3 a 8 horas",
+    "portsSpec": "Salidas 9V / 12V DC (5.5×2.1 mm)",
+    "keyAlert": "Verifica voltaje (12V) y polaridad antes de conectar tu ONT y router."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 955,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, la fibra óptica FTTH sigue enviando datos durante un corte de luz en tu vivienda, porque el tramo exterior hasta tu casa es pasivo y la central del operador dispone de baterías y generadores. Te quedas sin WiFi porque tu router y la ONT pierden corriente. Un Mini UPS 12V DC como el Marsriva KP3 o el Shanqiu Mini UPS los mantiene conectados de 3 a 8 horas.",
+  "sections": [
+    {
+      "id": "por-que-funciona-red-ftth-sin-electricidad",
+      "heading": "Por qué la red de fibra óptica no se apaga cuando salta la luz",
+      "level": 2,
+      "paragraphs": [
+        "Las redes FTTH (GPON o XGS-PON) en España y Latinoamérica son ópticas pasivas desde la central hasta tu salón. Entre la cabecera OLT y la roseta de tu pared solo hay fibra de vidrio y divisores ópticos (splitters) en arquetas o cuartos técnicos que no consumen electricidad.",
+        "Las centrales telefónicas cuentan con bancos de baterías industriales de 48V y generadores diésel automáticos que sostienen el servicio durante apagones locales. En cambio, las redes antiguas de cable coaxial (HFC) dependen de amplificadores eléctricos distribuidos en el barrio cuyas baterías locales suelen agotarse en una o dos horas."
+      ],
+      "callout": {
+        "label": "Dato de red",
+        "text": "Si tu edificio usa coaxial HFC o antena comunitaria compartida sin batería propia, la línea caerá aunque respaldes tu router."
+      }
+    },
+    {
+      "id": "por-que-pierdes-internet-en-casa",
+      "heading": "Qué equipos de tu casa necesitan corriente para darte WiFi",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el láser llegue hasta tu roseta óptica, necesitas electrónica activa en casa para traducir la luz en Ethernet y señal WiFi.",
+        "Si tienes un router todo en uno (HGU de Movistar, Orange, Telmex o Totalplay), solo alimentas un equipo de 12V. Si usas ONT independiente más router neutro propio (Digi, O2 o sistemas Mesh), debes conectar ambos al respaldo eléctrico."
+      ],
+      "bullets": [
+        "ONT (Optical Network Terminal): convierte la señal óptica en Ethernet; consume entre 4 W y 8 W.",
+        "Router WiFi: gestiona IP, NAT y radio inalámbrica; consume entre 7 W y 15 W.",
+        "Nodo Mesh o switch: si el router principal está en otro cuarto, respalda también el enlace intermedio."
+      ]
+    },
+    {
+      "id": "mini-ups-12v-vs-sai-tradicional",
+      "heading": "Mini UPS de corriente continua vs SAI tradicional de ordenador",
+      "level": 2,
+      "paragraphs": [
+        "Un SAI convencional de PC (600 VA) apenas sostiene un router 45–60 minutos: su inversor transforma los 12V de la batería interna en 230V/120V AC para que la fuente del router vuelva a bajarlos a 12V DC, perdiendo hasta un 40% de energía en calor y autoconsumo constante.",
+        "Un Mini UPS DC específico para redes, como el Marsriva KP3 Mini UPS o el Shanqiu Mini UPS 12V, entrega 9V o 12V directos desde celdas de litio sin inversor, sin ventiladores ni pitidos nocturnos, duplicando o triplicando las horas reales de conexión."
+      ],
+      "table": {
+        "caption": "Respaldo eléctrico para ONT y router WiFi (consumo medio de 15 W)",
+        "headers": [
+          "Tipo de respaldo",
+          "Capacidad útil",
+          "Eficiencia",
+          "Autonomía (15 W)",
+          "Ventaja clave"
+        ],
+        "rows": [
+          [
+            "SAI plomo 600 VA",
+            "~75 Wh",
+            "55–65% (doble conversión)",
+            "45 – 70 min",
+            "Sirve también para PC o monitor"
+          ],
+          [
+            "Mini UPS Li-Ion 10.000 mAh",
+            "~32 Wh DC",
+            "85–90%",
+            "2 – 2,5 h",
+            "Barato y compacto para HGU único"
+          ],
+          [
+            "Mini UPS 20.000 mAh (Shanqiu)",
+            "~65 Wh DC",
+            "85–90%",
+            "4 – 5,5 h",
+            "Alimenta ONT + router a la vez"
+          ],
+          [
+            "Mini UPS LiFePO4 (Marsriva KP3)",
+            "~32–55 Wh DC",
+            "88–92%",
+            "2,5 – 4 h (+2.000 ciclos)",
+            "Celdas seguras para carga 24/7"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-elegir-y-conectar-mini-ups",
+      "heading": "Cómo comprobar el voltaje y conectar tu router paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de enchufar el Mini UPS, mira la etiqueta Output del transformador original de tu router y ONT. Casi todos trabajan a 12V DC entre 1A y 2,5A; algunos modelos antiguos usan 9V o 5V, y meterles 12V dañará su placa electrónica de entrada.",
+        "Suma además los amperios: si la ONT pide 12V 1A y el router 12V 2A, el carril de 12V del Mini UPS debe ofrecer al menos 3A (36 W) combinados."
+      ],
+      "bullets": [
+        "Confirma conector 5,5 × 2,1 mm centro positivo (algunos usan 5,5 × 2,5 mm).",
+        "Con cable divisor en Y, vigila que la potencia máxima del puerto supere la suma real de ambos equipos.",
+        "Desconecta discos duros USB del router durante apagones para no recortar la batería."
+      ]
+    },
+    {
+      "id": "cuando-falla-fibra-incluso-con-mini-ups",
+      "heading": "Escenarios en los que perderás internet incluso con batería",
+      "level": 2,
+      "paragraphs": [
+        "Si un apagón regional supera las 8 o 12 horas sin posibilidad de repostar los generadores de la central OLT, la red del operador terminará cayendo y verás el LED PON o LOS parpadeando en rojo en la ONT.",
+        "Tampoco tendrás acceso exterior si tu conexión llega por coaxial HFC o radioenlace vecinal sin batería en la azotea. Para emergencias largas, combina el Mini UPS con datos 5G del móvil como respaldo puntual."
+      ],
+      "callout": {
+        "label": "Telefonía fija",
+        "text": "Un teléfono inalámbrico DECT con base a 230V se apagará; conecta un teléfono de cable básico al puerto RJ11 si necesitas voz."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto dura un Mini UPS de 12V con un router de fibra?",
+      "answer": "Un router HGU todo en uno suele consumir entre 9 W y 12 W en uso doméstico habitual. Con un Mini UPS de 10.000 mAh (37 Wh) aguanta entre 2,5 y 3,5 horas continuas; con modelos de 20.000 mAh (74 Wh) como algunas versiones del Shanqiu alcanza de 5 a 7 horas reales."
+    },
+    {
+      "question": "¿Se estropea la batería del Mini UPS si está enchufado todo el año?",
+      "answer": "Integran gestión BMS con bypass directo al llegar al 100%. Aun así, las celdas Li-Ion se degradan tras 2 o 3 años de calor continuo, por lo que variantes con química LiFePO4 como ciertos modelos Marsriva KP3 resisten mejor el uso 24/7."
+    },
+    {
+      "question": "¿Sirve un power bank de móvil con cable elevador USB a 12V?",
+      "answer": "Suele fallar en cortes reales porque casi ningún power bank ofrece conmutación UPS sin microcortes: al irse la luz reinicia la salida y el router tarda 3 minutos en reconectar, o se apaga por bajo consumo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-adaptadores-moca-25-ethernet-coaxial",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

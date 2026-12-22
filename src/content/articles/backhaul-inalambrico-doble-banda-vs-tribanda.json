@@ -1,0 +1,153 @@
+{
+  "id": 90,
+  "slug": "backhaul-inalambrico-doble-banda-vs-tribanda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-mesh",
+  "title": "Backhaul inalámbrico Doble Banda vs Triple Banda en Mesh",
+  "metaDescription": "Descubre por qué un Mesh económico de doble banda pierde velocidad en cada salto y cuándo el canal dedicado de un Tri-Banda marca una diferencia radical.",
+  "primaryKeyword": "mesh doble banda vs tribanda backhaul",
+  "secondaryKeywords": [
+    "mesh doble banda vs tribanda backhaul amazon",
+    "mesh doble banda vs tribanda backhaul espana latinoamerica",
+    "tp-link deco xe75",
+    "tp-link deco x50"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver mesh doble banda vs tribanda backhaul paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Deco XE75",
+    "TP-Link Deco X50"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 Doble Banda vs WiFi 6E Tri-Banda",
+    "coverageArea": "Casas 120–350 m² (2–3 nodos)",
+    "portsSpec": "2–3× Gigabit RJ45 por nodo",
+    "keyAlert": "Sin cable Ethernet entre nodos, un Mesh doble banda pierde al menos el 50 % de su caudal en el primer salto."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1271,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un sistema Mesh sin cableado Ethernet entre nodos, un kit de doble banda (como el TP-Link Deco X50) comparte su única radio de 5 GHz para hablar con tus dispositivos y reenviar datos al nodo principal, lo que reduce a la mitad la velocidad disponible desde el primer salto. Un Mesh tribanda (como el TP-Link Deco XE75) reserva una tercera banda exclusiva para ese enlace troncal (backhaul), manteniendo velocidades altas y latencia estable.",
+  "sections": [
+    {
+      "id": "que-es-backhaul-inalambrico-y-por-que-estrangula-doble-banda",
+      "heading": "Qué es el backhaul y por qué la doble banda pierde la mitad de velocidad",
+      "level": 2,
+      "paragraphs": [
+        "El término backhaul designa el enlace troncal que conecta los nodos satélite con el nodo principal enchufado al router de tu operadora. Si no puedes tirar un cable Ethernet Cat 6 entre plantas, ese tráfico debe viajar por el aire mediante radiofrecuencia WiFi.",
+        "Las radios WiFi domésticas funcionan en modo semidúplex (half-duplex): no pueden transmitir y recibir en el mismo canal exactamente en el mismo microsegundo. Un Mesh WiFi 6 de doble banda, como el TP-Link Deco X50, solo dispone de una radio en 2,4 GHz y una radio en 5 GHz. Cuando conectas un portátil al satélite, este recibe los paquetes por 5 GHz, debe esperar turno para reenviarlos al nodo principal por esa misma banda de 5 GHz y volver a escuchar la respuesta. En la práctica, ese doble uso recorta el rendimiento efectivo entre un 45 % y un 55 % en un solo salto."
+      ],
+      "callout": {
+        "label": "Regla física del salto inalámbrico",
+        "text": "Si tu fibra es de 600 Mbps o 1 Gbps y enlazas nodos por WiFi en doble banda, rara vez superarás los 250–320 Mbps reales junto al segundo nodo, aunque el fabricante anuncie AX3000 en la caja."
+      }
+    },
+    {
+      "id": "efecto-cascada-dos-saltos-casas-varias-plantas",
+      "heading": "El problema de encadenar nodos en viviendas de tres plantas",
+      "level": 2,
+      "paragraphs": [
+        "En un piso de una planta con dos nodos, la penalización de la doble banda puede pasar desapercibida si tu tarifa es de 300 Mbps. El cuello de botella estalla en chalets de tres alturas o casas alargadas con muros de ladrillo macizo donde el tercer nodo no alcanza al router y se conecta en cascada al segundo nodo (topología daisy-chain).",
+        "Al encadenar dos saltos inalámbricos sobre la misma radio de 5 GHz, la división de ancho de banda se acumula: el tercer nodo queda limitado a aproximadamente un 25–30 % de la capacidad del enlace inicial, mientras la latencia (ping) oscila bruscamente cada vez que varios teléfonos transmiten a la vez."
+      ],
+      "bullets": [
+        "Primer salto inalámbrico en doble banda: retiene en torno al 45–55 % del caudal útil.",
+        "Segundo salto en cascada (3.er nodo): retiene apenas un 20–30 % y duplica el jitter en videollamadas o juego online.",
+        "Saturación de vecinos: si el único canal de 5 GHz sufre interferencias o eventos radar DFS, cae tanto el acceso de clientes como el enlace entre nodos."
+      ]
+    },
+    {
+      "id": "como-funciona-backhaul-dedicado-tribanda-wifi-6e",
+      "heading": "Cómo resuelve el cuello de botella un Mesh Tri-Banda dedicado",
+      "level": 2,
+      "paragraphs": [
+        "Un sistema Mesh tribanda incorpora una tercera radio física independiente. En modelos WiFi 6 tribanda antiguos hay dos radios de 5 GHz (una baja y otra alta), mientras que en un WiFi 6E moderno como el TP-Link Deco XE75 la tercera banda opera en 6 GHz con canales limpios de hasta 160 MHz.",
+        "Al dedicar esa banda de 6 GHz exclusivamente al tráfico entre nodos, los teléfonos, televisores y consolas siguen usando 2,4 GHz y 5 GHz sin competir por el tiempo de antena con el enlace troncal. El nodo satélite recibe de un dispositivo en 5 GHz y reenvía casi en paralelo por 6 GHz hacia el nodo principal, conservando entre el 75 % y el 90 % de una conexión de fibra de 1 Gbps en distancias domésticas razonables."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de enlace entre nodos (fibra 1 Gbps, paredes de ladrillo)",
+        "headers": [
+          "Tipo de backhaul",
+          "Bandas usadas",
+          "Velocidad real tras 1 salto",
+          "Velocidad tras 2 saltos",
+          "Mejor escenario"
+        ],
+        "rows": [
+          [
+            "Doble Banda inalámbrico (ej. Deco X50)",
+            "5 GHz compartida",
+            "220 – 380 Mbps",
+            "110 – 190 Mbps",
+            "Pisos < 110 m² o fibra ≤ 300 Mbps"
+          ],
+          [
+            "Tri-Banda WiFi 6/6E dedicado (ej. Deco XE75)",
+            "6 GHz (o 5 GHz-2) exclusiva",
+            "580 – 850 Mbps",
+            "350 – 550 Mbps",
+            "Casas 2–3 plantas sin cable de red"
+          ],
+          [
+            "Backhaul cableado Ethernet Cat 5e/6",
+            "Cable cobre 1/2.5 Gbps",
+            "940 Mbps (sin pérdida)",
+            "940 Mbps (sin pérdida)",
+            "Cualquier sistema Mesh con tomas RJ45"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limitacion-atenuacion-6-ghz-paredes-hormigon",
+      "heading": "El matiz clave de los 6 GHz: penetración en hormigón y distancia",
+      "level": 2,
+      "paragraphs": [
+        "Que un Mesh tribanda WiFi 6E sea muy superior en ancho de banda no significa que puedas separar los nodos treinta metros a través de forjados de hormigón armado. Por pura física de ondas, la banda de 6 GHz atenúa más rápido al atravesar tabiques gruesos, espejos o suelos radiantes que los 5 GHz.",
+        "Para que el backhaul de 6 GHz en equipos como el TP-Link Deco XE75 mantenga una modulación alta, coloca el satélite siguiendo la regla del punto medio: en un lugar donde el enlace entre nodos conserve al menos -65 dBm. Si la pared bloquea demasiado los 6 GHz, muchos Mesh tribanda combinan dinámicamente 5 GHz y 6 GHz (o MLO en WiFi 7) para sostener la estabilidad antes de desconectarse."
+      ]
+    },
+    {
+      "id": "cuando-elegir-doble-banda-tribanda-o-cablear",
+      "heading": "Cómo elegir entre doble banda, tribanda o cablear el backhaul",
+      "level": 2,
+      "paragraphs": [
+        "Antes de invertir en un kit tribanda, comprueba si tu vivienda tiene rosetas RJ45 empotradas o conductos telefónicos libres. Con backhaul por cable Ethernet, un TP-Link Deco X50 de doble banda entrega los mismos 940 Mbps por nodo que un equipo mucho más caro, porque ambas bandas inalámbricas quedan libres al 100 % para tus dispositivos.",
+        "Reserva la compra de un Tri-Banda como el TP-Link Deco XE75 para hogares donde resulta inviable pasar cable entre plantas, tienes contratados más de 500 Mbps simétricos o necesitas baja latencia constante en despachos alejados del router principal."
+      ],
+      "bullets": [
+        "Elige doble banda (Deco X50) si tienes cable Ethernet entre plantas o un piso de una planta con fibra de hasta 300–500 Mbps.",
+        "Elige tribanda (Deco XE75) si dependes 100 % de enlace inalámbrico entre dos o tres plantas con fibra de 600–1000 Mbps.",
+        "Evita separar un nodo tribanda más de dos paredes gruesas del nodo base para no forzar la caída del canal de 6 GHz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si conecto un Mesh tribanda por cable Ethernet sigo aprovechando la tercera banda?",
+      "answer": "Sí, aunque de forma distinta. Al usar cable Ethernet como backhaul troncal, sistemas como el TP-Link Deco XE75 liberan la banda de 6 GHz para que tus ordenadores portátiles y móviles compatibles con WiFi 6E se conecten directamente a ella con cero congestión. No obstante, si no tienes clientes de 6 GHz, un doble banda cableado ofrece una relación precio-rendimiento superior."
+    },
+    {
+      "question": "¿Un Mesh WiFi 6 de doble banda sirve para jugar online en el nodo satélite?",
+      "answer": "Sirve para jugar de forma casual si el satélite está a una pared de distancia y no hay descargas pesadas simultáneas en ese mismo nodo. Sin embargo, al compartir la radio de 5 GHz para subida, bajada y retransmisión al nodo principal, cualquier copia de seguridad o streaming 4K en otro equipo introduce picos de latencia de 15 a 40 ms evitables con un Tri-Banda o cable."
+    },
+    {
+      "question": "¿Cuántos nodos Mesh necesito antes de que el backhaul inalámbrico empiece a degradarse?",
+      "answer": "Con dos o tres nodos colocados en estrella alrededor del nodo principal, tanto un sistema doble banda como un tribanda mantienen una red estable. A partir de cuatro nodos o cuando formas una cadena de dos saltos sucesivos en pisos distintos, un doble banda sufre una caída severa de velocidad y conviene pasar a tribanda o cablear al menos uno de los tramos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-wifi-mesh-casa-dos-tres-plantas",
+    "amazon-eero-6-plus-vs-tp-link-deco-x50",
+    "tp-link-deco-x50-analisis-opiniones",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

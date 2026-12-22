@@ -1,0 +1,154 @@
+{
+  "id": 239,
+  "slug": "cable-ethernet-plano-vs-redondo-mitos-crosstalk",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "Cable Ethernet plano vs redondo: mitos, diafonía y distancia real",
+  "metaDescription": "Cuándo un cable plano funciona perfecto (tiradas de 1 a 15 metros por rodapié) y por qué no conviene usarlo en bobinas largas ni PoE de alta potencia.",
+  "primaryKeyword": "cable ethernet plano vs redondo diferencias",
+  "secondaryKeywords": [
+    "cable ethernet plano vs redondo diferencias amazon",
+    "cable ethernet plano vs redondo diferencias espana latinoamerica",
+    "ugreen cat 7 plano s/ftp",
+    "cable matters cat 6a s/ftp"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver cable ethernet plano vs redondo diferencias paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "UGREEN Cat 7 Plano S/FTP",
+    "Cable Matters Cat 6A S/FTP"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Cat 6 / Cat 6A / Cat 7 S/FTP",
+    "coverageArea": "Tiradas cortas por rodapié vs instalaciones",
+    "portsSpec": "Calibre AWG 30–32 vs AWG 23–26",
+    "keyAlert": "Evita cables planos muy finos para PoE intenso o tiradas de más de 15–20 metros."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1187,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un cable Ethernet plano de cobre puro bien apantallado (como el UGREEN Cat 7 Plano S/FTP) funciona exactamente igual de rápido que uno redondo en tiradas domésticas de 1 a 15 metros por rodapiés o bajo alfombras, sin pérdida apreciable de velocidad ni ping. Sin embargo, para distancias de 25 a 100 metros, canalizaciones por tubo o alimentación PoE de alta potencia, el cable redondo de calibre grueso (como el Cable Matters Cat 6A S/FTP) es muy superior por su menor resistencia eléctrica y mejor rechazo a la diafonía.",
+  "sections": [
+    {
+      "id": "el-mito-de-que-el-cable-plano-pierde-velocidad",
+      "heading": "El mito de que el cable Ethernet plano es siempre lento o defectuoso",
+      "level": 2,
+      "paragraphs": [
+        "En foros de informática suele repetirse que los cables Ethernet planos incumplen las normas de red y hacen perder velocidad desde el primer metro. La realidad de ingeniería es más matizada: un latiguillo plano de calidad mantiene los cuatro pares trenzados en su interior en paralelo, en lugar de agruparlos en forma de cruz alrededor de un separador plástico central.",
+        "En tiradas cortas dentro de una habitación o a lo largo de un pasillo (entre 1 y 15 metros), esa geometría plana permite pasar el cable discretamente bajo una puerta o pegado al rodapié sin afectar en absoluto a un enlace de 1 Gbps, 2,5 Gbps o incluso 10 Gbps en tramos breves."
+      ],
+      "callout": {
+        "label": "El verdadero culpable de muchos cables planos malos",
+        "text": "Cuando un cable plano falla a los pocos meses o cae a 100 Mbps, casi nunca es por ser plano, sino porque fabricantes genéricos usan conductores de aluminio bañado en cobre (CCA) ultrafrágiles en lugar de cobre puro 100 %, o prescinden de apantallamiento."
+      }
+    },
+    {
+      "id": "diafonia-calibre-awg-y-geometria-interna",
+      "heading": "Por qué la geometría y el calibre AWG importan en distancias largas",
+      "level": 2,
+      "paragraphs": [
+        "La razón por la que los estándares TIA/EIA para cableado estructurado de edificios exigen cables redondos se resume en dos fenómenos físicos: el grosor del hilo de cobre (medido en AWG, donde un número menor indica mayor grosor) y la diafonía (crosstalk) entre pares vecinos.",
+        "En esta tabla comparamos las características reales de un cable plano moderno frente a un cable redondo estándar de instalación."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre cable Ethernet plano y redondo",
+        "headers": [
+          "Parámetro técnico",
+          "Cable Ethernet plano (ej. UGREEN Cat 7 S/FTP)",
+          "Cable Ethernet redondo (ej. Cable Matters Cat 6A S/FTP)"
+        ],
+        "rows": [
+          [
+            "Calibre habitual del cobre",
+            "Fino (AWG 30 a AWG 32 multifilar)",
+            "Grueso (AWG 23 a AWG 26)"
+          ],
+          [
+            "Disposición de los 4 pares",
+            "En línea paralela sin cruceta central",
+            "En haz circular con separador o blindaje por par"
+          ],
+          [
+            "Resistencia a diafonía (NEXT/FEXT)",
+            "Buena en <15 m si lleva lámina S/FTP",
+            "Excelente hasta 100 m por geometría simétrica"
+          ],
+          [
+            "Distancia óptima sin atenuación",
+            "1 a 15 metros (máximo recomendado ~20 m)",
+            "Hasta 100 metros (enlace completo certificado)"
+          ],
+          [
+            "Apto para PoE / PoE+ intenso",
+            "Solo tiradas cortas; se calienta antes",
+            "Totalmente apto para cámaras, APs y PoE++ (90 W)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-pasa-con-la-diafonia-y-el-apantallamiento-sftp",
+      "heading": "Diafonía (crosstalk): cómo la compensan los cables planos modernos",
+      "level": 2,
+      "paragraphs": [
+        "Al colocar los cuatro pares trenzados uno al lado del otro en un perfil plano, los pares de los extremos quedan más expuestos y la longitud de trenzado tiene menos margen de aislamiento frente a interferencias externas o de pares contiguos (diafonía o crosstalk).",
+        "Por eso los latiguillos planos UTP sin blindaje suelen degradarse rápido cerca de cables de corriente eléctrica o transformadores. En cambio, modelos apantallados como el UGREEN Cat 7 Plano S/FTP envuelven cada par individualmente en una lámina de aluminio más una malla general, bloqueando eficazmente la diafonía en tiradas domésticas vistas."
+      ],
+      "bullets": [
+        "Si vas a pasar el cable pegado a regletas de enchufes o detrás del mueble del televisor, prioriza siempre un diseño apantallado (FTP o S/FTP) frente a un plano UTP básico.",
+        "Evita aplastar cualquier cable plano bajo patas de muebles pesados o doblarlo en ángulos rectos de 90 grados en las esquinas; usa grapas suaves o canaleta adhesiva fina.",
+        "No crimpes conectores RJ45 estándar de cable redondo en los extremos de un cable plano si compras por metros: los hilos AWG 32 son tan finos que las cuchillas estándar no muerden bien el cobre."
+      ]
+    },
+    {
+      "id": "por-que-no-usar-cable-plano-para-poe-ni-tubos-empotrados",
+      "heading": "Cuándo debes elegir obligatoriamente cable redondo",
+      "level": 2,
+      "paragraphs": [
+        "Existen tres escenarios en los que un cable plano es una mala idea técnica: tiradas largas por encima de 20 metros, instalaciones empotradas dentro de tubos corrugados y enlaces PoE (Power over Ethernet) para alimentar puntos de acceso WiFi o cámaras.",
+        "Como el hilo AWG 30–32 de un cable plano tiene mucha menos sección de cobre que el AWG 23–26 de un Cable Matters Cat 6A S/FTP redondo, presenta mayor resistencia eléctrica. En 30 metros con corriente PoE continua, esa resistencia provoca caída de voltaje y calentamiento excesivo del aislamiento. Además, pasar un cable plano por un tubo corrugado suele retorcerlo y dañar los hilos."
+      ],
+      "callout": {
+        "label": "Regla de oro para reformas y paredes",
+        "text": "Para meter cables por las paredes o tirar más de 20 metros entre plantas, usa siempre cable redondo de cobre sólido (AWG 23 o AWG 24) Cat 6 o Cat 6A. Deja el cable plano exclusivamente para tiradas vistas y ordenadas dentro de la misma estancia o pasillo."
+      }
+    },
+    {
+      "id": "como-elegir-entre-ambos-en-tu-casa",
+      "heading": "Guía rápida para decidir según tu instalación doméstica",
+      "level": 2,
+      "paragraphs": [
+        "Si vives de alquiler y no puedes hacer agujeros en los tabiques, llevar un UGREEN Cat 7 Plano S/FTP de 5 o 10 metros por encima del rodapié o por debajo de la puerta del despacho te dará exactamente la misma latencia de 1 milisegundo y 1.000 Mbps que un cable industrial grueso, con un acabado casi invisible.",
+        "Por el contrario, si estás conectando un armario de comunicaciones con varias habitaciones, montando un servidor NAS en el sótano o alimentando un punto de acceso de techo por PoE, invierte en latiguillos y tiradas redondas de cobre puro como el Cable Matters Cat 6A S/FTP para garantizar durabilidad y margen eléctrico para futuras velocidades multigigabit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un cable Ethernet plano aumenta el ping o reduce la velocidad en juegos online?",
+      "answer": "No en tiradas domésticas normales de hasta 15 metros si está fabricado en cobre puro. El tiempo de propagación de la señal por el cobre es idéntico al de un cable redondo y la velocidad negociada seguirá siendo de 1 Gbps o 2,5 Gbps sin pérdida de paquetes."
+    },
+    {
+      "question": "¿Puedo alimentar una cámara o un Punto de Acceso PoE con un cable plano de 25 metros?",
+      "answer": "No es recomendable. Debido a su calibre fino (habitualmente AWG 30 o AWG 32), los cables planos pierden más tensión eléctrica a larga distancia y disipan peor el calor. Para enlaces PoE largos usa siempre cable redondo AWG 23 o AWG 24 Cat 6 o Cat 6A de cobre puro."
+    },
+    {
+      "question": "¿Por qué muchos cables planos se anuncian como Cat 7 o Cat 8 en Amazon?",
+      "answer": "El marketing suele usar etiquetas Cat 7 o Cat 8 para destacar que el cable incluye apantallamiento S/FTP por cada par, lo cual ayuda mucho a evitar interferencias en un cable plano. No obstante, para una red doméstica de 1 a 10 Gbps, lo más importante es verificar que sea cobre 100 % puro y evitar tramos superiores a 15–20 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

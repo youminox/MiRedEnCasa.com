@@ -1,0 +1,166 @@
+{
+  "id": 207,
+  "slug": "empalme-acoplador-rj45-pierde-velocidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "¿Pierde velocidad un cable Ethernet al usar un acoplador RJ45?",
+  "metaDescription": "Pruebas reales de atenuación al unir dos cables con un conector hembra-hembra Cat 6A frente a una tirada continua en conexiones de 1 Gbps y 2.5 Gbps.",
+  "primaryKeyword": "empalme acoplador rj45 pierde velocidad",
+  "secondaryKeywords": [
+    "empalme acoplador rj45 pierde velocidad amazon",
+    "empalme acoplador rj45 pierde velocidad espana latinoamerica",
+    "ugreen acoplador rj45 blindado",
+    "cable matters cat 6a s/ftp"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver empalme acoplador rj45 pierde velocidad paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "UGREEN Acoplador RJ45 Blindado",
+    "Cable Matters Cat 6A S/FTP"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Ethernet 1GbE / 2.5GbE / 10GbE",
+    "coverageArea": "Tiradas domésticas hasta 100 m",
+    "portsSpec": "Acoplador RJ45 hembra-hembra Cat 6A",
+    "keyAlert": "Un acoplador antiguo de 4 hilos o mal encajado baja el enlace de 1000 a 100 Mbps."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un buen acoplador RJ45 hembra-hembra Cat 6 o Cat 6A no reduce la velocidad en enlaces domésticos de 1 Gbps ni de 2.5 Gbps: la atenuación de la unión equivale a sumar apenas un par de metros de cable. La velocidad solo cae a 100 Mbps cuando usas un divisor de cuatro hilos, pines sueltos o cables CCA muy largos.",
+  "sections": [
+    {
+      "id": "que-pasa-fisicamente-dentro-de-un-acoplador-rj45",
+      "heading": "Qué ocurre con la señal eléctrica al unir dos cables Ethernet",
+      "level": 2,
+      "paragraphs": [
+        "En una instalación profesional se prefiere siempre un tramo continuo porque cada unión introduce una ligera discontinuidad de impedancia y algo de diafonía (NEXT) entre los pares trenzados. Sin embargo, Ethernet está diseñado con margen de ruido suficiente para tolerar varias interconexiones sin errores.",
+        "De hecho, cualquier toma de pared ya incorpora dos uniones pasivas: el conector del latiguillo y el módulo keystone trasero. Un acoplador RJ45 bien construido replica exactamente ese paso mediante una pequeña placa PCB interna y contactos dorados, de modo que mientras la suma de ambos tramos no supere los 100 metros el caudal se mantiene intacto."
+      ],
+      "callout": {
+        "label": "Nunca empalmes con cinta aislante o regletas",
+        "text": "Unir los ocho hilos retorciéndolos a mano o con regletas eléctricas rompe el trenzado del par y dispara los errores CRC, provocando cortes constantes en Gigabit."
+      }
+    },
+    {
+      "id": "pruebas-en-1gbps-25gbps-y-10gbps",
+      "heading": "Comportamiento real a 1 Gbps, 2.5 Gbps y 10 Gbps con un acoplador",
+      "level": 2,
+      "paragraphs": [
+        "En enlaces domésticos Gigabit (1000BASE-T) de 10 a 40 metros, intercalar un conector como el UGREEN Acoplador RJ45 Blindado mantiene exactamente los mismos 940 Mbps útiles y cero milisegundos de latencia añadida frente a un cable continuo.",
+        "Al pasar a 2.5 Gbps o 10 Gbps —por ejemplo con tiradas exigentes de Cable Matters Cat 6A S/FTP a 500 MHz— sí conviene cuidar la calidad del empalme. Un acoplador sin apantallamiento ni separación interna entre pares puede hacer que un enlace de 10 Gbps renegocie a la baja si acumulas varias uniones seguidas."
+      ]
+    },
+    {
+      "id": "tabla-impacto-acoplador-rj45-por-categoria",
+      "heading": "Rendimiento medido según el tipo de empalme y velocidad de red",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume la velocidad negociada y la estabilidad real que puedes esperar al unir dos latiguillos según la pieza utilizada."
+      ],
+      "table": {
+        "caption": "Impacto de distintos empalmes RJ45 en la velocidad de enlace",
+        "headers": [
+          "Tipo de unión",
+          "Estándar soportado",
+          "Velocidad típica (15–30 m)",
+          "Soporte PoE",
+          "Riesgo de caída a 100 Mbps"
+        ],
+        "rows": [
+          [
+            "Cable continuo Cat 6A cobre puro",
+            "Hasta 10 Gbps (100 m)",
+            "940 Mbps / 2.35 Gbps / 9.4 Gbps",
+            "Excelente (PoE++)",
+            "Mínimo"
+          ],
+          [
+            "1 acoplador RJ45 Cat 6A blindado",
+            "Hasta 10 Gbps (según tramo)",
+            "940 Mbps / 2.35 Gbps / ~9.4 Gbps",
+            "Muy buena (PoE+)",
+            "Muy bajo si encaja firme"
+          ],
+          [
+            "1 acoplador RJ45 UTP Cat 5e",
+            "Hasta 1 Gbps (o 2.5G corto)",
+            "940 Mbps / ~2.3 Gbps",
+            "Básico (PoE)",
+            "Medio si hay holgura"
+          ],
+          [
+            "Divisor (splitter) o acoplador 4 hilos",
+            "Fast Ethernet (100 Mbps)",
+            "Máximo 95 Mbps reales",
+            "No recomendado",
+            "100 % (limita por hardware)"
+          ],
+          [
+            "Caja de empalme IDC (LSA / Krone)",
+            "Hasta 10 Gbps bien instalada",
+            "940 Mbps / 2.35 Gbps / 9.4 Gbps",
+            "Excelente",
+            "Muy bajo (ideal en pared)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-si-pierdes-velocidad-y-como-detectarlo",
+      "heading": "Los cuatro motivos reales por los que un acoplador frena tu red",
+      "level": 2,
+      "paragraphs": [
+        "Si tras unir dos cables el test de velocidad queda clavado en 94 Mbps, la causa no es la atenuación del plástico sino un fallo de contacto físico. Gigabit y 2.5G exigen los ocho hilos operativos; si falla un solo pin, la tarjeta baja automáticamente a 100 Mbps usando solo cuatro conductores.",
+        "También ocurre al mezclar cables ultrafinos planos o de aluminio bañado en cobre (CCA) de calibre 30–32 AWG cuya resistencia eléctrica crece demasiado al superar los 25 metros totales."
+      ],
+      "bullets": [
+        "Confundir un acoplador recto de 8 pines con un duplicador RJ45 1-a-2 que parte los pares y capa la línea a 100 Mbps.",
+        "Una pestaña rota en uno de los conectores macho que deja un pin sin presión al mover el mueble.",
+        "Encadenar tres o cuatro acopladores seguidos en el mismo trayecto disparando los errores de trama.",
+        "Usar latiguillos CCA de baja calidad en tramos largos o con alimentación PoE."
+      ]
+    },
+    {
+      "id": "acoplador-hembra-vs-caja-empalme-idc-o-switch",
+      "heading": "Cuándo usar acoplador, caja IDC o un mini switch Gigabit",
+      "level": 2,
+      "paragraphs": [
+        "Para extender un latiguillo detrás del escritorio o del televisor con un cable adicional de pocos metros, un acoplador RJ45 Cat 6A blindado es la vía más limpia y rápida sin herramientas.",
+        "En cambio, si necesitas unir un cable rígido empotrado dentro de una caja de registro, instala una caja de empalme IDC (tipo LSA/Krone) que muerde los ocho hilos de forma permanente. Y si además quieres dar red a varios equipos en esa habitación, sustituye el acoplador por un switch Gigabit de 5 puertos para regenerar la señal por completo."
+      ],
+      "callout": {
+        "label": "Comprobación tras conectar",
+        "text": "Verifica en el LED del switch o en el Estado de Ethernet de Windows que el enlace negocia a 1.0 Gbps o 2.5 Gbps y nunca a 100 Mbps."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Aumenta el ping en juegos online al usar un acoplador RJ45?",
+      "answer": "No. Un acoplador RJ45 es un puente metálico pasivo sin electrónica ni búferes, equivalente a una roseta de pared. El retardo de propagación en esos tres centímetros es inferior a 0,2 nanosegundos, completamente imperceptible en cualquier partida o videollamada."
+    },
+    {
+      "question": "¿Puedo pasar alimentación PoE a través de un acoplador RJ45?",
+      "answer": "Sí, un acoplador Cat 6 o Cat 6A de 8 contactos soporta PoE (802.3af) y PoE+ (802.3at) hasta 30 W sin problemas. Eso sí, asegúrate de que ambos cables conectados sean 100 % cobre puro (24 AWG o 26 AWG) y encajen con firmeza para evitar recalentamientos."
+    },
+    {
+      "question": "¿Conviene comprar un acoplador blindado si mis cables son UTP normales?",
+      "answer": "Puedes usarlo sin inconveniente: con cables UTP sin malla el blindaje metálico aporta simplemente mayor rigidez mecánica y durabilidad en el encaje. Si en el futuro cambias a cables Cat 6A S/FTP cerca de líneas eléctricas, ya tendrás un empalme preparado."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

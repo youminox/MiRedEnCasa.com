@@ -1,0 +1,159 @@
+{
+  "id": 320,
+  "slug": "checklist-diagnostico-internet-lento-se-corta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "Internet va lento o se corta: checklist para hallar al culpable",
+  "metaDescription": "Protocolo de descarte en 5 minutos (móvil vs cable directo a router vs ping a puerta de enlace) para saber si falla tu equipo, tu WiFi o tu operadora.",
+  "primaryKeyword": "internet lento se corta checklist diagnostico",
+  "secondaryKeywords": [
+    "internet lento se corta checklist diagnostico amazon",
+    "internet lento se corta checklist diagnostico espana latinoamerica",
+    "cable matters cat 6a s/ftp",
+    "tp-link archer ax55"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver internet lento se corta checklist diagnostico paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Cable Matters Cat 6A S/FTP",
+    "TP-Link Archer AX55"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Diagnóstico Capa Física / WiFi / WAN",
+    "coverageArea": "Fibra, cable HFC y redes domésticas",
+    "portsSpec": "Prueba directa RJ45 Gigabit + ICMP ping",
+    "keyAlert": "Nunca llames a soporte técnico sin aislar primero si el fallo ocurre por cable."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1191,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hallar por qué tu internet va lento o se corta en cinco minutos, aplica el método de descarte de dentro hacia fuera: primero compara el rendimiento en dos dispositivos distintos (móvil en 5 GHz frente a ordenador por cable directo al router), después lanza un ping continuo a la puerta de enlace (192.168.1.1) y a un servidor externo (1.1.1.1), y por último inspecciona los LEDs de fibra/LOS del router o la ONT.",
+  "sections": [
+    {
+      "id": "paso-1-aislar-dispositivo-vs-red-domestica",
+      "heading": "Paso 1: Comprueba si falla un solo equipo o toda la casa",
+      "level": 2,
+      "paragraphs": [
+        "Antes de reiniciar nada ni tocar la configuración del router, mide la velocidad y observa los cortes en dos dispositivos diferentes al mismo tiempo. Si un portátil sufre microcortes en videollamadas pero el móvil conectado a la misma banda de 5 GHz reproduce vídeo 4K sin pausas, el origen está en el adaptador de red, los controladores o una VPN activa en ese ordenador.",
+        "Cuando el fallo afecta a varios equipos a la vez, desconecta temporalmente el WiFi del teléfono y conéctate por datos móviles para confirmar que el servicio remoto (el juego, la plataforma de streaming o el servidor de trabajo) no está caído de forma generalizada."
+      ],
+      "bullets": [
+        "Desactiva extensiones con proxy, VPN corporativas o clientes torrent antes de medir.",
+        "Revisa en el Administrador de tareas si Windows Update o Steam saturan la subida.",
+        "Comprueba que el móvil no haya saltado a 2,4 GHz en lugar de 5 GHz."
+      ]
+    },
+    {
+      "id": "paso-2-prueba-cable-ethernet-directo-al-router",
+      "heading": "Paso 2: Test por cable Ethernet directo al puerto LAN del router",
+      "level": 2,
+      "paragraphs": [
+        "El diagnóstico más revelador consiste en conectar un ordenador directo a un puerto LAN Gigabit del router usando un latiguillo en buen estado, como un Cable Matters Cat 6A S/FTP. Al eliminar muros, interferencias, repetidores y PLC de la ecuación, obtendrás la velocidad real que entrega el equipo de tu operadora.",
+        "Si por cable alcanzas el 90–100 % de la tarifa con ping estable y cero pérdida de paquetes, tu fibra o cable funciona bien y el culpable es el WiFi. Si el enlace físico negocia a 100 Mbps en lugar de 1000 Mbps, sustituye el latiguillo porque tiene algún hilo dañado."
+      ],
+      "callout": {
+        "label": "Cuidado con latiguillos viejos Cat 5",
+        "text": "Un cable doblado baja la negociación a 100 Mbps sin avisar. Un latiguillo blindado como el Cable Matters Cat 6A S/FTP evita interferencias junto a regletas."
+      }
+    },
+    {
+      "id": "paso-3-doble-ping-puerta-enlace-e-internet",
+      "heading": "Paso 3: Doble ping simultáneo a tu router y a internet",
+      "level": 2,
+      "paragraphs": [
+        "Un test de velocidad puntual solo muestra una foto de diez segundos y suele ocultar microcortes de 500 milisegundos. Abre dos ventanas de terminal (CMD en Windows o Terminal en macOS/Linux) y ejecuta un ping continuo hacia tu puerta de enlace local (habitualmente 192.168.1.1 o 192.168.0.1) y otro hacia una IP pública fiable como 1.1.1.1.",
+        "En Windows añade el parámetro -t al final (ping 192.168.1.1 -t) y déjalo correr durante dos o tres minutos mientras navegas o juegas. El patrón de respuesta entre ambas ventanas te señala al culpable exacto sin margen de duda."
+      ],
+      "table": {
+        "caption": "Matriz de diagnóstico rápido según los resultados del doble ping y prueba por cable",
+        "headers": [
+          "Ping al router (192.168.1.1)",
+          "Ping externo (1.1.1.1)",
+          "Síntoma observado",
+          "Culpable más probable y solución"
+        ],
+        "rows": [
+          [
+            "Picos > 40 ms o paquetes perdidos (por WiFi)",
+            "Picos idénticos o cortes simultáneos",
+            "Lag al jugar o cortes de voz por WiFi, estable por cable",
+            "Saturación inalámbrica o router básico; pasa a cable o cambia a un TP-Link Archer AX55"
+          ],
+          [
+            "Estable < 1 ms (por cable)",
+            "Pérdida de paquetes o latencia errática",
+            "Navegación lenta y caídas incluso conectado por RJ45",
+            "Congestión en el nodo de la operadora, ruta BGP o pérdida óptica en la acometida"
+          ],
+          [
+            "Se corta o deja de responder",
+            "Se corta al mismo tiempo",
+            "El ordenador pierde IP local durante varios segundos",
+            "Reinicio térmico del router, microcorte eléctrico o fallo del puerto Ethernet"
+          ],
+          [
+            "Estable < 1 ms",
+            "Estable < 20 ms, pero las webs no cargan",
+            "Juegos y descargas siguen activos pero el navegador da error",
+            "Caída o lentitud en los servidores DNS de tu operadora; cambia a 1.1.1.1 o 9.9.9.9"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-4-inspeccion-leds-fibra-y-calor-router",
+      "heading": "Paso 4: Revisa los LEDs de fibra (LOS/PON) y la temperatura del router",
+      "level": 2,
+      "paragraphs": [
+        "Cuando los cortes ocurren incluso por cable Ethernet y el ping externo cae, revisa los LEDs del router o la ONT. Si el indicador LOS (Loss of Signal) parpadea en rojo o el LED PON queda intermitente, hay un corte físico en el latiguillo óptico amarillo, la roseta o la caja del edificio.",
+        "Toca también la base del router durante un fallo. Muchos equipos básicos de operadoras acumulan calor en muebles cerrados; al superar su límite térmico, el procesador reduce frecuencia (thermal throttling) y bloquea la tabla NAT con decenas de dispositivos conectados."
+      ],
+      "bullets": [
+        "Comprueba que el cable fino de fibra no tenga dobleces cerrados ni esté aplastado.",
+        "Si el router se reinicia tras parpadeos eléctricos, protégelo con un mini SAI de 12V.",
+        "Con decenas de equipos IoT, un router WiFi 6 dedicado como el TP-Link Archer AX55 alivia la carga del procesador."
+      ]
+    },
+    {
+      "id": "paso-5-que-datos-anotar-antes-de-llamar-a-tu-operadora",
+      "heading": "Paso 5: Qué pruebas guardar para que soporte técnico actúe rápido",
+      "level": 2,
+      "paragraphs": [
+        "Si por cable directo tu puerta de enlace responde en menos de 1 ms pero el ping a 1.1.1.1 pierde paquetes o la velocidad cae de noche, el fallo es externo. Llamar diciendo solo que «internet va lento» suele acabar en un reinicio remoto inútil.",
+        "Anota la hora de tres caídas, guarda una captura del test por Ethernet sin descargas activas y registra el color del LED LOS/Internet. Con esos datos objetivos, soporte puede escalar la avería a planta externa o revisar la potencia óptica."
+      ],
+      "callout": {
+        "label": "Diferencia entre pérdida de DNS y corte real",
+        "text": "Antes de abrir avería, prueba DNS alternativos (1.1.1.1 o 8.8.8.8) en tu PC o router. Muchos supuestos cortes en hora punta se resuelven al instante."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el test de velocidad marca 600 Mbps pero los juegos y videollamadas se cortan?",
+      "answer": "La velocidad máxima de descarga no mide la estabilidad ni el retardo bajo carga (bufferbloat). Si otro dispositivo en casa satura el ancho de banda de subida o estás conectado por WiFi en una zona con interferencias, los paquetes de voz y juego sufren picos de latencia de más de 200 ms y microcortes aunque el promedio de Mbps parezca alto."
+    },
+    {
+      "question": "¿Qué significa exactamente que la luz LOS del router de fibra parpadee en rojo?",
+      "answer": "Significa Loss of Signal (pérdida de señal óptica). El equipo no recibe luz láser suficiente desde la central o el nodo de tu edificio. Revisa primero que el latiguillo de fibra que entra en la roseta esté bien encajado y sin dobleces agudos; si el cable está intacto, es una avería física externa que solo puede reparar tu operadora."
+    },
+    {
+      "question": "¿Cuándo merece la pena sustituir el router de la operadora por uno propio?",
+      "answer": "Conviene cambiarlo o poner el de la operadora en modo bridge cuando la prueba por cable directo funciona perfecta pero el WiFi se cae, la cobertura no llega a dos habitaciones o el equipo se bloquea al conectar más de veinte dispositivos. Un router WiFi 6 solvente como el TP-Link Archer AX55 mejora la gestión simultánea y reduce la latencia interna."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

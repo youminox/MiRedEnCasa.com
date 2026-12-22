@@ -1,0 +1,159 @@
+{
+  "id": 75,
+  "slug": "funcionan-plc-instalacion-trifasica-cuadros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "¿Funcionan los PLC en casas trifásicas o con dos cuadros?",
+  "metaDescription": "Cómo comprobar en 2 minutos si los enchufes de tu casa comparten fase eléctrica y qué alternativas (acoplador de fase o MoCA/Mesh) usar si están separados.",
+  "primaryKeyword": "plc en instalacion electrica trifasica",
+  "secondaryKeywords": [
+    "plc en instalacion electrica trifasica amazon",
+    "plc en instalacion electrica trifasica espana latinoamerica",
+    "tp-link pg2400p",
+    "screenbeam moca 2.5"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver plc en instalacion electrica trifasica paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link PG2400P",
+    "ScreenBeam MoCA 2.5"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "HomePlug AV2 / G.hn MIMO / MoCA 2.5",
+    "coverageArea": "Viviendas trifásicas o con dos cuadros",
+    "portsSpec": "Líneas L1/L2/L3, Neutro, Tierra (PE) o Coaxial",
+    "keyAlert": "Si los enchufes están en distinta fase, un PLC convencional cae un 80-100 %."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1400,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los adaptadores PLC sí funcionan en viviendas con instalación trifásica o con dos cuadros eléctricos, pero únicamente de forma fiable si el enchufe del router y el enchufe de destino comparten exactamente la misma fase (L1, L2 o L3). Cuando ambos puntos cuelgan de fases distintas, no existe continuidad metálica entre conductores y la señal de alta frecuencia cae entre un 75 % y un 100 %. Para resolverlo puedes instalar un acoplador de fase en el cuadro, usar PLC G.hn MIMO con toma de tierra o migrar a adaptadores MoCA 2.5 por cable coaxial.",
+  "sections": [
+    {
+      "id": "por-que-importan-las-fases-y-cuadros",
+      "heading": "Por qué las fases eléctricas y los cuadros secundarios frenan al PLC",
+      "level": 2,
+      "paragraphs": [
+        "Un adaptador PLC (Power Line Communications) inyecta portadoras de radiofrecuencia de entre 2 y 86 MHz sobre el cableado de 230 V (en España) o 110–127 V (en gran parte de Latinoamérica). En una vivienda monofásica estándar, todos los enchufes reciben energía del mismo hilo de fase y del mismo neutro, de modo que la señal viaja por el cobre sin interrupciones físicas más allá de las bobinas de los magnetotérmicos y diferenciales.",
+        "En chalets antiguos, viviendas grandes, casas con aerotermia o pisos con reforma por plantas suele haber acometida trifásica (tres fases independientes: L1, L2 y L3 desfasadas 120 grados) o un cuadro general en la entrada más un subcuadro en la planta superior o el garaje. Si el router está conectado a un circuito alimentado por L1 y el despacho se alimenta desde L2, las señales del PLC no tienen un camino galvánico directo entre ambos enchufes.",
+        "A veces el enlace llega a sincronizar a velocidades mínimas (15–40 Mbps) porque los cables de distintas fases discurren en paralelo dentro del mismo tubo corrugado y se produce acoplamiento capacitivo o inductivo, o porque comparten el conductor de neutro y la toma de tierra física (PE). Sin embargo, esa conexión residual es muy inestable y se desploma en cuanto enciendes un electrodoméstico con motor o fuente conmutada."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Incluso en instalaciones monofásicas con dos cuadros separados, un interruptor diferencial de gran inductancia entre la planta baja y la planta alta puede atenuar entre 15 y 25 dB la señal PLC."
+      }
+    },
+    {
+      "id": "como-comprobar-si-comparten-fase",
+      "heading": "Cómo comprobar en 2 minutos si dos enchufes comparten fase",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un polímetro ni un buscador de fases profesional para verificar la viabilidad de un kit PLC antes de comprarlo o antes de devolverlo. Puedes hacer una comprobación segura directamente desde el cuadro eléctrico general de tu vivienda en menos de dos minutos.",
+        "El método más rápido consiste en enchufar una lámpara o cargador con piloto LED tanto en la toma donde irá el router como en la toma de la habitación destino, e ir bajando brevemente los interruptores magnetotérmicos o el diferencial correspondiente cuando haya subcuadros."
+      ],
+      "bullets": [
+        "Paso 1: En el cuadro general de una casa trifásica, identifica el IGA (Interruptor General Automático) tetrapolar y los tres grupos de diferenciales o magnetotérmicos asignados a L1, L2 y L3.",
+        "Paso 2: Conecta un pequeño comprobador o lámpara en el enchufe del router y baja únicamente el diferencial de la primera línea. Anota qué fase deja sin corriente al router.",
+        "Paso 3: Repite la operación comprobando qué diferencial corta la electricidad en el enchufe del salón, estudio o dormitorio. Si caen con el mismo diferencial monofásico (o dentro del mismo bloque de fase), el enlace PLC tiene camino directo.",
+        "Paso 4: Si la casa es monofásica pero tiene dos cuadros, verifica si el segundo cuadro cuelga aguas abajo del mismo diferencial o de un magnetotérmico independiente en paralelo."
+      ]
+    },
+    {
+      "id": "comparativa-escenarios-electricos-plc",
+      "heading": "Rendimiento real según la topología eléctrica de la vivienda",
+      "level": 2,
+      "paragraphs": [
+        "No todas las instalaciones con varios cuadros se comportan igual. La siguiente tabla resume qué ocurre en cada escenario eléctrico habitual y qué tasa de transferencia real puedes esperar con adaptadores modernos frente a alternativas por cableado alternativo."
+      ],
+      "table": {
+        "caption": "Comportamiento de PLC y alternativas según fases y cuadros eléctricos",
+        "headers": [
+          "Escenario eléctrico",
+          "Continuidad de señal",
+          "Velocidad real típica",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "Monofásica, mismo diferencial",
+            "Directa por fase y neutro",
+            "250–650 Mbps estables",
+            "PLC G.hn o HomePlug AV2 MIMO"
+          ],
+          [
+            "Monofásica con 2 cuadros/diferenciales",
+            "Atenuada por bobinas del cuadro",
+            "120–320 Mbps",
+            "PLC MIMO usando tierra (TP-Link PG2400P)"
+          ],
+          [
+            "Trifásica, ambos enchufes en la misma fase",
+            "Directa en esa fase",
+            "220–550 Mbps",
+            "PLC estándar en esas tomas"
+          ],
+          [
+            "Trifásica, fases distintas sin acoplador",
+            "Solo acoplamiento parasitario",
+            "0–45 Mbps o sin enlace",
+            "Acoplador de fase o pasar a MoCA 2.5"
+          ],
+          [
+            "Trifásica con acoplador de fase capacitivo",
+            "Puente RF entre L1, L2 y L3",
+            "150–350 Mbps",
+            "Instalación en carril DIN por electricista"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soluciones-cuando-estan-en-fases-distintas",
+      "heading": "Qué hardware usar si tus enchufes están en fases separadas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando compruebas que el router y la zona sin cobertura pertenecen a fases diferentes, tienes tres caminos técnicos bien definidos para no tirar el dinero en repetidores WiFi lentos.",
+        "La primera opción dentro de la propia red eléctrica es apostar por adaptadores de nueva generación basados en el estándar G.hn Wave 2 MIMO, como el TP-Link PG2400P. Al emplear tecnología MIMO 2×2, estos equipos no solo transmiten entre fase y neutro, sino también utilizando el conductor de tierra (PE). Como la toma de tierra física es común para toda la casa aunque haya tres fases o dos cuadros, el enlace suele sobrevivir con tasas decentes de 100 a 250 Mbps, siempre que ambos enchufes dispongan de toma de tierra real conectada.",
+        "La segunda opción es instalar un acoplador de fase trifásico en el cuadro eléctrico (un módulo pasivo de carril DIN con condensadores de alta tensión que deja pasar señales de 2–100 MHz entre L1, L2 y L3 bloqueando los 50/60 Hz de la red). Cuesta entre 35 y 60 €, pero debe montarlo un electricista autorizado dentro del cuadro general. Ojo: si los enchufes no están en distinto cuadro sino en un edificio con contadores separados, el acoplador no servirá para cruzar contadores."
+      ]
+    },
+    {
+      "id": "cuando-abandonar-plc-por-moca-o-mesh",
+      "heading": "Cuándo olvidar el PLC y saltar a MoCA 2.5 o Mesh cableado",
+      "level": 2,
+      "paragraphs": [
+        "Si tu instalación trifásica carece de toma de tierra en los dormitorios antiguos, sufre mucho ruido eléctrico por placas solares, inversores o bombas de calor, o simplemente no quieres abrir el cuadro eléctrico, insistir con adaptadores PLC rara vez compensa.",
+        "La alternativa más potente cuando hay tomas de antena de televisión por la casa es utilizar adaptadores MoCA 2.5 como el ScreenBeam MoCA 2.5. Aprovechan el cable coaxial existente de la TDT o TV por cable para entregar hasta 2,5 Gbps reales con latencia inferior a 3 ms, saltándose por completo los cuadros eléctricos, las fases y los diferenciales. Solo necesitas comprobar que los divisores (splitters) de tu caja de telecomunicaciones trabajen hasta 1675 MHz y colocar un filtro PoE MoCA en la entrada exterior si compartes bajante comunitaria.",
+        "Si tampoco tienes cable coaxial en la habitación destino, la solución más limpia será tirar un cable Ethernet Cat 6 por los conductos de telefonía o montar un sistema WiFi Mesh tribanda con enlace dedicado en 5 GHz o 6 GHz colocando un nodo intermedio en el rellano o pasillo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un PLC con tecnología MIMO funciona siempre en una casa trifásica?",
+      "answer": "No está garantizado al 100 %, pero mejora mucho frente a modelos antiguos SISO. Si ambos enchufes tienen toma de tierra conectada al mismo embarrado general del edificio, un modelo G.hn MIMO como el TP-Link PG2400P puede cerrar el circuito usando neutro y tierra como segundo canal. Si tus enchufes antiguos solo tienen dos cables sin tierra, seguirá fallando al cambiar de fase."
+    },
+    {
+      "question": "¿Es peligroso o ilegal instalar un acoplador de fase en el cuadro eléctrico?",
+      "answer": "No es ilegal siempre que el dispositivo cuente con marcado CE, certificación para alta tensión de aislamiento entre fases (400 V entre líneas) y se instale respetando el reglamento electrotécnico vigente. Sin embargo, manipular un cuadro trifásico con 400 V entre fases entraña riesgo eléctrico grave, por lo que debe montarlo siempre un electricista cualificado tras el IGA."
+    },
+    {
+      "question": "¿Qué diferencia de latencia hay entre un PLC en distinta fase y usar MoCA 2.5?",
+      "answer": "Un PLC saltando entre fases por acoplamiento parasitario suele sufrir picos de jitter de 15 a 60 ms y pérdidas de paquetes cuando arrancan electrodomésticos, arruinando juegos online o videollamadas. En cambio, un kit ScreenBeam MoCA 2.5 sobre cable coaxial mantiene una latencia constante de 2 a 4 ms y velocidades simétricas de gigabit sin verse afectado por motores ni fases eléctricas."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

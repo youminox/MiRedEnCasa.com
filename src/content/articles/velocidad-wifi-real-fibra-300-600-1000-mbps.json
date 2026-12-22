@@ -1,0 +1,158 @@
+{
+  "id": 265,
+  "slug": "velocidad-wifi-real-fibra-300-600-1000-mbps",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "routers-wifi",
+  "title": "Cuánta velocidad WiFi real esperar con fibra 300, 600 y 1 Gbps",
+  "metaDescription": "Tabla de velocidades reales por WiFi 5, WiFi 6 y WiFi 7 según distancia y tarifa de fibra para saber si tu red rinde bien o tiene un cuello de botella.",
+  "primaryKeyword": "velocidad wifi real fibra 1 gbps",
+  "secondaryKeywords": [
+    "velocidad wifi real fibra 1 gbps amazon",
+    "velocidad wifi real fibra 1 gbps espana latinoamerica",
+    "tp-link archer be550",
+    "tp-link archer ax55"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver velocidad wifi real fibra 1 gbps paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer BE550",
+    "TP-Link Archer AX55"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 5 / WiFi 6 / WiFi 7",
+    "coverageArea": "Tests a 1 m, 6 m y 12 m con tabiques",
+    "portsSpec": "WAN/LAN 1GbE frente a 2,5GbE",
+    "keyAlert": "Con fibra de 1 Gbps, un router WiFi 6 con puertos de 1 Gbps limita el test a ~940 Mbps incluso por cable."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1246,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Con fibra de 300 Mbps deberías alcanzar entre 260 y 300 Mbps reales por WiFi 5 o WiFi 6 cerca del router. Con 600 Mbps, un buen router WiFi 6 en 5 GHz entrega entre 480 y 580 Mbps. Con fibra de 1 Gbps (1.000 Mbps), la cifra real habitual oscila entre 550 y 850 Mbps en móviles WiFi 6 de 80/160 MHz, y solo supera los 940 Mbps si tanto el router como el cliente soportan WiFi 6E/7 y puertos de 2,5 Gbps.",
+  "sections": [
+    {
+      "id": "por-que-el-wifi-no-iguala-al-cable-ethernet",
+      "heading": "Por qué el WiFi nunca entrega la misma cifra que el cable Ethernet",
+      "level": 2,
+      "paragraphs": [
+        "Cuando contratas fibra simétrica de 600 Mbps o 1 Gbps, la operadora garantiza esa velocidad hasta el puerto físico del router. Sin embargo, la conexión inalámbrica es un medio compartido y semidúplex: el router y tus dispositivos no pueden transmitir y recibir exactamente en el mismo instante en la misma frecuencia, y cada paquete añade cabeceras de cifrado y corrección de errores.",
+        "Por ese motivo, aunque la caja del router anuncie «AX3000» o «2.402 Mbps en 5 GHz», esa cifra corresponde a la velocidad de enlace teórica en laboratorio. En un hogar real de ladrillo u hormigón, el rendimiento útil de datos (throughput TCP) equivale aproximadamente al 55 % o 70 % de la tasa de sincronización que marca tu móvil o portátil en esa habitación."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "La mayoría de teléfonos móviles y portátiles modernos solo integran 2 antenas internas (2×2 MIMO). Aunque compres un router de 4 u 8 antenas, un portátil 2×2 jamás aprovechará los flujos extra para un único test de velocidad."
+      }
+    },
+    {
+      "id": "tabla-velocidades-wifi-reales-300-600-1000",
+      "heading": "Tabla de velocidades WiFi reales con fibra 300, 600 y 1.000 Mbps",
+      "level": 2,
+      "paragraphs": [
+        "La tabla siguiente resume el rango realista que puedes esperar en un test de velocidad con clientes 2×2 MIMO actuales (iPhone 13–16, Galaxy S22–S25 o portátiles con tarjeta Intel AX200/AX210/BE200) conectados a la banda de 5 GHz o 6 GHz.",
+        "Si tus resultados caen muy por debajo de la columna correspondiente a tu tarifa y distancia, existe un cuello de botella en el ancho de canal, en la saturación de vecinos o en la ubicación física del router."
+      ],
+      "table": {
+        "caption": "Velocidades reales esperables (bajada/subida en Mbps) según estándar y obstáculos",
+        "headers": [
+          "Estándar y canal (cliente 2×2)",
+          "Fibra 300 Mbps (cerca / 2 tabiques)",
+          "Fibra 600 Mbps (cerca / 2 tabiques)",
+          "Fibra 1 Gbps (cerca / 2 tabiques)"
+        ],
+        "rows": [
+          [
+            "WiFi 5 (802.11ac, 80 MHz)",
+            "250–295 / 110–190 Mbps",
+            "350–440 / 120–210 Mbps",
+            "380–460 / 120–210 Mbps"
+          ],
+          [
+            "WiFi 6 (802.11ax, 80 MHz)",
+            "285–305 / 180–260 Mbps",
+            "480–560 / 220–350 Mbps",
+            "540–650 / 220–360 Mbps"
+          ],
+          [
+            "WiFi 6 (802.11ax, 160 MHz)",
+            "295–310 / 210–280 Mbps",
+            "560–595 / 260–420 Mbps",
+            "780–910 / 280–450 Mbps"
+          ],
+          [
+            "WiFi 6E / WiFi 7 (6 GHz, 160–320 MHz)",
+            "300–310 / 220–290 Mbps",
+            "580–605 / 280–460 Mbps",
+            "920–1.050 / 320–520 Mbps"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "factores-que-limitan-tu-velocidad-ancho-de-canal-y-banda",
+      "heading": "Qué limita tu velocidad: banda de 2,4 GHz frente a 80 y 160 MHz",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente cuando alguien contrata 600 Mbps o 1 Gbps y solo mide 70 o 90 Mbps en el sofá es que el teléfono se ha quedado conectado a la banda de 2,4 GHz. Esta frecuencia penetra mejor los muros gruesos, pero rara vez supera los 80–130 Mbps reales en entornos con varios vecinos alrededor.",
+        "El segundo limitador está en el ancho de canal de 5 GHz. Un móvil estándar 2×2 en WiFi 6 a 80 MHz enlaza a 1.201 Mbps teóricos y entrega unos 600 Mbps reales. Para rozar los 850–900 Mbps en 5 GHz necesitas un router compatible con 160 MHz como el TP-Link Archer AX55 y un cliente que también los soporte."
+      ],
+      "bullets": [
+        "Si tu test marca justo 90–95 Mbps incluso pegado al router, revisa el cable Ethernet entre la ONT y el router: un hilo flojo o un cable Cat 5 antiguo limita todo el enlace a 100 Mbps.",
+        "En canales DFS (52 a 140), algunos routers bajan automáticamente de 160 MHz a 80 MHz si detectan radares meteorológicos o aeronáuticos cercanos, reduciendo el techo real de 850 Mbps a 600 Mbps."
+      ]
+    },
+    {
+      "id": "cuello-de-botella-puertos-1gbe-vs-25gbe",
+      "heading": "El tope físico de los puertos Gigabit con tarifas de 1 Gbps o más",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran un router WiFi 6 o WiFi 7 potente esperando ver 1.000 Mbps clavados en el móvil y se quedan sorprendidos al toparse con un techo de 930–940 Mbps incluso a un metro de distancia.",
+        "No es un fallo inalámbrico: un puerto Gigabit estándar tiene un techo neto de 940 Mbps por la sobrecarga de trama TCP/IP. Para superar esa barrera en fibra de 1 Gbps con ONT multigigabit (o tarifas de 2–10 Gbps), necesitas puertos WAN/LAN de 2,5GbE y banda de 6 GHz como los del TP-Link Archer BE550."
+      ],
+      "callout": {
+        "label": "Cuándo compensa dar el salto a 2,5GbE y WiFi 7",
+        "text": "Si tienes fibra de 300 o 600 Mbps, un router WiFi 6 AX3000 con puertos Gigabit como el TP-Link Archer AX55 aprovecha el 100 % de tu tarifa. Solo necesitas puertos 2,5GbE y 6 GHz si tienes fibra de 1 Gbps con ONT multigigabit, tarifas de 2–10 Gbps o un NAS local."
+      }
+    },
+    {
+      "id": "como-diagnosticar-tu-red-en-tres-pruebas",
+      "heading": "Cómo comprobar en tres minutos si el fallo es del router o de la casa",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cambiar de operadora o comprar hardware nuevo, realiza una prueba ordenada de tres pasos para aislar el cuello de botella exacto.",
+        "Conocer si la caída ocurre en el enlace de entrada, en el dispositivo o en los tabiques evita gastar en un router caro cuando hace falta un sistema Mesh o cable."
+      ],
+      "bullets": [
+        "Prueba 1 (Cable): Conecta un portátil por Cat 6 al router. Con fibra de 1 Gbps debes medir 920–945 Mbps; si marca menos de 100 Mbps, cambia el cable.",
+        "Prueba 2 (WiFi a 1 m en 5 GHz): Desactiva datos móviles y mide junto al router. Un Archer AX55 con móvil WiFi 6 debe dar 550–850 Mbps.",
+        "Prueba 3 (Dormitorio lejano): Si cae de 150 Mbps pero a 1 metro superaba 600 Mbps, el router rinde bien y la casa necesita un nodo cableado o Mesh."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué con fibra de 1 Gbps mi móvil solo llega a 550 o 600 Mbps pegado al router?",
+      "answer": "Es el comportamiento normal de la mayoría de teléfonos cuando el router emite en canales de 80 MHz en 5 GHz. Un móvil 2×2 MIMO en 80 MHz enlaza a 1.201 Mbps brutos, cuyo rendimiento útil máximo se sitúa entre 550 y 650 Mbps reales. Para pasar de 800 Mbps necesitas activar canales de 160 MHz en el router y usar un móvil compatible con esa anchura."
+    },
+    {
+      "question": "¿Merece la pena cambiar el router de la operadora si tengo fibra de 300 Mbps?",
+      "answer": "Si el router de tu operadora ya es WiFi 5 o WiFi 6 y alcanzas 260–300 Mbps cerca de él, cambiar de router no aumentará la velocidad máxima contratada. Solo compensa sustituirlo o añadir nodos si sufres cortes por saturación de dispositivos, mala cobertura en habitaciones lejanas o latencia inestable al jugar."
+    },
+    {
+      "question": "¿Con WiFi 7 llegaré a 1.000 Mbps en toda la casa?",
+      "answer": "No en toda la vivienda. La banda de 6 GHz de WiFi 6E y WiFi 7 alcanza más de 1.000 Mbps reales en la misma estancia o con un tabique fino, pero se atenúa más rápido que 5 GHz al cruzar varios muros de hormigón o ladrillo. En casas grandes, dos nodos bien ubicados rinden más que un único router WiFi 7 potente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

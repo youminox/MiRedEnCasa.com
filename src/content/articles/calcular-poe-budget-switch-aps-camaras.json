@@ -1,0 +1,156 @@
+{
+  "id": 38,
+  "slug": "calcular-poe-budget-switch-aps-camaras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Cómo calcular el presupuesto de vatios (PoE Budget) en casa",
+  "metaDescription": "Fórmula sencilla con margen de seguridad del 25% para dimensionar tu switch PoE según el consumo real de puntos de acceso WiFi y cámaras IP nocturnas.",
+  "primaryKeyword": "calcular poe budget switch camaras aps",
+  "secondaryKeywords": [
+    "calcular poe budget switch camaras aps amazon",
+    "calcular poe budget switch camaras aps espana latinoamerica",
+    "tp-link tl-sg1005p",
+    "ubiquiti lite 8 poe"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver calcular poe budget switch camaras aps paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG1005P",
+    "Ubiquiti Lite 8 PoE"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "IEEE 802.3af / 802.3at (PoE+) / 802.3bt",
+    "coverageArea": "Redes domésticas con 2 a 8 dispositivos PoE",
+    "portsSpec": "Margen recomendado: +25% sobre carga máxima",
+    "keyAlert": "No confundas los 30 W máximos de un puerto con el PoE Budget total del switch."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 962,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular el PoE Budget de tu switch suma el consumo máximo nominal (no el medio) de todos los puntos de acceso WiFi y cámaras IP que vayas a conectar, y multiplica ese total por 1,25 para dejar un margen de seguridad del 25%. Ese colchón absorbe las pérdidas de voltaje en el cable, el arranque simultáneo tras un corte eléctrico y los picos nocturnos de los LEDs infrarrojos.",
+  "sections": [
+    {
+      "id": "diferencia-puerto-vs-budget-total",
+      "heading": "Potencia por puerto vs PoE Budget total: el error más común",
+      "level": 2,
+      "paragraphs": [
+        "En la ficha de cualquier switch PoE aparecen dos cifras distintas. La primera es la potencia máxima por puerto según el estándar IEEE: 15,4 W en PoE (802.3af) o 30 W en PoE+ (802.3at). La segunda es el PoE Budget total, que marca la energía combinada que puede suministrar la fuente interna entre todos los puertos activos a la vez.",
+        "Por ejemplo, el TP-Link TL-SG1005P ofrece cuatro puertos PoE+ de hasta 30 W individuales, pero su presupuesto total es de 65 W. No puedes alimentar cuatro equipos de 25 W a la vez: si excedes los 65 W totales, el controlador de energía del switch cortará automáticamente los puertos de menor prioridad hasta estabilizar la carga eléctrica."
+      ],
+      "table": {
+        "caption": "Estándares PoE oficiales, potencia entregada y potencia útil tras pérdidas en cableado",
+        "headers": [
+          "Estándar IEEE",
+          "Nombre comercial",
+          "Máx. en switch (PSE)",
+          "Útil en dispositivo (PD)",
+          "Equipos habituales"
+        ],
+        "rows": [
+          [
+            "802.3af (Tipo 1)",
+            "PoE estándar",
+            "15,4 W",
+            "12,95 W",
+            "Cámaras fijas, teléfonos VoIP"
+          ],
+          [
+            "802.3at (Tipo 2)",
+            "PoE+",
+            "30,0 W",
+            "25,5 W",
+            "APs WiFi 6/6E, cámaras PTZ, videoporteros"
+          ],
+          [
+            "802.3bt (Tipo 3)",
+            "PoE++ / UPoE",
+            "60,0 W",
+            "51,0 W",
+            "APs WiFi 7 tribanda, switches PoE"
+          ],
+          [
+            "802.3bt (Tipo 4)",
+            "Hi-PoE",
+            "90,0 W",
+            "71,3 W",
+            "Domos PTZ con calefacción, pantallas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "formula-paso-a-paso-margen",
+      "heading": "La fórmula paso a paso con margen de seguridad del 25%",
+      "level": 2,
+      "paragraphs": [
+        "Evita usar el consumo típico del catálogo y toma siempre el pico máximo declarado de cada aparato para aplicar esta fórmula: PoE Budget mínimo = (Suma de consumos máximos) × 1,25.",
+        "Ese 25% extra compensa tres factores físicos: primero, la caída resistiva en tiradas largas de cable Ethernet; segundo, el pico de arranque simultáneo cuando vuelve la luz tras un apagón; y tercero, el desgaste térmico de fuentes encerradas en cuadros eléctricos o cajas de registro."
+      ],
+      "callout": {
+        "label": "Regla práctica de taller",
+        "text": "Usa cable Cat 6 de cobre puro (23 AWG) y huye del aluminio recubierto (CCA). Aun con tiradas cortas, conserva ese 25% de margen para evitar sobrecalentamientos en verano."
+      }
+    },
+    {
+      "id": "consumo-real-aps-camaras",
+      "heading": "Consumo real de puntos de acceso WiFi y cámaras IP de día y noche",
+      "level": 2,
+      "paragraphs": [
+        "Un punto de acceso WiFi consume entre 6 W y 10 W en reposo, pero sube a 13–22 W cuando atiende varios clientes simultáneos. Las cámaras IP engañan aún más: de día gastan apenas 3–4 W, pero al anochecer activan los infrarrojos o focos LED y duplican o triplican su demanda eléctrica de golpe.",
+        "Si ajustas el switch al límite durante una prueba diurna, el sistema parecerá estable hasta que anochezca y los sensores crepusculares reinicien las cámaras en bucle."
+      ],
+      "bullets": [
+        "AP WiFi 6 estándar (2×2): pico de 12–13,5 W (802.3af/at).",
+        "AP WiFi 6 Pro o WiFi 6E (4×4): pico de 18–22 W (exige PoE+ 802.3at).",
+        "Cámara IP fija con IR hasta 30 m: 4 W de día y 8,5–12 W de noche.",
+        "Cámara IP PTZ motorizada con foco: 15–24 W en movimiento nocturno."
+      ]
+    },
+    {
+      "id": "ejemplo-practico-casa-dos-plantas",
+      "heading": "Ejemplo práctico para una vivienda con APs y cámaras",
+      "level": 2,
+      "paragraphs": [
+        "Supongamos una casa de dos plantas con dos puntos de acceso WiFi 6 de gama media-alta (16 W máximos cada uno) y tres cámaras IP exteriores nocturnas (9 W máximos cada una). Sumamos los picos: (2 × 16 W) + (3 × 9 W) = 59 W.",
+        "Multiplicando por 1,25 obtenemos 73,75 W de PoE Budget mínimo. Aquí tanto el Ubiquiti Lite 8 PoE (52 W) como el TP-Link TL-SG1005P (65 W y solo 4 puertos PoE+) quedarían por debajo del requisito. Conviene saltar a un switch de 80–120 W o alimentar un punto de acceso con un inyector PoE dedicado."
+      ]
+    },
+    {
+      "id": "que-pasa-si-superas-budget",
+      "heading": "Qué ocurre si superas el PoE Budget y cómo evitar cortes",
+      "level": 2,
+      "paragraphs": [
+        "Los switches estándar IEEE 802.3af/at no se queman al superar su límite; su controlador apaga los puertos menos prioritarios (normalmente por orden numérico descendente, dejando vivo el puerto 1 y cortando primero el último puerto PoE). Si añades una cámara nueva, puede no encender o tumbar otra al activarse la visión nocturna.",
+        "Reserva siempre un 25% libre contemplando futuras ampliaciones en fachada o techo. Si ya posees un switch de 65 W como el TL-SG1005P y quieres añadir un punto de acceso exigente de 20 W, la solución más limpia consiste en intercalar un inyector PoE+ individual de 30 W solo para esa línea."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un dispositivo de 15 W en un puerto PoE+ de 30 W sin quemarlo?",
+      "answer": "Sí, sin riesgo. Los estándares activos 802.3af/at negocian la carga antes de inyectar 48–54 V. Si conectas una cámara de 8 W o un portátil sin PoE, el puerto entrega solo los vatios solicitados o cero vatios si el equipo no soporta PoE."
+    },
+    {
+      "question": "¿El switch consume de la pared todo su PoE Budget las 24 horas?",
+      "answer": "No. El PoE Budget es el tope máximo que puede entregar, no su gasto fijo. Si un switch de 65 W alimenta dos cámaras de 5 W de día, el consumo real en el enchufe rondará apenas los 13–15 W sumando la electrónica interna."
+    },
+    {
+      "question": "¿Qué diferencia hay entre PoE activo (802.3af/at) y PoE pasivo de 24 V?",
+      "answer": "El PoE activo (48–54 V) negocia la energía con el receptor antes de activarse. El PoE pasivo de 24 V (presente en antenas antiguas) envía voltaje constante sin comprobar qué hay conectado y puede averiar puertos Ethernet estándar."
+    }
+  ],
+  "relatedSlugs": [
+    "ubiquiti-unifi-u6-pro-analisis-opiniones",
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

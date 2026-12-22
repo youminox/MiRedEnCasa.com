@@ -1,0 +1,153 @@
+{
+  "id": 234,
+  "slug": "wifi-mesh-vs-varios-puntos-acceso-mismo-ssid",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-mesh",
+  "title": "WiFi Mesh vs varios puntos de acceso con el mismo SSID",
+  "metaDescription": "Aclaramos el mito habitual: qué hace un sistema Mesh de consumo frente a varios APs PoE gestionados por controlador UniFi u Omada.",
+  "primaryKeyword": "wifi mesh vs puntos de acceso mismo ssid",
+  "secondaryKeywords": [
+    "wifi mesh vs puntos de acceso mismo ssid amazon",
+    "wifi mesh vs puntos de acceso mismo ssid espana latinoamerica",
+    "ubiquiti unifi u6 pro",
+    "tp-link deco x50"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver wifi mesh vs puntos de acceso mismo ssid paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Ubiquiti UniFi U6 Pro",
+    "TP-Link Deco X50"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Roaming asistido 802.11k / 802.11v / 802.11r",
+    "coverageArea": "Viviendas de varias plantas con múltiples nodos",
+    "portsSpec": "Backhaul Ethernet Gigabit / PoE vs Enlace inalámbrico",
+    "keyAlert": "Poner el mismo SSID en dos routers sueltos NO crea roaming real ni evita clientes pegajosos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1119,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Configurar varios routers o repetidores independientes con el mismo nombre de red (SSID) y contraseña no crea un sistema WiFi Mesh ni garantiza cambios fluidos al moverte por casa: los dispositivos suelen quedarse pegados al punto de acceso lejano con una raya de cobertura. Tanto un sistema Mesh doméstico (como TP-Link Deco X50) como varios puntos de acceso PoE con controlador centralizado (como Ubiquiti UniFi U6 Pro) sí coordinan canales, potencia y estándares 802.11k/v/r para lograr una itinerancia limpia.",
+  "sections": [
+    {
+      "id": "mito-del-mismo-ssid-clientes-pegajosos",
+      "heading": "Qué ocurre realmente cuando pones el mismo SSID en puntos de acceso sueltos",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los consejos más repetidos en foros para ahorrar dinero es reutilizar un router viejo en modo punto de acceso y ponerle exactamente el mismo SSID, cifrado y contraseña que al router principal del salón. Sobre el papel parece lógico: si ambos se llaman igual, el móvil debería conectarse al más cercano. En la práctica, el estándar WiFi deja la decisión de cambiar de antena en manos del cliente (iPhone, Android o portátil), no de la red.",
+        "Esto provoca el clásico problema de los clientes pegajosos (sticky clients). Subes a la planta superior y tu teléfono sigue agarrado al router de abajo a -79 dBm recibiendo 12 Mbps con microcortes, simplemente porque la señal no ha desaparecido del todo. Al no existir comunicación entre los dos equipos, el nodo lejano tampoco sabe que hay otro punto de acceso a dos metros ofreciendo -45 dBm ni le sugiere al teléfono cambiar de BSSID."
+      ],
+      "bullets": [
+        "Sin coordinación central, dos APs cercanos pueden acabar pisándose en el mismo canal WiFi.",
+        "Los cortes durante videollamadas o partidas ocurren justo al cruzar escaleras porque el salto tarda entre 2 y 5 segundos.",
+        "Para forzar la reconexión acabas apagando y encendiendo el WiFi del móvil a mano."
+      ]
+    },
+    {
+      "id": "mesh-consumo-vs-aps-controlador",
+      "heading": "WiFi Mesh doméstico frente a APs PoE con controlador UniFi u Omada",
+      "level": 2,
+      "paragraphs": [
+        "Tanto un kit Mesh de consumo (por ejemplo un pack de TP-Link Deco X50) como una instalación profesional de puntos de acceso de techo o pared (como varios Ubiquiti UniFi U6 Pro o TP-Link Omada EAP) resuelven el caos de los equipos sueltos mediante una inteligencia compartida. La diferencia está en la arquitectura física, el margen de ajuste y cómo se comunican los nodos entre sí.",
+        "Un sistema Mesh de consumo está diseñado para configurarse desde una app móvil en diez minutos y permite que los nodos se enlacen tanto por cable Ethernet como de forma inalámbrica si no tienes tomas de red en las habitaciones. Por el contrario, los APs empresariales PoE presuponen cableado Ethernet hasta cada punto de acceso (recibiendo datos y corriente por el mismo cable desde un switch PoE) y se gobiernan desde un controlador local o en la nube con estadísticas avanzadas, VLANs por SSID y control fino de potencia."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Un sistema WiFi Mesh conectado por cable Ethernet (Ethernet Backhaul) ofrece prácticamente la misma estabilidad y latencia de itinerancia que un despliegue de APs PoE con controlador, manteniendo una gestión mucho más sencilla para cualquier hogar."
+      }
+    },
+    {
+      "id": "protocolos-roaming-80211kvr",
+      "heading": "Los protocolos que hacen posible el roaming: 802.11k, 802.11v y 802.11r",
+      "level": 2,
+      "paragraphs": [
+        "El secreto de una transición imperceptible mientras caminas por el pasillo hablando por WhatsApp o Teams reside en tres extensiones del estándar WiFi que solo operan de forma coordinada dentro de un mismo ecosistema Mesh o controlador:"
+      ],
+      "bullets": [
+        "802.11k (Neighbor Report): el punto de acceso actual entrega al móvil una lista de los nodos vecinos y sus canales exactos para que no pierda tiempo escaneando toda la banda de 5 GHz.",
+        "802.11v (BSS Transition Management): cuando el sistema detecta que la señal empeora, envía una sugerencia educada al cliente indicándole qué nodo cercano tiene mejor cobertura y menor saturación.",
+        "802.11r (Fast BSS Transition): permite pre-autenticar las claves de seguridad WPA2/WPA3 entre nodos para que el cambio dure menos de 50 milisegundos sin cortar llamadas VoIP."
+      ]
+    },
+    {
+      "id": "comparativa-arquitecturas-wifi",
+      "heading": "Tabla comparativa: APs sueltos vs Mesh de consumo vs APs PoE con controlador",
+      "level": 2,
+      "paragraphs": [
+        "Si estás decidiendo cómo ampliar la cobertura de una vivienda de dos o tres plantas, esta comparativa resume el comportamiento real de cada enfoque."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas entre APs independientes, sistemas WiFi Mesh y puntos de acceso con controlador",
+        "headers": [
+          "Característica",
+          "APs sueltos mismo SSID",
+          "Sistema WiFi Mesh (ej. Deco X50)",
+          "APs PoE + Controlador (ej. UniFi U6 Pro)"
+        ],
+        "rows": [
+          [
+            "Soporte 802.11k/v/r coordinado",
+            "No (cada AP va por libre)",
+            "Sí (automático)",
+            "Sí (totalmente configurable)"
+          ],
+          [
+            "Enlace entre nodos sin cable",
+            "Solo con repetidores lentos",
+            "Sí (backhaul WiFi nativo)",
+            "Emergencia (pensado para cable PoE)"
+          ],
+          [
+            "Gestión de canales y potencia",
+            "Manual en cada interfaz",
+            "Automática desde app",
+            "Centralizada + mapas de calor + VLAN"
+          ],
+          [
+            "Ideal para",
+            "Presupuesto cero en zonas fijas",
+            "Pisos y chalets domésticos",
+            "Casas cableadas, domótica seria y oficinas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-elegir-cada-solucion",
+      "heading": "Cuándo elegir WiFi Mesh cableado, inalámbrico o puntos de acceso PoE",
+      "level": 2,
+      "paragraphs": [
+        "Si tu casa no tiene tomas Ethernet repartidas por las habitaciones ni tubos libres para pasar cable Cat6, un sistema WiFi Mesh como el TP-Link Deco X50 (o modelos tribanda si superas los 500 Mbps) es la única solución cómoda que coordina el salto entre plantas sin cablear.",
+        "Si ya tienes tomas RJ45 en la pared del salón, el despacho y la planta alta, tienes dos caminos ganadores: instalar un kit Mesh conectado por cable —la opción más limpia y libre de mantenimiento— o dar el salto a puntos de acceso PoE como los Ubiquiti UniFi U6 Pro si quieres montar redes VLAN separadas para invitados, cámaras IP y dispositivos IoT, o colocar los receptores discretamente en el techo sin ocupar enchufes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si pongo el mismo SSID en el router de mi operadora y un Mesh mejora algo?",
+      "answer": "No, al contrario: suele empeorar el roaming porque el router de la operadora no habla 802.11k/v/r con los nodos del sistema Mesh. Lo correcto al instalar un kit Mesh es desactivar por completo el WiFi del router del operador (o ponerlo en modo bridge) y dejar que solo el sistema Mesh gestione la red inalámbrica."
+    },
+    {
+      "question": "¿Se puede conectar un sistema WiFi Mesh por cable Ethernet?",
+      "answer": "Sí, casi todos los sistemas Mesh actuales como TP-Link Deco o Amazon eero permiten usar cable Ethernet entre nodos (conocido como Ethernet Backhaul). Al cablearlos eliminas la pérdida de velocidad entre plantas y conservas todas las ventajas del roaming coordinado y la aplicación única."
+    },
+    {
+      "question": "¿Necesito un controlador encendido 24/7 para usar puntos de acceso Ubiquiti UniFi?",
+      "answer": "Para la gestión básica y que el WiFi funcione una vez configurado no es obligatorio tenerlo encendido todo el tiempo, pero para que el portal de invitados, estadísticas continuas y ciertas funciones de optimización automática trabajen de forma permanente sí conviene usar una Cloud Gateway, Cloud Key o alojar la aplicación UniFi Network en un NAS o mini PC."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-wifi-mesh-casa-dos-tres-plantas",
+    "amazon-eero-6-plus-vs-tp-link-deco-x50",
+    "tp-link-deco-x50-analisis-opiniones",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

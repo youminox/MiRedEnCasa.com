@@ -1,0 +1,257 @@
+{
+  "id": 53,
+  "slug": "mejores-cables-ethernet-exterior-intemperie-uv",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "cables-herramientas-red",
+  "title": "Mejores cables Ethernet de exterior resistentes al sol UV y lluvia",
+  "metaDescription": "Cables con cubierta LLDPE anti-UV y aptos para fachadas, terrazas o enterramiento directo hacia puntos de acceso exteriores y cámaras PoE.",
+  "primaryKeyword": "mejores cables ethernet exterior intemperie",
+  "secondaryKeywords": [
+    "mejores cables ethernet exterior intemperie amazon",
+    "mejores cables ethernet exterior intemperie espana latinoamerica",
+    "dbillionda cat 8 exterior",
+    "cable matters cat 6a exterior"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) en español para mejores cables ethernet exterior intemperie con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "DbillionDa Cat 8 Exterior",
+    "Cable Matters Cat 6A Exterior",
+    "Mr. Tronic Cat 6 Exterior",
+    "UGREEN Exterior"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Cat 6 / Cat 6A / Cat 8 Exterior",
+    "coverageArea": "Fachadas, terrazas y jardín (10–100 m)",
+    "portsSpec": "Cubierta LLDPE / PE anti-UV + PoE",
+    "keyAlert": "Un cable de PVC interior se agrieta tras un verano al sol."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1499,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para fachadas al sol, terrazas o enterramiento directo en jardín hacia cámaras PoE y puntos de acceso exteriores, necesitas cubierta de polietileno LLDPE/PE anti-UV y cobre puro. El Cable Matters Cat 6A Exterior es el más sólido para enterramiento directo y 10 Gbps; el Mr. Tronic Cat 6 Exterior y el UGREEN Exterior destacan en calidad-precio para fachada y balcón, mientras que el DbillionDa Cat 8 Exterior llega ya terminado con blindaje grueso.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores cables Ethernet de exterior en Amazon",
+    "headers": [
+      "Modelo",
+      "Categoría",
+      "Cubierta exterior",
+      "Conductor",
+      "Formato",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Cable Matters Cat 6A Exterior",
+        "Cat 6A S/FTP o UTP",
+        "LLDPE anti-UV + enterramiento",
+        "23 AWG cobre sólido",
+        "Bobina / latiguillo",
+        "45–85 € / $40–$80"
+      ],
+      [
+        "Mr. Tronic Cat 6 Exterior",
+        "Cat 6 UTP / FTP",
+        "PE negro anti-UV impermeable",
+        "24 AWG cobre puro*",
+        "10 a 100 m montados",
+        "18–45 € / $18–$42"
+      ],
+      [
+        "DbillionDa Cat 8 Exterior",
+        "Cat 8 S/FTP",
+        "Cubierta gruesa UV + tierra",
+        "26 AWG cobre puro",
+        "Montado (5–45 m)",
+        "16–38 € / $15–$36"
+      ],
+      [
+        "UGREEN Exterior",
+        "Cat 6 / Cat 7 FTP",
+        "PE impermeable anti-UV",
+        "26 AWG cobre puro",
+        "Latiguillos 5–30 m",
+        "15–32 € / $15–$30"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cable Matters Cat 6A Exterior",
+      "badge": "🏆 Mejor Para Enterramiento y PoE",
+      "bestFor": "Instalaciones definitivas en fachada, jardín o zanja subterránea",
+      "wifiStandard": "Cat 6A (10 Gbps / PoE++)",
+      "coverageArea": "Bobinas de 30 m, 75 m y 150 m",
+      "portsSpec": "23 AWG cobre sólido + LLDPE CMX",
+      "priceRange": "45–85 € / $40–$80",
+      "keySpecs": [
+        "Cubierta LLDPE impermeable anti-UV CMX",
+        "Apto para enterramiento directo sin tubo",
+        "Cobre puro sólido 23 AWG de baja pérdida",
+        "Soporta PoE+ (30 W) y PoE++ (90 W)"
+      ],
+      "pros": [
+        "Resiste sol extremo, heladas y humedad durante años",
+        "Calibre 23 AWG ideal para cámaras PTZ y AP exteriores",
+        "Certificación real 10 Gbps hasta 100 m"
+      ],
+      "cons": [
+        "La bobina requiere crimpar RJ45 o rosetas aparte",
+        "Cable rígido en curvas cerradas"
+      ],
+      "analysis": "Para cruzar un jardín, bajar por una fachada soleada o conectar un garaje independiente, el Cable Matters Cat 6A Exterior ofrece una durabilidad muy superior a cualquier latiguillo estándar. Su camisa de polietileno lineal LLDPE soporta radiación solar intensa, heladas y contacto directo con tierra húmeda sin cuartearse ni filtrar agua por capilaridad. Además, sus conductores sólidos de cobre puro 23 AWG alimentan cámaras PoE o puntos de acceso WiFi exteriores a 50–70 metros sin caídas de voltaje. Su alta rigidez exige respetar radios de giro amplios y crimpar conectores o rosetas si compras la bobina a granel.",
+      "queryES": "Cable Matters cable ethernet exterior cat 6a",
+      "queryUS": "Cable Matters Cat 6A outdoor direct burial"
+    },
+    {
+      "name": "Mr. Tronic Cat 6 Exterior",
+      "badge": "🥇 Mejor Calidad-Precio en Europa",
+      "bestFor": "Fachadas y patios en tiradas largas de 15 a 50 metros",
+      "wifiStandard": "Cat 6 (1 Gbps / 10 Gbps cortos)",
+      "coverageArea": "Longitudes de 10 m a 100 m",
+      "portsSpec": "PE negro impermeable + cobre puro",
+      "priceRange": "18–45 € / $18–$42",
+      "keySpecs": [
+        "Doble camisa con polietileno (PE) anti-UV",
+        "Terminado con conectores RJ45 de fábrica",
+        "Variante 100 % cobre puro 24 AWG",
+        "Impermeable frente a lluvia directa"
+      ],
+      "pros": [
+        "Gran surtido de longitudes en Amazon España",
+        "Listo para enchufar sin herramientas",
+        "Muy buen precio por metro en tiradas medias"
+      ],
+      "cons": [
+        "Vende versiones CCA baratas junto a las de cobre puro",
+        "Los conectores RJ45 no llevan capuchón IP68 integrado"
+      ],
+      "analysis": "Mr. Tronic es una referencia habitual en Amazon España para llevar red por fachada sin tener que crimpar conectores. Su funda negra de polietileno (PE) resiste lluvia directa y radiación solar sin volverse quebradiza tras el primer verano al aire libre. Al hacer el pedido, asegúrate de marcar en el selector del producto la variante 'Cobre Puro' (24 AWG) evitando la versión económica CCA si el tramo supera 20 metros o transporta alimentación PoE. Combinado con pasamuros sellados y conectores resguardados resuelve casi cualquier tirada exterior doméstica.",
+      "queryES": "Mr. Tronic cable ethernet exterior cobre puro",
+      "queryUS": "Mr. Tronic outdoor ethernet cable Cat 6"
+    },
+    {
+      "name": "DbillionDa Cat 8 Exterior",
+      "badge": "🔌 Mejor Cable Montado y Blindado",
+      "bestFor": "Quienes buscan conectores blindados puestos y alta robustez",
+      "wifiStandard": "Cat 8 S/FTP (2000 MHz)",
+      "coverageArea": "Longitudes de 5 m a 45 m",
+      "portsSpec": "26 AWG cobre puro + RJ45 blindados",
+      "priceRange": "16–38 € / $15–$36",
+      "keySpecs": [
+        "Doble blindaje S/FTP en los cuatro pares",
+        "Cubierta gruesa UV apta para enterramiento",
+        "Cobre puro 26 AWG con conectores dorados",
+        "Incluye grapas de fijación en pared"
+      ],
+      "pros": [
+        "Llega terminado y verificado de fábrica",
+        "Muy resistente a roces sobre tejas y ladrillo",
+        "Incluye clips de sujeción"
+      ],
+      "cons": [
+        "La categoría 8 sobra para routers domésticos",
+        "Diámetro algo grueso para marcos existentes"
+      ],
+      "analysis": "Aunque ningún router o cámara doméstica aproveche los 40 Gbps teóricos del estándar Cat 8, el DbillionDa Cat 8 Exterior triunfa por su robustez física frente a la intemperie. Su doble blindaje S/FTP en cada par y su cubierta exterior gruesa resisten sol directo, lluvia, heladas y roces continuos contra muros de mortero o tejas. Al venir crimpado de fábrica con capuchones rígidos, conectores blindados y grapas de sujeción incluidas, resulta una solución muy cómoda para conectar un nodo Mesh exterior en el porche o subir por la fachada sin comprar herramientas.",
+      "queryES": "DbillionDa cable ethernet cat 8 exterior",
+      "queryUS": "DbillionDa Cat 8 outdoor ethernet cable"
+    },
+    {
+      "name": "UGREEN Exterior",
+      "badge": "🌧️ Mejor Para Terrazas y Balcones",
+      "bestFor": "Tramos cortos o medios (5–20 m) expuestos a lluvia y sol",
+      "wifiStandard": "Cat 6 / Cat 7 FTP Exterior",
+      "coverageArea": "Longitudes de 5 m a 30 m",
+      "portsSpec": "PE impermeable + cobre puro 26 AWG",
+      "priceRange": "15–32 € / $15–$30",
+      "keySpecs": [
+        "Chaqueta de polietileno resistente a rayos UV",
+        "Apantallamiento frente a interferencias",
+        "Conectores moldeados flexibles",
+        "Cobre puro trenzado manejable"
+      ],
+      "pros": [
+        "Más flexible en balcones que un cable rígido 23 AWG",
+        "Control de calidad consistente de UGREEN",
+        "Acabado discreto y compacto"
+      ],
+      "cons": [
+        "Stock irregular en medidas mayores de 20 m",
+        "Orientado a fachada o balcón, no zanjas profundas"
+      ],
+      "analysis": "Para llevar cable Ethernet desde el salón hasta una pérgola, balcón o cámara bajo el alero sin cavar zanjas, el UGREEN Exterior resulta especialmente cómodo de instalar. Sus conductores trenzados de cobre puro 26 AWG dentro de una cubierta impermeable PE giran mucho mejor junto a barandillas, esquinas y bajantes pluviales que los cables sólidos industriales de 23 AWG, manteniendo enlaces Gigabit y 2.5G estables bajo lluvia y sol directo.",
+      "queryES": "UGREEN cable ethernet exterior impermeable",
+      "queryUS": "UGREEN outdoor waterproof ethernet cable"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-cable-interior-fuera",
+      "heading": "Por qué un cable Ethernet gris normal se destruye en meses al aire libre",
+      "level": 2,
+      "paragraphs": [
+        "Los latiguillos convencionales de interior emplean cubiertas de PVC o LSZH pensadas para estancias cubiertas. Bajo radiación ultravioleta directa del sol, los plastificantes del PVC se evaporan en pocos meses y la funda se vuelve rígida y se agrieta dejando entrar agua de lluvia.",
+        "Una vez dentro de la funda, la humedad avanza por efecto capilar hasta sulfatar los puertos RJ45 del router y la cámara IP. Los cables exteriores auténticos sustituyen ese plástico por polietileno (LLDPE o PE) negro estabilizado frente a rayos UV."
+      ],
+      "callout": {
+        "label": "Bucle de goteo (drip loop)",
+        "text": "Antes de introducir el cable por un agujero hacia el interior, forma siempre una U colgando bajo el orificio para que el agua escurra al suelo y no entre en casa."
+      }
+    },
+    {
+      "id": "enterramiento-directo-vs-tubo-corrugado",
+      "heading": "Fachada vista, tubo corrugado o enterramiento directo",
+      "level": 2,
+      "paragraphs": [
+        "Para grapar un tramo a una fachada o bajo un alero basta un cable PE anti-UV, pero al cruzar un jardín exige especificación 'Direct Burial' con cubierta LLDPE gruesa o protección adicional dentro de tubo corrugado de exterior.",
+        "Nunca compartas tubo subterráneo con cables eléctricos de 230 V por interferencias y normativa de seguridad; si necesitas unir dos edificios independientes en una zona con tormentas frecuentes, valora fibra óptica preconectorizada."
+      ]
+    },
+    {
+      "id": "proteccion-conectores-y-sobretensiones",
+      "heading": "Cómo proteger conectores RJ45 y equipos PoE de lluvia y tormentas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la funda sea estanca, los extremos nunca deben quedar expuestos. Utiliza siempre el prensaestopas estanco IP66/IP67 incluido con tu cámara IP o punto de acceso exterior, o aloja cualquier empalme dentro de cajas estancas con juntas de goma.",
+        "En tiradas largas por tejados o mástiles altos, intercala un protector de sobretensiones Ethernet conectado a toma de tierra antes de entrar al switch interior para evitar que una descarga estática queme los puertos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu cable Ethernet de exterior",
+    "paragraphs": [
+      "Verifica siempre dos datos técnicos antes de comprar: cubierta PE o LLDPE anti-UV y conductores 100 % cobre puro (jamás aluminio CCA), algo indispensable si vas a alimentar cámaras de seguridad o antenas punto a punto mediante PoE.",
+      "Elige una bobina sólida 23 AWG como el Cable Matters Cat 6A Exterior si debes taladrar un muro estrecho y crimpar conectores después, o bien cables ya montados de fábrica como Mr. Tronic o DbillionDa para una instalación rápida por fachada.",
+      "Sella cualquier paso de muro exterior con masilla acrílica o silicona neutra tras formar el bucle de goteo inferior, y fija los tramos exteriores con bridas negras resistentes a rayos UV para que no se partan al sol."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo enterrar directamente un cable Ethernet de exterior sin tubo?",
+      "answer": "Solo si el fabricante indica explícitamente 'Direct Burial' y cubierta LLDPE gruesa, como el Cable Matters Cat 6A Exterior. Aun así, pasarlo por un tubo corrugado económico protege frente a golpes de pala, raíces o roedores y facilita sustituirlo en el futuro."
+    },
+    {
+      "question": "¿Los conectores RJ45 de un cable exterior son impermeables?",
+      "answer": "No. La funda negra es estanca frente a la lluvia, pero el conector RJ45 de las puntas es igual que uno normal y se oxida si se moja; debe quedar dentro de casa, en caja IP65 o sellado con el prensaestopas del equipo."
+    },
+    {
+      "question": "¿Sirve un cable Cat 6 de exterior para cámaras PoE?",
+      "answer": "Sí, siempre que utilice conductores de cobre puro (idealmente 23 o 24 AWG). Soporta sin problemas PoE 802.3af, PoE+ 802.3at e incluso PoE++ hasta los 100 metros máximos del estándar Ethernet."
+    }
+  ],
+  "relatedSlugs": [
+    "ugreen-cable-ethernet-cat-8-trenzado-analisis",
+    "tabla-cables-ethernet-cat5e-cat6-cat6a-cat7-cat8",
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

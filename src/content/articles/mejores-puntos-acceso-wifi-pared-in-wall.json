@@ -1,0 +1,257 @@
+{
+  "id": 34,
+  "slug": "mejores-puntos-acceso-wifi-pared-in-wall",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "puntos-acceso-poe",
+  "title": "Mejores puntos de acceso WiFi de pared (In-Wall) con RJ45",
+  "metaDescription": "Puntos de acceso murales discretos que sustituyen una roseta de pared, añaden 3–4 puertos Ethernet extra y emiten WiFi 6/7 en cada estancia.",
+  "primaryKeyword": "puntos de acceso wifi pared in wall",
+  "secondaryKeywords": [
+    "puntos de acceso wifi pared in wall amazon",
+    "puntos de acceso wifi pared in wall espana latinoamerica",
+    "tp-link omada eap615-wall",
+    "ubiquiti unifi u6 in-wall"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) en español para puntos de acceso wifi pared in wall con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link Omada EAP615-Wall",
+    "Ubiquiti UniFi U6 In-Wall",
+    "TP-Link Omada EAP655-Wall",
+    "Ubiquiti U7 Pro Wall"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 AX1800–AX3000 / WiFi 7",
+    "coverageArea": "1–2 estancias contiguas (30–60 m²)",
+    "portsSpec": "Uplink PoE + hasta 4× LAN RJ45",
+    "keyAlert": "Necesitan PoE+ (802.3at) si quieres usar su puerto PoE Out."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1623,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los puntos de acceso de pared (In-Wall) se atornillan sobre una caja de mecanismo de red existente, reciben electricidad y datos por un único cable PoE y convierten una roseta en un punto WiFi limpio junto a un mini switch de hasta cuatro puertos RJ45 inferiores. El TP-Link Omada EAP655-Wall ofrece el mejor equilibrio en WiFi 6 AX3000 y perfil delgado, mientras que el Ubiquiti UniFi U6 In-Wall destaca por sus cuatro salidas LAN integradas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de puntos de acceso WiFi de pared (In-Wall)",
+    "headers": [
+      "Modelo",
+      "Estándar WiFi",
+      "Puertos Ethernet",
+      "Alimentación PoE",
+      "PoE Out"
+    ],
+    "rows": [
+      [
+        "TP-Link Omada EAP615-Wall",
+        "WiFi 6 AX1800 (80 MHz)",
+        "1× GbE + 3× GbE abajo",
+        "802.3af / 802.3at",
+        "Sí (hasta 13 W)"
+      ],
+      [
+        "Ubiquiti UniFi U6 In-Wall",
+        "WiFi 6 AX3000 (4×4 en 5 GHz)",
+        "1× GbE + 4× GbE abajo",
+        "802.3af / 802.3at",
+        "Sí (hasta 15,4 W)"
+      ],
+      [
+        "TP-Link Omada EAP655-Wall",
+        "WiFi 6 AX3000 (160 MHz)",
+        "1× GbE + 3× GbE abajo",
+        "802.3af / 802.3at",
+        "Sí (hasta 13 W)"
+      ],
+      [
+        "Ubiquiti U7 Pro Wall",
+        "WiFi 7 BE9300 Tribanda",
+        "1× 2.5GbE (sin switch)",
+        "802.3at PoE+ (22 W)",
+        "No"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Omada EAP655-Wall",
+      "badge": "🏆 Mejor Calidad-Precio AX3000",
+      "bestFor": "Despachos y salones que buscan WiFi 6 rápido (160 MHz) y 3 puertos LAN",
+      "wifiStandard": "WiFi 6 AX3000 (canales 160 MHz)",
+      "coverageArea": "35 – 65 m²",
+      "portsSpec": "1× GbE PoE In + 3× GbE abajo",
+      "priceRange": "105–130 € / $110–$135",
+      "keySpecs": [
+        "AX3000 (574 + 2402 Mbps) con ancho de 160 MHz",
+        "Compatible con cajas europeas (86 mm) y americanas",
+        "3 puertos Gigabit inferiores con VLAN por boca",
+        "Gestión autónoma sin controlador o con Omada SDN"
+      ],
+      "pros": [
+        "Canales de 160 MHz que rozan 940 Mbps reales cerca del equipo",
+        "Perfil muy delgado (32 mm) ideal tras escritorios o televisores",
+        "Configuración directa por navegador sin hardware extra"
+      ],
+      "cons": [
+        "Uplink limitado a 1 Gbps",
+        "Se calienta de forma perceptible al usar PoE Passthrough"
+      ],
+      "analysis": "El TP-Link Omada EAP655-Wall resuelve la situación doméstica más habitual: tienes una toma RJ45 detrás del televisor o en el escritorio y necesitas cablear equipos mientras creas una celda WiFi rápida. Al soportar canales de 160 MHz en 5 GHz frente a los modelos AX1800, exprime al máximo su puerto Gigabit llegando a superar los 900 Mbps inalámbricos en portátiles modernos. Sus tres bocas inferiores admiten asignación independiente de VLAN para aislar un PC corporativo o una consola, y el primer puerto entrega PoE Out si alimentas el AP con un switch PoE+ 802.3at. Además, encaja limpio en cajas europeas estándar sin necesidad de controlador externo.",
+      "queryES": "TP-Link Omada EAP655-Wall",
+      "queryUS": "TP-Link EAP655-Wall"
+    },
+    {
+      "name": "Ubiquiti UniFi U6 In-Wall",
+      "badge": "🔌 Más Puertos (Switch 4× LAN)",
+      "bestFor": "Redes UniFi que necesitan 4 puertos Gigabit bajo el escritorio o TV",
+      "wifiStandard": "WiFi 6 AX3000 (4×4 en 5 GHz)",
+      "coverageArea": "40 – 70 m²",
+      "portsSpec": "1× GbE PoE In + 4× GbE abajo",
+      "priceRange": "185–215 € / $179–$199",
+      "keySpecs": [
+        "Switch gestionado integrado de 4 puertos Gigabit",
+        "Radio de 5 GHz 4×4 MU-MIMO hasta 2,4 Gbps",
+        "Salida PoE 802.3af (15,4 W) alimentado con PoE+",
+        "Itinerancia rápida 802.11r/k/v en UniFi Network"
+      ],
+      "pros": [
+        "Cuatro puertos Ethernet inferiores, evitando un switch adicional",
+        "Radio 4×4 muy sólida con múltiples dispositivos simultáneos",
+        "Acabado minimalista mate con LED desconectable"
+      ],
+      "cons": [
+        "Requiere controlador UniFi (Cloud Gateway o software)",
+        "Más profundo que los Omada tras muebles pegados"
+      ],
+      "analysis": "El Ubiquiti UniFi U6 In-Wall es la referencia en reformas con infraestructura UniFi. Su ventaja diferencial es integrar cuatro puertos Gigabit completos en la base —en lugar de tres—, suficientes para conectar ordenador, consola, monitor con dock e impresora sin switches externos. En radiofrecuencia apuesta por 4×4 MU-MIMO en 5 GHz (80 MHz) en vez de 160 MHz, priorizando estabilidad en entornos congestionados con vecinos y proyectando bien desde baja altura. Requiere controlador UniFi para gestión y roaming unificado, y necesita entrada PoE+ 802.3at para habilitar su salida PoE Out.",
+      "queryES": "Ubiquiti UniFi U6 In-Wall",
+      "queryUS": "Ubiquiti U6 In-Wall"
+    },
+    {
+      "name": "TP-Link Omada EAP615-Wall",
+      "badge": "💶 Mejor Opción Económica",
+      "bestFor": "Desplegar 3 o 4 unidades por habitaciones con presupuesto ajustado",
+      "wifiStandard": "WiFi 6 AX1800 (2×2)",
+      "coverageArea": "30 – 50 m²",
+      "portsSpec": "1× GbE PoE In + 3× GbE abajo",
+      "priceRange": "75–92 € / $79–$95",
+      "keySpecs": [
+        "AX1800 (574 + 1201 Mbps) en doble banda",
+        "Tres puertos Gigabit inferiores con soporte VLAN",
+        "Compatible con PoE 802.3af básico (sin PoE Out)",
+        "Placa trasera multiformato incluida en la caja"
+      ],
+      "pros": [
+        "Precio muy contenido para cubrir varias habitaciones",
+        "Bajo consumo (~10 W), funciona con switches 802.3af",
+        "Estabilidad contrastada en uso doméstico continuo"
+      ],
+      "cons": [
+        "Sin canales de 160 MHz (ronda 550–700 Mbps reales)",
+        "No incluye inyector PoE en la caja"
+      ],
+      "analysis": "Cuando necesitas cubrir varias estancias separadas por tabiques de ladrillo, colocar dos o tres TP-Link Omada EAP615-Wall rinde mucho mejor que un único punto de acceso caro intentando atravesar muros. Conserva el chasis delgado, los tres puertos Gigabit inferiores y el soporte VLAN de su hermano mayor, recortando únicamente el ancho de 160 MHz. Para móviles, streaming 4K y videollamadas con fibra de 300 a 600 Mbps, sus 600 Mbps reales junto al equipo resultan más que suficientes.",
+      "queryES": "TP-Link Omada EAP615-Wall",
+      "queryUS": "TP-Link EAP615-Wall"
+    },
+    {
+      "name": "Ubiquiti U7 Pro Wall",
+      "badge": "🚀 Máxima Velocidad WiFi 7 (2.5GbE)",
+      "bestFor": "Salones o estudios con fibra >1 Gbps sin necesidad de puertos LAN extra",
+      "wifiStandard": "WiFi 7 BE9300 Tribanda (6 GHz)",
+      "coverageArea": "45 – 85 m²",
+      "portsSpec": "1× 2.5GbE PoE+ trasero (sin switch)",
+      "priceRange": "205–235 € / $199–$229",
+      "keySpecs": [
+        "Tribanda WiFi 7 con 6 GHz (320 MHz) y MLO",
+        "Puerto uplink trasero de 2,5 Gbps",
+        "Admite montaje empotrado flush o peana de mesa",
+        "Exige PoE+ 802.3at obligatorio (hasta 22 W)"
+      ],
+      "pros": [
+        "Alcanza 1,6–2,1 Gbps reales por aire en clientes WiFi 6E/7",
+        "Sin cuello de botella Ethernet gracias al puerto 2.5GbE",
+        "Diseño limpio válido también sobre escritorio con accesorio"
+      ],
+      "cons": [
+        "Carece de puertos Ethernet inferiores (pierdes tomas LAN)",
+        "Requiere switch o inyector PoE+ 2.5GbE"
+      ],
+      "analysis": "El Ubiquiti U7 Pro Wall sacrifica el switch inferior de cuatro puertos para integrar tres radios WiFi 7 (2,4, 5 y 6 GHz a 320 MHz) junto a un puerto trasero de 2,5 Gbps. Es la opción indicada si tienes fibra multigigabit o un NAS 2.5GbE y buscas velocidades superiores al Gigabit en portátiles modernos sin taladrar el techo. Antes de elegirlo ten en cuenta esa renuncia clave: al ocupar la roseta de pared no dejará bocas RJ45 libres debajo para el televisor o la consola.",
+      "queryES": "Ubiquiti U7 Pro Wall",
+      "queryUS": "Ubiquiti U7 Pro Wall"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-elegir-in-wall-frente-techo",
+      "heading": "Cuándo conviene un punto de acceso de pared frente a uno de techo",
+      "level": 2,
+      "paragraphs": [
+        "Los puntos de acceso circulares de techo cubren mejor pasillos y plantas diáfanas, pero obligan a llevar cable por falso techo o canaletas. Los modelos In-Wall aprovechan las cajas RJ45 existentes junto al rodapié o escritorio y se instalan en diez minutos sin obras.",
+        "Su segundo valor diferencial es el mini switch integrado en la base, que multiplica por tres o cuatro las tomas cableadas justo detrás del televisor o la mesa de trabajo."
+      ],
+      "callout": {
+        "label": "Regla de ubicación",
+        "text": "Evita instalar un In-Wall tras un sofá metálico, radiador o cajonera maciza: taparás la emisión de 5 y 6 GHz antes de salir a la estancia."
+      }
+    },
+    {
+      "id": "cajas-empotradas-espana-latam-poe",
+      "heading": "Compatibilidad con cajas de empotrar y requisitos PoE",
+      "level": 2,
+      "paragraphs": [
+        "En España se usan cajas universales cuadradas/redondas (60–68 mm entre tornillos) y en Latinoamérica cajas rectangulares NEMA. Tanto Omada como UniFi incluyen placas adaptadoras, pero comprueba que la caja tenga al menos 40 mm de fondo para no forzar el conector RJ45 trasero.",
+        "Ningún modelo trae alimentador de pared ni inyector PoE en la caja: necesitarás un switch PoE o un inyector PoE+ 802.3at en el otro extremo del cable."
+      ],
+      "bullets": [
+        "Usa conector RJ45 corto o latiguillo flexible Cat 6 en cajas poco profundas.",
+        "Alimenta con PoE+ (802.3at) si vas a usar PoE Out o el U7 Pro Wall.",
+        "Asegúrate de tener cableado Cat 5e/6 de cobre puro (evita cable CCA)."
+      ]
+    },
+    {
+      "id": "roaming-y-gestion-varias-unidades",
+      "heading": "Itinerancia fluida (roaming) al instalar varios AP de pared",
+      "level": 2,
+      "paragraphs": [
+        "Como cada AP mural cubre una o dos habitaciones contiguas, suele instalarse más de una unidad por planta. Utiliza equipos de la misma familia (todos Omada o todos UniFi) bajo un mismo controlador para coordinar 802.11k/v.",
+        "Ajustar la potencia de 2,4 GHz a nivel medio o bajo evita que el móvil quede pegado al AP del salón cuando entras al dormitorio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar tu punto de acceso WiFi de pared",
+    "paragraphs": [
+      "Empieza contando cuántos puertos Ethernet necesitas en esa habitación. Si tras la tele o bajo el escritorio conectas ordenador, consola y televisor, descarta el U7 Pro Wall y elige el TP-Link EAP655-Wall (3 puertos) o el Ubiquiti U6 In-Wall (4 puertos). Si ya dispones de otra toma libre para tus cables y quieres exprimir fibra superior a 1 Gbps por aire, entonces sí compensa el puerto 2.5GbE del U7 Pro Wall.",
+      "Valora después el ecosistema. Con un router convencional o de operadora, TP-Link Omada resulta más directo porque tanto el EAP615-Wall como el EAP655-Wall se configuran en modo autónomo sin controlador. Si ya usas una UniFi Dream Machine o Cloud Gateway, el U6 In-Wall unifica roaming, VLAN y estadísticas.",
+      "Por último, comprueba tu switch PoE antes de comprar: aunque un EAP615-Wall funciona con 802.3af básico, en cuanto actives el puerto PoE Out en un EAP655-Wall o U6 In-Wall necesitarás alimentación PoE+ 802.3at (30 W por boca) para evitar reinicios bajo carga."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un punto de acceso In-Wall sin tener switch PoE en casa?",
+      "answer": "Sí. Intercala un inyector PoE+ activo (802.3at) junto al router: conectas el router al puerto LAN del inyector, lo enchufas a la corriente y llevas el puerto PoE del inyector hacia el cable empotrado que llega hasta la roseta donde montas el punto de acceso."
+    },
+    {
+      "question": "¿Funcionan los puertos Ethernet inferiores si alimento el AP con PoE 802.3af básico?",
+      "answer": "Los puertos de datos Ethernet funcionan normalmente a 1 Gbps bajo 802.3af para conectar PC, consola o Smart TV. Lo único que queda desactivado con 802.3af es la salida de corriente PoE Out (Passthrough) del puerto inferior, que exige entrada PoE+ 802.3at."
+    },
+    {
+      "question": "¿Atraviesa bien paredes de ladrillo un AP de pared instalado cerca del suelo?",
+      "answer": "Atraviesa un tabique de ladrillo hueco en 5 GHz para cubrir la habitación contigua, pero sufre más atenuación que un AP de techo porque suele quedar tapado por camas o mesas. Está pensado para cobertura excelente local, no para abarcar toda la casa con una unidad."
+    }
+  ],
+  "relatedSlugs": [
+    "que-es-poe-poe-plus-poe-pasivo-24v",
+    "calcular-poe-budget-switch-aps-camaras",
+    "mejores-puntos-acceso-wifi-poe-casa",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

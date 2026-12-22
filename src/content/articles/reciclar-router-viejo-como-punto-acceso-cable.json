@@ -1,0 +1,149 @@
+{
+  "id": 236,
+  "slug": "reciclar-router-viejo-como-punto-acceso-cable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Cómo reciclar un router viejo como Punto de Acceso por cable",
+  "metaDescription": "Tutorial exacto en 4 pasos (asignar IP fija fuera de rango, desactivar DHCP y conectar por puerto LAN-LAN) para reutilizar un router sobrante gratis.",
+  "primaryKeyword": "usar router viejo como punto de acceso",
+  "secondaryKeywords": [
+    "usar router viejo como punto de acceso amazon",
+    "usar router viejo como punto de acceso espana latinoamerica",
+    "tp-link archer ax55",
+    "cable matters cat 6a"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver usar router viejo como punto de acceso paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer AX55",
+    "Cable Matters Cat 6A"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Modo AP / Puente LAN-LAN",
+    "coverageArea": "Habitaciones alejadas o buhardillas",
+    "portsSpec": "Cable Ethernet en puerto LAN (no WAN)",
+    "keyAlert": "Desactiva siempre el servidor DHCP del router secundario para evitar conflictos de IP."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1173,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para reciclar un router viejo como Punto de Acceso (AP) por cable sin gastar dinero, entra en su panel de configuración, asígnale una dirección IP fija dentro de la subred de tu router principal pero fuera de su rango DHCP, desactiva su servidor DHCP y únelos mediante un cable Ethernet conectado de puerto LAN a puerto LAN (dejando libre el puerto WAN). Si el router antiguo es moderno como el TP-Link Archer AX55, basta activar su modo AP integrado.",
+  "sections": [
+    {
+      "id": "por-que-elegir-cable-en-lugar-de-modo-repetidor",
+      "heading": "Por qué reutilizar un router por cable supera a cualquier repetidor barato",
+      "level": 2,
+      "paragraphs": [
+        "Cuando cambias de operadora o actualizas tu red a WiFi 6, el router antiguo suele acabar olvidado en un cajón. Sin embargo, si conserva puertos Gigabit y banda de 5 GHz (WiFi 5 AC1200 o superior), sigue siendo mucho más capaz que un repetidor de enchufe económico.",
+        "Al conectarlo mediante un cable de red —por ejemplo un latiguillo Cable Matters Cat 6A por rodapié o por las tomas de pared de casa— el router reciclado recibe el 100 % del ancho de banda sin retardo ni caídas de enlace. Además, sus puertos LAN sobrantes funcionan simultáneamente como un switch Ethernet para conectar un televisor, consola u ordenador de sobremesa."
+      ],
+      "callout": {
+        "label": "Comprueba primero si tiene modo AP automático",
+        "text": "Antes de configurar IPs manualmente, entra al menú del router secundario. Modelos recientes como el TP-Link Archer AX55 incluyen una pestaña «Modo de operación > Punto de acceso» que desactiva el DHCP, reasigna puertos y adapta todo el sistema con un solo clic."
+      }
+    },
+    {
+      "id": "preparacion-y-parametros-de-red-necesarios",
+      "heading": "Qué datos necesitas de tu router principal antes de empezar",
+      "level": 2,
+      "paragraphs": [
+        "Para que el router viejo se integre de forma transparente en tu red doméstica sin crear una «doble NAT» que bloquee partidas online o impresoras en red, ambos equipos deben hablar en la misma subred IP.",
+        "En la tabla siguiente resumimos los valores típicos de los routers de operadoras en España y Latinoamérica y qué IP fija conviene elegir para el router secundario."
+      ],
+      "table": {
+        "caption": "Ejemplos de direccionamiento IP para integrar un router secundario en modo AP",
+        "headers": [
+          "IP del router principal",
+          "Rango DHCP habitual",
+          "IP fija sugerida para el router AP",
+          "Máscara de subred"
+        ],
+        "rows": [
+          [
+            "192.168.1.1 (Movistar, Orange, O2, Telmex)",
+            "192.168.1.33 a 192.168.1.200",
+            "192.168.1.2 (o 192.168.1.250)",
+            "255.255.255.0"
+          ],
+          [
+            "192.168.0.1 (Digi, Claro, TP-Link por defecto)",
+            "192.168.0.100 a 192.168.0.199",
+            "192.168.0.2 (o 192.168.0.250)",
+            "255.255.255.0"
+          ],
+          [
+            "192.168.18.1 (ONT Huawei frecuentes en fibra)",
+            "192.168.18.2 a 192.168.18.254 (acotar)",
+            "192.168.18.250 (tras bajar fin DHCP a .200)",
+            "255.255.255.0"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tutorial-en-4-pasos-configurar-punto-acceso",
+      "heading": "Tutorial en 4 pasos exactos para configurarlo sin cortes",
+      "level": 2,
+      "paragraphs": [
+        "Realiza estos pasos conectando un portátil directamente al router viejo (por cable o por su WiFi de fábrica) antes de enchufarlo al router principal de tu casa. De este modo evitarás que dos servidores DHCP choquen en la red.",
+        "Si el router viejo pertenecía a otra compañía y no recuerdas la contraseña de administrador, mantén pulsado el botón físico Reset durante 10 segundos con un clip hasta que parpadeen las luces."
+      ],
+      "bullets": [
+        "Paso 1 (Configurar WiFi): Entra en la web del router viejo, ve a Red Inalámbrica y ponle exactamente el mismo nombre de red (SSID), contraseña y cifrado WPA2/WPA3 que tu router principal, pero en un canal fijo distinto (por ejemplo, canal 36 en el principal y canal 44 o 100 en el secundario en 5 GHz).",
+        "Paso 2 (Asignar IP fija): En el apartado LAN / Red Local, cambia su IP a una dirección libre de la misma familia que tu router principal, como 192.168.1.2. Guarda y vuelve a entrar usando esa nueva IP si se reinicia.",
+        "Paso 3 (Apagar servidor DHCP): Busca la opción «Servidor DHCP» dentro de LAN y desactívala por completo («Deshabilitado» o «Disable»). Así el router principal seguirá siendo el único que reparte direcciones IP en toda la vivienda.",
+        "Paso 4 (Conexión física LAN-LAN): Lleva el router viejo a la habitación destino y conecta el cable Ethernet (como un Cable Matters Cat 6A) desde cualquier puerto LAN del router principal hasta cualquier puerto LAN (normalmente amarillos) del router viejo. Nunca uses el puerto azul WAN/Internet."
+      ]
+    },
+    {
+      "id": "configurar-roaming-y-evitar-que-el-movil-se-quede-pegado",
+      "heading": "Cómo evitar que el móvil se quede pegado al router lejano",
+      "level": 2,
+      "paragraphs": [
+        "Al usar el mismo nombre de red y contraseña en ambos equipos, tus teléfonos y portátiles cambiarán de un punto de acceso a otro automáticamente. Sin embargo, los routers antiguos carecen de asistentes de itinerancia 802.11k/v, por lo que a veces un smartphone tarda en soltar la señal débil del salón.",
+        "Para suavizar este salto, reduce ligeramente la potencia de transmisión (Tx Power) al 50 % o 75 % si tu firmware lo permite, evitando que las dos áreas de cobertura se solapen en exceso. Si buscas una transición instantánea sin soltar llamadas de WhatsApp o Teams en videollamada, conviene dar el salto a un punto de acceso dedicado o a un router moderno con modo AP y soporte Mesh."
+      ]
+    },
+    {
+      "id": "cuando-no-conviene-reciclar-un-router-antiguo",
+      "heading": "Cuándo jubilar el router viejo por seguridad y velocidad",
+      "level": 2,
+      "paragraphs": [
+        "No todo equipo rescatado merece seguir encendido 24 horas al día. Si el router tiene más de diez años, solo emite en 2,4 GHz (WiFi 4) o sus puertos Ethernet son Fast Ethernet de 100 Mbps, actuará como un cuello de botella grave frente a conexiones de fibra actuales.",
+        "Otro factor crítico es el soporte de seguridad: routers sin actualizaciones de firmware desde hace años o limitados a cifrado WEP/WPA antiguo pueden exponer la red doméstica si presentan vulnerabilidades conocidas. En esos casos, invertir en un punto de acceso económico o en un router actual como el TP-Link Archer AX55 configurado en modo AP ofrece triple velocidad, cifrado WPA3 y menor consumo eléctrico."
+      ],
+      "callout": {
+        "label": "Ahorro eléctrico y estabilidad",
+        "text": "Un router antiguo de operadora con fuentes de alimentación viejas consume entre 10 y 15 W continuos y suele reiniciarse bajo carga intensa. Si tras reciclarlo notas microcortes o enlaces negociados a 100 Mbps, revisa primero el cable Ethernet y valora renovar el hardware."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué hay que conectar el cable de puerto LAN a puerto LAN y no al puerto WAN?",
+      "answer": "El puerto WAN espera recibir una conexión de internet externa y activa el enrutamiento y el cortafuegos del router viejo, creando una red separada (doble NAT). Al conectar de LAN a LAN, el cable entra directamente al switch interno y a las antenas WiFi, convirtiendo el equipo en un puente transparente dentro de la misma red."
+    },
+    {
+      "question": "¿Debo poner el mismo nombre de WiFi o uno diferente en el router reciclado?",
+      "answer": "Poner el mismo nombre (SSID) y contraseña permite que tus dispositivos salten de un router a otro sin que tengas que cambiar de red manualmente. Solo conviene usar un nombre distinto (por ejemplo «Casa_Despacho») si notas que tu móvil se queda enganchado al router lejano y prefieres forzar la conexión."
+    },
+    {
+      "question": "¿Qué pasa si olvido desactivar el DHCP en el router viejo?",
+      "answer": "Tendrás dos dispositivos intentando repartir direcciones IP a la vez en la misma red. Los móviles y ordenadores que reciban una IP del router viejo intentarán salir a internet a través de él y se quedarán sin conexión aunque aparezcan conectados al WiFi con buena señal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

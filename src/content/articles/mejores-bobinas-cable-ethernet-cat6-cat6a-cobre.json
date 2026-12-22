@@ -1,0 +1,253 @@
+{
+  "id": 71,
+  "slug": "mejores-bobinas-cable-ethernet-cat6-cat6a-cobre",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "cables-herramientas-red",
+  "title": "Mejores bobinas de cable Cat 6 y Cat 6A 100% cobre para pared",
+  "metaDescription": "Comparativa de bobinas de cable rígido sólido (23 AWG) 100% cobre puro en Amazon de 50m y 100m para entubar viviendas con certificación 10 Gbps.",
+  "primaryKeyword": "bobina cable ethernet cat 6a cobre puro",
+  "secondaryKeywords": [
+    "bobina cable ethernet cat 6a cobre puro amazon",
+    "bobina cable ethernet cat 6a cobre puro espana latinoamerica",
+    "cable matters bobina cat 6a",
+    "mr. tronic bobina cat 6 cobre"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) en español para bobina cable ethernet cat 6a cobre puro con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Cable Matters Bobina Cat 6A",
+    "Mr. Tronic Bobina Cat 6 Cobre",
+    "KabelDirekt Bobina Cat 7",
+    "Equip Bobina Cat 6A"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Cat 6 (250 MHz) / Cat 6A (500 MHz)",
+    "coverageArea": "Canalizaciones empotradas y keystones",
+    "portsSpec": "Conductor rígido sólido 23 AWG 100% cobre",
+    "keyAlert": "Rechaza cualquier bobina CCA (aluminio bañado en cobre): falla con PoE y se parte al entubar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1402,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cablear una casa por tubo corrugado hacia tomas de pared keystone necesitas cable rígido sólido 23 AWG 100% cobre puro. Para certificación 10 Gbps en reformas amplias, Cable Matters Cat 6A o Equip Cat 6A LSZH son apuestas seguras. Si tus tubos son estrechos (16 mm) y las tiradas no pasan de 40 metros, la variante 100% cobre de Mr. Tronic Cat 6 pasa con mucha mayor facilidad.",
+  "comparisonTable": {
+    "caption": "Comparativa de bobinas Ethernet 100% cobre sólido en Amazon",
+    "headers": [
+      "Bobina",
+      "Categoría",
+      "Conductor",
+      "Apantallamiento",
+      "Metrajes",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Cable Matters Bobina Cat 6A",
+        "Cat 6A (500 MHz)",
+        "100% Cobre sólido 23 AWG",
+        "UTP o F/UTP",
+        "150 m / 305 m",
+        "95–190 € / $99–$199"
+      ],
+      [
+        "Mr. Tronic Bobina Cat 6 Cobre",
+        "Cat 6 (250 MHz)",
+        "100% Cobre sólido 23 AWG*",
+        "UTP",
+        "50 m / 100 m",
+        "35–65 € / $40–$75"
+      ],
+      [
+        "KabelDirekt Bobina Cat 7",
+        "Cat 7 (600 MHz)",
+        "100% Cobre sólido 23 AWG",
+        "S/FTP doble",
+        "50 m / 100 m",
+        "55–95 € / $60–$105"
+      ],
+      [
+        "Equip Bobina Cat 6A",
+        "Cat 6A (500 MHz)",
+        "100% Cobre sólido 23 AWG",
+        "U/UTP o S/FTP LSZH",
+        "100 m / 305 m",
+        "65–160 € / $70–$170"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cable Matters Bobina Cat 6A",
+      "badge": "🏆 Referencia Certificada 10G",
+      "bestFor": "Reformas con tubos de 20 mm que exigen 10 Gbps a 100 m",
+      "wifiStandard": "Cat 6A hasta 500 MHz",
+      "coverageArea": "Viviendas medianas y grandes",
+      "portsSpec": "Cobre sólido 23 AWG con cruceta",
+      "priceRange": "95–190 € / $99–$199",
+      "keySpecs": [
+        "Conductores 100% cobre sólido 23 AWG",
+        "Verificado a 500 MHz para 10G y PoE++",
+        "Caja dispensadora antienredos con metraje"
+      ],
+      "pros": [
+        "Cobre uniforme ideal para punzonar keystones",
+        "Caja pull-box muy cómoda para tirar solo",
+        "Mínima caída de voltaje en PoE+"
+      ],
+      "cons": [
+        "Diámetro grueso y menos flexible en codos",
+        "Pocos formatos cortos de 50 m en Europa"
+      ],
+      "analysis": "La bobina Cat 6A de Cable Matters ofrece estándares de instalación profesional sin sorpresas. Emplea conductores sólidos de cobre puro 23 AWG separados por cruceta interna para cumplir holgadamente la norma ANSI/TIA a 500 MHz. Esa sección garantiza tanto enlaces de 10 Gbps hasta 100 metros como alimentación PoE+ y PoE++ sin pérdidas. Su caja dispensadora evita nudos al tirar con la guía pasacables. Al ser un Cat 6A auténtico, resulta más grueso y rígido que un Cat 6: tenlo en cuenta si planeas meter dos cables por un tubo estrecho de 16 mm.",
+      "queryES": "Cable Matters bobina cable ethernet Cat 6A cobre",
+      "queryUS": "Cable Matters Cat 6A Bulk Ethernet Cable solid copper"
+    },
+    {
+      "name": "Mr. Tronic Bobina Cat 6 Cobre",
+      "badge": "📏 Mejor Metraje 50/100m para Piso",
+      "bestFor": "Pisos construidos con tubo corrugado estrecho (<=40 m)",
+      "wifiStandard": "Cat 6 hasta 250 MHz (10G <=55 m)",
+      "coverageArea": "Pisos y casas de 1 a 3 plantas",
+      "portsSpec": "Cobre puro sólido 23 AWG UTP*",
+      "priceRange": "35–65 € / $40–$75",
+      "keySpecs": [
+        "Rollos prácticos de 50 m y 100 m",
+        "Perfil UTP delgado fácil de entubar",
+        "Apto para 2.5G/5G y 10G en tramos cortos"
+      ],
+      "pros": [
+        "Pasa mucho mejor por tubos estrechos",
+        "Metrajes de 50 m y 100 m sin sobrantes",
+        "Gran relación calidad-precio en variante cobre"
+      ],
+      "cons": [
+        "La marca vende CCA más barato en el mismo listado",
+        "Sin apantallamiento frente a cables eléctricos"
+      ],
+      "analysis": "En la mayoría de pisos el límite real es el diámetro del tubo corrugado, no la frecuencia del cable. La bobina Mr. Tronic Cat 6 en su variante 100% cobre sólido (Pure Copper) destaca en 50 y 100 metros por su perfil UTP más fino y manejable en cajas de registro apretadas. En distancias domésticas de 10 a 35 metros negocia 2.5G, 5G y 10 Gbps sin dificultad. Advertencia clave: revisa siempre en Amazon que seleccionas explícitamente la opción '100% Cobre / Pure Copper' y no la versión CCA económica.",
+      "queryES": "Mr. Tronic bobina Cat 6 100% cobre puro",
+      "queryUS": "Mr. Tronic Cat 6 Ethernet Cable 100% Pure Copper"
+    },
+    {
+      "name": "KabelDirekt Bobina Cat 7",
+      "badge": "🛡️ Mejor Blindaje S/FTP",
+      "bestFor": "Tramos cercanos a líneas eléctricas con interferencias",
+      "wifiStandard": "Cat 7 hasta 600 MHz (S/FTP)",
+      "coverageArea": "Canalizaciones mixtas o tiradas largas",
+      "portsSpec": "Cobre sólido 23 AWG + doble blindaje LSZH",
+      "priceRange": "55–95 € / $60–$105",
+      "keySpecs": [
+        "Doble blindaje S/FTP por par y malla general",
+        "100% cobre sin oxígeno 23 AWG",
+        "Cubierta libre de halógenos LSZH"
+      ],
+      "pros": [
+        "Gran inmunidad frente a ruido eléctrico 230V",
+        "Cubierta LSZH segura en interior",
+        "Buen precio para un rollo S/FTP de cobre"
+      ],
+      "cons": [
+        "Rígido y grueso en tubos de 16 mm",
+        "Exige keystones apantallados para aterrizar malla"
+      ],
+      "analysis": "Aunque Cat 7 no forma parte del estándar TIA sobre RJ45, en Europa se utiliza como cable blindado de instalación gracias a su relación blindaje-precio. KabelDirekt ofrece cobre puro sólido 23 AWG con apantallamiento S/FTP (lámina por par más malla trenzada) y cubierta LSZH libre de halógenos. Conviene cuando pasas datos cerca de cuadros eléctricos donde un UTP sufriría ruido. No lo compres sin necesidad real: su grosor dificulta entubarlo y requiere keystones metálicos para aprovechar el blindaje.",
+      "queryES": "KabelDirekt bobina cable red Cat 7 S/FTP cobre",
+      "queryUS": "KabelDirekt Cat 7 bulk Ethernet cable pure copper"
+    },
+    {
+      "name": "Equip Bobina Cat 6A",
+      "badge": "🏗️ Mejor Certificación Europea LSZH",
+      "bestFor": "Instalaciones empotradas que exigen normativa CPR / LSZH",
+      "wifiStandard": "Cat 6A hasta 500 MHz",
+      "coverageArea": "Reformas y oficinas domésticas",
+      "portsSpec": "Cobre sólido 23 AWG U/UTP o S/FTP LSZH",
+      "priceRange": "65–160 € / $70–$170",
+      "keySpecs": [
+        "Normativa CPR europea (Eca/Dca) LSZH",
+        "Cobre macizo 23 AWG para rosetas y patch panel",
+        "Opciones U/UTP fina o S/FTP blindada"
+      ],
+      "pros": [
+        "Cumple normativa europea frente al fuego",
+        "Versión U/UTP más manejable que Cat 7",
+        "Crimpado firme en tomas hembra keystone"
+      ],
+      "cons": [
+        "Desenrollado manual algo más lento en 100 m",
+        "Menor disponibilidad en Amazon EE. UU."
+      ],
+      "analysis": "Equip es una firma clásica de cableado estructurado en Europa cuyos rollos Cat 6A destacan por ofrecer cubiertas LSZH (cero halógenos) y clasificación CPR para instalaciones empotradas en tabiques o falsos techos. Su ventaja práctica es permitir elegir entre U/UTP sin pantalla (más fino para pasar por tubos estrechos) o S/FTP blindado, manteniendo siempre conductores sólidos de cobre puro 23 AWG a 500 MHz. Al punzonar en tomas keystone, el aislamiento mantiene su grosor sin aflojarse, asegurando 10 Gbps y PoE+ estables.",
+      "queryES": "Equip bobina Cat 6A cobre LSZH 100m",
+      "queryUS": "Equip Cat 6A bulk Ethernet cable LSZH"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cobre-puro-vs-cca-cable-solido",
+      "heading": "Por qué exigir 100% cobre sólido (23 AWG) y rechazar CCA",
+      "level": 2,
+      "paragraphs": [
+        "Las bobinas baratas CCA (aluminio bañado en cobre) tienen un 55% más de resistencia eléctrica, se rompen al tirar con la guía pasacables y se sobrecalientan al alimentar cámaras o puntos de acceso PoE.",
+        "Exige además cable rígido sólido (Solid Core) de calibre 23 AWG y no cable multifilar (Stranded). El hilo sólido encaja firme en las cuchillas de tomas keystone de pared y paneles de parcheo."
+      ],
+      "callout": {
+        "label": "Regla de Oro en Pared",
+        "text": "Remata siempre el cable rígido de pared en tomas hembra keystone (o patch panel) y usa latiguillos cortos comerciales para llegar al router o al PC."
+      }
+    },
+    {
+      "id": "cat6-utp-vs-cat6a-tubo-corrugado",
+      "heading": "Cat 6 UTP vs Cat 6A y Cat 7: el límite real del tubo corrugado",
+      "level": 2,
+      "paragraphs": [
+        "Un Cat 6 UTP mide unos 5,9 mm y es manejable en tubos de 16 mm con curvas cerradas. Un Cat 6A blindado o Cat 7 supera los 7,5 mm y puede atascarse a mitad de recorrido.",
+        "En tramos domésticos por debajo de 40 metros, el Cat 6 UTP de cobre puro ya negocia 2.5G, 5G y 10 Gbps; reserva Cat 6A para tubos de 20 mm o reformas."
+      ]
+    },
+    {
+      "id": "calcular-metros-cubierta-lszh",
+      "heading": "Cómo calcular el metraje y elegir cubierta LSZH",
+      "level": 2,
+      "paragraphs": [
+        "Mide el recorrido real siguiendo esquinas de paredes y techos —nunca en línea recta— y añade un 20% extra para bajadas a mecanismos y cocas de reserva.",
+        "En canalizaciones interiores empotradas prioriza cubiertas LSZH (baja emisión de humos y cero halógenos) sobre PVC básico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para comprar tu bobina Ethernet sin errores",
+    "paragraphs": [
+      "Verifica en el título y descripción que indique '100% Cobre' o 'Pure Bare Copper' y calibre '23 AWG'. Desconfía de rollos de 100 metros por debajo de 25 euros: a coste actual de materia prima son CCA.",
+      "Elige la categoría según tus conductos: para pisos ya construidos con tubo de 16 mm, la bobina Mr. Tronic Cat 6 100% cobre evita atascos; para obra nueva o tubos anchos, opta por Cable Matters Cat 6A o Equip Cat 6A LSZH.",
+      "Completa el pedido con guía pasacables de nailon, módulos keystone Cat 6/6A y un comprobador sencillo de continuidad RJ45 de ocho LEDs para verificar los cuatro pares antes de cerrar las cajas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo pasar cable Ethernet por el mismo tubo que los cables de luz?",
+      "answer": "La normativa eléctrica lo desaconseja por seguridad e interferencias. Si resulta inevitable en un tramo corto, emplea cable apantallado (F/UTP o S/FTP) con cubierta LSZH de alto aislamiento y toma de tierra en el blindaje."
+    },
+    {
+      "question": "¿Qué diferencia hay entre cable rígido (solid) y flexible (stranded)?",
+      "answer": "El rígido lleva un hilo macizo de cobre por conductor para tiradas largas empotradas en keystones. El flexible usa múltiples filamentos para soportar dobleces en latiguillos cortos entre roseta y dispositivo."
+    },
+    {
+      "question": "¿Compensa comprar bobina Cat 8 para cablear una vivienda?",
+      "answer": "No. Cat 8 es extremadamente grueso y rígido para entubar en casa y está pensado para centros de datos de 40G a corta distancia. Cat 6A cobre puro cubre 10 Gbps a 100 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

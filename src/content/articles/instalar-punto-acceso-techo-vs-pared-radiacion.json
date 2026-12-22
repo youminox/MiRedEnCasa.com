@@ -1,0 +1,152 @@
+{
+  "id": 76,
+  "slug": "instalar-punto-acceso-techo-vs-pared-radiacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Punto de acceso en techo vs pared: patrón de radiación real",
+  "metaDescription": "Cómo irradian las antenas tipo plato (donut) en techo frente a montaje vertical en pared y por qué la orientación determina si llega señal al piso inferior.",
+  "primaryKeyword": "instalar punto acceso techo vs pared",
+  "secondaryKeywords": [
+    "instalar punto acceso techo vs pared amazon",
+    "instalar punto acceso techo vs pared espana latinoamerica",
+    "ubiquiti unifi u6 pro",
+    "tp-link omada eap615-wall"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver instalar punto acceso techo vs pared paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Ubiquiti UniFi U6 Pro",
+    "TP-Link Omada EAP615-Wall"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 / PoE 802.3af/at",
+    "coverageArea": "Cobertura 360° en techo vs frontal en pared",
+    "portsSpec": "Antenas direccionales / omnidireccionales",
+    "keyAlert": "La placa trasera de un AP de techo bloquea gran parte de la señal hacia atrás."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1276,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los puntos de acceso con forma de plato, como el Ubiquiti UniFi U6 Pro, están diseñados para instalarse horizontalmente en el techo: proyectan un lóbulo ancho tipo paraguas o donut hacia abajo y en 360° alrededor, mientras su base metálica trasera atenúa la señal hacia arriba. Si montas un plato en vertical sobre una pared, desperdicias la mitad de la radiación hacia el techo y el suelo, y dejas las habitaciones tras el tabique en zona ciega. Para montaje en pared elige modelos específicos in-wall como el TP-Link Omada EAP615-Wall.",
+  "sections": [
+    {
+      "id": "patron-de-radiacion-donut-techo",
+      "heading": "Cómo irradia realmente un punto de acceso tipo plato en el techo",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito extendido de que un punto de acceso WiFi emite una esfera perfecta en todas direcciones como una bombilla. En realidad, los puntos de acceso empresariales y domésticos avanzados con chasis circular (los clásicos platos blancos de techo como el Ubiquiti UniFi U6 Pro) integran arreglos de antenas internas impresas en PCB y un plano de tierra metálico en su parte posterior.",
+        "Cuando fijas uno de estos dispositivos en horizontal en el techo de un pasillo o salón, su patrón de radiación en las bandas de 2,4 GHz y 5 GHz adopta una forma semiesférica achatada —similar a un paraguas abierto o a un donut— que se extiende lateralmente en 360 grados y desciende hacia las habitaciones situadas debajo.",
+        "En sentido contrario, hacia la espalda del aparato (el forjado del techo), la placa de montaje metálica, la electrónica interna y el blindaje de la PCB introducen entre 8 y 15 dB de atenuación intencionada. Los ingenieros buscan precisamente aislar el techo para reducir interferencias en edificios de varias plantas y concentrar la ganancia hacia los clientes de la misma planta."
+      ],
+      "callout": {
+        "label": "Regla de cobertura en techo",
+        "text": "Para exprimir un AP de techo colócalo en posición centrada respecto a las estancias clave y sin vigas de hormigón o lámparas metálicas grandes justo al lado del chasis."
+      }
+    },
+    {
+      "id": "que-pasa-al-montarlo-en-pared",
+      "heading": "Qué ocurre cuando cuelgas un AP de techo en vertical sobre la pared",
+      "level": 2,
+      "paragraphs": [
+        "En muchas reformas domésticas resulta complicado pasar un cable Ethernet Cat 6 por el falso techo y el usuario decide atornillar un punto de acceso de techo en vertical sobre una pared o colocarlo apoyado de canto encima de una estantería. Técnicamente funcionará, pero estarás girando 90 grados su diagrama de radiación.",
+        "Al ponerlo en vertical, el anillo principal de emisión pasa a apuntar hacia el techo, hacia el suelo y hacia el frente de la sala, mientras que la zona situada detrás de la pared donde lo atornillaste recibe mucha menos energía útil debido al plano de tierra trasero. Si esa pared da al exterior de la fachada, perfecto: aprovecharás el rebote hacia el interior de la vivienda. Pero si es un tabique central del pasillo, las habitaciones situadas a espaldas del AP sufrirán cortes frecuentes en 5 GHz.",
+        "Además, cambia la polarización de las antenas respecto a portátiles y teléfonos, lo que en enlaces marginales puede restar entre 3 y 6 dB de relación señal-ruido en comparación con la orientación horizontal prevista por el fabricante."
+      ]
+    },
+    {
+      "id": "comparativa-orientacion-y-tipo-ap",
+      "heading": "Comparativa de cobertura: techo vs pared vs formato in-wall",
+      "level": 2,
+      "paragraphs": [
+        "Elegir la ubicación y el factor de forma adecuados ahorra tener que comprar un segundo equipo por falta de cobertura en una esquina o en la planta inferior. Esta tabla compara las tres configuraciones reales más frecuentes en viviendas de ladrillo y hormigón."
+      ],
+      "table": {
+        "caption": "Diferencias reales de radiación y alcance según montaje y formato de AP",
+        "headers": [
+          "Configuración",
+          "Distribución de señal",
+          "Cobertura planta inferior",
+          "Cobertura tras la pared",
+          "Uso ideal en casa"
+        ],
+        "rows": [
+          [
+            "AP plato en techo (UniFi U6 Pro)",
+            "360° horizontal + cúpula abajo",
+            "Buena si el forjado es fino",
+            "Uniforme en toda la planta",
+            "Pasillos centrales, salones amplios"
+          ],
+          [
+            "AP plato montado vertical en pared exterior",
+            "Semiesfera hacia el interior",
+            "Media (solo lateral)",
+            "Nula / irrelevante (fachada)",
+            "Cubrir salón y terraza sin falso techo"
+          ],
+          [
+            "AP plato montado en pared interior",
+            "Desigual; apunta a techo/suelo",
+            "Alta justo debajo, pobre lejos",
+            "Débil por blindaje trasero",
+            "Solo emergencias si no hay alternativa"
+          ],
+          [
+            "AP In-Wall empotrado (Omada EAP615-Wall)",
+            "Lóbulo frontal limpio (120°–160°)",
+            "Muy baja",
+            "Muy baja",
+            "Despachos, dormitorios, puntos con toma RJ45"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cobertura-piso-inferior-y-superior",
+      "heading": "Por qué la orientación define si llega WiFi al piso inferior o superior",
+      "level": 2,
+      "paragraphs": [
+        "Si tu objetivo es dar servicio a dos plantas con un solo punto de acceso PoE potente, la física del forjado manda más que la potencia de transmisión. Un forjado español o latinoamericano típico de viguetas y bovedillas de hormigón con mallazo de acero atenúa entre 18 y 28 dB en la banda de 5 GHz, casi el equivalente a atravesar tres tabiques de ladrillo hueco.",
+        "Al instalar el AP en el techo de la planta superior, la señal atraviesa el suelo con dificultad hacia la planta baja porque el propio AP ya irradia hacia abajo, pero tiene que vencer ese forjado denso; en cambio, si lo instalas en el techo de la planta baja esperando que suba a los dormitorios de arriba, la placa trasera del plato estará mirando justo hacia el piso de arriba, sumando otros 10 dB de pérdida extra a la atenuación del hormigón.",
+        "Por eso, cuando no se puede cablear ambas plantas, suele dar mejor resultado colocar un AP en el techo de la planta superior apuntando hacia abajo (o aprovechar el hueco abierto de la escalera) que intentar atravesar el techo desde la planta inferior hacia arriba."
+      ]
+    },
+    {
+      "id": "cuando-elegir-ap-in-wall-frente-a-techo",
+      "heading": "Cuándo conviene instalar un punto de acceso de pared tipo In-Wall",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes cajas de mecanismo con rosetas Ethernet a 30 o 120 cm del suelo en el salón o el despacho y no quieres canaletas subiendo hasta el techo, la solución elegante son los puntos de acceso empotrables de pared como el TP-Link Omada EAP615-Wall o el UniFi U6 In-Wall.",
+        "Estos equipos integran antenas optimizadas para emitir hacia adelante desde una posición baja o media sin estorbar, incorporan un pequeño switch PoE/Gigabit en la parte inferior con 3 puertos LAN para conectar un televisor, consola o PC por cable y se alimentan mediante el mismo cable PoE trasero. Eso sí, su radio de acción está pensado para una estancia grande o dos contiguas; para cubrir una casa entera de 150 m² con un único equipo, un plato de techo centrado sigue siendo imbatible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede poner un punto de acceso de techo apoyado boca arriba sobre un mueble?",
+      "answer": "Sí funciona, pero al revés de su diseño: el lóbulo principal saldrá disparado hacia el techo y la cobertura horizontal en la misma altura perderá uniformidad, aunque para una habitación o estudio pequeño puede bastar. Si lo dejas boca abajo sobre una estantería abierta de madera el patrón mejora, siempre que vigiles que no se obstruya la ventilación trasera."
+    },
+    {
+      "question": "¿Un Ubiquiti UniFi U6 Pro necesita controlador encendido las 24 horas?",
+      "answer": "No. Puedes configurarlo inicialmente con la aplicación móvil UniFi Network en modo independiente o desde el software gratuito en un PC y luego apagar el ordenador. El punto de acceso seguirá funcionando sin problemas; solo necesitas el controlador activo 24/7 si quieres estadísticas continuas, portal cautivo o roaming asistido avanzado entre varios AP."
+    },
+    {
+      "question": "¿Cuántos puntos de acceso In-Wall necesito frente a uno de techo?",
+      "answer": "En una vivienda estándar de 90 a 120 m² con tabiques de ladrillo, un único AP de techo bien centrado en el distribuidor suele cubrir toda la planta en 5 GHz. Si optas por modelos In-Wall de pared como el TP-Link Omada EAP615-Wall, normalmente necesitarás al menos dos unidades en extremos opuestos porque su potencia de emisión es menor y están pensados para cobertura celular por zonas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

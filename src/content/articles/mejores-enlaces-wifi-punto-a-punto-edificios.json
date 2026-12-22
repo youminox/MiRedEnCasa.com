@@ -1,0 +1,262 @@
+{
+  "id": 35,
+  "slug": "mejores-enlaces-wifi-punto-a-punto-edificios",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "puntos-acceso-poe",
+  "title": "Mejores enlaces WiFi Punto a Punto (PtP) entre dos casas",
+  "metaDescription": "Cómo conectar internet entre dos viviendas, un garaje separado o una nave a 100 m – 5 km con puentes inalámbricos direccionales de 5 GHz.",
+  "primaryKeyword": "enlaces wifi punto a punto dos casas",
+  "secondaryKeywords": [
+    "enlaces wifi punto a punto dos casas amazon",
+    "enlaces wifi punto a punto dos casas espana latinoamerica",
+    "ubiquiti nanostation loco 5ac",
+    "ubiquiti litebeam 5ac"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) en español para enlaces wifi punto a punto dos casas con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Ubiquiti NanoStation Loco 5AC",
+    "Ubiquiti LiteBeam 5AC",
+    "TP-Link CPE510",
+    "TP-Link CPE710"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "5 GHz PtP (802.11ac / airMAX ac)",
+    "coverageArea": "100 m – 15 km con línea de vista",
+    "portsSpec": "Gigabit Ethernet (o 100M en CPE510)",
+    "keyAlert": "Necesitas comprar 2 unidades iguales y tener visión directa."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "9 min de lectura",
+  "wordCount": 1683,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para llevar internet de una vivienda a otra casa, garaje o nave sin enterrar fibra ni pagar dos líneas, necesitas una pareja de antenas direccionales Punto a Punto (PtP) en 5 GHz enfrentadas con visión directa. Entre 50 m y 1,5 km, la pareja de Ubiquiti NanoStation Loco 5AC ofrece el mejor equilibrio entre tamaño discreto, alineado sencillo y 450+ Mbps reales; para distancias de 1,5 a 10+ km, elige platos parabólicos de 23 dBi como el Ubiquiti LiteBeam 5AC o el TP-Link CPE710.",
+  "comparisonTable": {
+    "caption": "Comparativa de radioenlaces WiFi Punto a Punto (PtP) en 5 GHz",
+    "headers": [
+      "Modelo (requiere 2 uds.)",
+      "Ganancia",
+      "Puerto LAN",
+      "Velocidad real",
+      "Distancia ideal",
+      "Inyector PoE"
+    ],
+    "rows": [
+      [
+        "Ubiquiti NanoStation Loco 5AC",
+        "13 dBi (panel)",
+        "1× Gigabit",
+        "350 – 450 Mbps",
+        "50 m – 2 km",
+        "No incluido (24V)"
+      ],
+      [
+        "Ubiquiti LiteBeam 5AC (Gen2)",
+        "23 dBi (plato)",
+        "1× Gigabit",
+        "380 – 460 Mbps",
+        "500 m – 12 km",
+        "Sí incluido (24V)"
+      ],
+      [
+        "TP-Link CPE510",
+        "13 dBi (panel)",
+        "1× 100 Mbps",
+        "80 – 95 Mbps",
+        "50 m – 1,5 km",
+        "Sí incluido (24V)"
+      ],
+      [
+        "TP-Link CPE710",
+        "23 dBi (plato)",
+        "1× Gigabit",
+        "350 – 440 Mbps",
+        "500 m – 12 km",
+        "Sí incluido (24V)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ubiquiti NanoStation Loco 5AC",
+      "badge": "🏆 Mejor para Distancias Cortas y Medias",
+      "bestFor": "Conectar dos casas cercanas, chalet con caseta o nave a 50 m – 2 km",
+      "wifiStandard": "5 GHz airMAX ac (hasta 80 MHz)",
+      "coverageArea": "50 m – 2 km",
+      "portsSpec": "1× Gigabit (PoE pasivo 24V)",
+      "priceRange": "55–70 € / $55–$68 (unidad)",
+      "keySpecs": [
+        "Antena integrada de 13 dBi con apertura de 45°, muy fácil de alinear",
+        "Hasta 450+ Mbps reales TCP con latencia inferior a 3 ms",
+        "Radio de gestión 2,4 GHz para configurar desde la app móvil UISP",
+        "Carcasa compacta (179 mm) resistente al exterior con montaje en mástil"
+      ],
+      "pros": [
+        "Tamaño muy discreto para fachadas urbanas o balcones",
+        "Haz amplio de 45° que perdona pequeños errores al orientar",
+        "Protocolo TDMA airMAX ac muy estable sin caídas de ping"
+      ],
+      "cons": [
+        "No trae inyector PoE en la caja; debes comprar dos de 24V Gigabit aparte",
+        "Protocolo airMAX ac incompatible con móviles (requiere pareja 5AC)"
+      ],
+      "analysis": "El Ubiquiti NanoStation Loco 5AC es el estándar para unir edificios cercanos, desde 40 m cruzando una calle hasta 1,5 km en campo abierto. Mide menos de 18 cm de alto y pasa inadvertido en cualquier fachada, evitando el impacto visual de una parabólica. Su lóbulo de 45 grados simplifica el apuntado y entrega 350–450 Mbps constantes con 1–2 ms de latencia añadida. Detalle crítico: Ubiquiti no incluye alimentador en la caja del Loco 5AC, así que añade dos inyectores PoE pasivos 24V Gigabit.",
+      "queryES": "Ubiquiti NanoStation Loco 5AC",
+      "queryUS": "Ubiquiti Loco 5AC"
+    },
+    {
+      "name": "Ubiquiti LiteBeam 5AC (Gen2)",
+      "badge": "📡 Mejor Alcance de Larga Distancia",
+      "bestFor": "Fincas, casas rurales y naves separadas entre 1 km y 10+ km",
+      "wifiStandard": "5 GHz airMAX ac (hasta 80 MHz)",
+      "coverageArea": "500 m – 15 km",
+      "portsSpec": "1× Gigabit (PoE pasivo 24V)",
+      "priceRange": "75–90 € / $69–$85 (unidad)",
+      "keySpecs": [
+        "Reflector parabólico rejillado de 23 dBi de alta directividad",
+        "Rótula metálica en tres ejes para ajuste fino sobre mástil",
+        "Incluye inyector PoE pasivo 24V Gigabit en su versión estándar",
+        "Radio de gestión local 2,4 GHz compatible con app UISP"
+      ],
+      "pros": [
+        "Gran inmunidad frente a interferencias laterales gracias al haz estrecho",
+        "Excelente relación precio-alcance incluyendo ya el inyector PoE",
+        "Reflector calado ligero que soporta bien rachas de viento"
+      ],
+      "cons": [
+        "Tamaño considerable (358 × 271 mm), poco discreto en ciudad",
+        "Exige mástil firme y alineación precisa por su haz cerrado"
+      ],
+      "analysis": "Cuando la distancia supera el kilómetro o hay saturación en 5 GHz, los paneles de 13 dBi pierden modulación. El Ubiquiti LiteBeam 5AC Gen2 concentra la señal en un plato parabólico de 23 dBi que mantiene 350–440 Mbps reales a 5–10 km con línea de vista limpia. Su rótula en tres ejes facilita apuntar con precisión e incluye inyector PoE pasivo 24V Gigabit en la caja. A menos de 150 m reduce la potencia TX manualmente para no saturar el receptor.",
+      "queryES": "Ubiquiti LiteBeam 5AC Gen2",
+      "queryUS": "Ubiquiti LiteBeam 5AC Gen2"
+    },
+    {
+      "name": "TP-Link CPE710",
+      "badge": "⚙️ Alternativa Gigabit Sin App Externa",
+      "bestFor": "Enlaces largos de 500 m a 10 km configurados por navegador web",
+      "wifiStandard": "5 GHz 802.11ac (AC867)",
+      "coverageArea": "500 m – 12+ km",
+      "portsSpec": "1× Gigabit (PoE pasivo 24V)",
+      "priceRange": "78–95 € / $75–$90 (unidad)",
+      "keySpecs": [
+        "Antena parabólica MIMO 2×2 de 23 dBi",
+        "Puerto Gigabit e inyector PoE pasivo 24V incluidos en la caja",
+        "Carcasa IP65 con protección ESD 15 kV y rayos 6 kV",
+        "Firmware PharosOS configurable desde navegador web"
+      ],
+      "pros": [
+        "Kit completo con inyector PoE Gigabit sin compras adicionales",
+        "Interfaz web PharosOS clara con test de alineación integrado",
+        "Caudal real comparable al LiteBeam 5AC (~350–440 Mbps)"
+      ],
+      "cons": [
+        "Montaje previo de varias piezas metálicas antes de subir al tejado",
+        "Ajuste en mástil menos refinado que la rótula de Ubiquiti"
+      ],
+      "analysis": "El TP-Link CPE710 compite cara a cara con el LiteBeam 5AC Gen2 para quienes prefieren configurar todo desde un portátil por navegador web sin depender de apps móviles. Su firmware PharosOS incluye asistentes claros para definir un extremo como AP y el otro como Cliente, alcanzando 350–440 Mbps reales con su plato de 23 dBi y puerto Gigabit. Destaca su protección eléctrica IP65 frente a descargas electrostáticas y tormentas, y al venir con su inyector PoE de 24V incluido solo necesitas añadir el cable de exterior.",
+      "queryES": "TP-Link CPE710",
+      "queryUS": "TP-Link CPE710"
+    },
+    {
+      "name": "TP-Link CPE510",
+      "badge": "💶 Económico para Conexiones <100 Mbps",
+      "bestFor": "Cámaras IP, domótica o ADSL/4G en garaje o caseta a menos de 1 km",
+      "wifiStandard": "5 GHz 802.11a/n (N300)",
+      "coverageArea": "50 m – 1,5 km",
+      "portsSpec": "1× Fast Ethernet 100 Mbps (24V)",
+      "priceRange": "44–56 € / $45–$58 (unidad)",
+      "keySpecs": [
+        "Antena plana MIMO 2×2 de 13 dBi en carcasa IPX5",
+        "Incluye inyector PoE pasivo 24V y bridas en la caja",
+        "Modos AP, Cliente, Puente y Repetidor en PharosOS",
+        "Protección integrada frente a rayos de 6 kV y ESD 15 kV"
+      ],
+      "pros": [
+        "Solución todo en uno más económica lista para montar",
+        "Fácil de orientar en distancias cortas",
+        "Suficiente para videovigilancia y navegación básica"
+      ],
+      "cons": [
+        "Puerto limitado a 100 Mbps (máximo ~92 Mbps reales)",
+        "Tecnología WiFi N (802.11n), más sensible a interferencias"
+      ],
+      "analysis": "El TP-Link CPE510 resuelve con presupuesto mínimo enlaces sencillos hacia un garaje o almacén donde solo necesitas ver cámaras IP o tener internet básico por debajo de 90 Mbps. Al traer el inyector PoE pasivo de 24V incluido, montar la pareja completa resulta muy barato. Ten presente su límite físico: su puerto Fast Ethernet de 100 Mbps impide superar unos 92 Mbps reales aunque tengas fibra rápida; si deseas aprovechar fibra de 300 a 1000 Mbps en la segunda casa, elige cualquiera de los tres modelos AC Gigabit.",
+      "queryES": "TP-Link CPE510",
+      "queryUS": "TP-Link CPE510"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-oro-linea-vista-fresnel",
+      "heading": "Línea de vista directa y zona de Fresnel: por qué fallan los enlaces",
+      "level": 2,
+      "paragraphs": [
+        "Un puente PtP de 5 GHz no atraviesa paredes ni bosques como un router doméstico: concentra su energía en un haz estrecho y exige visión directa limpia entre los dos edificios.",
+        "Además debes respetar la zona de Fresnel, un elipsoide alrededor de la línea recta entre antenas que debe quedar despejado al menos al 60 %. Si la copa de un árbol o un tejado roza esa zona, la velocidad caerá en picado especialmente con lluvia."
+      ],
+      "callout": {
+        "label": "Prueba rápida",
+        "text": "Si desde la azotea A ves sin obstáculos el punto exacto donde irá la antena B con unos prismáticos o el zoom del móvil, el enlace funcionará con estabilidad."
+      }
+    },
+    {
+      "id": "como-se-conecta-en-ambas-casas",
+      "heading": "Esquema completo de conexión en la casa emisora y en la receptora",
+      "level": 2,
+      "paragraphs": [
+        "Las antenas PtP actúan como un cable invisible; no emiten WiFi para teléfonos dentro de la segunda casa.",
+        "En la casa principal conectas el router al puerto LAN del inyector PoE 1 y subes un cable de exterior desde su toma PoE hasta la antena emisora (AP PtP). En la segunda vivienda bajas el cable desde la antena receptora (Estación PtP) al puerto PoE del inyector 2, y de su puerto LAN conectas un router en modo AP o un switch con punto de acceso interior."
+      ],
+      "bullets": [
+        "Usa cable Ethernet exterior Cat 5e/6 con cubierta PE negra anti-UV.",
+        "Deja un bucle de goteo bajo la antena antes de entrar a fachada.",
+        "No confundas PoE: todos usan 24V pasivo, nunca PoE 48V 802.3af."
+      ]
+    },
+    {
+      "id": "canal-5ghz-legalidad-interferencias",
+      "heading": "Elección de canal de 5 GHz y ancho de banda óptimo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los modelos AC soportan canales de 80 MHz para rozar 450 Mbps, en zonas urbanas saturadas conviene bajar a 40 MHz (~240 Mbps reales) para ganar estabilidad y evitar interferencias.",
+        "Escanea primero el espectro con airView (Ubiquiti) o Spectrum Analysis (TP-Link) y respeta los límites EIRP vigentes en tu país."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu pareja de antenas Punto a Punto",
+    "paragraphs": [
+      "Compra siempre dos unidades idénticas: una funcionará como emisora junto al router con fibra y la otra como receptora en el edificio secundario. Nunca compres una sola antena esperando enlazarla al WiFi del router doméstico, porque las antenas omnidireccionales del router no tienen alcance ni protocolo compatible.",
+      "Mide primero la distancia real y tu velocidad de internet. Entre 40 m y 1,5 km en entorno urbano o semiurbano con fibra rápida, dos Ubiquiti NanoStation Loco 5AC (añadiendo dos inyectores PoE 24V Gigabit) ofrecen el montaje más discreto y fácil de alinear. Si solo necesitas cámaras o internet básico (<90 Mbps) al mínimo coste, el TP-Link CPE510 incluye ya sus inyectores.",
+      "A partir de 1,5 km o en zonas con mucha interferencia lateral, pasa a platos parabólicos de 23 dBi. Tanto el Ubiquiti LiteBeam 5AC Gen2 como el TP-Link CPE710 entregan velocidad Gigabit e incluyen inyector PoE 24V: elige LiteBeam por la app móvil UISP y su rótula de tres ejes, o CPE710 si prefieres configuración clásica desde navegador."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar una antena Ubiquiti en una casa y una TP-Link en la otra?",
+      "answer": "No es recomendable y en equipos AC es imposible. Los Ubiquiti 5AC emplean el protocolo propietario airMAX ac, incompatible con TP-Link Pharos. Compra siempre dos unidades idénticas del mismo fabricante para asegurar compatibilidad TDMA y estabilidad."
+    },
+    {
+      "question": "¿Atraviesa un enlace Punto a Punto de 5 GHz los árboles o paredes?",
+      "answer": "No de forma fiable. A 5 GHz, incluso un par de árboles con hojas húmedas o un muro absorben más de 20–30 dB y cortan el enlace. Si hay arboleda imposible de rodear, tendrás que elevar mástiles por encima de las copas o tender fibra óptica."
+    },
+    {
+      "question": "¿Necesito un router en la segunda casa para tener WiFi dentro?",
+      "answer": "Sí. Las antenas PtP exteriores sustituyen únicamente al cable Ethernet entre ambos edificios. Dentro de la segunda casa debes conectar el cable que baja del inyector PoE receptor a un punto de acceso WiFi o a un router neutro configurado en modo Punto de Acceso."
+    }
+  ],
+  "relatedSlugs": [
+    "calcular-poe-budget-switch-aps-camaras",
+    "mejores-puntos-acceso-wifi-poe-casa",
+    "mejores-puntos-acceso-wifi-exterior-jardin",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

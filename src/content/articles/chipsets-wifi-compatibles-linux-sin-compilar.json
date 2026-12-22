@@ -1,0 +1,165 @@
+{
+  "id": 206,
+  "slug": "chipsets-wifi-compatibles-linux-sin-compilar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "adaptadores-tarjetas-red",
+  "title": "Chipsets WiFi nativos en Linux (MediaTek e Intel) vs Realtek",
+  "metaDescription": "Guía rápida de compatibilidad en el kernel Linux para elegir tarjetas PCIe y USB que funcionen al instante en Ubuntu, Fedora y Debian sin DKMS.",
+  "primaryKeyword": "chipsets wifi compatibles linux kernel",
+  "secondaryKeywords": [
+    "chipsets wifi compatibles linux kernel amazon",
+    "chipsets wifi compatibles linux kernel espana latinoamerica",
+    "brostrend ax1800 linux",
+    "intel ax210 wifi 6e m.2"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver chipsets wifi compatibles linux kernel paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "BrosTrend AX1800 Linux",
+    "Intel AX210 WiFi 6E M.2"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 / WiFi 6E en kernel 6.x",
+    "coverageArea": "Ubuntu, Debian, Fedora y Arch",
+    "portsSpec": "PCIe / M.2 CNVi / USB 3.0",
+    "keyAlert": "Evita adaptadores Realtek USB recientes sin soporte mainline si no quieres usar DKMS."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1108,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si quieres conectar un adaptador WiFi en Ubuntu, Fedora o Debian y que funcione al instante tras enchufarlo, busca tarjetas PCIe/M.2 basadas en Intel AX200 o Intel AX210 (driver iwlwifi) o adaptadores USB con chipset MediaTek MT7612U y MT7921AU (drivers mt76). Al contrario que muchos modelos económicos de Realtek que exigen compilar módulos DKMS externos tras cada actualización del kernel, Intel y MediaTek mantienen su código dentro del núcleo oficial de Linux.",
+  "sections": [
+    {
+      "id": "por-que-importa-el-chipset-y-no-la-marca-comercial",
+      "heading": "Por qué en Linux manda el chipset interno y no la caja del fabricante",
+      "level": 2,
+      "paragraphs": [
+        "En Windows basta con descargar un instalador de la web de TP-Link, ASUS o D-Link para que cualquier adaptador funcione. En Linux, el soporte depende exclusivamente del silicio que hay dentro de la placa y de si su controlador reside en el árbol principal del kernel (mainline).",
+        "Marcas comerciales muy populares cambian el chipset de una misma referencia comercial entre revisiones de hardware (por ejemplo, pasar de v1 con Qualcomm a v2 con Realtek sin cambiar el nombre del producto). Comprobar el identificador USB o PCI antes de comprar evita pasar horas buscando repositorios abandonados en GitHub cuando necesitas que el ordenador se conecte en la primera instalación."
+      ],
+      "callout": {
+        "label": "Cómo saber qué chipset tienes ahora mismo",
+        "text": "Abre una terminal y ejecuta 'lsusb' si el adaptador es USB o 'lspci -nnk | grep -iA3 network' si es interno. El código hexadecimal (por ejemplo 8086:2725 para Intel AX210 o 0e8d:7961 para MediaTek MT7921) revela el chip exacto."
+      }
+    },
+    {
+      "id": "intel-ax200-y-ax210-el-estandar-dorado-en-pcie",
+      "heading": "Intel AX200 y AX210: soporte nativo impecable en escritorio y portátiles",
+      "level": 2,
+      "paragraphs": [
+        "Para ordenadores de sobremesa con ranura PCIe o portátiles con zócalo M.2 Key E, la familia Intel basada en el controlador iwlwifi es la opción más fiable disponible en el mercado. Tanto el veterano Intel AX200 (WiFi 6) como el Intel AX210 WiFi 6E M.2 cuentan con soporte nativo desde las versiones de kernel 5.1 y 5.10 respectivamente, lo que cubre cualquier distribución actual como Ubuntu 22.04/24.04, Linux Mint, Debian 12 o Fedora.",
+        "Solo hay que vigilar una trampa frecuente en módulos M.2: los modelos Intel terminados en 1 (como AX201 o AX211) utilizan la interfaz propietaria CNVio2 y solo arrancan en placas base con procesadores Intel compatibles. El Intel AX210 estándar usa bus PCIe puro, de modo que funciona sin problemas tanto en equipos AMD Ryzen como en placas Intel de cualquier generación."
+      ],
+      "bullets": [
+        "Driver iwlwifi incluido de serie en todas las distros modernas, incluso en el Live USB de instalación.",
+        "Bluetooth integrado estable mediante el módulo btusb conectado por cabecera USB interna en adaptadores PCIe.",
+        "Soporte completo para WPA3, 160 MHz y banda de 6 GHz en el AX210 sin parches manuales."
+      ]
+    },
+    {
+      "id": "mediatek-en-usb-sin-compilar-dkms",
+      "heading": "MediaTek MT76xx: la alternativa USB Plug-and-Play sin compilar módulos",
+      "level": 2,
+      "paragraphs": [
+        "Intel no fabrica adaptadores WiFi por USB, así que cuando necesitas un dongle externo para un mini PC, una Raspberry Pi o un portátil sin ranura M.2 libre, el liderazgo en Linux pasa a MediaTek gracias a su familia de drivers de código abierto mt76.",
+        "Modelos comerciales diseñados pensando en este ecosistema, como el BrosTrend AX1800 Linux (basado en MT7921AU) o los clásicos adaptadores WiFi 5 con chip MT7612U, funcionan directamente en kernels 5.18 y superiores sin compilar nada. En distribuciones con kernels algo más antiguos —como Debian estable sin backports o Ubuntu LTS recién instalado— basta con actualizar el paquete linux-firmware o instalar un kernel HWE oficial."
+      ]
+    },
+    {
+      "id": "tabla-chipsets-wifi-compatibilidad-linux",
+      "heading": "Tabla de compatibilidad por chipset WiFi en el kernel Linux",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume el comportamiento real de los chipsets más vendidos en Amazon.es y Amazon.com al conectarlos en distribuciones Linux de escritorio actuales."
+      ],
+      "table": {
+        "caption": "Estado en el kernel Linux de los chipsets WiFi más comunes",
+        "headers": [
+          "Chipset",
+          "Formato / Estándar",
+          "Driver en kernel",
+          "Kernel mínimo recomendado",
+          "Experiencia en Linux"
+        ],
+        "rows": [
+          [
+            "Intel AX210",
+            "M.2 / PCIe (WiFi 6E)",
+            "iwlwifi (mainline)",
+            "5.10+",
+            "Plug-and-Play total, incluso en Live USB"
+          ],
+          [
+            "Intel BE200",
+            "M.2 / PCIe (WiFi 7)",
+            "iwlwifi (mainline)",
+            "6.5+ (ideal 6.8+)",
+            "Nativo en distros recientes; falla en placas AMD antiguas"
+          ],
+          [
+            "MediaTek MT7921AU",
+            "USB 3.0 (WiFi 6 AX1800)",
+            "mt7921u (mainline)",
+            "5.18+ (mejor 6.1+)",
+            "Nativo sin DKMS en Ubuntu 24.04 y Fedora"
+          ],
+          [
+            "MediaTek MT7612U",
+            "USB 3.0 (WiFi 5 AC1200)",
+            "mt76x2u (mainline)",
+            "4.19+",
+            "Infalible incluso en Raspberry Pi y Debian antiguo"
+          ],
+          [
+            "Realtek RTL8812AU / RTL8852AU",
+            "USB 3.0 (WiFi 5 / WiFi 6)",
+            "rtw88 / rtw89 (parcial) o DKMS",
+            "6.2+ según variante",
+            "Propenso a requerir compilación manual con Secure Boot"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-evitar-realtek-recientes-y-trampas-con-secure-boot",
+      "heading": "El problema de Realtek, Secure Boot y los repositorios DKMS",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la familia rtw88 y rtw89 de Realtek ha avanzado mucho en los últimos años gracias al esfuerzo de la comunidad, muchos pinchos USB baratos utilizan variantes como RTL8811CU, RTL8814AU o revisiones recientes de RTL8852BU que aún dependen de drivers DKMS mantenidos por terceros en GitHub.",
+        "El inconveniente no es solo tener que abrir una terminal y compilar el módulo la primera vez (algo imposible si no tienes cable Ethernet o móvil para compartir red por USB en ese momento). Cuando tu distribución activa Secure Boot en la BIOS, el kernel Linux rechaza cargar módulos DKMS no firmados tras cada actualización del núcleo, dejándote sin WiFi después de reiniciar hasta que regeneras la clave MOK o desactivas Secure Boot."
+      ],
+      "callout": {
+        "label": "Consejo para instalaciones desde cero",
+        "text": "Si vas a instalar Linux en un equipo nuevo sin toma Ethernet cerca, lleva siempre un cable USB para activar el tethering por USB desde tu móvil o compra directamente un adaptador con chip Intel AX210 o MediaTek MT76xx."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona el Intel AX210 en una placa base AMD Ryzen con Linux?",
+      "answer": "Sí, completamente. El Intel AX210 utiliza interfaz PCIe estándar para el WiFi y bus USB interno para el Bluetooth, por lo que es compatible tanto con procesadores AMD Ryzen como con Intel. El que debes evitar en sistemas AMD (y en placas Intel de generaciones antiguas) es el Intel AX211, que depende del bus propietario CNVio2."
+    },
+    {
+      "question": "¿Por qué mi adaptador USB MediaTek MT7921AU no conecta en Debian 12 recién instalado?",
+      "answer": "Debian 12 incluye kernel 6.1, que ya integra el controlador mt7921u, pero por defecto en su política de paquetes libres puede no traer el archivo binario de firmware necesario. Basta con habilitar los repositorios 'non-free-firmware' en /etc/apt/sources.list e instalar el paquete firmware-mediatek para que levante la conexión al instante."
+    },
+    {
+      "question": "¿Puedo usar el Intel BE200 WiFi 7 en Ubuntu sin compilar drivers?",
+      "answer": "Sí, siempre que utilices Ubuntu 24.04 LTS o una distribución con kernel 6.8 o superior y el paquete linux-firmware actualizado. Ten presente antes de comprarlo que varios usuarios reportan incompatibilidades de arranque a nivel de BIOS en ciertas placas base AMD AM4/AM5 con el Intel BE200, donde el AX210 o el Qualcomm QCNCM865 resultan mucho más seguros."
+    }
+  ],
+  "relatedSlugs": [
+    "tarjeta-wifi-pcie-vs-adaptador-wifi-usb",
+    "por-que-pc-wifi-va-mas-lento-que-movil",
+    "saber-si-tarjeta-red-pc-es-gigabit-o-25g",
+    "mejores-cables-ethernet-rj45-cobre-puro"
+  ]
+}

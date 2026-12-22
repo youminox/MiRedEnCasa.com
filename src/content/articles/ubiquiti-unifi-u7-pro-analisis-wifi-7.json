@@ -1,0 +1,256 @@
+{
+  "id": 212,
+  "slug": "ubiquiti-unifi-u7-pro-analisis-wifi-7",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "puntos-acceso-poe",
+  "title": "Ubiquiti UniFi U7 Pro: análisis del AP WiFi 7 de techo",
+  "metaDescription": "Probamos el Ubiquiti UniFi U7 Pro: puerto 2.5GbE PoE+, banda 6 GHz, ventilación activa silenciosa, requisitos de switch y para quién merece la pena.",
+  "primaryKeyword": "ubiquiti unifi u7 pro analisis",
+  "secondaryKeywords": [
+    "ubiquiti unifi u7 pro analisis amazon",
+    "ubiquiti unifi u7 pro analisis espana latinoamerica",
+    "ubiquiti unifi u7 pro",
+    "ubiquiti unifi u6 pro"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para ubiquiti unifi u7 pro analisis con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Ubiquiti UniFi U7 Pro",
+    "Ubiquiti UniFi U6 Pro",
+    "TP-Link Omada EAP773"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 7 BE9300 (6 GHz 320 MHz)",
+    "coverageArea": "140 m² por punto de acceso",
+    "portsSpec": "1× 2.5GbE RJ45 (PoE+ 802.3at)",
+    "keyAlert": "No incluye inyector PoE+ y exige switch 2.5G para superar 1 Gbps"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1513,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Ubiquiti UniFi U7 Pro es el punto de acceso de techo más atractivo para dar el salto a WiFi 7 con banda de 6 GHz y puerto 2.5GbE alrededor de los 200 euros. Supera los 1.6 Gbps reales con clientes WiFi 7, soporta múltiples VLANs y ofrece gestión UniFi impecable. Sus peajes son exigir alimentación PoE+ no incluida en la caja y recortar la radio de 5 GHz a 2×2 MIMO frente al U6 Pro.",
+  "comparisonTable": {
+    "caption": "Ubiquiti UniFi U7 Pro frente a los mejores puntos de acceso PoE en Amazon",
+    "headers": [
+      "Modelo",
+      "Estándar",
+      "MIMO",
+      "Puerto",
+      "PoE requerido",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Ubiquiti UniFi U7 Pro",
+        "WiFi 7 BE9300",
+        "2×2 (2.4 / 5 / 6 GHz)",
+        "1× 2.5GbE RJ45",
+        "PoE+ 802.3at (21 W)",
+        "195–225 € / $189–$215"
+      ],
+      [
+        "Ubiquiti UniFi U6 Pro",
+        "WiFi 6 AX5700",
+        "4×4 en 5 GHz",
+        "1× 1GbE RJ45",
+        "PoE 802.3af (13 W)",
+        "165–195 € / $159–$189"
+      ],
+      [
+        "TP-Link Omada EAP773",
+        "WiFi 7 BE11000",
+        "2×2 (2.4 / 5 / 6 GHz)",
+        "1× 10GbE RJ45",
+        "PoE++ 802.3bt / DC",
+        "210–250 € / $190–$230"
+      ],
+      [
+        "TP-Link Omada EAP670",
+        "WiFi 6 AX5400",
+        "4×4 en 5 GHz",
+        "1× 2.5GbE RJ45",
+        "PoE+ 802.3at / DC",
+        "135–165 € / $130–$160"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ubiquiti UniFi U7 Pro",
+      "badge": "🏆 Modelo Analizado",
+      "bestFor": "Redes domésticas con clientes WiFi 6E/7 y enlaces de 2.5 Gbps",
+      "wifiStandard": "WiFi 7 BE9300 Tri-Banda (320 MHz)",
+      "coverageArea": "Hasta 140 m² por unidad",
+      "portsSpec": "1× 2.5GbE RJ45 con PoE+",
+      "priceRange": "195–225 € / $189–$215",
+      "keySpecs": [
+        "Canales de 320 MHz en 6 GHz y modulación 4K-QAM",
+        "Ventilación activa interna ultra silenciosa",
+        "Soporte metálico profesional para techo o pared",
+        "Hasta 8 SSIDs por radio y VLANs en UniFi Network"
+      ],
+      "pros": [
+        "Supera 1.6 Gbps reales inalámbricos con dispositivos WiFi 7",
+        "Precio muy ajustado para ser un AP empresarial con 6 GHz",
+        "Ecosistema UniFi sin suscripciones ni cuotas"
+      ],
+      "cons": [
+        "Sin inyector PoE+ incluido en la caja",
+        "Radio 5 GHz de 2×2 MIMO frente al 4×4 MIMO del U6 Pro"
+      ],
+      "analysis": "El Ubiquiti UniFi U7 Pro lleva WiFi 7 con banda de 6 GHz y puerto 2.5GbE a instalaciones domésticas por apenas treinta euros más que el U6 Pro. Enlazado a un switch 2.5G PoE+ entrega entre 1.4 y 1.8 Gbps reales en móviles y portátiles WiFi 7 en la misma estancia o tras un tabique ligero. El matiz clave está en su arquitectura 2×2 MIMO en las tres bandas: si tu casa solo tiene equipos WiFi 5 y WiFi 6 a 5 GHz tras varios muros, el veterano U6 Pro con 4×4 MIMO conserva mejor penetración.",
+      "queryES": "Ubiquiti UniFi U7 Pro WiFi 7",
+      "queryUS": "Ubiquiti UniFi U7 Pro Access Point"
+    },
+    {
+      "name": "Ubiquiti UniFi U6 Pro",
+      "badge": "🛡️ El Rey Estable en 5 GHz",
+      "bestFor": "Hogares con clientes WiFi 6 y fibra de hasta 1 Gbps",
+      "wifiStandard": "WiFi 6 AX5700 Doble Banda (4×4 en 5 GHz)",
+      "coverageArea": "Hasta 140 m² por unidad",
+      "portsSpec": "1× Gigabit RJ45 con PoE",
+      "priceRange": "165–195 € / $159–$189",
+      "keySpecs": [
+        "Radio 5 GHz 4×4 MIMO de alta sensibilidad",
+        "Refrigeración 100 % pasiva sin ventiladores",
+        "Solo requiere PoE 802.3af (máx. 13 W)",
+        "Soporta más de 300 clientes simultáneos"
+      ],
+      "pros": [
+        "Silencio absoluto y menor consumo eléctrico",
+        "Mayor alcance en 5 GHz atravesando muros de ladrillo",
+        "Compatible con cualquier switch PoE Gigabit económico"
+      ],
+      "cons": [
+        "Sin banda de 6 GHz ni puerto 2.5G",
+        "Cuesta poco menos que el U7 Pro"
+      ],
+      "analysis": "El UniFi U6 Pro compensa la ausencia de 6 GHz y puerto 2.5G con una matriz 4×4 MIMO en 5 GHz muy potente para atravesar paredes gruesas con dispositivos WiFi 6 habituales. Además consume la mitad, funciona en cualquier switch PoE básico y carece de ventilador. Solo conviene descartarlo en favor del U7 Pro si tienes fibra superior a 1 Gbps o clientes WiFi 6E/7.",
+      "queryES": "Ubiquiti UniFi U6 Pro",
+      "queryUS": "Ubiquiti UniFi U6 Pro Access Point"
+    },
+    {
+      "name": "TP-Link Omada EAP773",
+      "badge": "⚡ Rival con Puerto 10GbE",
+      "bestFor": "Instalaciones Omada con switches de 10 Gbps",
+      "wifiStandard": "WiFi 7 BE11000 Tri-Banda",
+      "coverageArea": "Hasta 140 m² por unidad",
+      "portsSpec": "1× 10GbE RJ45 con PoE++ (o DC 12V)",
+      "priceRange": "210–250 € / $190–$230",
+      "keySpecs": [
+        "Puerto uplink de 10 Gbps",
+        "Banda de 6 GHz a 320 MHz y MLO",
+        "Exige PoE++ 802.3bt para máxima potencia",
+        "Gestión Omada SDN gratuita"
+      ],
+      "pros": [
+        "Puerto 10GbE que no limita futuros picos de velocidad",
+        "Incluye entrada de corriente DC 12V",
+        "Alternativa sólida fuera del ecosistema UniFi"
+      ],
+      "cons": [
+        "Pide switches PoE++ caros para rendir al 100 % por cable de red",
+        "Chasis bastante más grueso en el techo"
+      ],
+      "analysis": "El TP-Link Omada EAP773 supera sobre el papel al U7 Pro con un puerto de 10 Gbps, pero exige alimentación PoE++ (802.3bt) mucho más cara en switches domésticos para operar todas sus bandas a plena potencia. Además resulta más voluminoso en el techo. Si ya usas Omada con switches 10G es excelente; para la mayoría de hogares el U7 Pro es más práctico.",
+      "queryES": "TP-Link Omada EAP773 WiFi 7",
+      "queryUS": "TP-Link Omada EAP773 BE11000"
+    },
+    {
+      "name": "TP-Link Omada EAP670",
+      "badge": "💶 Máximo Valor WiFi 6",
+      "bestFor": "Presupuestos contenidos con puerto 2.5G y 4×4 en 5 GHz",
+      "wifiStandard": "WiFi 6 AX5400 Doble Banda (4×4 en 5 GHz)",
+      "coverageArea": "Hasta 140 m² por unidad",
+      "portsSpec": "1× 2.5GbE RJ45 + entrada DC",
+      "priceRange": "135–165 € / $130–$160",
+      "keySpecs": [
+        "Puerto 2.5 Gbps a precio de gama media",
+        "Radio 5 GHz 4×4 MIMO de largo alcance",
+        "Incluye fuente de alimentación DC además de PoE+",
+        "Software Omada gratuito o modo autónomo"
+      ],
+      "pros": [
+        "Combina 4×4 en 5 GHz con puerto 2.5G por menos de 160 €",
+        "Trae alimentador eléctrico incluido en la caja",
+        "Excelente estabilidad con dispositivos WiFi 6"
+      ],
+      "cons": [
+        "Sin banda de 6 GHz ni funciones WiFi 7",
+        "Diámetro grande de 24 cm en techo"
+      ],
+      "analysis": "El TP-Link Omada EAP670 combina lo mejor de dos mundos por menos dinero: radio 4×4 en 5 GHz como el U6 Pro y puerto 2.5G como el U7 Pro. Con clientes WiFi 6 de 160 MHz supera los 1.2 Gbps reales atravesando bien paredes de ladrillo, sacrificando únicamente la banda de 6 GHz y una interfaz menos pulida que UniFi.",
+      "queryES": "TP-Link Omada EAP670",
+      "queryUS": "TP-Link Omada EAP670 AX5400"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-poe-plus-y-ventilador-u7-pro",
+      "heading": "Requisitos de energía PoE+, ruido del ventilador y montaje real",
+      "level": 2,
+      "paragraphs": [
+        "En la caja del U7 Pro viene el soporte metálico de techo y tornillería, pero no incluye inyector PoE ni adaptador de corriente. Con un consumo pico cercano a 21 W exige obligatoriamente PoE+ (802.3at); un switch PoE antiguo 802.3af (15.4 W) provocará reinicios bajo carga.",
+        "Respecto a su ventilador interno, en uso doméstico normal permanece apagado o gira de forma inaudible desde el suelo, percibiéndose apenas un murmullo leve si acercas el oído durante transferencias intensivas por 6 GHz. Al generar bastante calor en la base metálica, conviene instalarlo en techo o pared con ventilación libre."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si no quieres gastar más de 150 € en un switch PoE+ de 2.5 Gbps para un único punto de acceso, compra el inyector Ubiquiti U-PoE-at o un inyector 2.5G PoE+ de unos 20–25 € y conéctalo al puerto 2.5G de tu router."
+      }
+    },
+    {
+      "id": "velocidad-real-wifi-7-y-soporte-unifi",
+      "heading": "Pruebas de velocidad WiFi 7 y qué controlador UniFi necesitas",
+      "level": 2,
+      "paragraphs": [
+        "En la misma sala o tras un tabique ligero, la banda de 6 GHz a 320 MHz alcanza 1.4–1.8 Gbps reales con tarjetas y móviles WiFi 7. Al alejarte dos paredes de ladrillo, la señal de 6 GHz cae con rapidez y los equipos pasan a 5 GHz estabilizándose entre 400 y 650 Mbps.",
+        "No necesitas comprar una consola UniFi cara para usarlo: puedes configurarlo en modo autónomo con la app móvil UniFi o ejecutar gratis el software UniFi Network Server en un PC, NAS o Raspberry Pi para activar roaming rápido y VLANs."
+      ]
+    },
+    {
+      "id": "problema-domotica-iot-y-veredicto",
+      "heading": "Estabilidad con domótica en 2.4 GHz y veredicto de compra",
+      "level": 2,
+      "paragraphs": [
+        "Las primeras versiones de firmware tuvieron roces con bombillas y enchufes IoT antiguos en 2.4 GHz, problema solucionado en actualizaciones posteriores activando la opción Enhanced IoT Connectivity en una red dedicada de 2.4 GHz.",
+        "Merece la pena si estás cableando tomas 2.5G, ya tienes clientes WiFi 6E/7 o quieres una instalación de techo preparada a largo plazo. Para redes de 1 Gbps con muchas paredes, el UniFi U6 Pro o el Omada EAP670 siguen siendo opciones muy válidas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el Ubiquiti UniFi U7 Pro",
+    "paragraphs": [
+      "Revisa primero tu cableado y puerto de entrada: necesitas cable Cat 5e de buena calidad o Cat 6 y un puerto 2.5GbE en el router o switch. Si lo conectas a un puerto Gigabit convencional funcionará bien, pero limitado a 940 Mbps reales.",
+      "Suma al presupuesto el método de alimentación PoE+. Para una sola unidad basta un inyector 2.5G PoE+ económico; si despliegas dos o tres APs por plantas, compensa comprar un switch 2.5G con PoE+.",
+      "Ten presente la orientación de techo: los APs tipo platillo irradian hacia abajo y hacia los lados, por lo que rinden mucho mejor fijados en el techo del pasillo central que apoyados boca arriba sobre una estantería."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar el Ubiquiti UniFi U7 Pro con el router de mi operadora?",
+      "answer": "Sí. Solo necesitas conectarlo mediante un cable Ethernet e inyector PoE+ a tu router actual, desactivar el WiFi del router de la operadora y configurarlo desde la app móvil UniFi o el software gratuito UniFi Network Server."
+    },
+    {
+      "question": "¿Es obligatorio un switch de 2.5 Gbps para que funcione el U7 Pro?",
+      "answer": "No es obligatorio para encenderlo ni navegar, ya que negocia a 1 Gbps sin problemas en switches estándar. Sin embargo, sí necesitas puerto 2.5GbE en el switch o router para superar la barrera de los 940 Mbps reales."
+    },
+    {
+      "question": "¿Hace ruido el ventilador interno del UniFi U7 Pro?",
+      "answer": "En habitaciones normales es prácticamente inaudible desde dos o tres metros porque permanece detenido o gira muy despacio. Solo se percibe un susurro si acercas mucho el oído durante descargas sostenidas a máxima potencia en 6 GHz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

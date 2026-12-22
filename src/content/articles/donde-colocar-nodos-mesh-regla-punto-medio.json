@@ -1,0 +1,150 @@
+{
+  "id": 28,
+  "slug": "donde-colocar-nodos-mesh-regla-punto-medio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-mesh",
+  "title": "Dónde colocar cada nodo Mesh: la regla del punto intermedio",
+  "metaDescription": "Aprende a ubicar los satélites Mesh midiendo dBm con tu móvil para evitar el error clásico de poner el nodo en una habitación ya sin señal.",
+  "primaryKeyword": "donde colocar nodos wifi mesh",
+  "secondaryKeywords": [
+    "donde colocar nodos wifi mesh amazon",
+    "donde colocar nodos wifi mesh espana latinoamerica",
+    "tp-link deco x50",
+    "asus zenwifi xt8"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver donde colocar nodos wifi mesh paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Deco X50",
+    "ASUS ZenWiFi XT8"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 / Enlace inalámbrico 5 GHz",
+    "coverageArea": "Punto medio entre -50 y -65 dBm",
+    "portsSpec": "Prioriza altura media y línea despejada",
+    "keyAlert": "Nunca pongas un satélite Mesh dentro de la habitación que ya no tiene cobertura"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1213,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un satélite WiFi Mesh con enlace inalámbrico debe colocarse aproximadamente a mitad de camino entre el nodo principal y la zona sin cobertura, nunca dentro del cuarto donde ya falla el WiFi. Para que el salto mantenga velocidad real de fibra, el punto elegido debe recibir entre -50 dBm y -65 dBm en la banda de 5 GHz desde el nodo principal, medidos con una app de análisis WiFi en tu móvil.",
+  "sections": [
+    {
+      "id": "error-clasico-habitacion-sin-senal",
+      "heading": "El error clásico: enchufar el satélite donde ya no llega el WiFi",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente al instalar un kit como el TP-Link Deco X50 consiste en llevar el segundo nodo directamente al dormitorio del fondo o al despacho donde el móvil marca una sola raya. Aunque parezca lógico reforzar justo el punto débil, un nodo Mesh inalámbrico necesita recibir señal limpia del nodo principal para poder retransmitirla hacia tus dispositivos.",
+        "Si el satélite recibe una señal degradada de -78 dBm tras atravesar tres tabiques de ladrillo y un baño alicatado, tu móvil mostrará todas las rayas de cobertura al conectarse al satélite cercano, pero la navegación seguirá siendo lenta y con cortes. El satélite simplemente está amplificando un enlace troncal casi roto hacia el router."
+      ],
+      "callout": {
+        "label": "Principio de enlace troncal",
+        "text": "Un nodo Mesh solo puede entregar en su zona de cobertura como máximo la velocidad que logra recibir desde el nodo principal. Si el backhaul inalámbrico cae a 60 Mbps, ningún dispositivo conectado a ese satélite superará esa cifra."
+      }
+    },
+    {
+      "id": "regla-punto-medio-medicion-dbm",
+      "heading": "La regla del punto intermedio: cómo medir dBm con tu móvil",
+      "level": 2,
+      "paragraphs": [
+        "Las barras de señal del teléfono redondean demasiado y engañan con facilidad. Para saber dónde colocar nodos WiFi Mesh con precisión técnica, instala una aplicación gratuita de diagnóstico como WiFi Analyzer (Android) o AirPort Utility con escáner Wi-Fi activado (iOS), conéctate a la banda de 5 GHz del nodo principal y camina lentamente hacia la zona alejada.",
+        "En radiofrecuencia, la potencia recibida (RSSI) se expresa en decibelios milivatio negativos (dBm): cuanto más cerca de cero esté el número, más fuerte es la señal. La regla práctica dicta detenerte en el pasillo o estancia intermedia donde la señal de 5 GHz oscile entre -52 dBm y -64 dBm; ese es el límite óptimo para ubicar el satélite."
+      ],
+      "table": {
+        "caption": "Guía de valores RSSI (dBm) en 5 GHz para decidir la ubicación exacta del satélite Mesh",
+        "headers": [
+          "Señal recibida (5 GHz)",
+          "Calidad real del enlace",
+          "Rendimiento esperado en fibra 600–1000 Mbps",
+          "Decisión de ubicación"
+        ],
+        "rows": [
+          [
+            "-35 a -49 dBm",
+            "Demasiado cerca / solapamiento alto",
+            "500–850 Mbps, pero poco alcance extra",
+            "Aleja más el satélite para ganar cobertura útil"
+          ],
+          [
+            "-50 a -65 dBm",
+            "Zona óptima (punto intermedio)",
+            "300–650 Mbps estables y baja latencia",
+            "Ubicación ideal para colocar el nodo Mesh"
+          ],
+          [
+            "-66 a -72 dBm",
+            "Señal justa (aceptable solo en tribanda)",
+            "120–260 Mbps, sensible a interferencias",
+            "Acércalo 2 o 3 metros al nodo principal o cablea"
+          ],
+          [
+            "-73 dBm o inferior (-80 dBm)",
+            "Enlace débil o inestable",
+            "Menos de 80 Mbps, cortes en videollamadas",
+            "Prohibido aquí: mueve el nodo hacia el centro"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ubicacion-viviendas-varias-plantas",
+      "heading": "Colocación en casas de dos o tres plantas y pisos alargados",
+      "level": 2,
+      "paragraphs": [
+        "En pisos largos con pasillo estrecho típico de España y Latinoamérica, la cocina y los cuartos de baño suelen ubicarse en el centro de la vivienda, actuando como escudos metálicos por las tuberías, electrodomésticos y azulejos. Colocar el satélite en el pasillo justo antes o después de esa barrera crea un puente limpio que evita atravesar los electrodomésticos en diagonal.",
+        "En viviendas dúplex o chalets de dos plantas, los forjados de hormigón armado atenúan la señal vertical mucho más que un tabique interior. El error habitual es situar el nodo principal en una esquina del salón y el satélite de la planta superior en la esquina opuesta. Alinea ambos nodos en vertical —casi uno encima del otro— o aprovecha el hueco de la escalera para que la onda de 5 GHz suba con mínima obstrucción."
+      ],
+      "bullets": [
+        "Altura física recomendada: sitúa cada torre sobre una mesa o estantería entre 80 cm y 1,5 metros del suelo, nunca en el piso ni escondida dentro de un mueble cerrado.",
+        "Distancia frente a obstáculos: separa los nodos al menos 50 cm de televisores grandes, acuarios, radiadores metálicos, espejos y microondas.",
+        "Sistemas tribanda en saltos exigentes: si no puedes evitar dos muros gruesos entre nodos, un kit tribanda dedicado como el ASUS ZenWiFi XT8 resiste mejor gracias a su segunda radio de 5 GHz exclusiva para comunicación entre satélites."
+      ]
+    },
+    {
+      "id": "excepcion-backhaul-ethernet",
+      "heading": "La gran excepción: cuando conectas los nodos por cable Ethernet",
+      "level": 2,
+      "paragraphs": [
+        "Toda la regla del punto intermedio desaparece si dispones de una toma de red RJ45 en la habitación lejana o puedes pasar un cable Ethernet Cat 6 por los tubos corrugados de la vivienda. Al activar el retorno cableado (Ethernet backhaul), el satélite ya no depende de la onda inalámbrica para hablar con el router principal.",
+        "En ese escenario, sí debes colocar el satélite directamente dentro de la zona problemática, incluso en un sótano aislado o en la tercera planta a -85 dBm de distancia inalámbrica. Ambos nodos entregarán el 100 % de la velocidad de tu fibra sin sufrir pérdida por salto inalámbrico."
+      ]
+    },
+    {
+      "id": "checklist-verificacion-final",
+      "heading": "Comprobación rápida tras encender el sistema",
+      "level": 2,
+      "paragraphs": [
+        "Una vez ubicados los nodos según la lectura en dBm, abre la aplicación del fabricante (TP-Link Deco, ASUS Router o eero) y revisa el indicador de estado de conexión de cada satélite. La app debe mostrar calidad de señal buena o fuerte en la topología de red, nunca en amarillo o rojo.",
+        "Por último, realiza un test de velocidad con el móvil pegado al satélite y compáralo con una medición junto al nodo principal. En un sistema doble banda bien colocado en el punto intermedio deberías conservar al menos entre el 45 % y el 65 % del caudal original en fibra simétrica; si caes por debajo del 25 %, acerca el satélite dos metros hacia el router principal y repite la prueba."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la distancia máxima recomendable entre dos nodos Mesh sin cable?",
+      "answer": "En viviendas de ladrillo y tabiques convencionales, la distancia práctica suele situarse entre 7 y 12 metros en la misma planta, dependiendo del número de muros. Más importante que los metros exactos es comprobar con el móvil que al punto elegido llegan al menos -65 dBm en 5 GHz. Si hay hormigón o varios pilares metálicos, la distancia útil puede reducirse a 6 metros."
+    },
+    {
+      "question": "¿Conviene poner el nodo Mesh en el suelo o detrás de la tele?",
+      "answer": "No. Colocar un nodo Mesh en el suelo reduce su zona de cobertura efectiva porque el pavimento y los muebles bajos absorben parte de la radiación inicial. Tampoco lo escondas detrás de un televisor LED o dentro de un mueble de salón cerrado: la pantalla contiene láminas metálicas que bloquean la banda de 5 GHz justo en dirección al resto de la casa."
+    },
+    {
+      "question": "¿Qué pasa si coloco tres nodos demasiado cerca en un piso pequeño?",
+      "answer": "Provocarás interferencia cocanal y efecto ping-pong en tus dispositivos. Como los nodos comparten canal de radio, si están separados por menos de 4 o 5 metros sin muros gruesos entre ellos, sus señales se solapan en exceso, el aire se satura de tramas de gestión y los móviles saltan continuamente de un nodo a otro sufriendo microcortes."
+    }
+  ],
+  "relatedSlugs": [
+    "cuantos-nodos-mesh-necesito-segun-metros",
+    "mejores-sistemas-wifi-mesh-casa",
+    "mejores-sistemas-wifi-mesh-casa-dos-tres-plantas",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

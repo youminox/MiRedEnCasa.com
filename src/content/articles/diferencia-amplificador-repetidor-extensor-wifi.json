@@ -1,0 +1,154 @@
+{
+  "id": 235,
+  "slug": "diferencia-amplificador-repetidor-extensor-wifi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "Amplificador, repetidor, extensor y booster WiFi: ¿hay diferencia?",
+  "metaDescription": "Despejamos la confusión terminológica entre España y Latinoamérica y explicamos qué cambia realmente a nivel de hardware entre un extensor y un nodo Mesh.",
+  "primaryKeyword": "diferencia amplificador repetidor extensor wifi",
+  "secondaryKeywords": [
+    "diferencia amplificador repetidor extensor wifi amazon",
+    "diferencia amplificador repetidor extensor wifi espana latinoamerica",
+    "tp-link re700x",
+    "tp-link deco x50"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver diferencia amplificador repetidor extensor wifi paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link RE700X",
+    "TP-Link Deco X50"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 / Mesh / Modo AP",
+    "coverageArea": "Pisos 80–220 m² y dúplex",
+    "portsSpec": "Puerto Gigabit para backhaul cableado",
+    "keyAlert": "Un repetidor tradicional reduce el ancho de banda a la mitad si usa la misma radio."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1175,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "A nivel comercial en España y Latinoamérica, amplificador, repetidor, extensor y booster WiFi suelen referirse exactamente al mismo tipo de enchufe que capta la señal del router y la reemite. La diferencia técnica real no está en esas palabras de marketing, sino en si el equipo repite de forma inalámbrica en una sola radio (perdiendo hasta el 50 % de velocidad), si funciona como punto de acceso por cable Ethernet o si pertenece a un sistema Mesh con roaming continuo como el TP-Link Deco X50.",
+  "sections": [
+    {
+      "id": "confusion-comercial-espana-latinoamerica",
+      "heading": "Por qué existen cuatro nombres distintos para el mismo aparato",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas en Amazon o en tiendas de electrónica de Madrid, Ciudad de México o Bogotá, verás el mismo equipo de enchufe etiquetado como «amplificador WiFi», «repetidor de señal», «extensor de cobertura» o incluso «WiFi booster». En la inmensa mayoría de los casos se trata de una cuestión puramente de traducción y posicionamiento comercial.",
+        "En España se popularizó decir «amplificador» o «repetidor», mientras que en Latinoamérica y en las traducciones directas del inglés (range extender o booster) abunda el término «extensor». Sin embargo, ningún dispositivo doméstico «amplifica» mágicamente las ondas existentes en el aire como un megáfono: lo que hace por dentro es recibir paquetes de datos del router principal, decodificarlos y volver a transmitirlos."
+      ],
+      "callout": {
+        "label": "Cuidado con los «boosters» milagrosos sin marca",
+        "text": "Desconfía de anuncios que prometen multiplicar tu fibra por diez con un enchufe genérico de 15 euros o dólares. Por normativa de radiofrecuencia (ETSI en Europa y FCC en América), la potencia máxima de transmisión WiFi doméstica está estrictamente limitada por ley."
+      }
+    },
+    {
+      "id": "arquitectura-interna-repetidor-ap-mesh",
+      "heading": "La diferencia real de hardware: repetidor inalámbrico, extensor AP y nodo Mesh",
+      "level": 2,
+      "paragraphs": [
+        "Lo que de verdad determina si tu videollamada se cortará o si aprovecharás tu fibra de 600 Mbps o 1 Gbps no es el nombre de la caja, sino la arquitectura de radio y cómo se comunica el equipo con el router principal (lo que llamamos enlace de retorno o backhaul).",
+        "En la siguiente tabla comparamos las cuatro tecnologías reales que conviven bajo esos nombres comerciales para que identifiques qué estás comprando."
+      ],
+      "table": {
+        "caption": "Comparativa técnica real más allá del nombre comercial en la caja",
+        "headers": [
+          "Tecnología real",
+          "Cómo recibe los datos",
+          "Impacto en velocidad",
+          "Gestión de red (roaming)"
+        ],
+        "rows": [
+          [
+            "Repetidor monobanda / doble banda básico",
+            "WiFi desde el router y reemisión por la misma radio",
+            "Pérdida del 40 % al 60 % por espera half-duplex",
+            "Suele crear red «_EXT» o requiere cambiar a mano"
+          ],
+          [
+            "Repetidor WiFi 6 moderno (ej. TP-Link RE700X)",
+            "WiFi 160 MHz o OneMesh / EasyMesh según router",
+            "Mantiene 300–600 Mbps reales si está bien ubicado",
+            "Soporta cambio asistido 802.11k/v con routers compatibles"
+          ],
+          [
+            "Extensor en modo Punto de Acceso (AP)",
+            "Cable Ethernet directo desde el router",
+            "100 % de velocidad Gigabit sin penalización",
+            "Mismo SSID posible, pero sin coordinación central"
+          ],
+          [
+            "Sistema WiFi Mesh (ej. TP-Link Deco X50)",
+            "Enlace Mesh dedicado o cable Ethernet entre nodos",
+            "Máxima estabilidad y baja latencia en toda la casa",
+            "Roaming fluido único con gestión centralizada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-pierde-velocidad-un-repetidor-wifi",
+      "heading": "Por qué un repetidor convencional reduce la velocidad a la mitad",
+      "level": 2,
+      "paragraphs": [
+        "El motivo técnico por el que muchos usuarios sienten que su «amplificador» les da buena cobertura visual en el móvil pero internet lento se llama comunicación half-duplex. Un repetidor sencillo tiene que escuchar al router y hablar con tu portátil por el mismo canal de 5 GHz, turnándose en milisegundos.",
+        "Además, si colocas el repetidor justo en el dormitorio donde ya casi no llega señal del router, repetirá una conexión débil y llena de errores. La regla de oro es situarlo a mitad de camino, donde aún reciba al menos dos o tres rayas sólidas en 5 GHz (idealmente entre -55 y -65 dBm)."
+      ],
+      "bullets": [
+        "Si el equipo tiene puerto Ethernet Gigabit, como el TP-Link RE700X, puedes conectarlo por cable en modo Punto de Acceso (AP) y eliminar por completo la pérdida por repetición inalámbrica.",
+        "Si tu router soporta EasyMesh o OneMesh del mismo fabricante, evitarás tener que saltar manualmente entre redes WiFi distintas al caminar por el pasillo.",
+        "Los únicos dispositivos que merecen el nombre estricto de «amplificador de potencia» son módulos RF externos usados en radioafición o enlaces industriales, no en redes domésticas estándar."
+      ]
+    },
+    {
+      "id": "amplificador-antena-vs-mesh-en-casas-grandes",
+      "heading": "Cuándo basta un buen repetidor y cuándo dar el salto a Mesh",
+      "level": 2,
+      "paragraphs": [
+        "En un piso de una sola planta de hasta 90 metros cuadrados con un punto ciego puntual en el dormitorio del fondo, un repetidor WiFi 6 bien colocado en el pasillo resuelve el problema por poco dinero. Equipos con canal de 160 MHz como el TP-Link RE700X conservan suficiente ancho de banda para streaming 4K y teletrabajo sin tirar cableado.",
+        "En cambio, cuando hay varias plantas con forjados de hormigón, paredes gruesas de ladrillo o más de 25 dispositivos conectados entre móviles, cámaras y televisores, encadenar repetidores baratos genera interferencias y microcortes. En ese escenario conviene desplegar un kit Mesh de dos o tres nodos como el TP-Link Deco X50."
+      ],
+      "callout": {
+        "label": "Atajo si no puedes tirar cable de red",
+        "text": "Si las paredes bloquean demasiado el WiFi entre plantas y un repetidor no logra buena señal intermedia, valora unos adaptadores PLC con WiFi integrado que llevan los datos por el cableado eléctrico de la vivienda."
+      }
+    },
+    {
+      "id": "como-leer-la-ficha-tecnica-antes-de-comprar",
+      "heading": "Qué mirar en la ficha técnica para no equivocarte al comprar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de dejarte guiar por palabras como «booster ultra potente» o «amplificador 3000X», revisa tres especificaciones concretas en la descripción del producto. La primera es el estándar inalámbrico: evita comprar modelos antiguos WiFi 4 (N300) de 2,4 GHz que hoy quedan saturados por los vecinos y exige como mínimo WiFi 5 (AC1200) o WiFi 6 (AX3000).",
+        "La segunda es la presencia de puerto Ethernet Gigabit (1000 Mbps) y no Fast Ethernet (100 Mbps), indispensable para usarlo como punto de acceso cableado en el futuro. La tercera es la compatibilidad con protocolos de itinerancia 802.11k/v/r o ecosistemas Mesh abiertos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un amplificador WiFi aumenta la velocidad contratada con mi operadora?",
+      "answer": "No. Ningún repetidor, extensor ni sistema Mesh puede superar la velocidad que llega a tu router principal desde la fibra óptica. Su función es extender el alcance hacia zonas donde la señal se atenúa por distancia o tabiques, intentando conservar el mayor porcentaje posible de tu tarifa original."
+    },
+    {
+      "question": "¿Es mejor un repetidor de enchufe como el TP-Link RE700X o un kit Mesh TP-Link Deco X50?",
+      "answer": "Para cubrir una habitación concreta o una terraza en un piso mediano, el TP-Link RE700X es más económico y suficiente, sobre todo si tu router actual ya es bueno. Para casas de dos o más plantas o viviendas alargadas con muchos dispositivos moviéndose, el TP-Link Deco X50 ofrece roaming continuo y mejor gestión de tráfico."
+    },
+    {
+      "question": "¿Qué diferencia hay entre conectar un extensor en modo repetidor o en modo Punto de Acceso (AP)?",
+      "answer": "En modo repetidor, el aparato toma la señal del router por aire y la reemite, sufriendo atenuación y latencia extra. En modo Punto de Acceso (AP), recibe internet directamente por un cable Ethernet desde el router y crea una emisión inalámbrica limpia al 100 % de velocidad."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

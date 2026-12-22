@@ -1,0 +1,167 @@
+{
+  "id": 138,
+  "slug": "materiales-que-mas-bloquean-senal-wifi-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-mesh",
+  "title": "Materiales que destruyen el WiFi: hormigón, espejos y suelo radiante",
+  "metaDescription": "Tabla real de atenuación en decibelios (dB) de cada material de construcción doméstico y qué solución de conectividad vence a cada obstáculo físico.",
+  "primaryKeyword": "materiales que bloquean senal wifi",
+  "secondaryKeywords": [
+    "materiales que bloquean senal wifi amazon",
+    "materiales que bloquean senal wifi espana latinoamerica",
+    "tp-link deco px50",
+    "screenbeam moca 2.5"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver materiales que bloquean senal wifi paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Deco PX50",
+    "ScreenBeam MoCA 2.5"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "2.4 GHz / 5 GHz / 6 GHz",
+    "coverageArea": "Pérdida en dB por tabique",
+    "portsSpec": "Alternativas Ethernet, MoCA y PLC",
+    "keyAlert": "Cada 3 dB de pérdida reducen a la mitad la potencia útil que llega al dispositivo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1204,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El hormigón armado con ferralla, el metal (espejos, electrodomésticos y armarios PAU) y el agua del suelo radiante hidráulico o acuarios son los peores enemigos del WiFi doméstico: un solo muro de carga puede restar entre 15 y 25 dB, especialmente en las bandas rápidas de 5 GHz y 6 GHz. Cuando el obstáculo físico supera los 20 dB de atenuación, ningún router potente atraviesa la pared de forma fiable y toca rodearla por cable Ethernet, MoCA coaxial o Mesh híbrido Powerline.",
+  "sections": [
+    {
+      "id": "por-que-los-decibelios-importan-mas-que-las-rayas",
+      "heading": "Por qué cada 3 dB de pérdida destruye la mitad de tu señal",
+      "level": 2,
+      "paragraphs": [
+        "La intensidad WiFi se mide en dBm negativos (por ejemplo, -45 dBm junto al router y -78 dBm en un dormitorio alejado) y sigue una escala logarítmica, no lineal. Esto significa que perder apenas 3 dB al atravesar un obstáculo equivale a perder el 50 % de la potencia recibida; perder 10 dB reduce la energía útil a una décima parte.",
+        "Además, la frecuencia importa tanto como el material. La banda de 2.4 GHz tiene longitud de onda más larga y bordea mejor columnas y tabiques, pero ofrece menos velocidad y sufre interferencias vecinales. Las bandas de 5 GHz y 6 GHz entregan velocidades de fibra completas, pero se frenan drásticamente ante paredes densas, azulejos y vidrio con tratamiento térmico."
+      ]
+    },
+    {
+      "id": "tabla-atenuacion-materiales-construccion",
+      "heading": "Tabla real de atenuación en dB por material de construcción",
+      "level": 2,
+      "paragraphs": [
+        "Los valores siguientes reflejan pérdidas orientativas al atravesar perpendicularmente cada elemento en viviendas de España y Latinoamérica. Si la onda entra en ángulo diagonal (por ejemplo, recorriendo un pasillo largo atravesando tres tabiques de lado), el grosor efectivo se multiplica y la pérdida real puede duplicarse."
+      ],
+      "table": {
+        "caption": "Atenuación aproximada de la señal WiFi según material (2.4 GHz frente a 5/6 GHz)",
+        "headers": [
+          "Material u obstáculo",
+          "Pérdida en 2.4 GHz",
+          "Pérdida en 5 / 6 GHz",
+          "Impacto práctico en casa"
+        ],
+        "rows": [
+          [
+            "Tabique de pladur / yeso",
+            "2 – 4 dB",
+            "4 – 7 dB",
+            "Bajo: casi cualquier router cubre 2 o 3 tabiques"
+          ],
+          [
+            "Madera maciza / puertas",
+            "3 – 5 dB",
+            "5 – 9 dB",
+            "Bajo-medio: afecta poco salvo muebles densos"
+          ],
+          [
+            "Ladrillo hueco tradicional",
+            "5 – 8 dB",
+            "9 – 14 dB",
+            "Medio: dos paredes seguidas hunden la banda 6 GHz"
+          ],
+          [
+            "Vidrio doble bajo emisivo",
+            "6 – 10 dB",
+            "12 – 20 dB",
+            "Alto en terrazas: la lámina metálica refleja la onda"
+          ],
+          [
+            "Azulejos de baño/cocina + tuberías",
+            "8 – 14 dB",
+            "14 – 22 dB",
+            "Muy alto: cruzar un baño entero corta el 5 GHz"
+          ],
+          [
+            "Hormigón armado / muro de carga",
+            "14 – 20 dB",
+            "20 – 35 dB",
+            "Crítico: bloquea plantas distintas y chalets"
+          ],
+          [
+            "Espejo grande o chapa metálica",
+            "18 – 30 dB",
+            "25 – 40+ dB",
+            "Extremo: rebota la señal como una jaula de Faraday"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "los-cuatro-enemigos-invisibles-en-casa",
+      "heading": "Espejos, suelo radiante, baños y armarios metálicos: las trampas ocultas",
+      "level": 2,
+      "paragraphs": [
+        "Muchas casas aparentan tener tabiques sencillos y, sin embargo, presentan «zonas muertas» incomprensibles. El culpable número uno en viviendas modernas es el baño o la cocina situados justo en línea recta entre el salón y los dormitorios: la combinación de azulejo cerámico, tuberías de cobre/multicapa, electrodomésticos metálicos y un espejo grande con respaldo plateado crea una pantalla casi opaca para las ondas de 5 GHz.",
+        "Entre pisos distintos de un dúplex o chalet, el problema es doble. Por un lado está el forjado de hormigón armado con malla de acero; por otro, si la vivienda cuenta con suelo radiante hidráulico, debajo del pavimento hay láminas reflectantes de aluminio y cientos de metros de tubo lleno de agua (que absorbe fuertemente las frecuencias de microondas de 2.4 y 5 GHz). Algo idéntico sucede con los ventanales climalit de control solar y los armarios de comunicaciones (PAU) con puerta metálica cerrada."
+      ],
+      "bullets": [
+        "Saca siempre el router fuera de cajas metálicas empotradas o deja el punto de acceso principal en abierto.",
+        "Evita colocar un nodo Mesh directamente detrás de un televisor OLED/QLED o un espejo de cuerpo entero.",
+        "Si la señal debe cruzar un pasillo, alinea el router hacia la puerta abierta en lugar de apuntar en diagonal contra tres tabiques."
+      ]
+    },
+    {
+      "id": "por-que-subir-potencia-o-poner-un-repetidor-no-basta",
+      "heading": "Por qué un router más potente no vence un muro de hormigón",
+      "level": 2,
+      "paragraphs": [
+        "La reacción natural ante una pared gruesa es buscar un router «rompemuros» con antenas gigantes o subir la potencia al máximo. Sin embargo, las normativas europeas (ETSI) y americanas (FCC) limitan estrictamente la potencia máxima de emisión doméstica (PIRE). Además, el WiFi es una comunicación bidireccional: aunque el router lograse hacerse oír al otro lado del hormigón, la antena diminuta de tu smartphone no tiene potencia suficiente para devolver la respuesta al router.",
+        "Tampoco sirve colocar un repetidor inalámbrico puro justo en la habitación sin cobertura. Si el repetidor recibe una señal pobre de -78 dBm al otro lado del muro, lo único que hará es repetir una conexión lenta, inestable y llena de retransmisiones."
+      ],
+      "callout": {
+        "label": "Diagnóstico en 30 segundos",
+        "text": "Mide los dBm con una app como WiFi Analyzer justo delante del obstáculo y justo detrás. Si cae más de 18 dB de golpe, la única solución duradera es cruzar el obstáculo por cable y no por aire."
+      }
+    },
+    {
+      "id": "como-atravesar-muros-hormigon-sin-obra",
+      "heading": "Cómo rodear el hormigón y el suelo radiante sin hacer obra",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una pared maestra o un forjado con suelo radiante bloquea el WiFi, el objetivo es cambiar de medio físico para saltar el obstáculo. La opción reina sigue siendo tirar un cable Ethernet Cat 6 por tubo existente para colocar un segundo punto de acceso o nodo Mesh cableado en la zona aislada.",
+        "Si no puedes pasar cable de red pero tienes tomas de antena de televisión coaxial repartidas por las habitaciones, los adaptadores MoCA 2.5 como el ScreenBeam MoCA 2.5 convierten ese cable coaxial en una autopista Gigabit/2.5GbE estable sin interferir con la TDT. Y si tampoco hay coaxial y solo compartes instalación eléctrica en la misma fase, un sistema Mesh híbrido WiFi + Powerline como el TP-Link Deco PX50 usa los cables de la luz como enlace troncal (backhaul) por debajo del hormigón para entregar WiFi 6 limpio en cada planta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El suelo radiante bloquea tanto el WiFi entre plantas como dicen?",
+      "answer": "Sí, especialmente el suelo radiante por agua instalado sobre planchas aislantes con lámina metalizada. Entre la losa de hormigón, el mallazo de acero, el aluminio reflectante y el circuito de agua, la señal de 5 GHz suele caer entre 22 y 35 dB de una planta a otra, dejando únicamente un hilo inestable de 2.4 GHz."
+    },
+    {
+      "question": "¿Los cristales dobles de las ventanas bloquean el WiFi hacia el jardín?",
+      "answer": "El vidrio común apenas resta 2 o 3 dB, pero los cerramientos modernos Climalit de rotura de puente térmico con tratamiento bajo emisivo o control solar incorporan una capa microscópica de óxidos metálicos que refleja las ondas de 5 GHz y puede provocar pérdidas de 15 a 20 dB."
+    },
+    {
+      "question": "¿Qué solución funciona mejor si no puedo tirar cable Ethernet a otra planta?",
+      "answer": "Si dispones de tomas de antena TV coaxial cerca del router y en la otra planta, MoCA 2.5 ofrece velocidades cercanas a 2 Gbps con latencia mínima. Si no hay cable coaxial disponible, un sistema Mesh con Powerline G.hn integrado (como TP-Link Deco PX50) supera el forjado de hormigón mucho mejor que un repetidor WiFi tradicional."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-wifi-mesh-casa-dos-tres-plantas",
+    "amazon-eero-6-plus-vs-tp-link-deco-x50",
+    "tp-link-deco-x50-analisis-opiniones",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

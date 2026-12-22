@@ -1,0 +1,150 @@
+{
+  "id": 171,
+  "slug": "peligros-boton-wps-emparejar-repetidor-seguro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "Riesgos del botón WPS y cómo emparejar repetidores de forma segura",
+  "metaDescription": "Cuándo conviene desactivar WPS tras la instalación, cómo configurar tu extensor desde app o navegador y cómo proteger el enlace cifrado en PLC.",
+  "primaryKeyword": "riesgos boton wps emparejar repetidor",
+  "secondaryKeywords": [
+    "riesgos boton wps emparejar repetidor amazon",
+    "riesgos boton wps emparejar repetidor espana latinoamerica",
+    "tp-link re700x",
+    "asus rt-ax58u v2"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver riesgos boton wps emparejar repetidor paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link RE700X",
+    "ASUS RT-AX58U V2"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 / WPA2-AES / WPA3-SAE",
+    "coverageArea": "Repetidores WiFi y adaptadores PLC domésticos",
+    "portsSpec": "Configuración web local (192.168.0.254) o app móvil",
+    "keyAlert": "El PIN de 8 dígitos de WPS puede romperse por fuerza bruta en pocas horas si queda habilitado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1200,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El principal riesgo del botón WPS radica en su modalidad por PIN de 8 dígitos: un atacante cercano puede descifrarla mediante fuerza bruta offline (ataque Pixie Dust) o por mitades en cuestión de horas, obteniendo la contraseña real de tu red aunque sea muy larga. Puedes usar WPS puntual en modo pulsador (PBC) solo durante dos minutos, pero lo más seguro es emparejar repetidores desde su app o navegador y desactivar WPS por completo en el router.",
+  "sections": [
+    {
+      "id": "por-que-es-inseguro-el-pin-wps",
+      "heading": "Por qué el protocolo WPS sigue siendo una puerta trasera en muchos routers",
+      "level": 2,
+      "paragraphs": [
+        "Wi-Fi Protected Setup (WPS) nació en 2006 para ahorrar a los usuarios tener que teclear claves WPA2 complejas. Sin embargo, su diseño cometió un error criptográfico grave en la validación del PIN numérico de 8 dígitos: el router comprueba primero los 4 primeros dígitos, después los 3 siguientes y deja el octavo como dígito de control.",
+        "Esto reduce las combinaciones posibles de cien millones a apenas 11.000 intentos reales. Herramientas gratuitas como Reaver o Bully, junto con el exploit Pixie Dust para chips vulnerables, permiten a un portátil o teléfono dentro del alcance WiFi obtener tu clave WPA2 en minutos u horas. Aunque la especificación WPA3 prohibió el uso de WPS, la mayoría de routers de operadoras y extensores en modo compatibilidad WPA2/WPA3 lo mantienen activo de fábrica."
+      ],
+      "callout": {
+        "label": "WPS por botón frente a WPS por PIN",
+        "text": "Pulsar el botón físico (PBC) abre una ventana de 120 segundos, pero en cientos de routers domésticos tener WPS activo habilita silenciosamente también la escucha por PIN en segundo plano."
+      }
+    },
+    {
+      "id": "comparativa-metodos-emparejamiento-seguro",
+      "heading": "Métodos para enlazar repetidores WiFi y adaptadores PLC sin exponer tu clave",
+      "level": 2,
+      "paragraphs": [
+        "Tanto si instalas un repetidor WiFi 6 de pared como el TP-Link RE700X como si configuras un router potente en modo nodo o extensor como el ASUS RT-AX58U V2, dispones de alternativas igual de rápidas que no comprometen la seguridad de tu red local.",
+        "En adaptadores Powerline (PLC) ocurre una confusión frecuente: su botón físico de emparejamiento (Pair) no usa el protocolo WiFi WPS vulnerable, sino que negocia una clave AES-128 privada sobre el cableado eléctrico de tu casa. Aun así, conviene saber distinguir qué mecanismo estás activando en cada equipo."
+      ],
+      "table": {
+        "caption": "Nivel de seguridad de cada método de emparejamiento doméstico",
+        "headers": [
+          "Método de conexión",
+          "Protocolo subyacente",
+          "Riesgo de intrusión",
+          "Recomendación práctica"
+        ],
+        "rows": [
+          [
+            "WPS por PIN (8 dígitos)",
+            "WPS PIN Exchange",
+            "Crítico (fuerza bruta / Pixie Dust)",
+            "Desactivar siempre en router y repetidor"
+          ],
+          [
+            "WPS por botón físico (PBC)",
+            "WPS Push Button (120 s)",
+            "Moderado si el router deja el PIN activo",
+            "Usar solo si no hay otra vía y apagar WPS después"
+          ],
+          [
+            "App oficial o panel web local",
+            "Configuración manual WPA2/WPA3",
+            "Mínimo (autenticación directa)",
+            "Método recomendado para repetidores como TP-Link RE700X"
+          ],
+          [
+            "Botón Pair en adaptadores PLC",
+            "HomePlug AV2 AES-128 eléctrico",
+            "Bajo (limitado al circuito eléctrico tras el contador)",
+            "Pulsar siempre al instalar un kit PLC nuevo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-emparejar-repetidor-paso-a-paso-sin-wps",
+      "heading": "Cómo configurar un repetidor desde el navegador o la app paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Para instalar un extensor como el TP-Link RE700X sin tocar el botón WPS del router, enchúfalo primero en la misma habitación donde está el router principal y espera un minuto a que su LED de encendido quede fijo. Desde tu móvil o portátil, busca la red WiFi abierta temporal que emite el propio repetidor (por ejemplo, TP-Link_Extender).",
+        "Al conectarte a esa red temporal, abre el navegador y entra en tplinkrepeater.net o en la dirección IP local 192.168.0.254 —o usa directamente la app TP-Link Tether—. El asistente te pedirá crear una contraseña de administración segura para el repetidor, escaneará las redes disponibles en 2,4 GHz y 5 GHz, seleccionará tu WiFi principal e introducirá tu clave real de forma cifrada. Si usas un ASUS RT-AX58U V2 como repetidor o nodo AiMesh, el proceso se realiza desde router.asus.com eligiendo Modo Repetidor o AiMesh Node con total control de cifrado WPA3."
+      ],
+      "bullets": [
+        "Anota siempre la contraseña de acceso al panel del repetidor; nunca dejes admin/admin por defecto.",
+        "Elige el mismo nombre de red (SSID) si el repetidor soporta OneMesh/EasyMesh o un nombre distinto si quieres controlar manualmente a qué banda te conectas.",
+        "Una vez verificado el enlace estable, traslada el repetidor a un punto intermedio entre el router y la zona sin cobertura."
+      ]
+    },
+    {
+      "id": "desactivar-wps-en-router-y-extensor",
+      "heading": "Paso imprescindible tras terminar: desactivar WPS en ambos equipos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios emparejan con el botón WPS porque es cómodo, pero olvidan un detalle crítico: si dejas WPS habilitado en el router de tu operadora o en el repetidor después de la instalación, la ventana de ataque por PIN sigue abierta las 24 horas del día. Incluso si usaste el asistente web, la mayoría de extensores mantienen su propio WPS activo de fábrica para futuros dispositivos.",
+        "Entra en la interfaz de administración de tu router principal (habitualmente 192.168.1.1 o 192.168.0.1), busca el apartado Red inalámbrica > WPS o Seguridad WiFi y desmarca tanto Habilitar WPS como Habilitar PIN del router. Repite exactamente la misma operación dentro del panel web del repetidor. Tu enlace seguirá funcionando intacto porque el repetidor ya guardó la clave WPA2/WPA3 permanente."
+      ]
+    },
+    {
+      "id": "seguridad-especifica-en-adaptadores-plc",
+      "heading": "Cómo proteger correctamente un enlace PLC por cable eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "En los adaptadores PLC (Powerline) no existe el riesgo de WPS por radiofrecuencia, pero sí un descuido clásico: dejar la clave de cifrado de fábrica del estándar HomePlug AV. Casi todos los kits salen de la caja con una contraseña genérica común para que funcionen al enchufarlos. En edificios de pisos con instalaciones eléctricas antiguas o contadores cercanos, un vecino con un PLC de la misma generación podría llegar a ver tu red si no cambias esa clave.",
+        "Para blindar tu red PLC sin complicaciones, pulsa el botón Pair en el adaptador conectado al router durante 2 segundos y antes de dos minutos pulsa el botón Pair del adaptador receptor. Ambos generarán una clave AES-128 aleatoria exclusiva de tu hogar. Si tu PLC incorpora además punto de acceso WiFi, entra en su panel web para cambiar la clave de administración y deshabilitar también el botón WPS inalámbrico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Si desactivo WPS en mi router después de instalar el repetidor, ¿se desconectará?",
+      "answer": "No. WPS solo interviene durante los segundos iniciales de intercambio de credenciales para evitar escribir la contraseña. Una vez que el repetidor conoce el SSID y la clave WPA2 o WPA3 de tu WiFi, mantiene la conexión de forma permanente aunque apagues por completo la función WPS en ambos dispositivos."
+    },
+    {
+      "question": "¿Por qué no funciona el botón WPS cuando uso cifrado WPA3 puro en mi router?",
+      "answer": "La especificación oficial WPA3 de la Wi-Fi Alliance deshabilita el uso tradicional de WPS porque su mecanismo de PIN es incompatible con los requisitos de seguridad modernos (SAE). Si tienes un ASUS RT-AX58U V2 en modo WPA3-Personal, debes añadir el repetidor desde la interfaz web o la app oficial."
+    },
+    {
+      "question": "¿El botón Pair de un adaptador PLC tiene el mismo fallo de seguridad que WPS?",
+      "answer": "No. El botón Pair de los kits PLC negocia un cifrado AES-128 directamente sobre los cables de cobre de tu instalación eléctrica usando el protocolo HomePlug AV/AV2. No emite señales inalámbricas susceptibles de ataques Pixie Dust desde la calle y además queda atenuado por el contador eléctrico de tu vivienda."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

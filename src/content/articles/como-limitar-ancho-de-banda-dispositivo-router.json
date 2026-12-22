@@ -1,0 +1,156 @@
+{
+  "id": 281,
+  "slug": "como-limitar-ancho-de-banda-dispositivo-router",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "routers-wifi",
+  "title": "Cómo limitar la velocidad de internet a un dispositivo en el router",
+  "metaDescription": "Aprende a usar el control de ancho de banda y QoS por dispositivo para evitar que una descarga o streaming 4K deje sin conexión al resto de la vivienda.",
+  "primaryKeyword": "limitar velocidad wifi dispositivo router",
+  "secondaryKeywords": [
+    "limitar velocidad wifi dispositivo router amazon",
+    "limitar velocidad wifi dispositivo router espana latinoamerica",
+    "tp-link archer ax55",
+    "asus rt-ax86u pro"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver limitar velocidad wifi dispositivo router paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer AX55",
+    "ASUS RT-AX86U Pro"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "QoS / Bandwidth Limiter por IP o MAC",
+    "coverageArea": "Hogares compartidos, pisos y teletrabajo",
+    "portsSpec": "Control por WiFi y puerto LAN en router neutro",
+    "keyAlert": "La mayoría de routers de operadora no permiten fijar un tope exacto en Mbps."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 951,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limitar la velocidad a un dispositivo concreto entra en el panel web de tu router (192.168.1.1 o 192.168.0.1), busca el menú QoS o Control de Ancho de Banda (Bandwidth Limiter) y asigna un tope de subida y bajada en Mbps a la IP o MAC de ese equipo. Si tu router de operadora no incluye esta opción, necesitarás un router neutro con limitador estricto como el ASUS RT-AX86U Pro o gestión de prioridades como el TP-Link Archer AX55.",
+  "sections": [
+    {
+      "id": "diferencia-entre-qos-y-limitador-de-ancho-de-banda",
+      "heading": "Diferencia entre QoS por prioridad y limitador estricto en Mbps",
+      "level": 2,
+      "paragraphs": [
+        "Conviene distinguir dos herramientas que suelen convivir en el mismo menú. El QoS tradicional (Quality of Service) no frena un dispositivo cuando la fibra está libre: únicamente da prioridad a videollamadas o juegos si alguien más satura la línea.",
+        "En cambio, un limitador de ancho de banda estricto (Bandwidth Limiter) impone un techo fijo por cliente (por ejemplo, 25 Mbps de bajada). Aunque nadie más use internet en casa, ese móvil, consola o televisor nunca pasará de su cuota."
+      ],
+      "table": {
+        "caption": "Métodos disponibles para controlar la velocidad por dispositivo en casa",
+        "headers": [
+          "Método",
+          "Cómo actúa",
+          "Tope exacto en Mbps",
+          "Ejemplos compatibles"
+        ],
+        "rows": [
+          [
+            "Bandwidth Limiter por IP/MAC",
+            "Impone un techo rígido de subida y bajada por cliente",
+            "Sí (ej. 20 Mbps máx.)",
+            "ASUS RT-AX86U Pro, MikroTik"
+          ],
+          [
+            "QoS adaptativo / Prioridad",
+            "Prioriza teletrabajo o gaming solo cuando hay congestión",
+            "No (usa 100% si está libre)",
+            "TP-Link Archer AX55, routers WiFi 6"
+          ],
+          [
+            "Red de invitados limitada",
+            "Segundo WiFi con caudal máximo compartido",
+            "Sí (según firmware)",
+            "ASUS, Omada, FRITZ!Box"
+          ],
+          [
+            "Tope en la propia app",
+            "Limita descargas dentro del propio programa o sistema",
+            "Sí (en MB/s o %)",
+            "Steam, Windows Update, torrent"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-limitar-velocidad-paso-a-paso-asus-y-tplink",
+      "heading": "Cómo configurar el límite paso a paso en ASUS y TP-Link",
+      "level": 2,
+      "paragraphs": [
+        "En un router con limitador real por cliente como el ASUS RT-AX86U Pro, el ajuste lleva dos minutos desde el navegador sin necesidad de comandos complejos.",
+        "En modelos más sencillos como el TP-Link Archer AX55, la interfaz moderna prioriza dispositivos concretos (Prioridad Alta temporal o fija) para proteger tus equipos de trabajo frente a descargas ajenas."
+      ],
+      "bullets": [
+        "Paso 1 (ASUS RT-AX86U Pro): Entra en router.asus.com, abre QoS adaptativo y entra en la pestaña QoS.",
+        "Paso 2: Activa Habilitar QoS y selecciona Limitador de ancho de banda (Bandwidth Limiter).",
+        "Paso 3: Elige el equipo en Dispositivo de destino, escribe el tope de descarga y subida en Mbps (ej. 30 / 10), pulsa '+' y guarda con Aplicar.",
+        "Paso 4 (TP-Link Archer AX55): En la app Tether entra en QoS, fija la velocidad de tu fibra y marca tu PC o consola como Dispositivo de Alta Prioridad."
+      ]
+    },
+    {
+      "id": "por-que-los-routers-de-operadora-no-suelen-permitirlo",
+      "heading": "Por qué el router de tu operadora no incluye esta opción",
+      "level": 2,
+      "paragraphs": [
+        "Los routers entregados por Movistar, Digi, Orange, Vodafone, Telmex o Claro recortan las funciones avanzadas de tráfico para simplificar el soporte. Casi ninguno permite estrangular la velocidad de una IP concreta.",
+        "Si necesitas control real en un piso compartido o para teletrabajo, la solución estable es poner el router de la operadora en modo bridge y delegar la red en un router neutro."
+      ],
+      "callout": {
+        "label": "Impacto en la CPU del router",
+        "text": "Activar un limitador estricto desactiva la aceleración por hardware (NAT Acceleration) porque el procesador debe revisar cada paquete. En fibras de 1 Gbps, un router potente como el ASUS RT-AX86U Pro mantiene altas tasas sin ahogarse."
+      }
+    },
+    {
+      "id": "truco-rapido-red-de-invitados-o-banda-24ghz",
+      "heading": "Alternativa sin gastar dinero: red de invitados o banda de 2,4 GHz",
+      "level": 2,
+      "paragraphs": [
+        "Si tu router actual no permite fijar Mbps por cliente, separa los nombres de las bandas WiFi 2,4 GHz y 5 GHz. Deja tus ordenadores en 5 GHz (capaz de superar 500 Mbps) y conecta televisores o invitados a la red de 2,4 GHz.",
+        "En entornos con edificios cercanos, la banda de 2,4 GHz rara vez supera los 40–70 Mbps reales, actuando como freno natural para no saturar una fibra de 600 Mbps o 1 Gbps."
+      ]
+    },
+    {
+      "id": "limitar-velocidad-desde-el-propio-equipo",
+      "heading": "Cómo poner tope desde el propio ordenador o aplicación",
+      "level": 2,
+      "paragraphs": [
+        "Si el culpable de los tirones es un PC con Steam, Epic Games, Battle.net o descargas P2P, limitar dentro de la propia aplicación resulta más limpio que sobrecargar el router.",
+        "En Steam basta abrir Parámetros > Descargas y fijar un tope en KB/s o MB/s; en Windows 11, ve a Configuración > Windows Update > Opciones avanzadas > Optimización de distribución para limitar las actualizaciones en segundo plano."
+      ],
+      "bullets": [
+        "Clientes de juegos (Steam / Battle.net): fija un límite de 10 MB/s (80 Mbps) en fibras de 300 Mbps.",
+        "Windows 11 Update: limita el ancho de banda en segundo plano para evitar caídas en videollamadas.",
+        "Smart TV y móviles: no tienen tope en sistema; solo puedes restringirlos desde el router o bajando la resolución en la app."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El límite de velocidad funciona igual por cable Ethernet que por WiFi?",
+      "answer": "Sí. Al configurar el Bandwidth Limiter en un router neutro como el ASUS RT-AX86U Pro por dirección MAC o IP, la regla se aplica en el enrutamiento sin importar si el equipo está conectado por cable RJ45 o por WiFi."
+    },
+    {
+      "question": "¿Puedo limitar un móvil si usa dirección MAC aleatoria?",
+      "answer": "iOS y Android activan por defecto la Dirección MAC Privada en cada red WiFi. Si el usuario borra la red o cambia su MAC aleatoria, la regla dejará de aplicarse; en ese caso funciona mejor aislarlo en una Red de Invitados limitada."
+    },
+    {
+      "question": "¿Qué diferencia hay entre MB/s y Mbps al poner el límite?",
+      "answer": "Los routers piden el límite en Mbps (megabits por segundo) y las descargas en el navegador se miden en MB/s (megabytes por segundo). Como 1 byte son 8 bits, para limitar a 5 MB/s debes escribir 40 Mbps en el router."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

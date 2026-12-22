@@ -1,0 +1,162 @@
+{
+  "id": 124,
+  "slug": "zona-fresnel-linea-vision-antenas-exteriores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Zona de Fresnel y línea de visión en antenas WiFi exteriores",
+  "metaDescription": "Por qué un árbol o un tejado cerca del haz invisible entre dos antenas exteriores hunde la velocidad aunque parezca que se ven a simple vista.",
+  "primaryKeyword": "zona de fresnel antenas wifi exterior",
+  "secondaryKeywords": [
+    "zona de fresnel antenas wifi exterior amazon",
+    "zona de fresnel antenas wifi exterior espana latinoamerica",
+    "ubiquiti litebeam 5ac",
+    "ubiquiti nanostation loco 5ac"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver zona de fresnel antenas wifi exterior paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Ubiquiti LiteBeam 5AC",
+    "Ubiquiti NanoStation Loco 5AC"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Radioenlaces 5 GHz (airMAX AC)",
+    "coverageArea": "Enlaces punto a punto 100 m – 10+ km",
+    "portsSpec": "PoE pasivo 24V / Gigabit RJ45",
+    "keyAlert": "Mantén despejado al menos el 60 % del radio de la Primera Zona de Fresnel; un solo árbol rozando el haz puede destruir el enlace en verano."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1234,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Que puedas ver la antena receptora a simple vista desde el tejado (línea de visión óptica) no garantiza un buen enlace WiFi exterior. Las ondas de radio de 5 GHz viajan formando un volumen elipsoidal invisible llamado Zona de Fresnel; si la copa de un árbol, un muro o un tejado invade más del 40 % de ese radio central, las señales rebotadas llegan desfasadas, cancelan parte de la energía y desploman la velocidad y estabilidad.",
+  "sections": [
+    {
+      "id": "linea-vision-optica-vs-linea-vision-rf",
+      "heading": "Línea de visión óptica frente a línea de visión de radiofrecuencia",
+      "level": 2,
+      "paragraphs": [
+        "Cuando instalas dos antenas direccionales para llevar Internet de una casa principal a una nave agrícola, una caseta de invitados o una finca vecina, el primer impulso es mirar con unos prismáticos y comprobar si no hay obstáculos tocando la línea recta imaginaria entre ambos mástiles. A eso se le llama línea de visión óptica (Visual LoS).",
+        "Sin embargo, las ondas electromagnéticas no se comportan como un puntero láser fino: se expanden formando un huso o balón de rugby alargado desde la antena emisora hasta la receptora. El espacio que rodea al eje central es la Primera Zona de Fresnel. Si el tejado de una casa intermedia o el suelo rozan por debajo esa línea visual, aunque no tapen la antena a la vista, están invadiendo de lleno la Zona de Fresnel y provocando difracción y atenuación severa."
+      ]
+    },
+    {
+      "id": "regla-del-60-por-ciento-y-efecto-multitrayecto",
+      "heading": "Qué pasa si invades la Zona de Fresnel: la regla mínima del 60 %",
+      "level": 2,
+      "paragraphs": [
+        "Cuando parte de la onda choca contra un obstáculo cercano al eje del haz —como una chapa metálica, un pretil de ladrillo o agua estancada— rebota hacia la antena receptora recorriendo unos centímetros más de distancia. Al llegar ligeramente retrasada respecto al rayo directo, ambas señales se superponen fuera de fase y llegan a anularse parcialmente entre sí.",
+        "En ingeniería de radioenlaces se aplica la regla práctica del 60 %: para que el enlace mantenga la ganancia teórica casi sin pérdidas, el 60 % del radio de la Primera Zona de Fresnel en el punto más ancho (justo a mitad de camino) debe estar completamente libre de obstáculos. Con menos del 60 % despejado, la relación señal/ruido cae en picado y la modulación de equipos como Ubiquiti baja de 256-QAM a tasas mínimas con microcortes continuos."
+      ],
+      "callout": {
+        "label": "Cuidado con las estaciones del año",
+        "text": "Un enlace instalado en enero entre ramas secas puede funcionar a 300 Mbps y caer a 10 Mbps en mayo cuando brotan las hojas húmedas. El agua de la savia absorbe con brutalidad los 5 GHz."
+      }
+    },
+    {
+      "id": "radio-zona-fresnel-5-ghz-segun-distancia",
+      "heading": "Cuánto mide la Zona de Fresnel en 5 GHz según la distancia",
+      "level": 2,
+      "paragraphs": [
+        "La anchura máxima del huso en el punto medio del enlace depende únicamente de la distancia total y de la frecuencia utilizada. A menor frecuencia (como 2,4 GHz), el balón es más gordo y exige mástiles más altos; en 5 GHz, frecuencia estándar en enlaces punto a punto modernos, el radio es más estrecho y manejable.",
+        "Puedes estimar el radio máximo en metros usando la fórmula simplificada r = 17,32 × √(D / (4 × f)), donde D es la distancia en kilómetros y f la frecuencia en GHz (aproximadamente 5,5 GHz). La siguiente tabla te evita cálculos sobre el tejado."
+      ],
+      "table": {
+        "caption": "Radio de la Primera Zona de Fresnel a 5,5 GHz y despeje mínimo recomendado",
+        "headers": [
+          "Distancia del enlace",
+          "Radio total Fresnel (100 %)",
+          "Despeje mínimo exigido (60 %)",
+          "Antena recomendada",
+          "Uso habitual"
+        ],
+        "rows": [
+          [
+            "100 metros",
+            "1,17 metros",
+            "0,70 metros sobre obstáculos",
+            "NanoStation Loco 5AC",
+            "Casa a garaje o caseta jardín"
+          ],
+          [
+            "300 metros",
+            "2,02 metros",
+            "1,21 metros sobre obstáculos",
+            "NanoStation Loco 5AC",
+            "Finca cercana o nave contigua"
+          ],
+          [
+            "500 metros",
+            "2,61 metros",
+            "1,57 metros sobre obstáculos",
+            "NanoStation / LiteBeam 5AC",
+            "Parcelas separadas sin árboles"
+          ],
+          [
+            "1 kilómetro",
+            "3,69 metros",
+            "2,21 metros sobre obstáculos",
+            "Ubiquiti LiteBeam 5AC",
+            "Enlace rural entre tejados"
+          ],
+          [
+            "3 kilómetros",
+            "6,40 metros",
+            "3,84 metros sobre obstáculos",
+            "Ubiquiti LiteBeam 5AC",
+            "Larga distancia en altura"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-calcular-altura-mastil-y-elegir-antena",
+      "heading": "Altura del mástil y elección entre LiteBeam 5AC y NanoStation Loco 5AC",
+      "level": 2,
+      "paragraphs": [
+        "Si el punto medio del recorrido pasa por encima de un tejado plano o una valla, debes sumar la altura de ese obstáculo más el despeje mínimo del 60 % de Fresnel correspondiente a tu distancia. Por ejemplo, en un enlace de 1 km donde hay una nave de 5 metros de alto justo en el centro, la línea recta entre tus dos antenas debe quedar al menos a 7,2 metros de altura sobre el suelo.",
+        "Respecto al hardware en Amazon, para distancias cortas de 50 a 500 metros la pareja de Ubiquiti NanoStation Loco 5AC resulta más fácil de alinear porque su haz de apertura es ancho y entrega más de 400 Mbps reales sin parabólica voluminosa. A partir de 600 metros y hasta varios kilómetros, da el salto al Ubiquiti LiteBeam 5AC: su reflector parabólico de 23 dBi concentra la energía en un haz muy estrecho que evita interferencias laterales y maximiza la señal en largas tiradas."
+      ],
+      "bullets": [
+        "NanoStation Loco 5AC: no incluye inyector PoE pasivo de 24V en todas las cajas individuales; verifica incluirlo en el carrito.",
+        "LiteBeam 5AC: exige anclaje firme a mástil galvanizado porque su plato ofrece resistencia al viento.",
+        "Evita instalar antenas detrás de cristales dobles bajo emisivos o mallas metálicas: atenúan la señal entre 10 y 25 dB."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-alinear-radioenlace-exterior",
+      "heading": "Errores clásicos al instalar un puente WiFi exterior",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la Zona de Fresnel, el segundo fallo más repetido en instalaciones domésticas es dejar la potencia de transmisión al máximo en enlaces cortos de 50 o 100 metros. Saturar el receptor de enfrente a -30 dBm distorsiona la modulación exactamente igual que hablar gritando al oído: lo ideal es ajustar la ganancia de salida hasta recibir una señal limpia entre -45 dBm y -55 dBm.",
+        "También debes proteger el cableado exterior usando cable Ethernet FTP/STP de cubierta negra resistente a rayos UV conectado a tierra mediante conectores blindados, evitando cable interior gris que se cuartea bajo el sol en menos de un año y filtra agua hasta el inyector PoE."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo atravesar la copa de un solo pino o árbol grande con un Ubiquiti LiteBeam 5AC?",
+      "answer": "En distancias cortas de menos de 80 metros a veces pasa algo de señal residual, pero con pérdidas graves, caídas al llover y latencia inestable. En cuanto superas los 150 metros, un árbol denso bloquea casi por completo la banda de 5 GHz. La única solución fiable es elevar los mástiles para pasar por encima de la copa o rodear el obstáculo mediante un punto intermedio."
+    },
+    {
+      "question": "¿Es mejor usar 2,4 GHz en lugar de 5 GHz si tengo árboles en medio?",
+      "answer": "Los 2,4 GHz penetran ligeramente mejor el follaje ligero que los 5 GHz, pero su Zona de Fresnel es un 50 % más ancha (necesita más altura libre) y la banda suele estar saturada de interferencias en zonas residenciales. Además, solo ofrece canales de 20/40 MHz frente a los 80 MHz limpios de los enlaces 5AC."
+    },
+    {
+      "question": "¿Necesito herramientas especiales para comprobar la Zona de Fresnel antes de comprar las antenas?",
+      "answer": "Para distancias largas superiores a 300 metros puedes usar gratuitamente la herramienta web UISP Design Center de Ubiquiti sobre mapas satelitales con relieve topográfico. Te mostrará el perfil del terreno y la elipse de Fresnel automáticamente, aunque debes recordar sumar a mano la altura aproximada de edificios y árboles que no aparecen en el modelo del terreno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

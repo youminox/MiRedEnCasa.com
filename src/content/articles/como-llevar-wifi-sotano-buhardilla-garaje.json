@@ -1,0 +1,155 @@
+{
+  "id": 154,
+  "slug": "como-llevar-wifi-sotano-buhardilla-garaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-mesh",
+  "title": "Cómo llevar WiFi rápido a un sótano, buhardilla o garaje",
+  "metaDescription": "Estrategias ordenadas de mayor a menor fiabilidad (cableado Cat 6A, MoCA coaxial, PLC G.hn y Mesh escalonado) para zonas aisladas por losas de hormigón.",
+  "primaryKeyword": "llevar wifi sotano buhardilla garaje",
+  "secondaryKeywords": [
+    "llevar wifi sotano buhardilla garaje amazon",
+    "llevar wifi sotano buhardilla garaje espana latinoamerica",
+    "tp-link deco px50",
+    "tp-link tl-wpa8631p"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver llevar wifi sotano buhardilla garaje paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Deco PX50",
+    "TP-Link TL-WPA8631P"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Cat 6A / MoCA 2.5 / PLC G.hn / Mesh",
+    "coverageArea": "Sótanos, buhardillas y garajes aislados",
+    "portsSpec": "Backhaul cableado o híbrido eléctrico",
+    "keyAlert": "Una losa de hormigón armado con mallazo metálico actúa como jaula de Faraday para el WiFi de 5 y 6 GHz."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1160,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las losas de hormigón armado entre plantas bloquean casi por completo la señal WiFi de 5 GHz, haciendo inútiles los repetidores básicos colocados dentro del sótano o la buhardilla. La jerarquía técnica infalible de mayor a menor estabilidad es: 1) cable Ethernet Cat 6A hasta un punto de acceso o nodo Mesh, 2) adaptadores MoCA 2.5 por el cable coaxial de antena TV, 3) sistemas PLC G.hn o Mesh híbridos por red eléctrica, y 4) Mesh tribanda escalonado junto a las escaleras.",
+  "sections": [
+    {
+      "id": "por-que-falla-wifi-entre-forjados",
+      "heading": "Por qué un repetidor convencional fracasa en sótanos y buhardillas",
+      "level": 2,
+      "paragraphs": [
+        "Los suelos y techos que separan un sótano, un garaje o una buhardilla del resto de la vivienda no son simples tabiques de ladrillo: son forjados estructurales de hormigón con viguetas y mallazo de acero. Esa malla metálica bloquea las frecuencias altas (5 GHz y 6 GHz) provocando caídas de 25 a 40 dB en una sola planta.",
+        "Si enchufas un repetidor WiFi dentro del sótano donde apenas llega una rayita débil de 2.4 GHz, el aparato solo repetirá una señal lenta e inestable. Para llevar internet rápido a zonas aisladas necesitas cruzar el hormigón por un medio físico alternativo o hacer rebotar la señal en un punto intermedio con línea directa."
+      ],
+      "table": {
+        "caption": "Comparativa real de métodos para atravesar losas de hormigón",
+        "headers": [
+          "Método de transporte",
+          "Velocidad real típica",
+          "Latencia / estabilidad",
+          "Requisito previo",
+          "Fiabilidad"
+        ],
+        "rows": [
+          [
+            "Cable Ethernet Cat 6A + Punto de Acceso",
+            "1.000 a 10.000 Mbps",
+            "Óptima (< 1 ms)",
+            "Tubo corrugado, fachada o patinillo",
+            "10 / 10"
+          ],
+          [
+            "Adaptadores MoCA 2.5 (Coaxial TV)",
+            "800 a 2.500 Mbps",
+            "Muy baja (2–4 ms)",
+            "Toma de antena TV común",
+            "9 / 10"
+          ],
+          [
+            "Mesh híbrido PLC G.hn / HomePlug AV2",
+            "150 a 500 Mbps",
+            "Media-buena (4–12 ms)",
+            "Misma fase eléctrica y cuadro",
+            "7,5 / 10"
+          ],
+          [
+            "Mesh tribanda escalonado (inalámbrico)",
+            "150 a 400 Mbps",
+            "Variable según hueco",
+            "Nodo intermedio junto a escalera",
+            "6,5 / 10"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cableado-cat-6a-y-moca-coaxial",
+      "heading": "Opción 1 y 2: cable Ethernet Cat 6A y adaptadores MoCA coaxiales",
+      "level": 2,
+      "paragraphs": [
+        "La solución definitiva siempre será pasar un cable Ethernet Cat 6A desde el router hasta la buhardilla o el sótano y conectar allí un punto de acceso WiFi 6 o un nodo Mesh en modo backhaul cableado. A menudo puedes aprovechar el tubo corrugado del telefonillo, de la línea telefónica antigua o subir por el conducto de ventilación interior sin hacer obra.",
+        "Si es imposible pasar cable de red pero tienes tomas de antena de televisión en ambas plantas, la tecnología MoCA 2.5 es el gran truco poco conocido. Permite inyectar datos Gigabit reales a través del mismo cable coaxial de TV sin interferir con la señal de televisión TDT, ofreciendo velocidades y latencia casi idénticas al cable Ethernet."
+      ],
+      "callout": {
+        "label": "Precaución en garajes",
+        "text": "Si el garaje es comunitario o está en un edificio de pisos separado de tu vivienda, revisa primero que tu contador eléctrico sea el mismo antes de gastar dinero en adaptadores PLC."
+      }
+    },
+    {
+      "id": "plc-ghn-y-mesh-hibrido-electrico",
+      "heading": "Opción 3: aprovechar la instalación eléctrica con PLC o Mesh G.hn",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no hay tubos libres ni cable coaxial, la red eléctrica de casa se convierte en el puente más práctico para cruzar losas de hormigón gruesas. Eso sí, evita los adaptadores PLC antiguos básicos y elige tecnología G.hn o HomePlug AV2 de al menos 1300 Mbps teóricos enchufados siempre directo a la pared, nunca en regletas con filtros.",
+        "En este escenario brillan especialmente sistemas como el TP-Link Deco PX50, que combina en un solo equipo un sistema WiFi 6 Mesh AX3000 con enlace troncal eléctrico G.hn de hasta 1500 Mbps integrado: la señal atraviesa el hormigón por el cable de cobre eléctrico y vuelve a emitir WiFi limpio con roaming único en el sótano. Si ya tienes un router principal que no quieres cambiar y solo buscas llevar red y WiFi puntual a la buhardilla, un kit clásico como el TP-Link TL-WPA8631P ofrece enchufe passthrough y tres puertos Gigabit locales."
+      ]
+    },
+    {
+      "id": "mesh-escalonado-y-regla-del-hueco-escalera",
+      "heading": "Opción 4: Mesh inalámbrico escalonado usando el hueco de la escalera",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres una solución sin cables ni dependencia del cuadro eléctrico (por ejemplo, cuando el sótano o el garaje están en una fase eléctrica distinta en instalaciones trifásicas), puedes usar un sistema Mesh tribanda aprovechando los huecos abiertos de la vivienda.",
+        "En lugar de colocar el segundo nodo ya metido dentro del sótano o en el centro de la buhardilla, sitúalo justo en el rellano o junto a la puerta de la escalera donde todavía reciba señal sólida de 5 GHz desde el router principal. Desde ese punto de enlace visual directo podrá proyectar cobertura limpia hacia el fondo de la planta aislada."
+      ],
+      "bullets": [
+        "Evita obstáculos metálicos: neveras, calderas y cuadros eléctricos bloquean la señal al lado del router.",
+        "Si el garaje está separado en el jardín, considera un enlace punto a punto exterior (CPE) en lugar de un repetidor interior.",
+        "Unifica el nombre de red WiFi (SSID) solo si usas sistema Mesh real con itinerancia 802.11k/v."
+      ]
+    },
+    {
+      "id": "lista-verificacion-antes-de-comprar",
+      "heading": "Qué comprobar antes de elegir sistema para tu planta aislada",
+      "level": 2,
+      "paragraphs": [
+        "Dedica cinco minutos a inspeccionar los registros de tu casa antes de comprar hardware. Comprueba si el interruptor diferencial de tu cuadro eléctrico corta también la luz del sótano y del garaje: si comparten exactamente el mismo cuadro y magnetotérmico general, un sistema PLC G.hn como el Deco PX50 funcionará de inmediato.",
+        "Mide también la velocidad actual con el móvil justo en el primer escalón de acceso a la buhardilla o en el umbral de la puerta del garaje. Si allí superas los 150 Mbps estables, un nodo Mesh bien ubicado bastará; si la señal cae por debajo de 30 Mbps, descarta los repetidores inalámbricos y ve directo a cable Ethernet, MoCA o enlace por red eléctrica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona un PLC si el garaje o el trastero están en otro contador distinto al de mi piso?",
+      "answer": "No, salvo casos excepcionales con mucha pérdida. Los contadores eléctricos digitales modernos y los diferenciales separados atenúan drásticamente la señal de alta frecuencia del PLC. Si tu plaza de garaje o trastero pertenece a los servicios comunes del edificio, necesitarás bajar un cable o usar datos móviles 4G/5G."
+    },
+    {
+      "question": "¿Se puede usar fibra óptica plástica (POF) si los tubos de pared son muy estrechos?",
+      "answer": "Sí, es una gran alternativa profesional cuando el tubo corrugado está casi atascado y no cabe un cable Cat 6A grueso. La fibra óptica plástica mide apenas 2,2 mm de diámetro, no sufre interferencias si pasa junto a cables de 220V y ofrece 1 Gbps real simétrico con latencia mínima entre plantas."
+    },
+    {
+      "question": "¿Qué diferencia práctica hay entre el Deco PX50 y un PLC tradicional como el TL-WPA8631P?",
+      "answer": "El Deco PX50 crea una verdadera red Mesh unificada que cambia automáticamente tu móvil del router principal al nodo del sótano sin microcortes al subir o bajar escaleras, además de añadir WiFi 6 y protocolo G.hn más moderno. El TL-WPA8631P es más económico, ideal si ya tienes tu red configurada y solo necesitas conexión puntual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-wifi-mesh-casa-dos-tres-plantas",
+    "amazon-eero-6-plus-vs-tp-link-deco-x50",
+    "tp-link-deco-x50-analisis-opiniones",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

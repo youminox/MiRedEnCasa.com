@@ -1,0 +1,153 @@
+{
+  "id": 205,
+  "slug": "jumbo-frames-mtu-9000-red-local-cuando-usar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "switches-red-local",
+  "title": "Jumbo Frames (MTU 9000) en red local: ventajas y fallos ocultos",
+  "metaDescription": "Por qué activar MTU 9000 solo en el NAS y no en el resto de equipos rompe descargas y cuándo conviene dejar el estándar MTU 1500 en hogares.",
+  "primaryKeyword": "jumbo frames mtu 9000 red local",
+  "secondaryKeywords": [
+    "jumbo frames mtu 9000 red local amazon",
+    "jumbo frames mtu 9000 red local espana latinoamerica",
+    "tp-link tl-sg105-m2",
+    "qnap qsw-2104-2t"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver jumbo frames mtu 9000 red local paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG105-M2",
+    "QNAP QSW-2104-2T"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Ethernet 1GbE / 2.5GbE / 10GbE",
+    "coverageArea": "Red local cableada con NAS",
+    "portsSpec": "Switches con soporte 9K–12K bytes",
+    "keyAlert": "Mezclar MTU 9000 y MTU 1500 sin ajustar todo el tramo corta transferencias SMB."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1247,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Activar Jumbo Frames (MTU 9000) en una red doméstica solo aporta mejoras marginales de rendimiento en enlaces de 10 Gbps o NAS antiguos con procesadores débiles, mientras que en conexiones de 1 Gbps o 2.5 Gbps la ganancia real rara vez supera el 3 %. Si activas MTU 9000 únicamente en el NAS y no en cada switch y PC del recorrido, las transferencias grandes se congelan por descartes silenciosos de paquetes.",
+  "sections": [
+    {
+      "id": "que-cambia-entre-mtu-1500-y-mtu-9000",
+      "heading": "Qué cambia realmente al pasar de MTU 1500 a MTU 9000",
+      "level": 2,
+      "paragraphs": [
+        "La Unidad Máxima de Transmisión (MTU) fija el tamaño máximo en bytes de la carga útil que cabe dentro de una trama Ethernet estándar. Desde hace décadas, el estándar universal en Ethernet e Internet es 1500 bytes, lo que obliga a dividir un archivo de vídeo de 10 GB en casi siete millones de paquetes independientes con sus respectivas cabeceras IP y TCP.",
+        "Con Jumbo Frames en MTU 9000, cada trama transporta seis veces más datos útiles. Eso reduce las interrupciones de CPU en la tarjeta de red y baja la sobrecarga de cabeceras de protocolo del 3,8 % aproximado a menos del 0,7 %. Sin embargo, las tarjetas modernas de Intel y Realtek descargan ese procesamiento por hardware mediante LSO y RSS, por lo que en un ordenador actual a 1 Gbps o 2.5 Gbps el aumento de velocidad suele quedarse entre 15 y 30 MB/s en el mejor escenario."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "El valor 9000 se refiere a la carga IP (payload). La trama física completa en el cable alcanza unos 9014 o 9018 bytes sumando cabeceras Ethernet y etiquetas VLAN 802.1Q."
+      }
+    },
+    {
+      "id": "fallos-ocultos-cuando-solo-activas-en-el-nas",
+      "heading": "Por qué activar MTU 9000 solo en el NAS rompe descargas y SMB",
+      "level": 2,
+      "paragraphs": [
+        "El error más repetido en foros domésticos ocurre cuando un usuario entra en la configuración de su Synology, QNAP o TrueNAS, sube el MTU a 9000 buscando más velocidad y deja el switch, el router y el PC en 1500. Al principio el ping básico funciona porque los paquetes ICMP pequeños miden 64 bytes y pasan sin problemas.",
+        "El fallo aparece al abrir una carpeta compartida SMB, descargar un archivo grande o cargar la interfaz web del servidor. Si el equipo emisor envía una trama de 9000 bytes con el bit DF (Don't Fragment) activado —algo habitual en TCP moderno— y el switch intermedio o la tarjeta del PC solo acepta 1500 bytes, el paquete se descarta en silencio. Cuando un firewall local bloquea además los mensajes ICMP «Fragmentation Needed», el descubrimiento de Path MTU falla y la transferencia queda colgada al 0 %."
+      ],
+      "bullets": [
+        "Ping funciona, pero copiar archivos por SMB se congela tras unos segundos.",
+        "La interfaz web del NAS carga el HTML inicial pero deja imágenes o scripts a medias.",
+        "Equipos conectados por WiFi nunca negocian MTU 9000 con el punto de acceso estándar y sufren cortes si comparten VLAN sin segmentación."
+      ]
+    },
+    {
+      "id": "comparativa-mtu-1500-vs-9000-en-redes-domesticas",
+      "heading": "Comparativa técnica: MTU 1500 frente a MTU 9000 según tu red",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar parámetros avanzados en tu red local, conviene revisar qué ganancia aporta el tamaño de trama según la velocidad del enlace y qué equipos toleran tramas grandes sin causar inestabilidad en el tráfico diario hacia Internet."
+      ],
+      "table": {
+        "caption": "Comportamiento real de MTU 1500 vs MTU 9000 en escenarios domésticos",
+        "headers": [
+          "Escenario de red",
+          "MTU recomendado",
+          "Ganancia real de caudal",
+          "Riesgo de incompatibilidad"
+        ],
+        "rows": [
+          [
+            "Red doméstica mixta (PC + WiFi + Smart TV) a 1 Gbps",
+            "1500 bytes",
+            "Nula (diferencia < 2 MB/s)",
+            "Alto si activas 9000 (cortes con clientes WiFi)"
+          ],
+          [
+            "Enlace 2.5GbE PC a NAS mediante switch dedicado",
+            "1500 bytes (o 9000 uniforme)",
+            "1 % a 3 % (~280 MB/s frente a 286 MB/s)",
+            "Medio si el router principal interviene en el tráfico"
+          ],
+          [
+            "Red 10GbE / iSCSI en laboratorio o edición 4K",
+            "9000 bytes en todo el segmento",
+            "5 % a 12 % y menor uso de CPU",
+            "Bajo si la VLAN está aislada solo para almacenamiento"
+          ],
+          [
+            "Salida a Internet (fibra PPPoE o DHCP)",
+            "1492 o 1500 bytes",
+            "Empeora si subes de 1500",
+            "Muy alto (fragmentación y webs que no cargan)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hardware-y-switches-que-soportan-tramas-gigantes",
+      "heading": "Switches multigigabit y adaptadores compatibles con tramas 9K",
+      "level": 2,
+      "paragraphs": [
+        "No todos los switches domésticos soportan tramas gigantes por igual, especialmente cuando combinas modelos antiguos de 100 Mbps con puertos Gigabit. Los switches no gestionables modernos de 2.5 Gbps suelen aceptar paquetes de hasta 10 KB o 12 KB de fábrica de forma transparente, sin necesidad de configurarlos por consola.",
+        "Por ejemplo, el switch no gestionable TP-Link TL-SG105-M2 admite tramas Jumbo de hasta 10 KB en sus cinco puertos de 2.5 Gbps, mientras que el QNAP QSW-2104-2T (con puertos 10GbE y 2.5GbE) soporta tramas de hasta 9K específicamente pensadas para conectar estaciones de trabajo a un NAS. Si en medio de la ruta queda un viejo switch Fast Ethernet o un PLC antiguo limitado a 1500 bytes, ese eslabón romperá la cadena de MTU 9000."
+      ],
+      "callout": {
+        "label": "Cómo verificar todo el tramo con ping",
+        "text": "En Windows ejecuta 'ping -f -l 8972 IP_DEL_NAS' y en Linux o macOS usa 'ping -M do -s 8972 IP_DEL_NAS'. Si responde sin fragmentar, todo el camino soporta MTU 9000; si falla, baja a 1472 (MTU 1500)."
+      }
+    },
+    {
+      "id": "cuando-mantener-1500-y-cuando-aislar-una-red-9000",
+      "heading": "Cuándo conviene dejar MTU 1500 y cómo aislar una subred 9000",
+      "level": 2,
+      "paragraphs": [
+        "Para el 95 % de los hogares en España y Latinoamérica con fibra de 600 Mbps o 1 Gbps y un NAS doméstico, mantener MTU 1500 en todos los dispositivos es la decisión más inteligente. Evitas dolores de cabeza con consolas, móviles, VPN domésticas como WireGuard y actualizaciones de firmware del router que reinician tablas de conmutación.",
+        "El único caso donde merece la pena desplegar MTU 9000 es cuando tienes una segunda tarjeta de red dedicada en el ordenador y el NAS (por ejemplo, una red secundaria 10GbE o 2.5GbE directa o sobre un switch aislado sin salida al router). De ese modo, el tráfico hacia Internet sigue viajando intacto a 1500 bytes por la interfaz principal y el almacenamiento de alto volumen aprovecha tramas grandes sin interferir con el resto de la casa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El router de mi operadora soporta Jumbo Frames MTU 9000?",
+      "answer": "Casi ningún router residencial de operadora (Livebox, HGU de Movistar o routers estándar de cable) permite configurar MTU 9000 en su switch LAN integrado ni en su interfaz WAN. Si el tráfico entre tu PC y tu NAS pasa a través de los puertos traseros del router del operador, se descartará o fragmentará en cuanto supere los 1500 bytes. Usa siempre un switch dedicado aparte para el tráfico interno."
+    },
+    {
+      "question": "¿Sirve MTU 9000 para mejorar el ping en juegos online o streaming?",
+      "answer": "No, ocurre justo lo contrario. Los videojuegos en línea envían paquetes muy pequeños (entre 60 y 400 bytes) donde el tiempo de respuesta importa más que el volumen. Además, Internet opera bajo MTU 1500 (o 1492 con PPPoE), por lo que forzar tramas mayores en tu PC solo provoca fragmentación en el router, pérdida de paquetes y tirones de latencia en partidas competitivas."
+    },
+    {
+      "question": "¿Qué número exacto debo poner en Windows si mi NAS dice MTU 9000?",
+      "answer": "Depende del fabricante de la tarjeta de red: los controladores Intel suelen medir el límite incluyendo la cabecera Ethernet de 14 bytes (valor 9014 bytes), mientras que Realtek y Linux suelen mostrar el payload IP exacto (9000 bytes). Para evitar desajustes, elige siempre el escalón de 9014 bytes en Windows cuando el NAS esté fijado en 9000 y comprueba la conectividad con un ping sin fragmentación."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-tl-sg108-analisis-opiniones",
+    "que-es-switch-ethernet-diferencia-router-hub",
+    "switch-no-gestionable-vs-gestionable-smart",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

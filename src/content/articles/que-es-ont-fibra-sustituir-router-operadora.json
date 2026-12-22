@@ -1,0 +1,148 @@
+{
+  "id": 89,
+  "slug": "que-es-ont-fibra-sustituir-router-operadora",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "routers-wifi",
+  "title": "Qué es la ONT de fibra y cómo sustituir el router de operadora",
+  "metaDescription": "Explicamos qué hace la ONT, qué son los parámetros PPPoE y VLAN ID y cómo reemplazar el router de Movistar, Digi, Orange, Telmex o Claro con éxito.",
+  "primaryKeyword": "que es ont fibra sustituir router",
+  "secondaryKeywords": [
+    "que es ont fibra sustituir router amazon",
+    "que es ont fibra sustituir router espana latinoamerica",
+    "asus rt-ax86u pro",
+    "avm fritz!box 5590 fiber"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver que es ont fibra sustituir router paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "ASUS RT-AX86U Pro",
+    "AVM FRITZ!Box 5590 Fiber"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "GPON / XGS-PON → Ethernet RJ45",
+    "coverageArea": "Sustitución limpia sin doble NAT",
+    "portsSpec": "VLAN 802.1Q · PPPoE / IPoE · Modo Bridge",
+    "keyAlert": "No desconectes ni mires directamente al latiguillo verde SC/APC: transporta luz láser invisible y es muy frágil."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1221,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La ONT (Optical Network Terminal) es el dispositivo que traduce los pulsos de luz láser que llegan por el cable de fibra óptica (tecnología GPON o XGS-PON) en señal eléctrica Ethernet estándar por puerto RJ45. Para sustituir el router de tu operadora por un modelo neutro propio debes conservar una ONT independiente (o poner el equipo HGU integrado en Modo Bridge) y configurar en el nuevo router neutro dos datos clave en su puerto WAN: el tipo de autenticación (PPPoE o DHCP/IPoE) y el número de VLAN ID asignado por tu compañía.",
+  "sections": [
+    {
+      "id": "que-es-ont-y-diferencia-con-hgu",
+      "heading": "Qué hace exactamente la ONT y qué diferencia tiene con un HGU",
+      "level": 2,
+      "paragraphs": [
+        "En una instalación FTTH (fibra hasta el hogar), por el cable fino que entra desde la caja óptica de la pared viaja luz infrarroja modulada mediante el protocolo GPON o el más reciente XGS-PON. Un router neutro convencional, por potente que sea, no entiende luz láser directamente por un puerto RJ45 de cobre: necesita una ONT que realice la conversión óptica-eléctrica y se autentique frente a la cabecera OLT de la operadora mediante su número de serie GPON o contraseña PLOAM.",
+        "Hace años, compañías como Movistar, Orange o Telmex instalaban dos cajas separadas: una pequeña ONT blanca conectada al cable de fibra y un router conectado por cable de red. Hoy casi todas entregan un HGU (Home Gateway Unit), que fusiona ONT, router, servidor VoIP y punto de acceso WiFi en una sola carcasa. Saber si tienes ONT separada o HGU todo-en-uno determina cómo debes sustituir el equipo."
+      ]
+    },
+    {
+      "id": "tres-formas-de-sustituir-router-operadora",
+      "heading": "Los tres métodos para reemplazar el router de tu compañía",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo de lo permisiva que sea tu operadora en España o Latinoamérica y del hardware que quieras adquirir, existen tres caminos reales para dejar de depender del WiFi limitado y el firmware cerrado del router de serie."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos para sustituir el router de fibra de la operadora",
+        "headers": [
+          "Método",
+          "Hardware necesario",
+          "Dificultad",
+          "Ventaja principal",
+          "Limitación habitual"
+        ],
+        "rows": [
+          [
+            "1. Router neutro tras ONT externa",
+            "ONT de operadora + Router (ej. ASUS RT-AX86U Pro)",
+            "Media (introducir VLAN y PPPoE)",
+            "Eliminas el router ISP por completo; cero doble NAT",
+            "Si tienes HGU, debes pedir ONT aparte o usar método 2"
+          ],
+          [
+            "2. Router neutro tras HGU en Modo Bridge",
+            "HGU operadora en Bridge + Router neutro",
+            "Baja / Media",
+            "Compatible con Telmex, Claro, Orange o Movistar sin comprar ONT",
+            "Conservas dos cajas enchufadas; el HGU gestiona el enlace óptico"
+          ],
+          [
+            "3. Sustitución integral con módulo SFP",
+            "Router con fibra directa (ej. AVM FRITZ!Box 5590 Fiber)",
+            "Alta (clonar SN GPON / PLOAM)",
+            "Un solo equipo enchufado directo a la roseta óptica",
+            "La operadora puede no dar soporte ante averías en la línea"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "parametros-pppoe-y-vlan-id",
+      "heading": "Parámetros críticos: qué son el VLAN ID y las credenciales PPPoE",
+      "level": 2,
+      "paragraphs": [
+        "El motivo principal por el que un router neutro recién comprado se queda sin conexión al enchufarlo a la ONT es que las operadoras separan sus servicios (Internet, televisión IPTV y telefonía fija VoIP) mediante etiquetas virtuales 802.1Q conocidas como VLAN ID. Si no introduces el identificador correcto en el apartado IPTV / VLAN del puerto WAN, la ONT descartará las tramas del router.",
+        "Junto a la VLAN, muchas operadoras exigen autenticación PPPoE con usuario y contraseña, mientras que otras asignan IP directa por DHCP (IPoE). Estos son los valores habituales en los operadores más extendidos:"
+      ],
+      "bullets": [
+        "Movistar / O2 (España): Internet en VLAN 6 con PPPoE (usuario adslppp@telefonicanetpa y clave adslppp). Si usas Movistar TV, añade VLAN 2 para IPTV y VLAN 3 para VoIP.",
+        "Digi España (fibra propia Smart y NEBA): Internet en VLAN 20 con autenticación PPPoE (usuario y contraseña solicitables en atención al cliente o visibles en su router).",
+        "Orange / Jazztel (España): habitualmente VLAN 832 por DHCP (IPoE) en fibra directa, o VLAN 20 en despliegues indirectos; algunos planes usan opción DHCP 60/90.",
+        "Telmex, Claro y operadoras de Latinoamérica: la mayoría no entrega ONT suelta ni claves PPPoE abiertas; el método más fiable es activar el Modo Bridge en su módem-ONT y conectar tu router neutro por Ethernet en modo IP automática (DHCP) o PPPoE según tu contrato."
+      ],
+      "callout": {
+        "label": "Qué pasa con el teléfono fijo y la televisión",
+        "text": "Si usas teléfono fijo conectado al router de la compañía o decodificador IPTV avanzado, sustituir el HGU por completo complica la configuración de VoIP/VLAN múltiple. En esos casos resulta mucho más sencillo poner el HGU en Modo Bridge (o multipuesto limitado para TV/voz) o usar un router neutro compatible con perfiles de operador como los modelos ASUS."
+      }
+    },
+    {
+      "id": "paso-a-paso-configurar-router-neutro",
+      "heading": "Pasos básicos para instalar un router neutro sin doble NAT",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ya tengas una ONT independiente (o hayas pasado tu HGU a Modo Bridge y apagado su WiFi), conecta un cable Ethernet Cat 6 desde el puerto LAN 1 de la ONT o del HGU puenteado hasta el puerto WAN azul del router nuevo, como por ejemplo un ASUS RT-AX86U Pro.",
+        "Entra en la interfaz web del router neutro y selecciona el modo de conexión WAN correspondiente (PPPoE o IP Automática). Activa el etiquetado 802.1Q en la pestaña de LAN > IPTV (o WAN según el fabricante), introduce la VLAN de tu compañía en el campo de Internet y reinicia tanto la ONT como el router. En menos de dos minutos recibirás tu IP pública directamente en el router propio, eliminando el doble NAT que penaliza juegos online y servidores domésticos."
+      ]
+    },
+    {
+      "id": "cuando-compensar-router-fibra-directa",
+      "heading": "Sustitución total con fibra directa: el caso del FRITZ!Box 5590 Fiber",
+      "level": 2,
+      "paragraphs": [
+        "Si odias tener dos aparatos enchufados en el cuadro de entrada y quieres conectar el latiguillo verde SC/APC de la pared directamente al router, necesitas un equipo con jaula SFP óptica y soporte GPON/XGS-PON homologado, como el AVM FRITZ!Box 5590 Fiber.",
+        "Esta alternativa exige introducir el número de serie GPON (y en ocasiones el identificador PLOAM o contraseña ONT) copiado del equipo original de tu operadora para que la central te autorice el registro óptico. Es una solución muy limpia y estable a largo plazo, aunque conviene comprobar antes en foros locales de tu ISP si aplican filtros estrictos de fabricante en sus cabeceras OLT."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierdo velocidad de fibra si pongo el router de la operadora en Modo Bridge en lugar de usar ONT suelta?",
+      "answer": "No. En Modo Bridge puro, el HGU desactiva su enrutador, firewall y WiFi y funciona exclusivamente como puente óptico-Ethernet equivalente a una ONT independiente. Tu router neutro propio recibe la IP pública y gestiona el tráfico a 1 Gbps o 2,5 Gbps sin doble NAT ni pérdida de latencia."
+    },
+    {
+      "question": "¿Puedo conectar cualquier router neutro directamente al cable de fibra con un adaptador barato?",
+      "answer": "No. Los módulos SFP Ethernet habituales no hablan el protocolo óptico GPON ni XGS-PON de las operadoras domésticas. Necesitas o bien mantener la ONT de la compañía delante del router, o bien adquirir un router específico con módulo SFP GPON compatible y configurable como el FRITZ!Box 5590 Fiber."
+    },
+    {
+      "question": "¿Qué ocurre si mi compañía me envía una actualización o avería tras cambiar el router?",
+      "answer": "Guarda siempre el router de la operadora en un armario sin devolverlo ni tirarlo (salvo fin de contrato). Si alguna vez sufres un corte físico de fibra y necesitas llamar al soporte técnico, volver a enchufar el equipo original durante la llamada evita que el operador rechace abrir incidencia por usar hardware propio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

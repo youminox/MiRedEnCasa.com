@@ -1,0 +1,148 @@
+{
+  "id": 308,
+  "slug": "errores-mezclar-router-operadora-con-aps-unifi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "Errores habituales al mezclar router de operadora con APs UniFi",
+  "metaDescription": "Por qué debes apagar el WiFi del router de tu operadora al instalar APs UniFi/Omada y qué limitaciones de VLAN tendrás si conservas el router ISP.",
+  "primaryKeyword": "mezclar router operadora con unifi ap",
+  "secondaryKeywords": [
+    "mezclar router operadora con unifi ap amazon",
+    "mezclar router operadora con unifi ap espana latinoamerica",
+    "ubiquiti unifi u6 pro",
+    "ubiquiti cloud gateway ultra"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver mezclar router operadora con unifi ap paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Ubiquiti UniFi U6 Pro",
+    "Ubiquiti Cloud Gateway Ultra"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 / 6E PoE empresarial (802.11k/v/r)",
+    "coverageArea": "Viviendas medianas, chalets y oficinas domésticas",
+    "portsSpec": "PoE+ 802.3at (30W) / VLAN 802.1Q",
+    "keyAlert": "Apaga siempre el WiFi del router de tu operadora: nunca forma roaming real con puntos de acceso UniFi u Omada."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1272,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El error más frecuente al instalar puntos de acceso como el Ubiquiti UniFi U6 Pro manteniendo el router de tu operadora es dejar encendido el WiFi del router ISP con el mismo nombre de red, lo que rompe el roaming y crea interferencias. Además, si conservas el router de la operadora como puerta de enlace principal, no podrás segmentar redes de invitados o domótica con VLANs 802.1Q ni gestionar reglas de firewall reales sin añadir un gateway dedicado como el Ubiquiti Cloud Gateway Ultra.",
+  "sections": [
+    {
+      "id": "error-uno-mantener-wifi-router-operadora",
+      "heading": "Dejar encendido el WiFi del router de la operadora: el enemigo del roaming",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran un par de puntos de acceso Ubiquiti UniFi U6 Pro para cubrir el salón y la planta superior, pero dejan activado el WiFi del router de Movistar, Orange, Digi o Telmex en el recibidor pensando que así suman un punto de cobertura gratis. En la práctica ocurre justo lo contrario: el router de la operadora no participa en el ecosistema UniFi y desconoce las transiciones asistidas 802.11k, 802.11v y 802.11r.",
+        "Si configuras exactamente el mismo SSID y contraseña en ambos sistemas, los teléfonos móviles se quedan enganchados al router de la operadora incluso cuando la señal cae al mínimo, provocando llamadas cortadas y navegación lenta al moverte por casa. Y si pones nombres de red distintos, te obliga a cambiar de WiFi manualmente mientras ambos equipos compiten por los mismos canales de 2,4 GHz y 5 GHz generando ruido cocanal."
+      ],
+      "callout": {
+        "label": "Regla de oro desde el primer minuto",
+        "text": "En cuanto conectes tu primer punto de acceso UniFi u Omada, entra en el router de la operadora y desactiva por completo las radios de 2,4 GHz y 5 GHz. Si te falta cobertura en la entrada de casa, coloca un segundo AP cableado."
+      }
+    },
+    {
+      "id": "limites-vlan-seguridad-router-isp",
+      "heading": "Por qué las VLANs de invitados y domótica fallan si gobierna el router ISP",
+      "level": 2,
+      "paragraphs": [
+        "Otro tropiezo habitual aparece al abrir la interfaz de UniFi Network, crear un segundo SSID para dispositivos IoT o invitados y marcar la casilla de aislamiento o VLAN 20. Aunque el punto de acceso etiquete correctamente las tramas bajo estándar IEEE 802.1Q, al llegar al router doméstico de la operadora este no entiende esas etiquetas, descarta el tráfico o lo ignora por completo porque carece de subinterfaces VLAN y servidores DHCP múltiples.",
+        "Como resultado, los invitados o las bombillas inteligentes conectados a esa red secundaria se quedan sin dirección IP y sin salida a internet. Para que las VLANs funcionen de extremo a extremo, necesitas que tanto el router/gateway como los switches intermedios soporten 802.1Q."
+      ],
+      "table": {
+        "caption": "Qué funciona y qué se bloquea según la arquitectura elegida",
+        "headers": [
+          "Topología de red",
+          "Roaming WiFi fluido",
+          "VLANs (IoT / Invitados)",
+          "Control de firewall y DPI",
+          "Complejidad"
+        ],
+        "rows": [
+          [
+            "Router ISP (WiFi activo) + AP UniFi",
+            "Deficiente (clientes pegados al router)",
+            "No funciona",
+            "Muy limitado (solo router ISP)",
+            "Baja, pero problemática"
+          ],
+          [
+            "Router ISP (WiFi apagado) + APs UniFi",
+            "Excelente entre APs UniFi",
+            "No (salvo red Invitados por aislamiento L2 en AP)",
+            "Básico en router ISP",
+            "Baja y estable para red plana"
+          ],
+          [
+            "Router ISP (Bridge) + Cloud Gateway Ultra + APs UniFi",
+            "Óptimo con estadísticas completas",
+            "Total (múltiples subredes y reglas)",
+            "Completo (IDS/IPS, VPN WireGuard, QoS)",
+            "Media (control centralizado)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-alimentacion-poe-controlador",
+      "heading": "Errores de alimentación PoE y gestión temporal del controlador UniFi",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los routers domésticos, los puntos de acceso profesionales de techo o pared como el Ubiquiti UniFi U6 Pro no suelen incluir adaptador de corriente en la caja ni conector DC tradicional: se alimentan por el propio cable Ethernet mediante PoE. Un error frecuente es reutilizar viejos inyectores pasivos de 24 V (que no negocian voltaje y pueden dañar o no encender equipos modernos) o usar un switch PoE 802.3af justo de presupuesto energético cuando el AP exige PoE+ 802.3at bajo carga máxima.",
+        "También es habitual configurar los APs instalando el software UniFi Network Server en un portátil personal y apagarlo después. Aunque los puntos de acceso siguen emitiendo WiFi con el controlador apagado, pierdes la recopilación de estadísticas de interferencia, la gestión de portales cautivos para invitados y la optimización automática de canales, además de arriesgarte a no encontrar la copia de seguridad si formateas el ordenador."
+      ],
+      "bullets": [
+        "Verifica siempre el estándar PoE exacto (802.3af frente a 802.3at PoE+) y el presupuesto total en vatios del switch.",
+        "Si gestionas tus APs desde un PC sin gateway UniFi, exporta el archivo de respaldo (.unf) tras cada cambio.",
+        "Para instalaciones con más de dos puntos de acceso o necesidad de VLANs, un equipo compacto como el Ubiquiti Cloud Gateway Ultra integra controlador, router y firewall en una sola caja."
+      ]
+    },
+    {
+      "id": "como-integrar-router-operadora-sin-doble-nat",
+      "heading": "Cómo integrar tu router de operadora sin caer en doble NAT ni perder la TV o el fijo",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres mantener el router de la operadora porque gestiona el teléfono fijo VoIP o el decodificador de televisión por fibra (como ocurre en varios paquetes de Movistar u Orange), puedes seguir dos caminos limpios. El más sencillo si no necesitas VLANs ni reglas avanzadas es apagar el WiFi del router ISP, conectar un switch PoE y dejar que los APs UniFi actúen puramente como capa inalámbrica sobre la única subred 192.168.1.0/24.",
+        "Si en cambio incorporas un Ubiquiti Cloud Gateway Ultra para gobernar toda la red, pon el router de la operadora en modo bridge (monopuesto) o sustitúyelo directamente por una ONT + router propio clonando la VLAN de datos de tu ISP. Así evitas el doble NAT, mantienes los puertos abiertos sin conflictos para consolas o servidores domésticos y aprovechas el firewall completo de UniFi."
+      ]
+    },
+    {
+      "id": "ajuste-fino-potencia-canales",
+      "heading": "El toque final: no dejes la potencia de transmisión en automático al máximo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando instalas dos o tres puntos de acceso UniFi en una vivienda, dejar la potencia de radio en Auto suele fijar ambos APs al máximo (High). Esto provoca un efecto contraproducente: el móvil escucha la señal fuerte del AP del salón desde el dormitorio, pero la antena diminuta del teléfono no tiene fuerza para responder con la misma intensidad, generando retransmisiones y lentitud.",
+        "Ajusta manualmente los canales sin solapamiento (1, 6 y 11 en 2,4 GHz con ancho de 20 MHz; canales limpios de 40 u 80 MHz en 5 GHz) y baja la potencia de 2,4 GHz a Low o Medium frente a Medium/High en 5 GHz. De este modo, tus dispositivos saltarán de forma natural al punto de acceso más cercano en cuanto camines entre estancias."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito obligatoriamente un Cloud Gateway Ultra para usar un UniFi U6 Pro?",
+      "answer": "No es obligatorio si solo buscas mejorar la cobertura WiFi en una red doméstica simple. Puedes configurar el Ubiquiti UniFi U6 Pro con la app móvil en modo autónomo o con el controlador gratuito instalado en tu PC manteniendo el router de tu operadora con el WiFi apagado, aunque perderás la gestión de VLANs y el monitoreo continuo."
+    },
+    {
+      "question": "¿Puedo usar un switch PoE TP-Link Omada o genérico con puntos de acceso UniFi?",
+      "answer": "Sí, el estándar PoE IEEE 802.3af/at es universal y funciona entre marcas distintas sin problema. Solo ten en cuenta que si configuras VLANs en tus APs UniFi, ese switch genérico también deberá ser gestionable para etiquetar correctamente los puertos hacia cada AP."
+    },
+    {
+      "question": "¿Es mejor apagar el WiFi del router ISP o dejarlo solo para dispositivos domóticos lentos?",
+      "answer": "Es mejor apagarlo por completo. Si mantienes una red extra en el router de la operadora solo para domótica, ocuparás un canal valioso en la saturada banda de 2,4 GHz justo al lado de tus APs UniFi; es mucho más limpio crear un SSID IoT de 2,4 GHz dentro de los propios puntos de acceso UniFi."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": 155,
+  "slug": "que-significa-av600-av1000-av1300-ghn-2400-plc",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "AV600, AV1000, AV1300 y G.hn 2400 en PLC: velocidad real vs caja",
+  "metaDescription": "Por qué un PLC 'AV600' con puerto Fast Ethernet jamás superará los 94 Mbps y qué velocidad real esperar de cada estándar sobre cableado doméstico.",
+  "primaryKeyword": "av600 av1000 av1300 g.hn velocidad real plc",
+  "secondaryKeywords": [
+    "av600 av1000 av1300 g.hn velocidad real plc amazon",
+    "av600 av1000 av1300 g.hn velocidad real plc espana latinoamerica",
+    "tp-link pg2400p",
+    "tp-link tl-pa7017p"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver av600 av1000 av1300 g.hn velocidad real plc paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link PG2400P",
+    "TP-Link TL-PA7017P"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "HomePlug AV2 / G.hn Wave 2",
+    "coverageArea": "Red eléctrica monofásica",
+    "portsSpec": "Fast Ethernet 100M vs Gigabit",
+    "keyAlert": "Un PLC AV600 con puerto 10/100 jamás superará los 94 Mbps reales."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1251,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cifras AV600, AV1000, AV1300 y G.hn 2400 indican la tasa bruta máxima en capa física (PHY) en laboratorio, no la velocidad útil de descarga. Debido a la comunicación half-duplex, las cabeceras de protocolo y el ruido eléctrico doméstico, el rendimiento real suele rondar entre el 20 % y el 40 % del número anunciado. Peor aún: casi todos los PLC AV600 integran puertos Ethernet 10/100, bloqueando físicamente la conexión en 94 Mbps aunque la línea eléctrica permita más.",
+  "sections": [
+    {
+      "id": "que-significan-siglas-av-y-ghn-en-plc",
+      "heading": "Qué significan AV600, AV1000, AV1300 y G.hn 2400 frente a la velocidad real",
+      "level": 2,
+      "paragraphs": [
+        "Cuando comparas av600 av1000 av1300 g.hn velocidad real plc, conviene entender primero cómo calculan los fabricantes el número impreso en grande en la caja. Esa cifra representa el ancho de banda bruto de modulación OFDM sobre los cables de cobre, sumando la capacidad bidireccional teórica y los bits de corrección de errores.",
+        "A diferencia de un cable Ethernet Cat 6 full-duplex, la red eléctrica comparte un único medio ruidoso. El protocolo funciona en half-duplex (turnos de envío y recepción) y reserva parte del espectro para evitar interferencias con radioaficionados y corregir paquetes dañados por electrodomésticos. Incluso conectando dos adaptadores en enchufes contiguos de una misma regleta limpia, rara vez aprovecharás más del 45 % de la tasa PHY."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre estándares PLC domésticos y velocidad real esperada",
+        "headers": [
+          "Etiqueta comercial",
+          "Estándar base",
+          "Tecnología de línea",
+          "Puerto habitual",
+          "Velocidad real típica en vivienda"
+        ],
+        "rows": [
+          [
+            "AV600",
+            "HomePlug AV / AV2",
+            "SISO (Fase + Neutro)",
+            "Fast Ethernet (100 Mbps)",
+            "35 – 90 Mbps (tope de puerto 94 Mbps)"
+          ],
+          [
+            "AV1000",
+            "HomePlug AV2",
+            "SISO (Fase + Neutro)",
+            "1× Gigabit (1.000 Mbps)",
+            "120 – 280 Mbps"
+          ],
+          [
+            "AV1300 / AV2000",
+            "HomePlug AV2 MIMO",
+            "2×2 MIMO (usa Tierra)",
+            "1× o 2× Gigabit",
+            "200 – 450 Mbps"
+          ],
+          [
+            "G.hn 2400",
+            "ITU-T G.9960/61 Wave 2",
+            "2×2 MIMO (banda ampliada)",
+            "2× Gigabit",
+            "350 – 750 Mbps"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trampa-fast-ethernet-en-modelos-av600",
+      "heading": "La trampa del puerto Fast Ethernet en los PLC AV600",
+      "level": 2,
+      "paragraphs": [
+        "El mayor engaño comercial en adaptadores económicos reside en los kits etiquetados como AV600. Aunque su módem interno sincronice a 350 o 420 Mbps sobre el cableado de tu salón, el fabricante monta un puerto RJ45 Fast Ethernet de 100 Mbps para ahorrar costes.",
+        "En términos prácticos, la interfaz de red actúa como un embudo insalvable: descontando cabeceras TCP/IP, jamás pasarás de 92–94 Mbps en un test de velocidad, incluso con fibra simétrica de 1 Gbps. Por eso, si tu objetivo supera ver vídeo en 1080p o teletrabajar con consumo ligero, conviene empezar directamente por modelos AV1000 con puerto Gigabit como el TP-Link TL-PA7017P."
+      ],
+      "bullets": [
+        "Comprueba siempre en la ficha técnica que indique 'Gigabit Ethernet (10/100/1000 Mbps)' y nunca solo '10/100 Mbps'.",
+        "En kits con WiFi integrado (AV600 WiFi), el puerto cableado suele estar igualmente capado a 100 Mbps y la radio suele limitarse a WiFi 4 (2.4 GHz)."
+      ],
+      "callout": {
+        "label": "Regla rápida de compra",
+        "text": "Descarta cualquier PLC actual que no incluya puerto Gigabit. La diferencia de precio frente a un AV1000 como el TL-PA7017P suele ser mínima y triplica el techo útil."
+      }
+    },
+    {
+      "id": "homeplug-av2-mimo-frente-a-ghn-2400",
+      "heading": "HomePlug AV2 MIMO frente a G.hn 2400: qué cambia en el cableado",
+      "level": 2,
+      "paragraphs": [
+        "Los estándares AV600 y AV1000 básicos operan en modo SISO: solo utilizan los hilos de Fase y Neutro para transmitir la señal de alta frecuencia. Si el recorrido supera los 25 metros o cruza cajas de empalme antiguas, la atenuación cae en picado.",
+        "Al subir a AV1300 (HomePlug AV2 MIMO) o a G.hn Wave 2, los adaptadores inyectan señal simultáneamente usando el tercer hilo de toma de Tierra mediante MIMO 2×2. Kits avanzados como el TP-Link PG2400P aprovechan el estándar ITU-T G.hn con modulación más densa, corrección de errores LDPC superior y mejor manejo del ruido impulsivo, lo que estabiliza el ping en juegos online y permite acercarse a los 500–700 Mbps reales en instalaciones bien conservadas."
+      ],
+      "bullets": [
+        "Los PLC HomePlug AV/AV2 (AV600, AV1000, AV1300, AV2000) son compatibles entre sí, aunque el enlace cae a la velocidad del nodo más lento.",
+        "El estándar G.hn 2400 NO es compatible con HomePlug AV2: no puedes emparejar un TP-Link PG2400P con un TL-PA7017P en la misma red PLC."
+      ]
+    },
+    {
+      "id": "factores-electricos-que-limitan-tu-velocidad",
+      "heading": "Factores eléctricos que desploman el rendimiento real en casa",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un kit G.hn 2400 o AV1300 de gama alta, dos viviendas idénticas pueden dar resultados opuestos. Las frecuencias de portadora que usan los PLC (de 2 a 86 MHz en HomePlug AV2 y hasta 200 MHz en G.hn MIMO) sufren atenuación severa cada vez que atraviesan dispositivos de protección o filtros capacitivos.",
+        "En España y Latinoamérica es habitual encontrar viviendas antiguas sin toma de tierra en los dormitorios: en ese escenario, un modelo MIMO pierde su segundo canal y rinde casi igual que un AV1000 SISO. Asimismo, las fuentes conmutadas baratas de tiras LED, cargadores móviles o microondas inyectan ruido electromagnético en la línea justo cuando están enchufados cerca del adaptador."
+      ],
+      "bullets": [
+        "Regletas con filtro de picos o SAI: atenúan hasta un 80 % de la señal PLC; conecta siempre el PLC directo a la toma de pared.",
+        "Cuadro eléctrico dividido: cruzar de un magnetotérmico a otro resta velocidad, pero cruzar dos diferenciales distintos o fases distintas en trifásica puede cortar el enlace casi por completo.",
+        "Enchufe passthrough: los modelos con toma frontal integrada (como TL-PA7017P o PG2400P) filtran el ruido de la regleta que conectes encima."
+      ]
+    },
+    {
+      "id": "que-estandar-plc-elegir-segun-tu-fibra",
+      "heading": "Cómo elegir el estándar PLC correcto según tu tarifa y uso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar, revisa el caudal que necesitas en la habitación de destino y si cuentas con toma de tierra y un único diferencial. Para una Smart TV o teletrabajo ligero con fibra de 100–300 Mbps, un AV1000 Gigabit cubre de sobra la demanda sin gastar de más.",
+        "Para consolas, descargas pesadas o fibra de 600 Mbps a 1 Gbps donde tirar cable Ethernet es inviable, prioriza un kit G.hn 2400 con doble puerto Gigabit y enchufe integrado. Si en tus tomas reales no superas 80 Mbps por un cuadro eléctrico muy dividido, pasa a un sistema WiFi Mesh tribanda."
+      ],
+      "callout": {
+        "label": "Prueba rápida de estado",
+        "text": "Instala la utilidad oficial del fabricante (tpPLC o devolo Cockpit) en un PC: te mostrará la tasa PHY real entre adaptadores. Si marca menos de 150 Mbps, cambia de enchufe o evita regletas."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo combinar un PLC AV1000 antiguo con uno nuevo G.hn 2400?",
+      "answer": "No. HomePlug AV2 (series AV600, AV1000, AV1300 y AV2000) y G.hn Wave 2 (como el TP-Link PG2400P) emplean protocolos y modulaciones incompatibles en capa física. Aunque coexisten en la misma instalación eléctrica sin dañar nada, no se emparejarán entre sí e incluso pueden competir por parte del espectro si operan simultáneamente en la misma fase."
+    },
+    {
+      "question": "¿Por qué mi PLC AV1000 solo alcanza 140 Mbps si tengo fibra de 600 Mbps?",
+      "answer": "Porque 1.000 Mbps es la suma teórica de capa física en laboratorio, no la velocidad IP útil. En una vivienda estándar con 20 o 30 metros de cableado, empalmes y varios circuitos en el cuadro eléctrico, un PLC AV1000 SISO suele entregar entre 120 y 250 Mbps reales. Es un comportamiento totalmente normal para ese estándar."
+    },
+    {
+      "question": "¿Funcionan los PLC AV1300 o G.hn 2400 si mi casa no tiene toma de tierra?",
+      "answer": "Sí funcionan, pero pierden su principal ventaja técnica. Tanto HomePlug AV2 MIMO como G.hn MIMO utilizan el conductor de tierra como tercer camino para duplicar la capacidad frente a un modelo SISO. Sin toma de tierra conectada en ambas habitaciones, el adaptador operará en modo SISO sobre Fase y Neutro con velocidades cercanas a un AV1000."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": 79,
+  "slug": "verdad-sobre-cables-cat-7-cat-8-baratos-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "Por qué casi ningún hogar necesita Cat 7 o Cat 8 (y cuándo fallan)",
+  "metaDescription": "Explicación honesta sobre conectores GG45 vs RJ45, el problema de bucles de masa en cables blindados sin tierra y por qué Cat 6A sigue siendo el estándar rey.",
+  "primaryKeyword": "vale la pena cable cat 7 cat 8 casa",
+  "secondaryKeywords": [
+    "vale la pena cable cat 7 cat 8 casa amazon",
+    "vale la pena cable cat 7 cat 8 casa espana latinoamerica",
+    "cable matters cat 6a s/ftp",
+    "ugreen cat 8 trenzado"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver vale la pena cable cat 7 cat 8 casa paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Cable Matters Cat 6A S/FTP",
+    "UGREEN Cat 8 Trenzado"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "TIA/EIA Cat 6A (500 MHz) vs Cat 7/8",
+    "coverageArea": "Hasta 10 Gbps / 100 m en Cat 6A",
+    "portsSpec": "RJ45 8P8C vs GG45 / TERA",
+    "keyAlert": "Un cable blindado barato sin toma de tierra en el router puede actuar como antena de ruido."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1298,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Casi ningún hogar necesita cables Ethernet Cat 7 o Cat 8: la categoría 6A certificada en cobre puro ya soporta 10 Gbps hasta 100 metros con conector RJ45 estándar. La norma oficial Cat 7 nunca fue reconocida por TIA/EIA y exige conectores GG45 o TERA, no el RJ45 clásico, por lo que los cables baratos anunciados como 'Cat 7 RJ45' son híbridos comerciales sin certificación real. Además, usar cables blindados S/FTP baratos en routers de plástico sin toma de tierra puede empeorar la estabilidad por bucles de masa o acoplamiento de ruido.",
+  "sections": [
+    {
+      "id": "mito-del-cat-7-y-conector-gg45",
+      "heading": "La trampa de la norma Cat 7 y los conectores GG45 vs RJ45",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar latiguillos Ethernet en tiendas online abundan cables planos o trenzados etiquetados como 'Cat 7 10 Gbps' o 'Cat 8 40 Gbps' a precios sospechosamente bajos. La realidad técnica detrás de estas etiquetas explica por qué los instaladores profesionales siguen apostando por Cat 6 y Cat 6A.",
+        "La norma Cat 7 (ISO/IEC 11801 Clase F, 600 MHz) nunca fue adoptada ni reconocida por el organismo estadounidense TIA/EIA, que saltó directamente de Cat 6A a Cat 8. Más importante aún: la especificación oficial de Cat 7 no utiliza el conector plástico RJ45 (8P8C) tradicional en sus extremos de máximo rendimiento, sino conectores patentados como GG45 o TERA con contactos adicionales en las esquinas para aislar las frecuencias superiores a 500 MHz.",
+        "En consecuencia, cualquier latiguillo comercial con clavija RJ45 estándar vendido como 'Cat 7' solo se comporta, en el mejor de los casos, como un Cat 6A al que le han puesto una malla metálica alrededor. Y en el peor de los casos —muy frecuente en cables planos sin marca— incumple los requisitos de trenzado interno o usa aluminio cobreado (CCA) incapaz de pasar una certificación Fluke de Cat 6."
+      ],
+      "callout": {
+        "label": "Verdad sobre velocidades domésticas",
+        "text": "Ni la fibra de 1 Gbps, ni la de 2,5 Gbps ni las futuras conexiones domésticas de 10 Gbps aprovechan nada por encima de un buen cable Cat 6A de cobre puro."
+      }
+    },
+    {
+      "id": "cat-8-para-centros-de-datos",
+      "heading": "Para qué existe realmente el Cat 8 y sus límites en casa",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del Cat 7, la categoría Cat 8 sí es un estándar oficial aprobado por TIA/EIA (TIA-568-C.2-1) y compatible con RJ45. Trabaja hasta 2000 MHz y permite velocidades de 25GBASE-T y 40GBASE-T, pero nació con un propósito muy concreto: interconectar servidores y switches dentro del mismo armario rack en centros de datos (Top-of-Rack).",
+        "Por esa razón, el estándar Cat 8 tiene una limitación física severa: solo garantiza sus velocidades máximas hasta 30 metros de longitud total del canal (frente a los 100 metros de Cat 6 y Cat 6A), exige blindaje individual de cada par más malla exterior (S/FTP) y resulta notablemente grueso y rígido para pasarlo por tubos corrugados estrechos dentro de las paredes de una casa."
+      ]
+    },
+    {
+      "id": "comparativa-tecnica-cat-6-a-cat-8",
+      "heading": "Comparativa real: Cat 6, Cat 6A, 'Cat 7' y Cat 8 en una vivienda",
+      "level": 2,
+      "paragraphs": [
+        "Para elegir sin equivocarte al cablear un ordenador, una consola o un enlace troncal entre plantas, conviene comparar los parámetros reales de cada estándar en lugar de fijarse solo en el número más alto del anuncio."
+      ],
+      "table": {
+        "caption": "Especificaciones oficiales y comportamiento práctico en redes domésticas",
+        "headers": [
+          "Categoría",
+          "Velocidad / Distancia oficial",
+          "Conector estándar",
+          "Riesgo en casa",
+          "Veredicto doméstico"
+        ],
+        "rows": [
+          [
+            "Cat 6 UTP (cobre puro)",
+            "1 Gbps (100 m) / 10 Gbps (55 m)",
+            "RJ45 8P8C",
+            "Ninguno si es 100 % cobre",
+            "Suficiente para el 90 % de hogares"
+          ],
+          [
+            "Cat 6A (UTP o S/FTP)",
+            "10 Gbps hasta 100 m",
+            "RJ45 8P8C",
+            "Bajo (elegir marcas certificadas)",
+            "El estándar rey para reformas y 10GbE"
+          ],
+          [
+            "'Cat 7' comercial RJ45",
+            "No reconocido por TIA/EIA",
+            "GG45/TERA oficial (RJ45 híbrido)",
+            "Muchos falsos planos o CCA",
+            "Evitar; compra Cat 6A de marca"
+          ],
+          [
+            "Cat 8 S/FTP",
+            "25/40 Gbps (máx. 30 m)",
+            "RJ45 blindado",
+            "Rigidez y bucles si no hay tierra",
+            "Solo útil en latiguillos cortos de rack"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "problema-blindaje-sin-toma-de-tierra",
+      "heading": "Cuándo fallan: blindajes sin tierra y bucles de masa",
+      "level": 2,
+      "paragraphs": [
+        "El argumento de venta favorito de los cables Cat 7 y Cat 8 baratos es que llevan doble blindaje metálico (S/FTP) para 'proteger de interferencias'. Sin embargo, en física de telecomunicaciones un blindaje mal terminado es peor que no llevar blindaje.",
+        "La inmensa mayoría de routers de operadoras, consolas, televisores Smart TV, Apple TV y switches domésticos pequeños tienen puertos RJ45 de plástico sin contacto metálico conectado a tierra física, y se alimentan con fuentes de dos clavijas sin toma de tierra. Si conectas un cable S/FTP apantallado entre dos equipos sin tierra, esa malla metálica flotante queda desconectada y puede captar ruido electromagnético de regletas o fuentes de alimentación cercanas actuando como una antena parásita que acopla interferencia sobre los pares internos.",
+        "El fenómeno inverso ocurre si tiras un cable largo blindado entre dos habitaciones en distintos circuitos o cuadros eléctricos donde los equipos sí tienen tierra pero con ligera diferencia de potencial: se forma un bucle de masa (ground loop) por el apantallamiento que provoca descargas residuales, degradación de paquetes o incluso fallos de enlace a 2,5G/10G. En recorridos domésticos normales lejos de maquinaria industrial, un cable UTP (sin blindaje) de cobre puro Cat 6 o Cat 6A evita por completo ambos problemas."
+      ]
+    },
+    {
+      "id": "que-cable-comprar-con-criterio",
+      "heading": "Qué cable Ethernet elegir según tu instalación",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a pasar cable por las paredes de casa en una reforma o conectando habitaciones separadas, elige bobina o latiguillos Cat 6 UTP o Cat 6A UTP/F/UTP de cobre puro 100 % (calibre 23 AWG o 24 AWG sólido para pared, trenzado 26 AWG para latiguillos flexibles) de fabricantes reconocidos que publiquen certificación real.",
+        "Si necesitas un latiguillo corto blindado porque el cable discurre pegado a fuentes de alimentación de un PC potente, a un NAS o a un switch 10GbE con chasis metálico conectado a tierra, un modelo fiable como el Cable Matters Cat 6A S/FTP te garantiza el estándar completo de 10 Gbps sin pagar sobrecostes absurdos ni sufrir conectores rígidos excesivos.",
+        "Y si simplemente te gusta la estética de un latiguillo grueso trenzado de nylon entre el router y la consola de 1 o 2 metros, un cable bien construido como el UGREEN Cat 8 Trenzado funcionará sin problemas siempre que sea corto, flexible y de un fabricante verificado; simplemente hazlo por durabilidad física o estética, sabiendo que a nivel eléctrico un buen Cat 6A rinde exactamente igual en tu hogar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un cable Cat 8 da menos ping o más velocidad en fibra de 1 Gbps que un Cat 6?",
+      "answer": "No. La latencia en un cable Ethernet viaja a ~66 % de la velocidad de la luz (unos 5 nanosegundos por metro) independientemente de la categoría. Tanto un cable Cat 6 de cobre puro como un Cat 8 entregarán exactamente los mismos 940 Mbps útiles y el mismo ping en una conexión de fibra de 1 Gbps."
+    },
+    {
+      "question": "¿Por qué fallan tanto los cables planos etiquetados como Cat 7 o Cat 8?",
+      "answer": "Para hacer el cable plano y fácil de esconder bajo alfombras o rodapiés, los fabricantes económicos suelen reducir el diámetro de los hilos (calibre 30–32 AWG muy fino), suavizar el paso de trenzado entre pares o usar aluminio cobreado (CCA). Esto aumenta la atenuación y la diafonía, provocando caídas de enlace a 100 Mbps o fallos al alimentar dispositivos PoE."
+    },
+    {
+      "question": "¿Cuándo sí merece la pena usar cable blindado S/FTP como el Cable Matters Cat 6A?",
+      "answer": "Tiene sentido cuando el cable Ethernet debe compartir canaleta o espacio muy próximo con cables de corriente de 230 V, motores, inversores solares o dentro de un armario rack metálico conectado a toma de tierra. En distancias cortas domésticas sin fuente de ruido industrial, el cable UTP sin blindar es más fácil de crimpar y más seguro frente a bucles de masa."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

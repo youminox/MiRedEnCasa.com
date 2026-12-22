@@ -1,0 +1,152 @@
+{
+  "id": 287,
+  "slug": "radio-curvatura-cables-cat6-grapar-pared",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "Por qué doblar en ángulo recto o grapar un cable Cat 6 arruina la red",
+  "metaDescription": "El aplastamiento altera la geometría de los pares trenzados y hunde el enlace de 1000 Mbps a 100 Mbps: cómo fijar cables en rodapiés sin dañarlos.",
+  "primaryKeyword": "radio curvatura cable ethernet grapar pared",
+  "secondaryKeywords": [
+    "radio curvatura cable ethernet grapar pared amazon",
+    "radio curvatura cable ethernet grapar pared espana latinoamerica",
+    "cable matters cat 6a s/ftp",
+    "ugreen cat 6 utp"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver radio curvatura cable ethernet grapar pared paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Cable Matters Cat 6A S/FTP",
+    "UGREEN Cat 6 UTP"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "ANSI/TIA-568.2-D (Cat 6 / Cat 6A)",
+    "coverageArea": "Radio mínimo: 4× diámetro (UTP) / 8× (S/FTP)",
+    "portsSpec": "Conserva 1 Gbps / 10 Gbps sin diafonía",
+    "keyAlert": "Una grapa clavada de más aplasta la cruceta interna y hunde el enlace"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 973,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Doblar un cable Cat 6 en ángulo recto de 90 grados o aplastarlo con grapas de pared metálicas destruye la geometría de sus pares trenzados y de la cruceta separadora interna. Aunque el cobre no llegue a partirse, ese estrangulamiento rompe la impedancia de 100 ohmios, dispara la diafonía (NEXT) y provoca rebotes de señal que obligan al router a bajar el enlace de 1000 Mbps a 100 Mbps o generar microcortes.",
+  "sections": [
+    {
+      "id": "fisica-del-cable-trenzados-e-impedancia",
+      "heading": "Qué ocurre dentro de un cable Cat 6 al doblarlo o aplastarlo",
+      "level": 2,
+      "paragraphs": [
+        "En frecuencias de 250 MHz (Cat 6) o 500 MHz (Cat 6A), los datos viajan como señales diferenciales sobre cuatro pares trenzados con pasos de torsión calibrados y separados por una cruceta plástica central (spline). Todo el cable está diseñado para mantener una impedancia característica uniforme de 100 ohmios.",
+        "Cuando fuerzas el cable en una esquina cerrada o lo aplastas con el martillo al clavar una grapa, comprimes el aislante y acercas los pares entre sí. Ese punto deformado provoca pérdida de retorno (rebotes de señal hacia atrás) y diafonía cercana (un par contamina al vecino), corrompiendo las tramas Gigabit aunque un tester sencillo de LEDs siga marcando continuidad."
+      ],
+      "bullets": [
+        "Pérdida de retorno: la señal alta frecuencia choca en el pliegue y rebota.",
+        "Diafonía (NEXT): la cruceta aplastada deja de aislar los pares transmisores de los receptores.",
+        "Degradación silenciosa: el puerto del switch cae de verde (1 Gbps) a ámbar (100 Mbps)."
+      ]
+    },
+    {
+      "id": "regla-del-radio-de-curvatura-minimo",
+      "heading": "Cuál es el radio de curvatura mínimo según la norma TIA-568",
+      "level": 2,
+      "paragraphs": [
+        "La norma ANSI/TIA-568.2-D fija límites estrictos de curvatura según el grosor y blindaje del cable. En latiguillos UTP sin apantallar —como un UGREEN Cat 6 UTP de 6 mm—, el radio mínimo instalado es de 4 veces su diámetro (unos 25 mm, como una moneda grande). En cables apantallados con malla y lámina de aluminio como el Cable Matters Cat 6A S/FTP, el radio mínimo sube a 8 veces el diámetro (~60 mm) porque un giro brusco rasga el aluminio:"
+      ],
+      "table": {
+        "caption": "Radios mínimos de curvatura recomendados en instalaciones Ethernet",
+        "headers": [
+          "Tipo de cable",
+          "Grosor típico",
+          "Radio mínimo",
+          "Precaución en esquinas"
+        ],
+        "rows": [
+          [
+            "Cat 5e / Cat 6 UTP (ej. UGREEN Cat 6 UTP)",
+            "5,5 – 6,2 mm",
+            "4× diámetro (~25 mm)",
+            "Curva abierta, nunca pliegue en L"
+          ],
+          [
+            "Cat 6A UTP núcleo sólido",
+            "7,0 – 8,0 mm",
+            "4× diámetro (~32 mm)",
+            "Usar canaleta ancha en esquinas"
+          ],
+          [
+            "Cat 6A S/FTP blindado (ej. Cable Matters)",
+            "7,2 – 8,5 mm",
+            "8× diámetro (~60 mm)",
+            "Evitar dobleces que rasguen la lámina"
+          ],
+          [
+            "Cable plano (Flat Ethernet)",
+            "1,8 × 6,0 mm",
+            "Solo flexión en cara plana",
+            "Frágil ante torsión lateral y grapas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peligros-de-grapar-cables-y-errores-comunes",
+      "heading": "Por qué las grapas de pared y bridas apretadas arruinan la velocidad",
+      "level": 2,
+      "paragraphs": [
+        "Clavar grapas de electricidad sin tope de plástico o usar una grapadora de tapicería muerde la cubierta PVC y deforma el trenzado de forma irreversible. Lo mismo pasa cuando aprietas bridas de nailon con alicates en un armario de red o cuando empujas un sofá o estantería contra la roseta de pared, doblando el cable justo detrás del conector RJ45."
+      ],
+      "callout": {
+        "label": "Regla de Oro al Fijar Cables",
+        "text": "Después de fijar una grapa o clip en el rodapié, el cable debe deslizarse suavemente hacia delante y hacia atrás con dos dedos. Si queda mordido y rígido, está aplastado."
+      }
+    },
+    {
+      "id": "como-fijar-cables-en-rodapies-sin-danarlos",
+      "heading": "Cómo fijar cables en rodapiés y esquinas de forma segura",
+      "level": 2,
+      "paragraphs": [
+        "La solución más limpia y respetuosa con el ancho de banda Gigabit es instalar canaleta autoadhesiva de PVC con tapa abatible sobre el rodapié, usando piezas de ángulo redondeado en las esquinas. Si prefieres grapas con clavo, utiliza modelos con puente semicircular de 7 u 8 mm ajustados sin llegar al tope sobre la funda.",
+        "Detrás de mesas muy pegadas a la pared, evita forzar un cable grueso como el Cable Matters Cat 6A S/FTP contra el tabique; emplea latiguillos con conector acodado a 90 grados moldeado de fábrica o un tramo flexible UGREEN Cat 6 UTP respetando su arco natural."
+      ],
+      "bullets": [
+        "Usa canaleta adhesiva de 15×10 mm en pasillos largos para proteger el cable frente a golpes.",
+        "En esquinas de 90 grados, deja un arco suave de 3 cm en lugar de marcar el pliegue con el pulgar.",
+        "Sustituye las bridas de plástico rígido por tiras de velcro reutilizables."
+      ]
+    },
+    {
+      "id": "como-comprobar-si-un-cable-ya-esta-danado",
+      "heading": "Cómo diagnosticar si un cable mal doblado limita tu red",
+      "level": 2,
+      "paragraphs": [
+        "Un comprobador barato de continuidad solo mide si los 8 hilos conducen electricidad, pero no detecta estrangulamientos. Revisa primero la 'Velocidad de vínculo' en Windows o el color del LED del router/switch: si baja a 100 Mbps o si un test local con `iperf3` cae por debajo de 400 Mbps con retransmisiones continuas, inspecciona todo el recorrido buscando grapas hundidas o esquinas forzadas. Un cable aplastado no se recupera enderezándolo: hay que reemplazar el tramo afectado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los cables planos (Flat Ethernet) aguantan mejor las esquinas en ángulo recto?",
+      "answer": "Se doblan con facilidad sobre su cara plana para pasar bajo puertas, pero no soportan giros laterales en ángulo recto sobre el rodapié. Al carecer de cruceta y usar hilos finos de 30-32 AWG, son muy vulnerables al aplastamiento con grapas en tramos largos."
+    },
+    {
+      "question": "¿Un cable dañado por una grapa puede ir bien unos meses y fallar después?",
+      "answer": "Sí. La presión mecánica constante junto a los cambios de temperatura fatiga el PVC y los hilos internos —sobre todo en cables baratos de aluminio CCA—, haciendo que el enlace pase de 1 Gbps estable a cortes intermitentes o caídas fijas a 100 Mbps."
+    },
+    {
+      "question": "¿Cómo giro una esquina en la pared sin usar canaleta?",
+      "answer": "Coloca un clip o grapa holgada unos 4 centímetros antes de la esquina y otro 4 centímetros después, permitiendo que el cable dibuje una curva suave natural sin pegarse contra el vértice vivo de la pared."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

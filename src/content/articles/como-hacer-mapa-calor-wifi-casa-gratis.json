@@ -1,0 +1,166 @@
+{
+  "id": 250,
+  "slug": "como-hacer-mapa-calor-wifi-casa-gratis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-mesh",
+  "title": "Cómo crear un mapa de calor WiFi en tu casa gratis paso a paso",
+  "metaDescription": "Herramientas gratuitas (WiFiman, NetSpot, Analiti) para medir tu señal en dBm habitación por habitación antes de gastar un euro en nuevos equipos.",
+  "primaryKeyword": "mapa de calor wifi casa gratis",
+  "secondaryKeywords": [
+    "mapa de calor wifi casa gratis amazon",
+    "mapa de calor wifi casa gratis espana latinoamerica",
+    "tp-link deco x50",
+    "tp-link archer ax55"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver mapa de calor wifi casa gratis paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Deco X50",
+    "TP-Link Archer AX55"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Auditoría RF 2,4 / 5 / 6 GHz",
+    "coverageArea": "Viviendas de 1 a 3 plantas",
+    "portsSpec": "Medición RSSI en dBm y SNR",
+    "keyAlert": "Evita comprar repetidores a ciegas sin medir primero el ruido y las caídas en dBm."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1342,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un mapa de calor WiFi en casa gratis necesitas un plano básico de tu vivienda (o un boceto a escala) y una aplicación gratuita de inspección RF como NetSpot (versión Free para Windows y macOS) o Ubiquiti WiFiman (Android e iOS). Caminando por cada estancia y tomando muestras cada dos metros obtendrás una gráfica por colores en dBm que revela zonas muertas, interferencias de canales y el punto exacto donde ubicar el router o un nodo Mesh.",
+  "sections": [
+    {
+      "id": "por-que-medir-en-dbm-antes-de-comprar",
+      "heading": "Por qué las rayitas del móvil engañan y debes medir en dBm",
+      "level": 2,
+      "paragraphs": [
+        "El icono de cobertura de un teléfono o portátil resume varios parámetros en tres o cuatro barras sin criterio uniforme entre fabricantes. Dos dispositivos en el mismo pasillo pueden mostrar señal completa y, aun así, sufrir microcortes en videollamadas o descargas lentas porque la relación señal-ruido (SNR) es pobre o la banda de 5 GHz se atenúa al atravesar un tabique de ladrillo.",
+        "Un mapa de calor WiFi traduce la intensidad real recibida (RSSI) a decibelios milivatio (dBm), una escala logarítmica negativa donde cada 3 dB de pérdida supone reducir la potencia a la mitad. Medir antes de gastar evita compras innecesarias: a veces basta con mover el router un metro fuera de un mueble cerrado o cambiar el canal de 5 GHz para recuperar decenas de megas en el dormitorio."
+      ],
+      "bullets": [
+        "Entre -30 y -55 dBm: señal excelente, ideal para videollamadas 4K, juego online y transferencias locales rápidas.",
+        "Entre -56 y -67 dBm: cobertura estable para navegación fluida y streaming en HD o 4K sin cortes.",
+        "Entre -68 y -75 dBm: zona límite donde los móviles bajan de 5 GHz a 2,4 GHz y cae el rendimiento.",
+        "Por debajo de -76 dBm: zona crítica o muerta con pérdida de paquetes y desconexiones frecuentes."
+      ],
+      "callout": {
+        "label": "Regla práctica de diagnóstico",
+        "text": "Si en una habitación mides -72 dBm en 5 GHz pero -58 dBm en 2,4 GHz, no necesitas necesariamente otro router; verifica si hay saturación de canales vecinos antes de añadir hardware."
+      }
+    },
+    {
+      "id": "mejores-herramientas-gratuitas-mapa-calor",
+      "heading": "Mejores aplicaciones gratuitas para hacer tu mapa de calor WiFi",
+      "level": 2,
+      "paragraphs": [
+        "No todas las aplicaciones ofrecen un mapa visual sobre plano sin pasar por caja. Algunas se limitan a listar redes y canales en tiempo real, mientras que otras permiten cargar una imagen de la vivienda o usar la cámara del móvil con realidad aumentada para generar el gradiente térmico.",
+        "Para obtener resultados fiables en un piso o chalet, conviene combinar una herramienta de escritorio con plano (si tienes portátil) o una app móvil con escaneo de suelo y velocidad real."
+      ],
+      "table": {
+        "caption": "Comparativa de herramientas gratuitas para auditar el WiFi doméstico",
+        "headers": [
+          "Herramienta",
+          "Plataforma",
+          "Mapa sobre plano gratis",
+          "Datos clave que mide",
+          "Limitación principal"
+        ],
+        "rows": [
+          [
+            "NetSpot Free",
+            "Windows / macOS",
+            "Sí (modo Discover/Survey básico)",
+            "RSSI en dBm, canales, SNR, ancho",
+            "Límite de puntos de muestreo y sin 2.ª planta"
+          ],
+          [
+            "Ubiquiti WiFiman",
+            "Android / iOS",
+            "Sí (Floor Plan Mapper con LiDAR/cámara)",
+            "Señal en dBm, roaming, latencia, canal",
+            "Sin LiDAR en iPhone antiguos la precisión baja"
+          ],
+          [
+            "Analiti",
+            "Android",
+            "No (lista y test continuo por estancia)",
+            "Velocidad real PHY, ancho de banda, canal",
+            "Solo Android; requiere anotar ubicaciones"
+          ],
+          [
+            "WiFi Analyzer (VREM)",
+            "Android / Windows",
+            "No (gráfica de canales e intensidad)",
+            "Solapamiento de canales 2,4/5/6 GHz",
+            "No genera plano visual de la vivienda"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-crear-plano-y-tomar-mediciones",
+      "heading": "Paso a paso para dibujar el plano y tomar muestras fiables",
+      "level": 2,
+      "paragraphs": [
+        "Empieza consiguiendo un plano sencillo de tu casa: sirve la hoja de la inmobiliaria, una foto limpia dibujada a mano o un boceto rápido hecho en herramientas gratuitas como Floorplanner o Sweet Home 3D. Lo importante es respetar la proporción aproximada entre habitaciones y marcar con un trazo grueso los muros de carga de hormigón, los pilares, los baños alicatados y los electrodomésticos metálicos como la nevera o la caldera.",
+        "Carga esa imagen en NetSpot en tu portátil (o abre Floor Plan Mapper en WiFiman si usas móvil) y define una escala real midiendo una pared larga con cinta métrica. A continuación, recorre la vivienda tomando una lectura en cada esquina, en el centro de cada sala y justo detrás de puertas cerradas."
+      ],
+      "bullets": [
+        "Realiza el recorrido con el portátil o móvil a la altura habitual de uso (aproximadamente 1 metro del suelo), sin tapar las antenas internas con la mano.",
+        "Espera entre 5 y 8 segundos en cada punto antes de confirmar la muestra para que el adaptador refresque los valores reales de RSSI y canal.",
+        "Haz una pasada independiente por la banda de 5 GHz y otra por 2,4 GHz, ya que su penetración en ladrillo y pladur difiere notablemente.",
+        "Mantén cerradas las puertas que normalmente permanecen cerradas durante el día para no falsear la cobertura nocturna del dormitorio."
+      ]
+    },
+    {
+      "id": "interpretar-resultados-y-optimizar-antes-de-gastar",
+      "heading": "Cómo interpretar las manchas rojas y corregir el cuello de botella",
+      "level": 2,
+      "paragraphs": [
+        "Una vez generado el mapa, verás zonas verdes o amarillas cerca del router y manchas naranjas o azules en los extremos. Antes de concluir que tu equipo es insuficiente, revisa el mapa de interferencia de canales en la misma herramienta. En edificios con muchos vecinos, tener el router en canal automático puede haberlo dejado atrapado en los canales 1, 6 u 11 saturados en 2,4 GHz, o en un canal compartido de 5 GHz.",
+        "Comprueba también la ubicación física del router actual. Subirlo de una estantería baja a una repisa despejada a metro y medio del suelo, alejarlo del televisor o del microondas y orientar sus antenas externas verticalmente suele mejorar entre 4 y 7 dB la señal en habitaciones contiguas sin coste alguno."
+      ],
+      "callout": {
+        "label": "Cuidado con el modo 160 MHz en 5 GHz",
+        "text": "Si tu mapa muestra señal aceptable pero velocidad errática, prueba a fijar el ancho de canal en 80 MHz dentro del router: ganarás estabilidad frente a radares DFS y redes vecinas."
+      }
+    },
+    {
+      "id": "cuando-necesitas-router-nuevo-o-sistema-mesh",
+      "heading": "Cuándo el mapa confirma que necesitas nuevo hardware",
+      "level": 2,
+      "paragraphs": [
+        "Si tras centrar el router y limpiar canales tu mapa sigue mostrando lecturas inferiores a -70 dBm en el despacho, la terraza o la planta superior, el límite es físico: los muros de hormigón armado o los forjados entre pisos absorben la frecuencia de 5 GHz. En ese escenario ninguna configuración de software devolverá la velocidad contratada.",
+        "Cuando el problema afecta solo a un piso de tamaño medio (hasta 110 m²) con un router de operadora básico y sin apenas paredes maestras, sustituirlo por un router WiFi 6 dedicado como el TP-Link Archer AX55 suele homogeneizar la cobertura gracias a mejores amplificadores front-end y Beamforming. En cambio, si el mapa revela zonas muertas tras varios tabiques o en viviendas de dos o tres plantas, la solución lógica es desplegar un kit Mesh como el TP-Link Deco X50 colocando el segundo nodo en el punto donde el mapa aún marca entre -55 y -62 dBm, nunca dentro de la propia zona muerta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor app gratuita para hacer un mapa de calor WiFi desde el móvil?",
+      "answer": "Ubiquiti WiFiman es la opción gratuita más completa en Android e iOS porque permite recorrer la vivienda generando un plano en tiempo real con visualización por colores de la intensidad en dBm y cambios de punto de acceso. No requiere tener hardware de Ubiquiti para usar su escáner WiFi ni el mapeador de señal."
+    },
+    {
+      "question": "¿Cuántos puntos de medición necesito en un piso de 90 metros cuadrados?",
+      "answer": "Para un piso de unos 90 m² bastan entre 18 y 25 muestras bien repartidas: una en el recibidor, tres o cuatro en el salón, dos por dormitorio, una en la cocina y otra en el pasillo. Tomar lecturas cada dos o tres metros cuadrados ofrece un gradiente preciso sin alargar la auditoría más de diez minutos."
+    },
+    {
+      "question": "¿Sirve el mapa de calor para saber dónde colocar exactamente un nodo Mesh?",
+      "answer": "Sí, es su mejor utilidad. Un nodo Mesh inalámbrico necesita recibir buena señal del nodo principal para repetirla con velocidad. Debes ubicar el satélite en una zona intermedia donde tu mapa de calor en 5 GHz marque todavía entre -55 y -63 dBm, de modo que proyecte cobertura limpia hacia las estancias alejadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-wifi-mesh-casa-dos-tres-plantas",
+    "amazon-eero-6-plus-vs-tp-link-deco-x50",
+    "tp-link-deco-x50-analisis-opiniones",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

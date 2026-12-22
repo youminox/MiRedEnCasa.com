@@ -1,0 +1,155 @@
+{
+  "id": 111,
+  "slug": "cable-utp-vs-ftp-vs-sftp-cuando-usar-blindado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cables-herramientas-red",
+  "title": "Cable UTP vs FTP vs S/FTP: cuándo ayuda el blindaje y cuándo no",
+  "metaDescription": "Despeja el mito del blindaje: si tus switches domésticos son de plástico sin conexión a tierra, un cable UTP bien trenzado puede rendir igual o mejor.",
+  "primaryKeyword": "diferencia cable utp ftp sftp blindado",
+  "secondaryKeywords": [
+    "diferencia cable utp ftp sftp blindado amazon",
+    "diferencia cable utp ftp sftp blindado espana latinoamerica",
+    "cable matters cat 6a s/ftp",
+    "ugreen cat 6 utp"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver diferencia cable utp ftp sftp blindado paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Cable Matters Cat 6A S/FTP",
+    "UGREEN Cat 6 UTP"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "U/UTP vs F/UTP vs S/FTP (ISO 11801)",
+    "coverageArea": "Instalaciones de 1 a 10 Gbps en vivienda",
+    "portsSpec": "RJ45 plástico vs RJ45 metálico con tierra",
+    "keyAlert": "Un cable blindado sin toma de tierra en ambos extremos puede actuar como antena y captar más ruido."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1168,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cable UTP (sin blindaje) basta para el 95 % de las redes domésticas a 1, 2.5 e incluso 10 Gbps en tramos cortos gracias al trenzado diferencial de sus pares de cobre. Los cables blindados FTP o S/FTP solo aportan ventaja real cuando el cable comparte tubo con líneas eléctricas de potencia, pasa junto a motores o supera 35 metros en Cat 6A a 10 Gbps, siempre que los conectores y el switch tengan toma de tierra continua.",
+  "sections": [
+    {
+      "id": "significado-siglas-utp-ftp-sftp",
+      "heading": "Qué significan exactamente UTP, FTP y S/FTP bajo la norma ISO/IEC 11801",
+      "level": 2,
+      "paragraphs": [
+        "La nomenclatura oficial separa con una barra el blindaje exterior global del cable (primera letra) del blindaje individual de cada uno de los cuatro pares trenzados (letras tras la barra). La U indica Unshielded (sin pantalla), la F indica Foiled (lámina de aluminio/mylar) y la S indica Shielded (malla trenzada metálica).",
+        "Por eso un cable doméstico estándar como el UGREEN Cat 6 UTP es técnicamente U/UTP: carece de láminas metálicas y confía el rechazo al ruido electromagnético únicamente a la geometría de paso distinto con la que están trenzados sus cuatro pares de cobre puro. En el extremo opuesto, un Cable Matters Cat 6A S/FTP envuelve cada par en su propia lámina de aluminio y añade una malla exterior completa bajo la cubierta."
+      ],
+      "table": {
+        "caption": "Diferencias constructivas entre UTP, FTP y S/FTP en redes domésticas",
+        "headers": [
+          "Tipo de cable",
+          "Código ISO",
+          "Pantalla global",
+          "Pantalla por par",
+          "Uso recomendado en casa"
+        ],
+        "rows": [
+          [
+            "UTP",
+            "U/UTP",
+            "Ninguna",
+            "Ninguna",
+            "Canalización dedicada, pared o latiguillos 1G/2.5G/5G"
+          ],
+          [
+            "FTP",
+            "F/UTP",
+            "Lámina de aluminio",
+            "Ninguna",
+            "Proximidad moderada a cables eléctricos (con tierra)"
+          ],
+          [
+            "STP / U-FTP",
+            "U/FTP",
+            "Ninguna",
+            "Lámina en cada par",
+            "Redes 10 Gbps densas con baja diafonía entre pares"
+          ],
+          [
+            "S/FTP",
+            "S/FTP",
+            "Malla trenzada",
+            "Lámina en cada par",
+            "Entornos muy ruidosos, racks conectados a tierra y 10GbE"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-utp-resiste-interferencias-sin-metal",
+      "heading": "Por qué un buen cable UTP ya bloquea interferencias sin usar metal",
+      "level": 2,
+      "paragraphs": [
+        "Muchas guías asocian erróneamente 'sin blindaje' con 'vulnerable a cortes'. En realidad, Ethernet transmite señales diferenciales equilibradas: cada par envía el voltaje positivo por un hilo y el negativo exacto por su pareja. Cuando una onda electromagnética externa golpea el cable, induce el mismo ruido en ambos hilos al estar íntimamente trenzados.",
+        "El chip receptor resta una señal de la otra y el ruido inducido desaparece casi por completo. En cables UTP de cobre puro Cat 6 (con cruceta plástica interna que separa físicamente los cuatro pares), ese equilibrio basta para sostener 2.5 Gbps y 5 Gbps a 100 metros, y 10 Gbps estables hasta 55 metros en viviendas normales."
+      ]
+    },
+    {
+      "id": "mito-blindaje-sin-toma-tierra-efecto-antena",
+      "heading": "La trampa del blindaje sin toma de tierra: el efecto antena",
+      "level": 2,
+      "paragraphs": [
+        "Aquí cae la mayoría de usuarios que compra cable blindado por precaución. La lámina de aluminio y la malla de un cable FTP o S/FTP no 'absorben' el ruido por arte de magia: necesitan evacuar la corriente inducida hacia la toma de tierra física del edificio mediante conectores RJ45 metálicos conectados a un switch o panel de parcheo con chasis puesto a tierra.",
+        "En un hogar típico, el router de la operadora, los switches sobremesa económicos y las tarjetas de red integradas tienen puertos RJ45 de plástico sin pin de masa, o se alimentan con cargadores de dos clavijas sin tierra. Si conectas un cable blindado en ese entorno, la lámina metálica queda flotando eléctricamente y funciona como una antena larga que acopla ruido de alta frecuencia sobre los pares de datos."
+      ],
+      "callout": {
+        "label": "Cuándo evitar el cable blindado",
+        "text": "Si tus tomas de pared son RJ45 UTP sin contacto metálico y tu switch no tiene cable de toma de tierra, un latiguillo S/FTP o FTP no mejora tu ping ni tu velocidad respecto a un buen UTP de cobre."
+      }
+    },
+    {
+      "id": "cuando-si-conviene-usar-ftp-o-sftp",
+      "heading": "Escenarios concretos donde S/FTP o FTP sí marcan la diferencia",
+      "level": 2,
+      "paragraphs": [
+        "Existen situaciones domésticas donde pasar a cable apantallado resulta acertado, siempre que remates la instalación con conectores RJ45 blindados y un switch metálico conectado a enchufe con tierra:",
+        "Primero, cuando no tienes más remedio que pasar la línea de datos por el mismo tubo corrugado que cables de corriente alterna de 230 V (en España) o 120/240 V (en América) durante varios metros, especialmente si alimentan aire acondicionado inverter, bombas de piscina o placas de inducción. Segundo, si vas a tirar tramos largos de más de 35 metros para enlaces de 10 Gbps (10GBASE-T), donde la diafonía externa entre varios cables juntos en un mismo haz exige aislamiento Cat 6A F/UTP o S/FTP."
+      ],
+      "bullets": [
+        "Proximidad paralela de más de 3 metros con conductores eléctricos de alta carga o motores.",
+        "Mazos de 6 o más cables Ethernet apretados dentro de un mismo conducto buscando 10 Gbps (alien crosstalk).",
+        "Presencia de un armario rack metálico en casa con panel de parcheo y switch puestos a tierra."
+      ]
+    },
+    {
+      "id": "inconvenientes-practicos-instalacion-sftp",
+      "heading": "Rigidez, grosor y dificultad de crimpado en el día a día",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar una bobina de S/FTP para toda la casa, ten en cuenta la parte mecánica. Un cable Cat 6A S/FTP suele superar los 7,5 u 8 milímetros de diámetro exterior y resulta mucho más rígido que un UTP flexible de 6 milímetros. En tubos corrugados antiguos de 16 o 20 mm con curvas cerradas, meter dos cables S/FTP puede atascar la guía pasacables.",
+        "Además, crimpar clavijas RJ45 blindadas exige cortar con precisión la malla trenzada, plegar el hilo de drenaje sobre la lengüeta metálica del conector y usar llaves de paso específicas para calibres 23 AWG. Si buscas latiguillos ya terminados para escritorio o consolas, un UGREEN Cat 6 UTP de cobre puro se dobla sin forzar los puertos del router; reserva latiguillos como el Cable Matters Cat 6A S/FTP para enlaces troncales hacia un NAS o switch 10G con chasis metálico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un cable S/FTP reduce el ping en juegos online frente a un UTP?",
+      "answer": "No. La latencia en milisegundos depende de la velocidad de propagación en el cobre (unos 5 nanosegundos por metro en ambos) y del procesamiento del router y tu operador. Mientras el cable UTP no sufra errores de transmisión ni pérdida de paquetes, tendrás exactamente el mismo ping con UTP que con S/FTP."
+    },
+    {
+      "question": "¿Puedo conectar un latiguillo Cat 6A S/FTP en un router doméstico normal con puertos de plástico?",
+      "answer": "Sí, funcionará sin dañar el router ni la tarjeta de red porque los 8 pines de datos son idénticos. Sin embargo, al no hacer contacto la carcasa metálica del conector con ninguna toma de tierra, el blindaje no descargará interferencias y en la práctica rendirá igual que un latiguillo Cat 6 UTP convencional."
+    },
+    {
+      "question": "¿Qué pasa si mezclo cable rígido UTP en la pared con latiguillos S/FTP hasta el PC?",
+      "answer": "No ocurre ningún problema de compatibilidad, aunque el tramo final blindado tampoco quedará conectado a tierra si la roseta de pared es UTP sin masa. Lo importante en esa mezcla es respetar el estándar de pines T568B en toda la línea y asegurarte de que ambos tramos sean de cobre puro, nunca aluminio cobreado (CCA)."
+    }
+  ],
+  "relatedSlugs": [
+    "cobre-puro-vs-cca-cable-ethernet-como-detectar",
+    "codigo-colores-rj45-t568b-vs-t568a-crimpar",
+    "mejores-cables-ethernet-rj45-cobre-puro",
+    "mejores-mini-ups-sai-router-fibra"
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": 63,
+  "slug": "ping-jitter-packet-loss-valores-ideales-gaming",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "Ping, Jitter y Packet Loss: valores ideales y cómo diagnosticar",
+  "metaDescription": "Aprende a usar Traceroute y PingPlotter para saber en 2 minutos si el lag viene de tu WiFi, de tu router saturado o del enrutamiento de tu operadora.",
+  "primaryKeyword": "ping jitter packet loss valores ideales",
+  "secondaryKeywords": [
+    "ping jitter packet loss valores ideales amazon",
+    "ping jitter packet loss valores ideales espana latinoamerica",
+    "asus rt-ax86u pro",
+    "cable matters cat 6a s/ftp"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver ping jitter packet loss valores ideales paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "ASUS RT-AX86U Pro",
+    "Cable Matters Cat 6A S/FTP"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Diagnóstico ICMP / Traceroute / PingPlotter",
+    "coverageArea": "Salto 1 (Red local) hasta servidor final",
+    "portsSpec": "Cableado Ethernet Cat 6A apantallado + QoS Gaming",
+    "keyAlert": "Un ping medio bajo no sirve de nada si el jitter supera 15 ms o hay >1% de pérdida"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1193,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para jugar en línea sin tirones ni retrasos de registro, los valores ideales por fibra o cable son un ping inferior a 35 ms (menos de 20 ms en servidores nacionales), un jitter por debajo de 5 ms y un 0 % exacto de pérdida de paquetes (packet loss). Si sufres lag pese a tener buena velocidad, ejecuta PingPlotter o traceroute durante 2 minutos: si los picos nacen en el salto 1 el fallo es tu WiFi o cable local; si nacen a partir del salto 2 o 3, es saturación o mal peering de tu operadora.",
+  "sections": [
+    {
+      "id": "diferencia-real-ping-jitter-packet-loss",
+      "heading": "Diferencia real entre Ping, Jitter y Packet Loss",
+      "level": 2,
+      "paragraphs": [
+        "El Ping (latencia o RTT) mide el tiempo en milisegundos que tarda un paquete en viajar desde tu consola o PC hasta el servidor del juego y regresar. Depende sobre todo de la distancia física al servidor y de la ruta que siga tu operadora: desde Madrid a un servidor en Fráncfort lo normal por fibra son 28–38 ms, mientras que en servidores locales ronda los 5–15 ms.",
+        "El Jitter mide cuánto varía ese ping entre paquete y paquete: tener 25 ms constantes es perfecto, pero oscilar entre 20 ms y 95 ms cada segundo genera tirones e imprecisión al apuntar. Por último, el Packet Loss indica el porcentaje de paquetes que desaparecen por el camino y provocan el efecto goma (rubberbanding) o disparos que no cuentan."
+      ]
+    },
+    {
+      "id": "tabla-valores-ideales-gaming",
+      "heading": "Tabla de valores ideales, aceptables y problemáticos por género",
+      "level": 2,
+      "paragraphs": [
+        "No todos los videojuegos exigen la misma calidad de enlace. Un juego por turnos o un MMO tolera sin drama 80 ms de latencia siempre que no haya pérdidas de paquetes, mientras que un shooter táctico competitivo o un servicio de Cloud Gaming exponen al instante cualquier inestabilidad superior a 10 ms de jitter.",
+        "Usa esta tabla de referencia cuando revises las estadísticas de red dentro de tu juego o en herramientas externas antes de cambiar de router o reclamar a tu proveedor."
+      ],
+      "table": {
+        "caption": "Umbrales de referencia de Ping, Jitter y Packet Loss para jugar online",
+        "headers": [
+          "Métrica de red",
+          "Ideal (Competitivo / FPS)",
+          "Aceptable (MOBA / General)",
+          "Problemático (Requiere diagnóstico)"
+        ],
+        "rows": [
+          [
+            "Ping (Latencia RTT)",
+            "< 25 ms (Fibra local)",
+            "25 – 60 ms",
+            "> 85 ms en servidores cercanos"
+          ],
+          [
+            "Jitter (Variación)",
+            "< 3 ms",
+            "3 – 10 ms",
+            "> 15 ms (tirones constantes)"
+          ],
+          [
+            "Packet Loss (Pérdida)",
+            "0.0 %",
+            "0.0 % (máx. 0.5 % puntual)",
+            ">= 1.0 % sostenido"
+          ],
+          [
+            "Cloud Gaming (GeForce NOW)",
+            "< 25 ms / < 3 ms jitter",
+            "25 – 45 ms / < 8 ms jitter",
+            "> 50 ms o >= 1 % pérdida"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diagnosticar-con-traceroute-y-pingplotter",
+      "heading": "Cómo usar Traceroute y PingPlotter para localizar al culpable en 2 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Un test de velocidad convencional solo mira el mejor servidor cercano y oculta microcortes. Para saber exactamente dónde se rompe tu conexión, descarga la versión gratuita de PingPlotter (o ejecuta tracert -d IP_SERVIDOR en Windows / traceroute -n IP_SERVIDOR en macOS y Linux) apuntando a la IP del servidor del juego o a 1.1.1.1 durante una partida con lag.",
+        "Fíjate en la regla clave para leer los saltos sin equivocarte: si un salto intermedio (por ejemplo, el salto 4) muestra 40 % de pérdida de paquetes pero los saltos posteriores y el destino final mantienen 0 % de pérdida y ping bajo, ignora ese salto 4; simplemente ese router troncal desprioriza responder pings ICMP. La pérdida real siempre se propaga desde el punto del fallo hasta el destino final."
+      ],
+      "bullets": [
+        "Fallo en el Salto 1 (192.168.1.1): el problema está dentro de tu casa (WiFi saturado, PLC ruidoso o cable Ethernet dañado).",
+        "Fallo que nace en el Salto 2 o 3 y se arrastra hasta el final: saturación de nodo de operadora, CGNAT sobrecargado o línea defectuosa.",
+        "Ping bajo hasta el penúltimo salto y salto brusco solo al final: congestión temporal o lejanía física del servidor del juego."
+      ]
+    },
+    {
+      "id": "solucionar-jitter-y-perdida-en-casa",
+      "heading": "Cómo corregir los fallos de red local (Salto 1) y router saturado",
+      "level": 2,
+      "paragraphs": [
+        "Si PingPlotter delata picos de jitter o paquetes perdidos ya en el Salto 1, el culpable casi siempre es una conexión WiFi con interferencias de vecinos, ahorro de energía agresivo en la tarjeta de red o un latiguillo Ethernet viejo con pestañas rotas. Sustituir el enlace inalámbrico por cable directo —por ejemplo un cable Ethernet Cat 6A S/FTP certificado como los de Cable Matters cerca de regletas eléctricas— deja el Salto 1 plano por debajo de 1 ms.",
+        "Cuando el cable está perfecto pero el Salto 1 sube a 50–150 ms cada vez que otro familiar ve vídeos o descarga archivos, el router está sufriendo bufferbloat o falta de CPU. Pasar a un router con QoS avanzado orientado a baja latencia como el ASUS RT-AX86U Pro permite priorizar paquetes de juego y aislar el tráfico de descargas sin disparar el jitter."
+      ],
+      "callout": {
+        "label": "Truco con Cables Cortos y Regletas",
+        "text": "Si pasas el cable de red pegado a regletas de alimentación o transformadores de PC, un cable Cat 6A S/FTP con doble apantallamiento evita interferencias electromagnéticas que provocan errores CRC y microcortes."
+      }
+    },
+    {
+      "id": "que-hacer-si-culpa-es-operadora",
+      "heading": "Qué hacer cuando el problema viene del enrutamiento de tu operadora",
+      "level": 2,
+      "paragraphs": [
+        "Si el Salto 1 permanece impecable a < 1 ms y 0 % de pérdida, pero el Salto 2 o los nodos de intercambio internacional disparan la latencia por las noches de 20:00 a 23:00, cambiar de router en casa no arreglará el tráfico congestionado de tu proveedor. Guarda una captura de PingPlotter de 10 minutos mostrando la propagación de pérdida desde el nodo del ISP hasta el destino.",
+        "Con esa prueba técnica puedes exigir a soporte de nivel 2 que revisen tu perfil o salgan de CGNAT, usar temporalmente un servicio de enrutamiento gaming (VPN de baja ruta como ExitLag) cuando el fallo es de peering hacia un país concreto, o valorar el cambio a una operadora con mejor conectividad directa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué tengo 10 ms de ping en Speedtest pero 65 ms dentro del juego?",
+      "answer": "Speedtest elige automáticamente el servidor de pruebas más cercano a tu ciudad, normalmente alojado dentro de la propia red de tu operadora. En cambio, los servidores de videojuegos suelen estar en capitales europeas (Fráncfort, París, Londres) o norteamericanas (Virginia, Dallas), añadiendo distancia física y saltos de red inevitables."
+    },
+    {
+      "question": "¿El cable Cat 6A o Cat 7 reduce mi ping frente a un Cat 5e?",
+      "answer": "No reduce el ping base en condiciones limpias: tanto Cat 5e como Cat 6 y Cat 6A viajan a la misma velocidad eléctrica en tramos domésticos (< 1 ms en el salto 1). Sin embargo, un cable Cat 6A S/FTP bien construido elimina pérdidas de paquetes e interferencias si pasa junto a cables de corriente o se dobla tras el escritorio."
+    },
+    {
+      "question": "¿Activar DMZ o abrir puertos mejora el ping o el packet loss?",
+      "answer": "No mejora ni el ping ni la pérdida de paquetes. Abrir puertos (o usar UPnP) sirve para pasar de NAT estricta o moderada a NAT abierta y poder conectar como anfitrión o unirte a grupos en consolas. La latencia depende de la ruta física, la ausencia de congestión en tu router y la calidad del cable o WiFi."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

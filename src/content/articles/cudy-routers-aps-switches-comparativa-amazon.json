@@ -1,0 +1,255 @@
+{
+  "id": 148,
+  "slug": "cudy-routers-aps-switches-comparativa-amazon",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "puntos-acceso-poe",
+  "title": "Cudy: comparativa de routers 4G/5G, puntos de acceso y switches",
+  "metaDescription": "Repasamos el catálogo de Cudy en Amazon: equipos con OpenWrt, WiFi 6 económico, antenas exteriores PoE y routers 4G/5G de gran relación calidad-precio.",
+  "primaryKeyword": "cudy routers puntos acceso comparativa",
+  "secondaryKeywords": [
+    "cudy routers puntos acceso comparativa amazon",
+    "cudy routers puntos acceso comparativa espana latinoamerica",
+    "cudy wr3000",
+    "cudy lt700"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) en español para cudy routers puntos acceso comparativa con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Cudy WR3000",
+    "Cudy LT700",
+    "Cudy AP3000",
+    "Cudy AP3000 Outdoor",
+    "Cudy GS108P"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 AX3000 / 4G+ Cat 6",
+    "coverageArea": "Hogar, oficina, exterior IP65",
+    "portsSpec": "Gigabit, 2.5GbE PoE+ y switches 65W",
+    "keyAlert": "Comprueba siempre la revisión de hardware antes de instalar OpenWrt en routers Cudy"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1427,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cudy destaca en Amazon por ofrecer hardware MediaTek moderno, VPN WireGuard nativa y soporte OpenWrt a precios muy bajos. El Cudy WR3000 es el router WiFi 6 más rentable bajo los 60 €, el AP3000 aporta WiFi 6 con puerto 2.5GbE PoE+ para techos, el LT700 resuelve internet rural 4G+ y el GS108P alimenta cámaras y puntos de acceso sin ventiladores.",
+  "comparisonTable": {
+    "caption": "Catálogo destacado de Cudy en Amazon: routers, 4G+, puntos de acceso PoE y switches",
+    "headers": [
+      "Modelo Cudy",
+      "Categoría",
+      "Conectividad clave",
+      "Puertos / Energía",
+      "Precio habitual"
+    ],
+    "rows": [
+      [
+        "Cudy WR3000",
+        "Router WiFi 6",
+        "AX3000 + VPN / OpenWrt",
+        "1× WAN + 3× LAN 1G",
+        "49–65 € / $55–$70"
+      ],
+      [
+        "Cudy AP3000",
+        "Punto de Acceso",
+        "AX3000 + Multi-SSID VLAN",
+        "1× 2.5GbE PoE+ / DC",
+        "79–99 € / $85–$105"
+      ],
+      [
+        "Cudy LT700",
+        "Router 4G+ Cat 6",
+        "LTE 300 Mbps + AC1200",
+        "4× 1G + SIM + 2× SMA",
+        "85–115 € / $90–$120"
+      ],
+      [
+        "Cudy GS108P",
+        "Switch PoE+ 8p",
+        "8× Gigabit (4 PoE+)",
+        "Presupuesto 65 W",
+        "42–55 € / $45–$60"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cudy WR3000",
+      "badge": "🏆 Router OpenWrt Económico",
+      "bestFor": "Usuarios que buscan WiFi 6 AX3000 barato con WireGuard, ZeroTier u OpenWrt",
+      "wifiStandard": "WiFi 6 AX3000 (2402 + 574 Mbps)",
+      "coverageArea": "Viviendas de 80–120 m²",
+      "portsSpec": "1× WAN + 3× LAN Gigabit",
+      "priceRange": "49–65 € / $55–$70",
+      "keySpecs": [
+        "CPU MediaTek Filogic 820 Dual-Core 1.3 GHz con canal de 160 MHz",
+        "WireGuard, OpenVPN, ZeroTier, Tailscale y VLAN de operadora de serie",
+        "Soporte oficial de OpenWrt con firmware de transición de Cudy"
+      ],
+      "pros": [
+        "Rendimiento y hardware sobresaliente alrededor de 55 €",
+        "Múltiples protocolos VPN integrados sin cuotas ni registros",
+        "Buena eficiencia térmica bajo carga continua"
+      ],
+      "cons": [
+        "Solo 3 puertos LAN Gigabit traseros",
+        "Sin puerto USB para compartir almacenamiento"
+      ],
+      "analysis": "El Cudy WR3000 se ha ganado al público técnico gracias a su chip MediaTek Filogic 820 a precio de saldo. Incluso con el firmware original integra WireGuard, OpenVPN, ZeroTier, DNS cifrado y perfiles VLAN, superando en versatilidad a routers que cuestan el doble. Quienes buscan control total pueden flashear OpenWrt oficial mediante los archivos intermedios publicados por la marca (comprobando la revisión hardware). En 5 GHz alcanza ~800 Mbps reales a corta distancia, sacrificando únicamente un puerto LAN y la toma USB.",
+      "queryES": "Cudy WR3000",
+      "queryUS": "Cudy WR3000"
+    },
+    {
+      "name": "Cudy AP3000",
+      "badge": "📡 Mejor Punto de Acceso PoE",
+      "bestFor": "Techos o pasillos que necesitan un AP WiFi 6 discreto con 2.5GbE y PoE+",
+      "wifiStandard": "WiFi 6 AX3000 (160 MHz)",
+      "coverageArea": "Espacios de 100–140 m²",
+      "portsSpec": "1× 2.5GbE (PoE+ 802.3at)",
+      "priceRange": "79–99 € / $85–$105",
+      "keySpecs": [
+        "Puerto Ethernet 2.5GbE compatible con PoE+ 802.3at y 802.3af",
+        "Hasta 8 SSID por banda con etiquetado VLAN 802.1Q",
+        "Gestión autónoma por web o controlador Cudy Mesh/AP"
+      ],
+      "pros": [
+        "Incluye puerto 2.5GbE por menos de 100 €",
+        "Funciona sin exigir controlador externo ni cuenta en la nube",
+        "Existe versión hermana AP3000 Outdoor IP65 para jardines o naves"
+      ],
+      "cons": [
+        "Ecosistema centralizado menos maduro que UniFi o TP-Link Omada",
+        "Necesita switch PoE+ o inyector si no usas adaptador DC"
+      ],
+      "analysis": "El Cudy AP3000 compite frente a los UniFi U6+ y Omada EAP650 ofreciendo un puerto de 2.5 Gbps a menor coste. Diseñado para techo o pared alimentado por cable de red, admite VLAN por SSID para separar invitados o domótica y se configura directamente desde su web local sin servidores obligatorios. Para terrazas, patios o fincas, la variante Cudy AP3000 Outdoor traslada esta misma electrónica AX3000 PoE a una carcasa estanca IP65 con antenas externas.",
+      "queryES": "Cudy AP3000",
+      "queryUS": "Cudy AP3000"
+    },
+    {
+      "name": "Cudy LT700",
+      "badge": "📶 Mejor 4G+ Rural / Backup",
+      "bestFor": "Casas sin fibra o respaldo automático de internet por tarjeta SIM",
+      "wifiStandard": "WiFi 5 AC1200 + 4G+ LTE Cat 6",
+      "coverageArea": "Viviendas de 70–100 m²",
+      "portsSpec": "4× Gigabit + SIM + 2× SMA",
+      "priceRange": "85–115 € / $90–$120",
+      "keySpecs": [
+        "Módem 4G+ Cat 6 (hasta 300 Mbps) con agregación de portadoras",
+        "Antenas LTE desmontables SMA para conectar antena exterior",
+        "Failover automático WAN/4G y bloqueo manual de bandas LTE"
+      ],
+      "pros": [
+        "Permite fijar bandas 4G concretas para evitar torres congestionadas",
+        "Conectores SMA estándar para mejorar cobertura en zonas rurales",
+        "Respaldo automático si cae tu conexión principal de fibra"
+      ],
+      "cons": [
+        "WiFi AC1200 suficiente para 4G, limitado si luego instalas fibra rápida",
+        "Sin batería interna para uso portátil"
+      ],
+      "analysis": "El Cudy LT700 supera a los routers 4G económicos gracias a su módem LTE Cat 6 con agregación de bandas (hasta 300 Mbps teóricos) y un panel técnico muy completo. Permite leer métricas RSRP/SINR de la antena móvil, bloquear bandas concretas como B3 o B7 y conmutar automáticamente a la SIM si se corta la fibra WAN. Sus dos tomas SMA admiten antenas direccionales de tejado en zonas con poca cobertura.",
+      "queryES": "Cudy LT700",
+      "queryUS": "Cudy LT700"
+    },
+    {
+      "name": "Cudy GS108P",
+      "badge": "🔌 Switch PoE+ Económico",
+      "bestFor": "Alimentar cámaras IP y puntos de acceso AP3000 desde un armario",
+      "wifiStandard": "Conmutación Gigabit cableada",
+      "coverageArea": "Hasta 100 m (250 m en Extend)",
+      "portsSpec": "8× Gigabit (4× PoE+ 802.3af/at)",
+      "priceRange": "42–55 € / $45–$60",
+      "keySpecs": [
+        "4 puertos Gigabit PoE+ (30 W máx./puerto) + 4 puertos Gigabit estándar",
+        "Presupuesto total de 65 W con chasis metálico sin ventiladores",
+        "Interruptor frontal con modos Default, VLAN (aislamiento) y Extend"
+      ],
+      "pros": [
+        "Alimenta hasta 4 equipos PoE eliminando cables eléctricos e inyectores",
+        "Funcionamiento completamente silencioso ideal para PAU o estanterías",
+        "Modo Extend de 250 m útil para cámaras IP alejadas a 10 Mbps"
+      ],
+      "cons": [
+        "No gestionable por web (sin VLAN 802.1Q personalizadas)",
+        "Los 65 W totales limitan si conectas cuatro equipos de consumo alto"
+      ],
+      "analysis": "Para alimentar puntos de acceso Cudy AP3000 o cámaras de seguridad sin llenar la regleta de transformadores, el Cudy GS108P ofrece 4 bocas PoE+ (802.3af/at) y 65 W totales en una caja metálica silenciosa. Detecta de forma segura qué equipos requieren energía y añade un práctico selector frontal para aislar puertos (modo VLAN) o estirar tiradas de cámara hasta 250 metros.",
+      "queryES": "Cudy GS108P",
+      "queryUS": "Cudy GS108P"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cudy-destaca-amazon",
+      "heading": "Por qué Cudy gana terreno frente a TP-Link y D-Link",
+      "level": 2,
+      "paragraphs": [
+        "Cudy se ha consolidado en Amazon atacando un hueco desatendido: integrar procesadores MediaTek Filogic modernos, WireGuard, ZeroTier y bloqueo de bandas LTE en equipos por debajo de 90 €.",
+        "Además, publica imágenes puente oficiales para instalar OpenWrt en modelos como el WR3000, garantizando actualizaciones a largo plazo para usuarios avanzados."
+      ],
+      "callout": {
+        "label": "Revisa la versión hardware",
+        "text": "Antes de flashear OpenWrt en un Cudy WR3000, comprueba la etiqueta inferior (V1, V2) para descargar la imagen exacta y evitar bloqueos."
+      }
+    },
+    {
+      "id": "esquema-red-cudy-casa",
+      "heading": "Cómo combinar router, switch PoE y puntos de acceso Cudy",
+      "level": 2,
+      "paragraphs": [
+        "Una topología muy eficaz en casas con cableado de red consiste en colocar un Cudy WR3000 junto a la ONT de fibra y conectarlo a un switch Cudy GS108P.",
+        "Desde las bocas PoE+ del GS108P alimentas por un único cable Cat 6 uno o dos Cudy AP3000 en los techos interiores, o un Cudy AP3000 Outdoor en la fachada para el jardín."
+      ],
+      "bullets": [
+        "WR3000: router principal económico, cliente VPN o base OpenWrt.",
+        "AP3000 / AP3000 Outdoor: WiFi 6 PoE para techo interior y exteriores IP65.",
+        "LT700: internet rural 4G+ o respaldo SIM automático.",
+        "GS108P: switch metálico silencioso para alimentar hasta cuatro dispositivos PoE."
+      ]
+    },
+    {
+      "id": "limitaciones-ecosistema-cudy",
+      "heading": "Dónde queda por detrás frente a gamas profesionales",
+      "level": 2,
+      "paragraphs": [
+        "La Cudy App resulta funcional para ajustes rápidos y Mesh básico, pero no iguala el pulido visual de TP-Link Deco ni la gestión multi-sitio de Ubiquiti UniFi y TP-Link Omada.",
+        "Tampoco ofrece soporte telefónico local tan extendido como ASUS o AVM; brilla especialmente cuando buscas máxima relación especificaciones-precio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el dispositivo Cudy adecuado en Amazon",
+    "paragraphs": [
+      "Distingue primero entre router y punto de acceso. Si sustituyes o complementas el router de fibra en el salón, elige el Cudy WR3000; si tienes cableado Ethernet en techos o habitaciones y quieres evitar redes NAT duplicadas, opta directamente por el Cudy AP3000.",
+      "En conectividad móvil revisa siempre la categoría LTE antes de guiarte por el precio. Modelos inferiores como el LT500 usan Cat 4 (150 Mbps sin agregación), mientras que el LT700 sube a Cat 6 (300 Mbps) con mejor estabilidad en torres saturadas.",
+      "Si montas un switch PoE como el GS108P, suma el consumo en vatios de tus equipos: un AP3000 ronda 11–14 W bajo carga, por lo que los 65 W totales del switch cubren sin apuros tres puntos de acceso o un par de APs y cámaras IP."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los routers Cudy como el WR3000 traen OpenWrt instalado de fábrica?",
+      "answer": "No vienen con OpenWrt puro de serie, sino con Cudy OS (que ya incluye WireGuard, OpenVPN, ZeroTier y VLAN). Sin embargo, Cudy ofrece compatibilidad oficial con OpenWrt y facilita en su web un firmware intermedio firmado para instalarlo fácilmente."
+    },
+    {
+      "question": "¿El Cudy AP3000 funciona con routers de otras marcas?",
+      "answer": "Sí. Cualquier punto de acceso Cudy AP3000 funciona conectado por cable Ethernet a routers de Movistar, Digi, Orange, Telmex, ASUS o TP-Link. Solo requiere alimentación mediante switch PoE+ (como el GS108P), inyector PoE o su adaptador."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Cudy LT700 y el Cudy WR3000?",
+      "answer": "El Cudy LT700 incluye módem 4G+ LTE Cat 6 y ranura SIM para dar internet mediante datos móviles (o como respaldo), con WiFi AC1200. El Cudy WR3000 carece de ranura SIM y requiere línea de fibra o cable previa, ofreciendo WiFi 6 AX3000 más rápido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

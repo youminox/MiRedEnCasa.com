@@ -1,0 +1,146 @@
+{
+  "id": 27,
+  "slug": "cuantos-nodos-mesh-necesito-segun-metros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-mesh",
+  "title": "Cuántos nodos Mesh necesitas según los m², pisos y muros",
+  "metaDescription": "Guía de cálculo realista de nodos Mesh para viviendas de 80, 120, 180 y 300 m²: por qué poner demasiados nodos pegados empeora la interferencia.",
+  "primaryKeyword": "cuantos nodos mesh necesito metros cuadrados",
+  "secondaryKeywords": [
+    "cuantos nodos mesh necesito metros cuadrados amazon",
+    "cuantos nodos mesh necesito metros cuadrados espana latinoamerica",
+    "tp-link deco x50",
+    "tp-link deco be65"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver cuantos nodos mesh necesito metros cuadrados paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Deco X50",
+    "TP-Link Deco BE65"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Cálculo real en ladrillo y hormigón",
+    "coverageArea": "1 nodo cada 60–90 m² efectivos",
+    "portsSpec": "2 a 4 nodos según plantas y muros",
+    "keyAlert": "Poner nodos a menos de 5 metros entre sí degrada la señal por interferencia."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1055,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En viviendas europeas o latinoamericanas con muros de ladrillo y hormigón, calcula 1 nodo Mesh por cada 60 a 85 m² útiles o 1 nodo por planta. Un piso de 80 a 130 m² funciona mejor con 2 nodos; una vivienda de 150 a 220 m² o de dos plantas suele necesitar 3 nodos; y solo casas de más de 250 m² o tres alturas requieren 4 unidades. Nunca pongas nodos demasiado cerca esperando más velocidad.",
+  "sections": [
+    {
+      "id": "por-que-no-fiarse-de-la-caja",
+      "heading": "Por qué las cifras de cobertura del fabricante son optimistas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ves en Amazon que un pack de tres nodos como el TP-Link Deco X50 promete cubrir hasta 600 m², esa medición está realizada en casas americanas de madera y pladur sin paredes portantes y contando el alcance mínimo de la banda de 2,4 GHz. En España y gran parte de Latinoamérica, la construcción habitual combina tabiques de ladrillo, pilares de hormigón armado, armarios empotrados con espejos y azulejos en baños y cocinas.",
+        "Cada muro de ladrillo atenúa la señal de 5 GHz entre 6 y 10 dB, y un forjado entre plantas puede restar entre 15 y 22 dB. Por ese motivo, el área práctica en la que un nodo entrega una conexión rápida y estable en 5 GHz se reduce a un radio de entre 6 y 9 metros alrededor de la torre."
+      ]
+    },
+    {
+      "id": "tabla-calculo-nodos-segun-vivienda",
+      "heading": "Tabla de cálculo realista: nodos recomendados según superficie y plantas",
+      "level": 2,
+      "paragraphs": [
+        "Usa esta referencia conservadora antes de comprar tu pack en Amazon. Si dudas entre dos cifras, empieza siempre por el pack más pequeño (por ejemplo 2 nodos) porque siempre podrás añadir una tercera unidad suelta más adelante si queda algún rincón débil."
+      ],
+      "table": {
+        "caption": "Número óptimo de nodos Mesh según superficie, distribución y tipo de construcción",
+        "headers": [
+          "Tipo de vivienda y superficie",
+          "Distribución / muros",
+          "Nodos recomendados",
+          "Observación clave"
+        ],
+        "rows": [
+          [
+            "Piso pequeño (hasta 75 m²)",
+            "1 planta, tabiques ligeros",
+            "1 router potente (no hace falta Mesh)",
+            "Un buen router centrado rinde mejor que 2 nodos pegados"
+          ],
+          [
+            "Piso mediano (80 – 130 m²)",
+            "1 planta, forma alargada o pasillo",
+            "2 nodos",
+            "Uno junto a la fibra y otro en el pasillo o zona media"
+          ],
+          [
+            "Dúplex o piso grande (130 – 200 m²)",
+            "2 plantas o muros de carga gruesos",
+            "2 a 3 nodos",
+            "Mínimo 1 por planta; 3 nodos si la escalera no alinea"
+          ],
+          [
+            "Chalet adosado (180 – 260 m²)",
+            "2–3 plantas + pequeño patio",
+            "3 nodos",
+            "Recomendable cablear al menos 1 satélite o usar tribanda (Deco BE65)"
+          ],
+          [
+            "Vivienda muy grande (> 260 m²)",
+            "3+ plantas, hormigón o parcela",
+            "4 nodos (ideal con backhaul Ethernet)",
+            "Sin cableado entre nodos, el 3.er salto inalámbrico pierde estabilidad"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peligro-de-poner-demasiados-nodos",
+      "heading": "El error invisible: por qué demasiados nodos empeoran tu WiFi",
+      "level": 2,
+      "paragraphs": [
+        "Existe la falsa creencia de que llenar cada dormitorio con un nodo Mesh multiplica la velocidad. Ocurre exactamente lo contrario. Todos los nodos de una red Mesh doble banda o tribanda emiten en los mismos canales de radiofrecuencia para facilitar el roaming. Si colocas dos torres a menos de 4 o 5 metros de distancia sin muros gruesos de por medio, sus zonas de cobertura se solapan en exceso.",
+        "Ese solapamiento provoca dos fallos molestos: interferencia cocanal (los nodos se pisan entre sí al transmitir) y efecto ping-pong en tu móvil, que salta constantemente de un nodo a otro cada vez que te giras en el sofá porque ambos le llegan con una potencia casi idéntica de -48 dBm."
+      ],
+      "bullets": [
+        "Distancia mínima recomendada entre nodos en la misma planta: entre 6 y 10 metros en interiores con un tabique intermedio.",
+        "Distancia máxima si el enlace es inalámbrico: no alejes el satélite hasta un cuarto donde ya no llegue señal; debe recibir al menos -65 dBm (2–3 rayas reales de 5 GHz) del nodo anterior para poder repetirla con calidad.",
+        "En viviendas de varias plantas: coloca el nodo de la planta superior casi encima o cerca del hueco de la escalera respecto al nodo inferior, nunca en el extremo opuesto de la casa."
+      ],
+      "callout": {
+        "label": "Cuándo dar el salto a un Mesh tribanda",
+        "text": "Si necesitas obligatoriamente 3 o 4 nodos enlazados sin cable Ethernet para cubrir más de 200 m², un kit doble banda como el TP-Link Deco X50 perderá velocidad en los nodos más lejanos. En ese escenario conviene un sistema tribanda con banda dedicada de 6 GHz o 5 GHz-2, como el TP-Link Deco BE65."
+      }
+    },
+    {
+      "id": "como-comprobar-si-necesitas-otro-nodo",
+      "heading": "Cómo verificar tras instalar si te sobra o te falta un nodo",
+      "level": 2,
+      "paragraphs": [
+        "Una vez instalados los nodos iniciales, abre la aplicación de gestión (Deco, eero o ASUS Router) y comprueba la calidad del enlace entre el nodo principal y cada satélite. Si la app indica señal débil o amarilla, no añadas inmediatamente otro nodo en el cuarto final: primero acerca el satélite un par de metros hacia el router principal siguiendo la regla del punto medio.",
+        "Por el contrario, si tras ubicar 2 nodos en un piso de 100 m² realizas un test de velocidad en el dormitorio más alejado y superas el 50 % de tu tarifa de fibra con latencia estable, tu red está perfectamente dimensionada y añadir una tercera torre solo añadirá ruido innecesario."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos nodos Mesh necesito para un piso de 100 metros cuadrados?",
+      "answer": "En el 90 % de los pisos de 100 m² basta con un pack de 2 nodos: el principal conectado al router de la operadora en el salón o entrada, y el satélite en el pasillo o despacho central. Tres nodos suelen generar solapamiento excesivo en esa superficie."
+    },
+    {
+      "question": "¿Puedo conectar los nodos Mesh en cadena (nodo 1 -> nodo 2 -> nodo 3)?",
+      "answer": "Sí, la topología en malla permite que el tercer nodo se conecte al segundo si no alcanza al primero (daisy chain). Sin embargo, en sistemas doble banda cada salto inalámbrico adicional vuelve a dividir el ancho de banda disponible y suma unos milisegundos extra de latencia."
+    },
+    {
+      "question": "¿Si pongo un nodo en el exterior o terraza cuenta como un nodo más?",
+      "answer": "Sí, pero ten en cuenta que los cristales dobles con rotura de puente térmico (Climalit) y las persianas metálicas bloquean muchísimo la señal de 5 GHz. Lo ideal es colocar el satélite interior justo al lado de la ventana que da a la terraza, o usar un nodo específico con protección IP65 si va a la intemperie."
+    }
+  ],
+  "relatedSlugs": [
+    "que-es-wifi-mesh-como-funciona-roaming",
+    "donde-colocar-nodos-mesh-regla-punto-medio",
+    "mejores-sistemas-wifi-mesh-casa",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": 146,
+  "slug": "sistemas-mesh-mercusys-halo-xiaomi-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "sistemas-mesh",
+  "title": "Mercusys Halo vs Xiaomi Mesh: gamas económicas en Amazon",
+  "metaDescription": "Revisamos las gamas Mesh más asequibles de Mercusys (Halo H50G/H80X) y Xiaomi (AX3000 NE): estabilidad de app, puertos y diferencias frente a Deco.",
+  "primaryKeyword": "mercusys halo xiaomi mesh comparativa",
+  "secondaryKeywords": [
+    "mercusys halo xiaomi mesh comparativa amazon",
+    "mercusys halo xiaomi mesh comparativa espana latinoamerica",
+    "mercusys halo h50g",
+    "mercusys halo h80x"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) en español para mercusys halo xiaomi mesh comparativa con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Mercusys Halo H50G",
+    "Mercusys Halo H80X",
+    "Xiaomi Mesh System AX3000 NE",
+    "TP-Link Deco X20"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 5 AC1900 / WiFi 6 AX3000",
+    "coverageArea": "Viviendas 140–450 m² (pack 2/3)",
+    "portsSpec": "2× a 4× Gigabit RJ45 por nodo",
+    "keyAlert": "Mercusys Halo y TP-Link Deco NO se pueden mezclar en la misma red aunque compartan fabricante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1548,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Mercusys Halo H80X es el Mesh WiFi 6 económico más equilibrado en Amazon por su estabilidad de app, 3 puertos Gigabit por nodo y soporte VLAN sin cuotas. El Xiaomi Mesh System AX3000 NE gana si necesitas 4 puertos Ethernet por torre y conexión NFC, mientras que el Halo H50G solo compensa con presupuestos muy ajustados y conexiones de hasta 300 Mbps.",
+  "comparisonTable": {
+    "caption": "Comparativa de sistemas Mesh económicos: Mercusys Halo vs Xiaomi Mesh vs TP-Link Deco",
+    "headers": [
+      "Modelo",
+      "Estándar WiFi",
+      "Puertos por nodo",
+      "Gestión y software",
+      "Precio habitual"
+    ],
+    "rows": [
+      [
+        "Mercusys Halo H80X",
+        "WiFi 6 AX3000 (160 MHz)",
+        "3× Gigabit WAN/LAN",
+        "App Mercusys (IPTV/VLAN)",
+        "105–155 € / $115–$165"
+      ],
+      [
+        "Xiaomi Mesh AX3000 NE",
+        "WiFi 6 AX3000 (160 MHz)",
+        "4× Gigabit WAN/LAN",
+        "Xiaomi Home + web básica",
+        "99–149 € / $110–$155"
+      ],
+      [
+        "Mercusys Halo H50G",
+        "WiFi 5 AC1900 (3×3)",
+        "3× Gigabit WAN/LAN",
+        "App Mercusys (IPTV/VLAN)",
+        "75–109 € / $80–$115"
+      ],
+      [
+        "TP-Link Deco X20",
+        "WiFi 6 AX1800 (80 MHz)",
+        "2× Gigabit WAN/LAN",
+        "App Deco + web + HomeShield",
+        "129–179 € / $135–$185"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mercusys Halo H80X",
+      "badge": "🏆 Mejor Mesh Económico",
+      "bestFor": "Casas de dos plantas con fibra de 600–1000 Mbps que buscan WiFi 6 asequible",
+      "wifiStandard": "WiFi 6 AX3000 (2402 + 574 Mbps)",
+      "coverageArea": "Hasta 450–650 m² (pack 2/3)",
+      "portsSpec": "3× Gigabit RJ45 por nodo",
+      "priceRange": "105–155 € / $115–$165",
+      "keySpecs": [
+        "Canal de 160 MHz en 5 GHz con roaming rápido 802.11k/v/r",
+        "3 puertos Gigabit WAN/LAN por unidad con backhaul cableado",
+        "Modo Punto de Acceso y perfiles IPTV/VLAN en la app Mercusys"
+      ],
+      "pros": [
+        "Misma base AX3000 que Deco X50 ahorrando entre 40 y 60 €",
+        "Tres puertos cableados por torre para conectar PC, tele o enlace",
+        "App limpia en español sin suscripciones obligatorias"
+      ],
+      "cons": [
+        "Carece de panel web avanzado y seguridad HomeShield",
+        "Incompatible con nodos TP-Link Deco en la misma red"
+      ],
+      "analysis": "El Mercusys Halo H80X traslada la arquitectura AX3000 con canal de 160 MHz a un precio mucho más accesible que la gama Deco X50. En viviendas de ladrillo de dos plantas, el satélite inalámbrico mantiene entre 420 y 550 Mbps estables a una planta de distancia, y si enlazas los nodos por cable Ethernet sigues conservando dos puertos Gigabit libres en cada unidad. Su aplicación móvil destaca por incluir modo Punto de Acceso, reservas DHCP, QoS básico y soporte VLAN para operadoras de fibra sin cobrar mensualidades.",
+      "queryES": "Mercusys Halo H80X",
+      "queryUS": "Mercusys Halo H80X"
+    },
+    {
+      "name": "Xiaomi Mesh System AX3000 NE",
+      "badge": "🔌 Más Puertos Gigabit",
+      "bestFor": "Hogares con varios equipos cableados por habitación o usuarios de Xiaomi Home",
+      "wifiStandard": "WiFi 6 AX3000 (2402 + 574 Mbps)",
+      "coverageArea": "Hasta 370–520 m² (pack 2/3)",
+      "portsSpec": "4× Gigabit RJ45 por nodo",
+      "priceRange": "99–149 € / $110–$155",
+      "keySpecs": [
+        "4 puertos Gigabit Ethernet por torre con autodetección WAN/LAN",
+        "Sensor NFC superior para conectar móviles Android al instante",
+        "WiFi 6 AX3000 de 160 MHz con enlace Mesh inalámbrico o cableado"
+      ],
+      "pros": [
+        "Cuatro puertos Gigabit por unidad, récord en su franja de precio",
+        "Excelente relación velocidad-precio en packs de 2 y 3 torres",
+        "Emparejamiento automático de fábrica listo en pocos minutos"
+      ],
+      "cons": [
+        "La app Xiaomi Home mezcla domótica y ofrece ajustes de red básicos",
+        "Control parental y estadísticas menos detalladas que en Mercusys"
+      ],
+      "analysis": "El Xiaomi Mesh System AX3000 NE brilla por integrar cuatro puertos Gigabit traseros en cada nodo, evitando comprar un switch aparte junto al televisor o en el despacho. En rendimiento inalámbrico empata prácticamente con el Halo H80X gracias al estándar AX3000 de 160 MHz y suma un práctico chip NFC superior para compartir la red con un toque. Su punto más flojo reside en el software: depende de Xiaomi Home, una aplicación generalista donde las funciones de red avanzada, diagnósticos y segmentación IoT quedan más limitadas.",
+      "queryES": "Xiaomi Mesh System AX3000 NE",
+      "queryUS": "Xiaomi Mesh System AX3000"
+    },
+    {
+      "name": "Mercusys Halo H50G",
+      "badge": "💶 Opción Ultra Económica",
+      "bestFor": "Segundas residencias o pisos con conexiones de 100 a 300 Mbps",
+      "wifiStandard": "WiFi 5 AC1900 (1300 + 600 Mbps)",
+      "coverageArea": "Hasta 350–550 m² (pack 2/3)",
+      "portsSpec": "3× Gigabit RJ45 por nodo",
+      "priceRange": "75–109 € / $80–$115",
+      "keySpecs": [
+        "WiFi 5 AC1900 (3×3 en 5 GHz + 3×3 en 2.4 GHz)",
+        "3 puertos Gigabit WAN/LAN por cubo con soporte Ethernet",
+        "Roaming unificado con control parental básico en app Mercusys"
+      ],
+      "pros": [
+        "Pack de 3 unidades por debajo del precio de un router WiFi 6 medio",
+        "Tres puertos Gigabit útiles si ya tienes cableado entre estancias",
+        "Buena estabilidad a velocidad moderada en casas con muros gruesos"
+      ],
+      "cons": [
+        "Sin WiFi 6 (160 MHz ni OFDMA); se queda corto en fibra de 1 Gbps",
+        "Mezcla limitada con generaciones Halo WiFi 6 posteriores"
+      ],
+      "analysis": "El Mercusys Halo H50G resuelve problemas graves de cobertura gastando lo mínimo. Su radio 3×3 en 5 GHz supera con holgura a los Mesh AC1200 antiguos y mantiene entre 180 y 280 Mbps reales en el satélite inalámbrico. Para una casa de campo o piso con fibra de 300 Mbps resulta muy rentable, aunque en viviendas principales con fibra de 600–1000 Mbps conviene estirarse unos 25–30 € hacia el Halo H80X para disfrutar de WiFi 6 y canales de 160 MHz.",
+      "queryES": "Mercusys Halo H50G",
+      "queryUS": "Mercusys Halo H50G"
+    },
+    {
+      "name": "TP-Link Deco X20",
+      "badge": "🧩 Mejor Ecosistema Ampliable",
+      "bestFor": "Quienes buscan la app más madura y poder mezclar nodos Deco a futuro",
+      "wifiStandard": "WiFi 6 AX1800 (1201 + 574 Mbps)",
+      "coverageArea": "Hasta 370–530 m² (pack 2/3)",
+      "portsSpec": "2× Gigabit RJ45 por nodo",
+      "priceRange": "129–179 € / $135–$185",
+      "keySpecs": [
+        "WiFi 6 AX1800 compatible con toda la familia TP-Link Deco",
+        "Gestión desde app Deco y panel web local en modo router o AP",
+        "Red IoT dedicada, control parental básico y QoS por cliente"
+      ],
+      "pros": [
+        "Ecosistema más longevo y fácil de ampliar incluso con nodos exteriores",
+        "Interfaz web básica para consultar estado sin depender solo del móvil",
+        "Actualizaciones de seguridad frecuentes y app muy pulida"
+      ],
+      "cons": [
+        "Solo 2 puertos Gigabit por unidad (1 libre en el nodo principal)",
+        "Limitado a 80 MHz (AX1800), menos veloz en picos que Halo H80X"
+      ],
+      "analysis": "Frente a Mercusys y Xiaomi, el TP-Link Deco X20 recorta en velocidad punta (AX1800 a 80 MHz) y en conectividad física (2 puertos por torre), pero gana en madurez de plataforma. Permite combinar cualquier modelo Deco nuevo o exterior en el futuro, separa dispositivos domóticos en una red IoT propia y ofrece una app más refinada. Solo compensa frente al Halo H80X si valoras esa flexibilidad futura por encima del caudal máximo.",
+      "queryES": "TP-Link Deco X20",
+      "queryUS": "TP-Link Deco X20"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mercusys-vs-xiaomi-hardware",
+      "heading": "Puertos y arquitectura: por qué dan más que los Mesh caros",
+      "level": 2,
+      "paragraphs": [
+        "Mercusys Halo (H50G y H80X) integra tres tomas Gigabit por nodo y Xiaomi AX3000 NE sube hasta cuatro puertos completos por torre. En salones con televisor, consola y decodificador, esos puertos extra ahorran comprar switches adicionales.",
+        "Tanto el Halo H80X como el Xiaomi AX3000 NE emplean doble banda AX3000 de 160 MHz sin tercera radio dedicada, por lo que enlazarlos mediante cable Ethernet siempre que exista toma de red multiplica su rendimiento."
+      ],
+      "callout": {
+        "label": "Compatibilidad importante",
+        "text": "Aunque Mercusys es segunda marca de TP-Link, los nodos Halo no son compatibles con TP-Link Deco. Elige una sola familia para futuras ampliaciones."
+      }
+    },
+    {
+      "id": "app-estabilidad-firmware",
+      "heading": "Software, roaming y funciones sin suscripción",
+      "level": 2,
+      "paragraphs": [
+        "La app de Mercusys hereda la sencillez clásica de TP-Link: está bien traducida, permite fijar modo Punto de Acceso y soporta VLAN de operadora sin exigir cuotas mensuales.",
+        "Xiaomi Home cumple para instalar la red en cinco minutos y destaca por el toque NFC en Android, pero mezcla ajustes de red con electrodomésticos y ofrece menos control sobre prioridades QoS."
+      ],
+      "bullets": [
+        "Halo H80X: opción más redonda para fibra de 600–1000 Mbps en España y Latinoamérica.",
+        "Xiaomi AX3000 NE: ganador si necesitas 4 puertos Ethernet en cada satélite.",
+        "Halo H50G: solo recomendable por debajo de 90 € para fibras de hasta 300 Mbps."
+      ]
+    },
+    {
+      "id": "cuando-subir-a-deco",
+      "heading": "Cuándo merece la pena saltar a TP-Link Deco",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas controles parentales por edades, red IoT aislada de serie o planeas añadir unidades de exterior resistentes a la lluvia más adelante, la gama económica de Mercusys y Xiaomi se quedará corta.",
+        "En ese caso, dar el salto al TP-Link Deco X20 o Deco X50 compensa la diferencia gracias a un soporte de firmware más amplio y mayor variedad de nodos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar un Mesh económico en Amazon",
+    "paragraphs": [
+      "No te guíes únicamente por los metros cuadrados impresos en la caja, ya que se miden en espacios diáfanos sin tabiques. En una vivienda estándar de dos plantas o 120 m², dos nodos AX3000 bien situados en el pasillo rinden mucho mejor que tres cubos WiFi 5 saturándose entre sí.",
+      "Comprueba también si tu router de operadora admite modo bridge o si usarás el Mesh en modo Punto de Acceso. Tanto Mercusys Halo como Xiaomi AX3000 NE permiten trabajar como AP para evitar doble NAT manteniendo el roaming unificado entre torres.",
+      "Por último, elige siempre WiFi 6 (Halo H80X o Xiaomi AX3000 NE) frente a WiFi 5 (Halo H50G) siempre que la diferencia de precio sea menor de 35 €; notarás mayor estabilidad en videollamadas y menor latencia con varios móviles activos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar un Mercusys Halo H80X con un TP-Link Deco?",
+      "answer": "No. Aunque Mercusys pertenece al mismo grupo que TP-Link, su protocolo Mesh es distinto y no se enlaza con la serie Deco ni con routers Archer. Si compras Halo o Xiaomi, deberás ampliar siempre dentro de esa misma línea."
+    },
+    {
+      "question": "¿El Xiaomi Mesh AX3000 NE funciona con el router de mi operadora?",
+      "answer": "Sí, funciona con cualquier compañía de fibra o cable. Puedes conectarlo por cable al router de tu operador poniendo este en modo bridge (o apagando su WiFi), o configurar el sistema Xiaomi en modo Punto de Acceso."
+    },
+    {
+      "question": "¿Merece la pena el Mercusys Halo H50G frente al H80X?",
+      "answer": "Solo con presupuesto muy ajustado y conexiones de hasta 300 Mbps en segundas viviendas. Para fibra de 600 Mbps o 1 Gbps, el Halo H80X ofrece prácticamente el doble de caudal inalámbrico gracias a WiFi 6 y canales de 160 MHz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-wifi-mesh-casa-dos-tres-plantas",
+    "amazon-eero-6-plus-vs-tp-link-deco-x50",
+    "tp-link-deco-x50-analisis-opiniones",
+    "mejores-repetidores-amplificadores-wifi-casa"
+  ]
+}

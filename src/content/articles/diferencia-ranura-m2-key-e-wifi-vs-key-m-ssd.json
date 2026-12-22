@@ -1,0 +1,152 @@
+{
+  "id": 238,
+  "slug": "diferencia-ranura-m2-key-e-wifi-vs-key-m-ssd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "adaptadores-tarjetas-red",
+  "title": "Ranura M.2 Key E (WiFi) vs M.2 Key M (SSD NVMe) en placas base",
+  "metaDescription": "Cómo identificar físicamente las muescas de los conectores M.2 en portátiles y placas de escritorio para no comprar una tarjeta inalámbrica incompatible.",
+  "primaryKeyword": "diferencia m2 key e wifi vs key m ssd",
+  "secondaryKeywords": [
+    "diferencia m2 key e wifi vs key m ssd amazon",
+    "diferencia m2 key e wifi vs key m ssd espana latinoamerica",
+    "intel ax210 wifi 6e m.2",
+    "tp-link archer txe75e"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver diferencia m2 key e wifi vs key m ssd paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Intel AX210 WiFi 6E M.2",
+    "TP-Link Archer TXE75E"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "M.2 2230 Key E / A+E vs Key M 2280",
+    "coverageArea": "Portátiles, mini-PC y placas ATX/ITX",
+    "portsSpec": "Buses PCIe + USB para WiFi y Bluetooth",
+    "keyAlert": "No fuerces nunca una tarjeta WiFi en un zócalo M.2 Key M de SSD NVMe."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1085,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una ranura M.2 Key E (o A+E) tiene las muescas orientadas para tarjetas WiFi y Bluetooth en formato compacto 2230 (22 × 30 mm) e incluye líneas PCIe y USB, mientras que una ranura M.2 Key M está diseñada para unidades SSD NVMe de 2280 con cuatro carriles PCIe rápidos y una sola muesca en el extremo derecho. Son física y eléctricamente incompatibles: una tarjeta Intel AX210 WiFi 6E M.2 solo entra en ranuras Key E o A+E, no en zócalos de almacenamiento.",
+  "sections": [
+    {
+      "id": "por-que-existen-muescas-distintas-en-conectores-m2",
+      "heading": "Para qué sirven las muescas (Keys) en el estándar M.2",
+      "level": 2,
+      "paragraphs": [
+        "Aunque a simple vista todos los conectores M.2 de una placa base o portátil parecen ranuras rectangulares parecidas, el estándar M.2 (antes llamado NGFF) transporta señales eléctricas completamente distintas según el tipo de componente que vaya a conectarse.",
+        "Las muescas de plástico en el zócalo —llamadas «Keys» o llaves— actúan como un seguro mecánico para impedir que insertes un módulo de almacenamiento en una ranura de comunicaciones o viceversa, evitando cortocircuitos o daños en los pines de alimentación."
+      ],
+      "callout": {
+        "label": "Dos buses en una misma tarjeta WiFi",
+        "text": "Una tarjeta inalámbrica moderna como la Intel AX210 WiFi 6E M.2 necesita en realidad dos buses simultáneos en el conector: PCIe x1 para el chip WiFi y USB 2.0 interno para que funcione el Bluetooth. La ranura M.2 Key M de los SSD NVMe no incluye líneas USB."
+      }
+    },
+    {
+      "id": "comparativa-visual-y-electrica-key-e-vs-key-m",
+      "heading": "Cómo distinguir físicamente Key E, Key A+E y Key M de un vistazo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un módulo de actualización para tu portátil o tu placa base de sobremesa, basta observar la posición de las muescas en los contactos dorados y la distancia del tornillo de fijación respecto al conector.",
+        "En esta tabla resumimos los parámetros clave de cada formato M.2 habitual en ordenadores actuales."
+      ],
+      "table": {
+        "caption": "Diferencias físicas y eléctricas entre ranuras M.2 para WiFi y SSD",
+        "headers": [
+          "Tipo de ranura / tarjeta",
+          "Posición de muescas",
+          "Tamaño estándar",
+          "Señales eléctricas",
+          "Componentes compatibles"
+        ],
+        "rows": [
+          [
+            "M.2 Key E (placa base)",
+            "1 muesca hacia la derecha (pines 24–31)",
+            "2230 (22 × 30 mm)",
+            "PCIe x1/x2 + USB 2.0 + CNVi",
+            "Tarjetas WiFi/Bluetooth estándar y módulos CNVi"
+          ],
+          [
+            "Tarjeta M.2 Key A+E",
+            "2 muescas (pines 8–15 y 24–31)",
+            "2230 (22 × 30 mm)",
+            "PCIe x1 + USB 2.0",
+            "Intel AX210, AX200, MediaTek MT7922 (encaja en Key A o Key E)"
+          ],
+          [
+            "M.2 Key M (almacenamiento)",
+            "1 muesca en el extremo derecho (pines 59–66)",
+            "2280 (22 × 80 mm) o 2242",
+            "PCIe x4 (NVMe) o SATA",
+            "Unidades SSD NVMe de alta velocidad"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trampa-cnvi-intel-en-placas-y-portatiles",
+      "heading": "Cuidado con el detalle oculto: Key E estándar vs Intel CNVi",
+      "level": 2,
+      "paragraphs": [
+        "Incluso después de confirmar que tu portátil o placa base tiene una ranura M.2 2230 Key E libre, existe una segunda comprobación fundamental antes de hacer clic en comprar: saber si la ranura admite tarjetas PCIe estándar o solo módulos Intel CNVio/CNVio2.",
+        "Algunos chips de Intel como los AX201 o AX211 descargan parte de la electrónica dentro del procesador Intel, por lo que no funcionan en portátiles AMD ni en placas base sin soporte CNVi2. Por el contrario, una tarjeta Intel AX210 WiFi 6E M.2 usa interfaz PCIe estándar pura, por lo que es compatible tanto con procesadores AMD Ryzen como con la inmensa mayoría de sistemas Intel."
+      ],
+      "bullets": [
+        "Si sustituyes una tarjeta antigua (por ejemplo, Intel AC 9560 o AX201), revisa en el manual de la placa base si el zócalo M.2 Key E soporta PCIe puro o exclusivamente CNVi.",
+        "En portátiles antiguos de marcas como Lenovo o HP, verifica que el fabricante no haya incluido una lista blanca en la BIOS que bloquee tarjetas WiFi no originales.",
+        "Nunca olvides volver a encajar los dos diminutos cables coaxiales de antena (conectores IPEX MHF4) en los pines MAIN/AUX de la tarjeta; sin ellos apenas tendrás cobertura a un metro del router."
+      ]
+    },
+    {
+      "id": "que-hacer-si-tu-placa-base-no-tiene-ranura-key-e",
+      "heading": "Soluciones si tu PC de escritorio solo tiene ranuras Key M para SSD",
+      "level": 2,
+      "paragraphs": [
+        "Muchas placas base de gama de entrada y media para ordenadores de sobremesa prescinden del zócalo M.2 Key E y traen únicamente dos o tres ranuras M.2 Key M pensadas para discos SSD NVMe, junto con ranuras PCI Express clásicas.",
+        "En ese caso no compres una tarjeta M.2 suelta sin adaptador. La opción más limpia y estable es instalar una tarjeta de red PCIe x1 completa con disipador y antenas externas orientables, como la TP-Link Archer TXE75E (que internamente monta precisamente un módulo WiFi 6E conectado a un adaptador PCIe de escritorio y un cable interno para el cabezal USB de la placa base)."
+      ],
+      "callout": {
+        "label": "Alternativa con adaptador M.2 Key M a Key E",
+        "text": "Aunque existen adaptadores mecánicos en Amazon para convertir una ranura M.2 Key M libre en un zócalo Key E, requieren sacar un cable fino hasta un puerto USB interno de la placa base para tener Bluetooth y añaden complejidad con las antenas. Una tarjeta PCIe dedicada como la TP-Link Archer TXE75E resulta mucho más práctica."
+      }
+    },
+    {
+      "id": "resumen-rapido-antes-de-abrir-el-equipo",
+      "heading": "Lista de verificación en tres pasos antes de actualizar tu WiFi",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir un reemplazo, abre el Administrador de dispositivos de Windows (o ejecuta lspci en Linux) para anotar el modelo exacto de tu adaptador actual y consultar si usa interfaz PCIe o CNVi.",
+        "A continuación, comprueba físicamente si tienes una ranura M.2 2230 Key E junto a las antenas integradas en un portátil o mini-PC, o si en una torre de escritorio te conviene directamente una tarjeta PCIe x1 con antenas externas alejadas de la caja metálica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un SSD NVMe en una ranura M.2 Key E destinada al WiFi?",
+      "answer": "No de forma directa. La ranura Key E tiene una muesca que impide insertar físicamente un SSD Key M y además carece de espacio largo (2280) y de las cuatro líneas PCIe de alto rendimiento necesarias para un SSD NVMe estándar."
+    },
+    {
+      "question": "¿Por qué las tarjetas Intel AX210 WiFi 6E M.2 traen dos muescas en lugar de una?",
+      "answer": "Esas dos muescas corresponden al formato combinado Key A+E. Se diseñan así para garantizar compatibilidad física tanto con zócalos Key A de algunos equipos antiguos como con los zócalos Key E actuales presentes en placas base y portátiles modernos."
+    },
+    {
+      "question": "¿Si compro una TP-Link Archer TXE75E para mi torre necesito tener ranura M.2 Key E libre?",
+      "answer": "No. La TP-Link Archer TXE75E se conecta a una ranura PCI Express x1 (o x4/x16) estándar de la placa base de escritorio y utiliza un cable interno hacia un conector USB de 9 pines para el Bluetooth, dejando libres todas tus ranuras M.2 de SSD."
+    }
+  ],
+  "relatedSlugs": [
+    "tarjeta-wifi-pcie-vs-adaptador-wifi-usb",
+    "por-que-pc-wifi-va-mas-lento-que-movil",
+    "saber-si-tarjeta-red-pc-es-gigabit-o-25g",
+    "mejores-cables-ethernet-rj45-cobre-puro"
+  ]
+}

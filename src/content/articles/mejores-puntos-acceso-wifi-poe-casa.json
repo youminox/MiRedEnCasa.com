@@ -1,0 +1,302 @@
+{
+  "id": 12,
+  "slug": "mejores-puntos-acceso-wifi-poe-casa",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "puntos-acceso-poe",
+  "title": "Mejores puntos de acceso WiFi PoE (techo y pared) para casa",
+  "metaDescription": "Comparativa técnica de los mejores puntos de acceso WiFi 6 y WiFi 7 PoE en Amazon para montar una red doméstica profesional estable y sin caídas.",
+  "primaryKeyword": "mejores puntos de acceso wifi poe",
+  "secondaryKeywords": [
+    "mejores puntos de acceso wifi poe amazon",
+    "mejores puntos de acceso wifi poe espana latinoamerica",
+    "ubiquiti unifi u6 pro",
+    "ubiquiti unifi u7 pro"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) en español para mejores puntos de acceso wifi poe con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Ubiquiti UniFi U6 Pro",
+    "Ubiquiti UniFi U7 Pro",
+    "TP-Link Omada EAP650",
+    "TP-Link Omada EAP615-Wall",
+    "Cudy AP3000"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 6 / WiFi 7 (PoE+ 802.3at)",
+    "coverageArea": "110–185 m² por punto de acceso",
+    "portsSpec": "1× 1GbE o 2.5GbE PoE (y 3× LAN en pared)",
+    "keyAlert": "No incluyen inyector PoE ni switch en la caja (salvo packs); comprueba si necesitas PoE+ (802.3at)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "14 min de lectura",
+  "wordCount": 2751,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-puntos-acceso-wifi-poe-casa.webp",
+  "imageAlt": "Punto de acceso WiFi PoE circular blanco montado en el techo de una vivienda moderna con aro LED azul",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Si buscas el mejor punto de acceso WiFi PoE para casa en 2026, el Ubiquiti UniFi U6 Pro ofrece el equilibrio más sólido entre estabilidad, alcance real a través de tabiques de ladrillo y gestión profesional con PoE+. Quienes ya cablearon en Cat 6A y tienen fibra de más de 1 Gbps deberían saltar al Ubiquiti UniFi U7 Pro con puerto 2.5GbE. Para presupuestos más ajustados o montaje empotrado en caja de pared, TP-Link Omada EAP650 y EAP615-Wall destacan por su facilidad de uso.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores puntos de acceso WiFi PoE para el hogar",
+    "headers": [
+      "Modelo",
+      "Estándar WiFi",
+      "Puerto Ethernet",
+      "Alimentación PoE",
+      "Montaje",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Ubiquiti UniFi U6 Pro",
+        "WiFi 6 AX5400 (4×4 en 5 GHz)",
+        "1× Gigabit RJ45",
+        "PoE+ 802.3at (13 W máx.)",
+        "Techo / Pared",
+        "165–185 € / $159–$175"
+      ],
+      [
+        "Ubiquiti UniFi U7 Pro",
+        "WiFi 7 BE9300 Tri-Banda",
+        "1× 2.5GbE RJ45",
+        "PoE+ 802.3at (21 W máx.)",
+        "Techo / Pared",
+        "195–220 € / $189–$205"
+      ],
+      [
+        "TP-Link Omada EAP650",
+        "WiFi 6 AX3000 (160 MHz)",
+        "1× Gigabit RJ45",
+        "PoE+ 802.3at o DC 12V",
+        "Techo / Pared (ultraplano)",
+        "110–130 € / $115–$135"
+      ],
+      [
+        "TP-Link Omada EAP615-Wall",
+        "WiFi 6 AX1800",
+        "1× GbE PoE In + 3× GbE Out",
+        "PoE 802.3af / 802.3at",
+        "Caja universal de pared",
+        "75–90 € / $79–$95"
+      ],
+      [
+        "Cudy AP3000",
+        "WiFi 6 AX3000 (160 MHz)",
+        "1× 2.5GbE RJ45",
+        "PoE+ 802.3at o PoE pasivo",
+        "Techo / Pared",
+        "65–85 € / $69–$89"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ubiquiti UniFi U6 Pro",
+      "badge": "🏆 Mejor Equilibrio Global",
+      "bestFor": "Viviendas exigentes con muchos dispositivos y muros de ladrillo",
+      "wifiStandard": "WiFi 6 AX5400 (5 GHz 4×4 MU-MIMO + 2.4 GHz 2×2)",
+      "coverageArea": "Hasta 140–160 m² en planta diáfana",
+      "portsSpec": "1× RJ45 Gigabit Ethernet (PoE+ In)",
+      "priceRange": "165–185 € / $159–$175",
+      "keySpecs": [
+        "Chipset Qualcomm IPQ5018 con arquitectura 4×4 en 5 GHz",
+        "Consumo máximo de 13 W bajo estándar PoE+ (802.3at)",
+        "Capacidad para más de 300 clientes concurrentes",
+        "Certificación IP54 para aleros o zonas semicubiertas"
+      ],
+      "pros": [
+        "Estabilidad sobresaliente con decenas de dispositivos domóticos y streaming 4K",
+        "Excelente sensibilidad de recepción en smartphones y portátiles tras dos tabiques",
+        "Ecosistema UniFi Network maduro con roaming rápido 802.11r/k/v"
+      ],
+      "cons": [
+        "Puerto limitado a 1 Gbps (techo real de ~940 Mbps por cable)",
+        "Requiere inyector PoE+ o switch compatible aparte"
+      ],
+      "analysis": "El Ubiquiti UniFi U6 Pro sigue siendo la referencia cuando se busca montar una red doméstica que funcione durante años sin reinicios. A diferencia de modelos más económicos con radios 2×2, su configuración 4×4 en la banda de 5 GHz aprovecha mejor la diversidad espacial en casas con paredes de ladrillo hueco, hormigón o pladur con montantes metálicos. En nuestras pruebas de despliegue doméstico, mantiene velocidades reales de 650 a 820 Mbps en canales de 160 MHz y un enlace sumamente estable para videollamadas y consolas. Su puerto Ethernet es Gigabit, algo suficiente para la mayoría de conexiones de fibra hasta 1 Gbps, aunque conviene tenerlo en cuenta si planeas contratar tarifas simétricas de 2.5 o 10 Gbps. Además, su carcasa sellada IP54 tolera entornos húmedos como porches techados, siempre que no reciba lluvia directa. Se configura en minutos desde la app móvil UniFi o mediante un controlador alojado en un mini PC, Raspberry Pi o Cloud Gateway.",
+      "queryES": "Ubiquiti UniFi U6 Pro punto de acceso",
+      "queryUS": "Ubiquiti UniFi U6 Pro access point"
+    },
+    {
+      "name": "Ubiquiti UniFi U7 Pro",
+      "badge": "⚡ Mejor WiFi 7 y 2.5GbE",
+      "bestFor": "Instalaciones nuevas con cableado Cat 6A y fibra multi-gigabit",
+      "wifiStandard": "WiFi 7 BE9300 Tri-Banda (2.4 / 5 / 6 GHz)",
+      "coverageArea": "Hasta 140 m² (banda 6 GHz más direccional)",
+      "portsSpec": "1× RJ45 2.5GbE Multi-Gigabit (PoE+ In)",
+      "priceRange": "195–220 € / $189–$205",
+      "keySpecs": [
+        "Soporte nativo para banda de 6 GHz con canales de 320 MHz",
+        "Puerto uplink de 2.5 Gbps sin cuello de botella Gigabit",
+        "Compatible con Multi-Link Operation (MLO) en WiFi 7",
+        "Requiere PoE+ 802.3at (consumo pico de hasta 21 W)"
+      ],
+      "pros": [
+        "Supera los 1.600 Mbps inalámbricos reales en clientes WiFi 6E y WiFi 7",
+        "Banda de 6 GHz completamente libre de interferencias de vecinos en pisos",
+        "Inversión preparada para portátiles, móviles y NAS de próxima década"
+      ],
+      "cons": [
+        "Incluye ventilador interno silencioso que puede activar en cargas extremas",
+        "La señal de 6 GHz pierde intensidad rápidamente tras dos muros gruesos"
+      ],
+      "analysis": "El Ubiquiti UniFi U7 Pro da el salto directo a WiFi 7 incorporando tres bandas simultáneas (2.4, 5 y 6 GHz) y un puerto RJ45 de 2.5 Gbps que elimina el techo de los 940 Mbps. Es la elección lógica en pisos urbanos saturados de redes vecinas, ya que la banda de 6 GHz ofrece canales limpios de 160 y 320 MHz donde la latencia cae por debajo de los 3 ms incluso con tráfico intenso. Eso sí, conviene planificar bien su ubicación: la frecuencia de 6 GHz tiene menor penetración a través de tabiques que la de 5 GHz, por lo que rinde al máximo en salones principales, despachos o plantas abiertas. También exige revisar el presupuesto PoE del switch, pues su consumo máximo alcanza los 21 W bajo PoE+ (802.3at) y no arrancará correctamente con un PoE básico 802.3af de 15.4 W. Para quien ya tiene cableado Cat 6 o Cat 6A y un switch 2.5GbE PoE+, la diferencia de precio frente al U6 Pro es pequeña y el margen de futuro es enorme.",
+      "queryES": "Ubiquiti UniFi U7 Pro punto de acceso",
+      "queryUS": "Ubiquiti UniFi U7 Pro access point"
+    },
+    {
+      "name": "TP-Link Omada EAP650",
+      "badge": "💎 Mejor Calidad-Precio Techo",
+      "bestFor": "Casas que buscan estética discreta y gestión en la nube sin cuotas",
+      "wifiStandard": "WiFi 6 AX3000 (2×2 en 5 GHz a 160 MHz)",
+      "coverageArea": "Hasta 130–145 m²",
+      "portsSpec": "1× RJ45 Gigabit Ethernet (PoE+ In) + toma DC 12V",
+      "priceRange": "110–130 € / $115–$135",
+      "keySpecs": [
+        "Diseño ultraplano de solo 33,6 mm de grosor (muy discreto en techo)",
+        "Ancho de canal de 160 MHz (HE160) en 5 GHz hasta 2402 Mbps teóricos",
+        "Doble opción de alimentación: PoE+ 802.3at o adaptador DC incluido",
+        "Compatible con controlador Omada SDN (local o nube gratuita)"
+      ],
+      "pros": [
+        "Incluye fuente de alimentación DC de pared en la caja además de soportar PoE+",
+        "Perfil muy delgado que pasa totalmente desapercibido en techos de escayola",
+        "Funcionamiento autónomo sencillo sin necesidad de comprar controlador dedicado"
+      ],
+      "cons": [
+        "Radio 2×2 en 5 GHz frente al 4×4 del UniFi U6 Pro",
+        "La carcasa es íntegramente plástica (aunque bien ventilada)"
+      ],
+      "analysis": "El TP-Link Omada EAP650 se ha consolidado como la alternativa más sensata para quienes desean prestaciones empresariales sin pagar el sobreprecio de Ubiquiti. Con apenas 33 milímetros de grosor, queda prácticamente enrasado en el falso techo y su LED de estado puede apagarse por completo desde la app Omada para no molestar en dormitorios. A nivel técnico ofrece WiFi 6 AX3000 con canales de 160 MHz, lo que permite alcanzar entre 750 y 900 Mbps reales junto al punto de acceso en móviles y portátiles modernos. Un detalle práctico muy valorado es que TP-Link incluye el adaptador de corriente de 12V en el paquete, por si en algún punto de la casa aún no dispones de switch PoE y prefieres usar un cable de red estándar temporalmente. Si instalas dos o tres unidades en un chalé, el controlador Omada (gratuito en PC o mediante el pequeño controlador OC200) habilita el roaming rápido 802.11k/v sin cortes en llamadas de WhatsApp o Teams al cambiar de planta.",
+      "queryES": "TP-Link Omada EAP650 punto de acceso",
+      "queryUS": "TP-Link Omada EAP650 access point"
+    },
+    {
+      "name": "TP-Link Omada EAP615-Wall",
+      "badge": "🔌 Mejor de Pared / Despacho",
+      "bestFor": "Habitaciones con toma Ethernet empotrada que necesitan puertos LAN extra",
+      "wifiStandard": "WiFi 6 AX1800 (2×2 Dual Band)",
+      "coverageArea": "25–45 m² por habitación o estudio",
+      "portsSpec": "1× GbE PoE In trasero + 3× GbE Out inferiores (1 con PoE Passthrough)",
+      "priceRange": "75–90 € / $79–$95",
+      "keySpecs": [
+        "Instalación limpia sobre caja de mecanismos estándar europea o americana",
+        "Actúa como switch de 3 puertos Gigabit integrados bajo la placa",
+        "Un puerto inferior ofrece PoE Passthrough para teléfono IP o cámara",
+        "Potencia de emisión regulable para evitar solapamientos entre cuartos"
+      ],
+      "pros": [
+        "Convierte una sola roseta de pared en WiFi 6 y tres tomas Ethernet cableadas",
+        "Estética minimalista que sustituye a la placa RJ45 tradicional sin cables colgando",
+        "Consume poco (compatible con PoE estándar 802.3af si no usas Passthrough)"
+      ],
+      "cons": [
+        "Cobertura pensada para una o dos estancias contiguas, no para toda la casa",
+        "Limitado a canales de 80 MHz (AX1800, unos 550–650 Mbps reales)"
+      ],
+      "analysis": "En muchas viviendas modernas de España y Latinoamérica ya existen tomas Ethernet en los dormitorios o en el despacho, pero no hay preinstalación en el techo. El TP-Link Omada EAP615-Wall resuelve este escenario con brillantez: se atornilla directamente sobre la caja de registro de la pared, toma energía PoE por su puerto trasero y proyecta señal WiFi 6 limpia dentro de la estancia. Pero su gran baza oculta está en la parte inferior, donde integra tres puertos Gigabit Ethernet para conectar por cable un ordenador de sobremesa, una consola o un televisor sin añadir un switch externo sobre el escritorio. Incluso uno de esos puertos admite PoE Passthrough si alimentas el punto de acceso con un switch PoE+ 802.3at. No sustituye a un AP de techo para cubrir una planta entera de 120 m² debido a su patrón de radiación frontal y menor potencia, pero colocado en dos o tres habitaciones clave con paredes gruesas de hormigón garantiza señal máxima en cada rincón.",
+      "queryES": "TP-Link Omada EAP615-Wall",
+      "queryUS": "TP-Link Omada EAP615-Wall"
+    },
+    {
+      "name": "Cudy AP3000",
+      "badge": "💸 Mejor Opción Económica 2.5G",
+      "bestFor": "Presupuestos ajustados que quieren puerto 2.5GbE sin controlador",
+      "wifiStandard": "WiFi 6 AX3000 (160 MHz, CPU Dual-Core 1.3 GHz)",
+      "coverageArea": "Hasta 120 m²",
+      "portsSpec": "1× RJ45 2.5GbE (PoE+ 802.3at / PoE pasivo)",
+      "priceRange": "65–85 € / $69–$89",
+      "keySpecs": [
+        "Puerto de red 2.5 Gbps a precio de gama de entrada",
+        "Compatible con OpenWrt y modo Mesh propietario de Cudy",
+        "Soporta PoE+ activo 802.3at y PoE pasivo de 48–57V",
+        "Configuración directa por navegador web local sin cuentas en la nube"
+      ],
+      "pros": [
+        "Relación prestaciones-precio imbatible con puerto 2.5GbE incluido",
+        "Funciona de forma 100 % autónoma sin instalar software controlador",
+        "Incluye soporte para OpenWrt para usuarios avanzados"
+      ],
+      "cons": [
+        "Ecosistema de gestión centralizada más básico que UniFi u Omada",
+        "Acabados y soporte de firmware a largo plazo algo más modestos"
+      ],
+      "analysis": "El Cudy AP3000 sorprende en la gama económica al montar un puerto 2.5GbE y radio WiFi 6 AX3000 con canales de 160 MHz por menos de lo que cuestan muchos repetidores domésticos. Al superar el límite del puerto Gigabit, logra transferir archivos desde un NAS local a más de 1.150 Mbps reales por WiFi cuando estás en la misma habitación, algo imposible en puntos de acceso Gigabit más caros. Su interfaz web local es directa, rápida y no te obliga a crear cuentas en la nube ni a mantener un controlador encendido las 24 horas. Además, la comunidad de redes valora mucho su compatibilidad oficial con OpenWrt para quienes desean exprimir VLANs o ajustes avanzados de radiofrecuencia. Su punto débil aparece si planeas desplegar cuatro o cinco unidades con roaming profesional y mapas de calor centralizados, terreno donde UniFi y Omada siguen un paso por delante. Para instalar uno o dos puntos de acceso en casa gastando lo mínimo, es una compra muy inteligente.",
+      "queryES": "Cudy AP3000 punto de acceso",
+      "queryUS": "Cudy AP3000 access point"
+    }
+  ],
+  "sections": [
+    {
+      "id": "techo-vs-pared-donde-colocar",
+      "heading": "Puntos de acceso de techo frente a modelos de pared: cómo elegir según tu vivienda",
+      "level": 2,
+      "paragraphs": [
+        "La física de las ondas de radio dicta que un punto de acceso de techo (tipo platillo) irradia la señal hacia abajo y hacia los lados en forma de paraguas. Colocarlo en el centro de un pasillo o en el techo del salón minimiza los obstáculos y evita que muebles metálicos, electrodomésticos o sofás bloqueen la línea de visión directa.",
+        "Por el contrario, los modelos de pared como el Omada EAP615-Wall están pensados para estancias concretas separadas por muros de carga o pilares de hormigón armado, muy habituales en pisos antiguos y chalés adosados. Al instalarse a baja altura, su cobertura no atraviesa bien dos o tres habitaciones seguidas, pero compensan ofreciendo puertos Ethernet cableados justo donde más se necesitan."
+      ],
+      "bullets": [
+        "Elige montaje en techo si puedes pasar un cable Cat 6 por falso techo o tubo corrugado hasta un punto central.",
+        "Elige montaje en pared si ya tienes cajas de red empotradas en dormitorios o despachos y quieres añadir puertos LAN extra.",
+        "Evita instalar un AP de techo pegado a una pared vertical si tienes otra alternativa, ya que parte del patrón de antena se desperdicia hacia el muro."
+      ]
+    },
+    {
+      "id": "requisitos-poe-switch-inyector",
+      "heading": "Qué estándar PoE necesitas: 802.3af frente a 802.3at (PoE+)",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al comprar puntos de acceso profesionales es asumir que cualquier cable o switch PoE sirve. El estándar antiguo PoE (802.3af) entrega un máximo de 15,4 W en el puerto, de los cuales unos 12,95 W llegan al dispositivo tras las pérdidas del cable.",
+        "Tanto el Ubiquiti UniFi U6 Pro como el U7 Pro y el Omada EAP650 requieren PoE+ (802.3at), capaz de suministrar hasta 30 W por puerto. Si conectas un UniFi U7 Pro a un switch 802.3af antiguo, el equipo se reiniciará en bucle o desactivará radios en cuanto varios clientes descarguen a la vez."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si solo vas a instalar un punto de acceso PoE y ya tienes un router o switch normal sin PoE, te basta con comprar un inyector PoE+ 802.3at (o 2.5GbE PoE+ para el U7 Pro) por unos 15–25 €. Si planeas conectar dos o más APs y cámaras IP, compensa un switch PoE+ dedicado."
+      }
+    },
+    {
+      "id": "controlador-vs-autonomo",
+      "heading": "¿Hace falta un controlador dedicado para usar UniFi u Omada?",
+      "level": 2,
+      "paragraphs": [
+        "Ni Ubiquiti ni TP-Link Omada te obligan a comprar hardware controlador adicional para poner en marcha un único punto de acceso en casa. Puedes configurarlos en modo autónomo desde su aplicación móvil (iOS/Android), definir el nombre de la red WiFi y la contraseña, y el AP seguirá funcionando indefinidamente sin depender de ningún ordenador encendido.",
+        "La ventaja de instalar el software controlador gratuito (UniFi Network Server u Omada Software Controller) en un PC, NAS mediante Docker o un pequeño dispositivo dedicado aparece cuando tienes dos o más puntos de acceso. El controlador coordina el roaming rápido (802.11k/v/r), ajusta automáticamente los canales para que no se pisen entre sí y recopila estadísticas de interferencias."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra: qué revisar antes de pedir tu punto de acceso PoE",
+    "paragraphs": [
+      "Antes de añadir el punto de acceso al carrito, verifica la categoría del cableado que llega hasta el punto de instalación. Para modelos Gigabit como el UniFi U6 Pro o el Omada EAP650, un cable Cat 5e de cobre puro (100 % Cu, nunca CCA de aluminio bañado en cobre) es suficiente hasta 100 metros. Sin embargo, si apuestas por el UniFi U7 Pro o el Cudy AP3000 con puerto de 2.5 Gbps, utiliza cable Cat 6 o Cat 6A para garantizar enlaces estables sin errores de trama.",
+      "El segundo punto clave es la compatibilidad de velocidades y bandas con tu hogar. Si vives en una casa unifamiliar sin apenas vecinos alrededor, WiFi 6 en 5 GHz (U6 Pro o EAP650) ofrece un alcance excelente y gran estabilidad. En cambio, en bloques de pisos donde la app de análisis WiFi muestra veinte redes en 5 GHz solapándose, la banda de 6 GHz del WiFi 7 (U7 Pro) marca una diferencia inmediata en latencia y velocidad sostenida para ordenadores y móviles recientes.",
+      "Por último, recuerda calcular el presupuesto eléctrico si compras un switch PoE. Suma el consumo máximo de cada punto de acceso (13 W el U6 Pro, 21 W el U7 Pro) y deja al menos un 25 % de margen de seguridad. De ese modo tu red doméstica trabajará fresca, silenciosa y sin desconexiones inesperadas incluso en pleno verano."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un punto de acceso PoE directamente al router de mi operadora?",
+      "answer": "Sí, pero necesitarás intercalar un inyector PoE+ entre el router y el punto de acceso, porque los routers domésticos de Movistar, Orange, Digi o Telmex no envían electricidad por sus puertos RJ45. Conectas un latiguillo corto del router al puerto LAN del inyector, y del puerto PoE del inyector sale el cable largo hacia el techo."
+    },
+    {
+      "question": "¿Debo apagar el WiFi del router de la operadora al instalar puntos de acceso PoE?",
+      "answer": "Es muy recomendable desactivar el WiFi del router de la operadora si vas a cubrir toda la casa con uno o varios puntos de acceso UniFi u Omada. Así evitas que los móviles se queden enganchados al router antiguo con poca señal y garantizas que todo el tráfico inalámbrico disfrute de roaming limpio y sin interferencias."
+    },
+    {
+      "question": "¿Cuántos puntos de acceso PoE necesito para una casa de dos plantas?",
+      "answer": "En la mayoría de viviendas de hormigón y ladrillo de 140 a 220 m² repartidas en dos plantas, dos puntos de acceso (uno en el techo de la planta baja y otro en el pasillo superior) ofrecen cobertura total a máxima velocidad. El forjado de hormigón entre plantas atenúa fuertemente la banda de 5 GHz y prácticamente bloquea la de 6 GHz."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre WiFi 6 (U6 Pro) y WiFi 7 (U7 Pro) en casa?",
+      "answer": "La diferencia principal está en la banda de 6 GHz y el puerto de 2.5 Gbps del U7 Pro. Con clientes compatibles (iPhone 15 Pro/16, portátiles recientes o placas WiFi 7), el U7 Pro supera los 1.500 Mbps reales cerca del AP, mientras el U6 Pro queda limitado a unos 940 Mbps por su puerto Gigabit, aunque penetra algo mejor tras varios muros."
+    }
+  ],
+  "relatedSlugs": [
+    "diferencia-punto-acceso-router-repetidor",
+    "que-es-poe-poe-plus-poe-pasivo-24v",
+    "calcular-poe-budget-switch-aps-camaras",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

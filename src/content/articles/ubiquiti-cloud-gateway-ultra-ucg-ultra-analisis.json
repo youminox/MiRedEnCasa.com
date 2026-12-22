@@ -1,0 +1,258 @@
+{
+  "id": 228,
+  "slug": "ubiquiti-cloud-gateway-ultra-ucg-ultra-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "puntos-acceso-poe",
+  "title": "Ubiquiti Cloud Gateway Ultra (UCG-Ultra): análisis completo",
+  "metaDescription": "Evaluamos el UCG-Ultra: WAN 2.5G, controlador UniFi Network integrado para +30 equipos, Multi-WAN, WireGuard y firewall IDS/IPS a 1 Gbps.",
+  "primaryKeyword": "ubiquiti cloud gateway ultra analisis",
+  "secondaryKeywords": [
+    "ubiquiti cloud gateway ultra analisis amazon",
+    "ubiquiti cloud gateway ultra analisis espana latinoamerica",
+    "ubiquiti cloud gateway ultra",
+    "ubiquiti unifi express"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para ubiquiti cloud gateway ultra analisis con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "Ubiquiti Cloud Gateway Ultra",
+    "Ubiquiti UniFi Express",
+    "TP-Link Omada ER605"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Sin WiFi integrado (requiere APs UniFi)",
+    "coverageArea": "Gestiona +30 dispositivos UniFi y +300 clientes",
+    "portsSpec": "1× WAN 2.5GbE + 4× LAN 1GbE (puerto 4 Dual-WAN)",
+    "keyAlert": "Sin WiFi, sin puertos PoE ni soporte para cámaras UniFi Protect"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1506,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Ubiquiti Cloud Gateway Ultra (UCG-Ultra) es el gateway con mejor relación prestaciones-precio para montar una red UniFi en casa o pequeña oficina. Integra el controlador UniFi Network para más de 30 equipos, puerto WAN 2.5G, Multi-WAN, WireGuard y firewall IDS/IPS a 1 Gbps real. No incluye WiFi, puertos PoE ni cámaras Protect, pero es el cerebro más rentable del ecosistema.",
+  "comparisonTable": {
+    "caption": "Ubiquiti Cloud Gateway Ultra frente a alternativas de gateway profesional",
+    "headers": [
+      "Modelo",
+      "Controlador",
+      "Puertos WAN / LAN",
+      "IDS/IPS",
+      "Extras",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Ubiquiti Cloud Gateway Ultra",
+        "UniFi Network (+30 equipos)",
+        "1× 2.5G WAN + 4× 1G LAN",
+        "1 Gbps real",
+        "Multi-WAN + pantalla LCM",
+        "110–135 € / $129–$149"
+      ],
+      [
+        "Ubiquiti UniFi Express",
+        "UniFi Network (máx. 4 APs)",
+        "1× 1G WAN + 1× 1G LAN",
+        "Sin IDS/IPS",
+        "WiFi 6 AX3000 integrado",
+        "145–165 € / $149–$169"
+      ],
+      [
+        "Ubiquiti Cloud Gateway Max",
+        "Suite UniFi + NVR Protect",
+        "1× 2.5G WAN + 4× 2.5G LAN",
+        "1.5 Gbps real",
+        "LAN 2.5G + ranura NVMe",
+        "210–245 € / $199–$230"
+      ],
+      [
+        "TP-Link Omada ER605",
+        "Externo (OC200 / PC)",
+        "5× Gigabit (Multi-WAN)",
+        "Sin IDS/IPS",
+        "VPN económica en metal",
+        "55–68 € / $59–$69"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ubiquiti Cloud Gateway Ultra",
+      "badge": "🏆 Modelo Analizado",
+      "bestFor": "Redes domésticas avanzadas y oficinas con APs UniFi y fibra de hasta 1 Gbps",
+      "wifiStandard": "Sin WiFi integrado (requiere puntos de acceso)",
+      "coverageArea": "+30 dispositivos UniFi y +300 clientes",
+      "portsSpec": "1× WAN 2.5GbE + 4× LAN 1GbE (LAN 4 Dual-WAN)",
+      "priceRange": "110–135 € / $129–$149",
+      "keySpecs": [
+        "CPU ARM Cortex-A53 Quad-Core 1.5 GHz y 3 GB RAM",
+        "Controlador UniFi Network integrado sin Cloud Key",
+        "Firewall IDS/IPS y análisis DPI a 1 Gbps sostenido",
+        "Pantalla frontal 0.96\" y alimentación USB-C 5V/3A"
+      ],
+      "pros": [
+        "Elimina el coste extra de un Cloud Key o servidor externo",
+        "WireGuard, Teleport VPN y Multi-WAN (balanceo o respaldo 4G/5G) de serie",
+        "Silencioso (sin ventiladores) y consumo muy reducido (~6W)"
+      ],
+      "cons": [
+        "Los cuatro puertos LAN internos se quedan en 1 Gbps",
+        "Sin salidas PoE ni compatibilidad con cámaras UniFi Protect"
+      ],
+      "analysis": "El Ubiquiti Cloud Gateway Ultra (UCG-Ultra) llena el vacío entre los viejos USG y las costosas Dream Machine de rack. En una caja silenciosa de 14 cm monta un Quad-Core a 1.5 GHz con 3 GB de RAM que ejecuta UniFi Network con total soltura para gestionar más de 30 switches o puntos de acceso UniFi y sostener el firewall IDS/IPS a 1 Gbps completo. Para fibra de 600 Mbps o 1 Gbps con VLANs separadas, WireGuard y respaldo Multi-WAN en el puerto 4, ofrece una madurez difícil de igualar por 120 euros. Ten presente dos límites: no aporta PoE para tus puntos de acceso y su LAN es Gigabit.",
+      "queryES": "Ubiquiti Cloud Gateway Ultra UCG-Ultra",
+      "queryUS": "Ubiquiti UniFi Cloud Gateway Ultra UCG-Ultra"
+    },
+    {
+      "name": "Ubiquiti UniFi Express",
+      "badge": "📶 Todo en Uno con WiFi 6",
+      "bestFor": "Pisos pequeños donde un único equipo da WiFi y gestiona la red",
+      "wifiStandard": "WiFi 6 AX3000",
+      "coverageArea": "Hasta 140 m²",
+      "portsSpec": "1× WAN GbE + 1× LAN GbE",
+      "priceRange": "145–165 € / $149–$169",
+      "keySpecs": [
+        "Router Gateway + Punto de Acceso WiFi 6 integrado",
+        "Gestiona hasta 4 dispositivos UniFi adicionales",
+        "Pantalla frontal de estado y alimentación USB-C",
+        "WireGuard, Teleport y VLANs UniFi"
+      ],
+      "pros": [
+        "Ahorra comprar el primer punto de acceso junto a la fibra",
+        "Muy compacto y fácil de reciclar como nodo Mesh después"
+      ],
+      "cons": [
+        "Límite estricto de 4 equipos extra y sin motor IDS/IPS",
+        "Consola web notablemente más lenta y solo 1 puerto LAN"
+      ],
+      "analysis": "El Ubiquiti UniFi Express incluye WiFi 6 en el propio chasis, lo que resulta cómodo en un apartamento pequeño sin cableado. Sin embargo, su menor RAM elimina el firewall IDS/IPS, limita la gestión a 4 dispositivos UniFi extra y hace que la interfaz responda más despacio. Si planeas montar dos o más APs y switches, el UCG-Ultra es muy superior.",
+      "queryES": "Ubiquiti UniFi Express router WiFi 6",
+      "queryUS": "Ubiquiti UniFi Express UX"
+    },
+    {
+      "name": "Ubiquiti Cloud Gateway Max",
+      "badge": "⚡ LAN 2.5G y Cámaras Protect",
+      "bestFor": "Fibra de 2.5 Gbps, NAS Multi-Gigabit o cámaras de seguridad UniFi Protect",
+      "wifiStandard": "Sin WiFi integrado",
+      "coverageArea": "+30 dispositivos UniFi y +300 clientes",
+      "portsSpec": "1× WAN 2.5GbE + 4× LAN 2.5GbE",
+      "priceRange": "210–245 € / $199–$230",
+      "keySpecs": [
+        "Todos sus puertos (WAN y 4 LAN) son 2.5GbE",
+        "Rendimiento IDS/IPS elevado hasta 1.5 Gbps",
+        "Ejecuta UniFi Network, Protect, Access y Talk",
+        "Ranura opcional para SSD M.2 NVMe como NVR"
+      ],
+      "pros": [
+        "Permite aprovechar fibra y NAS de 2.5 Gbps en toda la LAN",
+        "Graba cámaras UniFi Protect localmente sin NVR aparte"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el UCG-Ultra",
+        "Mayor temperatura bajo carga 2.5G y sigue sin puertos PoE"
+      ],
+      "analysis": "El Ubiquiti Cloud Gateway Max (UCG-Max) es la versión sin recortes del UCG-Ultra: sustituye los cuatro LAN Gigabit por tomas de 2.5 Gbps, sube el IDS/IPS a 1.5 Gbps y añade soporte para cámaras UniFi Protect con SSD NVMe. Si tu fibra es de hasta 1 Gbps y no usas cámaras Ubiquiti, el Ultra hace lo mismo por la mitad de precio.",
+      "queryES": "Ubiquiti Cloud Gateway Max UCG-Max",
+      "queryUS": "Ubiquiti Cloud Gateway Max UCG-Max"
+    },
+    {
+      "name": "TP-Link Omada ER605",
+      "badge": "💶 Alternativa Económica",
+      "bestFor": "Presupuestos ajustados que buscan Multi-WAN básico o ecosistema Omada",
+      "wifiStandard": "Sin WiFi integrado",
+      "coverageArea": "Oficinas pequeñas y redes Omada",
+      "portsSpec": "5× Gigabit (hasta 3 WAN)",
+      "priceRange": "55–68 € / $59–$69",
+      "keySpecs": [
+        "Multi-WAN con balanceo de carga y failover",
+        "VPN IPSec, OpenVPN, L2TP y WireGuard (V2)",
+        "Chasis metálico compacto sin ventiladores",
+        "Gestión web o centralizada vía controlador OC200 aparte"
+      ],
+      "pros": [
+        "Cuesta la mitad que el UCG-Ultra en chasis metálico",
+        "Admite hasta tres entradas WAN simultáneas"
+      ],
+      "cons": [
+        "Sin controlador integrado: el OC200 aparte suma ~85 €",
+        "Sin motor IDS/IPS ni analíticas DPI al nivel de UniFi"
+      ],
+      "analysis": "El TP-Link Omada ER605 es muy barato como router cableado autónomo Multi-WAN, pero si deseas la experiencia unificada con mapas y roaming centralizado como en UniFi debes añadir un controlador OC200 (~85 €) o un servidor encendido, igualando o superando el coste del UCG-Ultra sin alcanzar su firewall IDS/IPS.",
+      "queryES": "TP-Link Omada ER605 router VPN",
+      "queryUS": "TP-Link ER605 V2 Omada Gigabit VPN Router"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-wan-25g-con-lan-1g",
+      "heading": "Por qué lleva WAN 2.5G con LAN Gigabit y cómo rinde con IDS/IPS",
+      "level": 2,
+      "paragraphs": [
+        "El puerto WAN de 2.5 Gbps frente a cuatro LAN de 1 Gbps tiene sentido práctico: en líneas de fibra de 1 Gbps con ONT de 2.5G (que entregan hasta 1.150 Mbps reales), evita el cuello de botella de entrada y reparte el ancho de banda total entre varios puertos LAN simultáneos —por ejemplo, 850 Mbps en un PC y 300 Mbps en un punto de acceso WiFi—.",
+        "Además, incluso activando el análisis DPI y la protección IDS/IPS, el procesador Quad-Core sostiene 1 Gbps completo sin añadir latencia. Eso sí, si tienes fibra de 2 Gbps y esperas ver esa cifra en un único PC o NAS, necesitas el Cloud Gateway Max."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "En fibras españolas conectadas a una ONT directa (Movistar, Digi, Orange), introduce el ID de VLAN correspondiente (ej. VLAN 20 o 6) en Settings > Internet durante el arranque."
+      }
+    },
+    {
+      "id": "multi-wan-wireguard-vlans",
+      "heading": "Multi-WAN, WireGuard sin esfuerzo y segmentación por VLANs",
+      "level": 2,
+      "paragraphs": [
+        "UniFi OS permite reasignar el puerto 4 como segunda WAN para conectar un router 4G/5G o Starlink en modo respaldo automático (failover) o balanceo de carga, algo impensable en la mayoría de routers domésticos por 120 euros.",
+        "Destaca también su facilidad para aislar redes por VLAN (IoT, invitados, trabajo) y montar VPN WireGuard o Teleport con un clic para acceder a tus archivos desde fuera de casa."
+      ],
+      "bullets": [
+        "Controlador integrado: gestiona puntos de acceso U6+/U7 Pro y switches UniFi desde un solo panel.",
+        "Sin PoE integrado: añade un switch PoE (ej. Lite 8 PoE) o inyectores para tus APs.",
+        "Ad Blocking DNS nativo: filtra publicidad por VLAN sin hardware extra."
+      ]
+    },
+    {
+      "id": "que-le-falta-al-ucg-ultra",
+      "heading": "Qué recortes asumes en el UCG-Ultra antes de comprarlo",
+      "level": 2,
+      "paragraphs": [
+        "Para ajustar el precio, Ubiquiti prescindió de WiFi integrado y de puertos PoE, por lo que necesitarás al menos un punto de acceso y su inyector o switch PoE para dar señal inalámbrica.",
+        "Tampoco ejecuta UniFi Protect ni admite disco duro interno para cámaras. Si planeas usar cámaras Ubiquiti o una red local de 2.5 Gbps, da el salto directo al Cloud Gateway Max."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo diseñar una red doméstica equilibrada alrededor del UCG-Ultra",
+    "paragraphs": [
+      "La arquitectura más rentable con el UCG-Ultra consiste en poner el router del operador en modo puente (o usar ONT directa), situar el gateway en el cuadro de telecomunicaciones y conectarle un switch PoE de 8 puertos como el UniFi Lite 8 PoE.",
+      "Desde ese switch alimentarás por un único cable Ethernet uno o dos puntos de acceso de techo o pared (como el U6+ o el U6 Pro) y repartirás red a las habitaciones, todo visible bajo un mapa único en tu móvil o navegador.",
+      "Revisa únicamente dos detalles prácticos: el equipo se alimenta por USB-C (incluido) con mínimo calor para caber en registros estrechos, y conviene activar copias automáticas en la nube de Ubiquiti para restaurar tu red en minutos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El UCG-Ultra necesita un Cloud Key o un PC encendido para funcionar?",
+      "answer": "No. Al ser un Cloud Gateway ejecuta internamente el controlador completo UniFi Network. Puedes administrar todos tus puntos de acceso y switches desde su IP local o en unifi.ui.com sin servidores ni ordenadores encendidos."
+    },
+    {
+      "question": "¿Funciona directamente con fibra de Movistar, Digi, Orange o Totalplay?",
+      "answer": "Sí, conectándolo por cable Ethernet al router de la operadora en modo puente/DMZ o directamente a una ONT externa, ya que soporta PPPoE y etiquetado VLAN en la WAN (aunque no tiene puerto óptico SFP)."
+    },
+    {
+      "question": "¿Qué diferencia clave hay entre el UCG-Ultra y el UniFi Express?",
+      "answer": "El UniFi Express incluye WiFi 6 pero carece de IDS/IPS, solo tiene un puerto LAN y se limita a 4 equipos UniFi extra. El UCG-Ultra no trae WiFi, pero ofrece 4 puertos LAN, WAN 2.5G, Multi-WAN, IDS/IPS a 1 Gbps y soporte para +30 dispositivos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

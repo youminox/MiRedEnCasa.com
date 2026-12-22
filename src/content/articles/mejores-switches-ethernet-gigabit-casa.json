@@ -1,0 +1,297 @@
+{
+  "id": 15,
+  "slug": "mejores-switches-ethernet-gigabit-casa",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "switches-red-local",
+  "title": "Mejores switches Ethernet Gigabit para casa y oficina",
+  "metaDescription": "Ranking de los switches Gigabit de 5 y 8 puertos más fiables en Amazon: chasis metálico sin ruido, bajo consumo, IGMP Snooping y tabla comparativa.",
+  "primaryKeyword": "mejores switches ethernet gigabit",
+  "secondaryKeywords": [
+    "mejores switches ethernet gigabit amazon",
+    "mejores switches ethernet gigabit espana latinoamerica",
+    "tp-link tl-sg108",
+    "tp-link tl-sg105"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) en español para mejores switches ethernet gigabit con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link TL-SG108",
+    "TP-Link TL-SG105",
+    "Netgear GS308",
+    "TP-Link TL-SG108E",
+    "Ubiquiti UniFi Flex Mini"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Ethernet 10/100/1000 Mbps (Full Duplex)",
+    "coverageArea": "5 a 8 puertos RJ45 por equipo",
+    "portsSpec": "Capacidad de conmutación 10–16 Gbps",
+    "keyAlert": "Si tienes decodificador de TV IPTV (Movistar/Orange), elige un modelo con IGMP Snooping"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "12 min de lectura",
+  "wordCount": 2346,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-switches-ethernet-gigabit-casa.webp",
+  "imageAlt": "Switch Ethernet Gigabit metálico negro de 8 puertos con cables RJ45 organizados sobre un escritorio doméstico",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El TP-Link TL-SG108 es el mejor switch Ethernet Gigabit para casa gracias a su chasis de acero sin ventiladores, soporte de IGMP Snooping para televisión IPTV y su fiabilidad probada a un precio mínimo. Si solo necesitas ampliar puertos tras el televisor, su hermano pequeño TL-SG105 ofrece idéntica calidad en 5 puertos. Para redes con VLANs o gestión avanzada, el TP-Link TL-SG108E o el UniFi Flex Mini son las opciones más inteligentes.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores switches Ethernet Gigabit de 5 y 8 puertos",
+    "headers": [
+      "Modelo",
+      "Puertos",
+      "Tipo / Gestión",
+      "Chasis",
+      "IGMP Snooping / VLAN",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "TP-Link TL-SG108",
+        "8× Gigabit RJ45",
+        "No gestionable (Plug & Play)",
+        "Acero sin ventilador",
+        "Sí (IGMP Snooping) / No VLAN",
+        "20–26 € / $20–$25"
+      ],
+      [
+        "TP-Link TL-SG105",
+        "5× Gigabit RJ45",
+        "No gestionable (Plug & Play)",
+        "Acero sin ventilador",
+        "Sí (IGMP Snooping) / No VLAN",
+        "15–20 € / $16–$19"
+      ],
+      [
+        "Netgear GS308",
+        "8× Gigabit RJ45",
+        "No gestionable (Plug & Play)",
+        "Metal sin ventilador",
+        "No / No VLAN",
+        "24–30 € / $22–$28"
+      ],
+      [
+        "TP-Link TL-SG108E",
+        "8× Gigabit RJ45",
+        "Easy Smart (Gestionable web)",
+        "Acero sin ventilador",
+        "Sí (IGMP v1/v2/v3) + VLAN 802.1Q",
+        "28–35 € / $29–$36"
+      ],
+      [
+        "Ubiquiti UniFi Flex Mini",
+        "5× Gigabit RJ45 (1 PoE In)",
+        "Gestionable UniFi SDN",
+        "Policarbonato compacto",
+        "Sí (VLANs UniFi) / USB-C o PoE",
+        "32–38 € / $29–$35"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link TL-SG108",
+      "badge": "🏆 Mejor Switch Doméstico",
+      "bestFor": "Salones, despachos y cuadros de comunicaciones con 8 puertos",
+      "wifiStandard": "IEEE 802.3ab Gigabit Ethernet (16 Gbps switching)",
+      "coverageArea": "Hasta 7 dispositivos cableados + 1 uplink al router",
+      "portsSpec": "8× RJ45 10/100/1000 Mbps Auto-MDI/MDIX",
+      "priceRange": "20–26 € / $20–$25",
+      "keySpecs": [
+        "Carcasa metálica robusta totalmente silenciosa (fanless)",
+        "Soporte integrado de IGMP Snooping y QoS 802.1p",
+        "Consumo máximo de apenas 3,2 W con tecnología Green Ethernet",
+        "Orificios traseros para anclaje directo en pared o cuadro RITI"
+      ],
+      "pros": [
+        "Fiabilidad legendaria: lo enchufas y funciona años sin caídas ni reinicios",
+        "Evita que el tráfico IPTV de Movistar/Orange sature otros puertos gracias a IGMP Snooping",
+        "Chasis de acero que disipa el calor mucho mejor que los switches de plástico"
+      ],
+      "cons": [
+        "No permite configurar VLANs personalizadas ni agregación de enlaces LACP",
+        "LEDs frontales algo brillantes si se deja a la vista en un dormitorio"
+      ],
+      "analysis": "El TP-Link TL-SG108 es probablemente el dispositivo de red más recomendado para hogares en España y Latinoamérica, y con razón. Por poco más de veinte euros ofrece ocho puertos Gigabit con una capacidad de conmutación sin bloqueo de 16 Gbps, lo que garantiza que todos los puertos trabajen a máxima velocidad simultáneamente sin ralentizarse entre sí. A diferencia de otros switches baratos no gestionables, el TL-SG108 incorpora IGMP Snooping de serie. Este detalle técnico es oro puro en casas con televisión IPTV (como el desco UHD de Movistar o Orange): impide que el tráfico multicast de la tele inunde el resto de puertos y cause cortes en videollamadas o partidas online. Su carcasa de acero prensado no lleva ventiladores, consume menos de 3 vatios en uso real y permite atornillarlo fácilmente dentro del armario de telecomunicaciones de la entrada.",
+      "queryES": "TP-Link TL-SG108 switch gigabit",
+      "queryUS": "TP-Link TL-SG108 gigabit switch"
+    },
+    {
+      "name": "TP-Link TL-SG105",
+      "badge": "📦 Mejor Compacto 5 Puertos",
+      "bestFor": "Muebles de TV y escritorios pequeños que solo necesitan 3 o 4 puertos extra",
+      "wifiStandard": "IEEE 802.3ab Gigabit Ethernet (10 Gbps switching)",
+      "coverageArea": "Hasta 4 dispositivos + 1 uplink al router",
+      "portsSpec": "5× RJ45 10/100/1000 Mbps",
+      "priceRange": "15–20 € / $16–$19",
+      "keySpecs": [
+        "Tamaño ultracompacto de 100 × 98 × 25 mm que cabe detrás del televisor",
+        "Chasis metálico sin ventiladores con ranuras de montaje",
+        "Incluye IGMP Snooping, Jumbo Frames (16 KB) y QoS 802.1p",
+        "Consumo máximo de 2,5 W"
+      ],
+      "pros": [
+        "Ocupa poquísimo espacio y pesa lo justo para no moverse por el peso de los cables",
+        "Misma calidad electrónica e IGMP Snooping que el TL-SG108",
+        "Precio imbatible por debajo de los 20 €"
+      ],
+      "cons": [
+        "Al usar 1 puerto para el cable que viene del router solo quedan 4 libres",
+        "Diferencia de precio mínima frente al de 8 puertos si luego amplías equipos"
+      ],
+      "analysis": "El TP-Link TL-SG105 comparte exactamente la misma filosofía, chasis metálico y estabilidad que el TL-SG108, pero en un formato cuadrado diminuto pensado para esconderse detrás del mueble del salón o bajo una mesa de estudio. Si a tu salón solo llega una toma Ethernet de pared y necesitas conectar una Smart TV, una PlayStation, un Apple TV y el decodificador de televisión, sus cuatro puertos libres resuelven la papeleta con latencia cero y 940 Mbps reales por cable. Además, al soportar IGMP Snooping, el decodificador IPTV convive en el mismo switch sin molestar a la consola. Eso sí, si tienes dudas de si en un año añadirás un mini PC o un punto de acceso WiFi extra, el TL-SG108 cuesta apenas cinco euros más y te da tres puertos adicionales de margen.",
+      "queryES": "TP-Link TL-SG105 switch gigabit",
+      "queryUS": "TP-Link TL-SG105 gigabit switch"
+    },
+    {
+      "name": "Netgear GS308",
+      "badge": "🛡️ Construcción Premium Plug & Play",
+      "bestFor": "Quienes buscan chasis robusto y diseño limpio sin configuración",
+      "wifiStandard": "IEEE 802.3ab Gigabit Ethernet (16 Gbps switching)",
+      "coverageArea": "Hasta 7 dispositivos + 1 uplink",
+      "portsSpec": "8× RJ45 10/100/1000 Mbps",
+      "priceRange": "24–30 € / $22–$28",
+      "keySpecs": [
+        "Carcasa metálica negra mate de alta rigidez",
+        "Funcionamiento 100 % silencioso sin ventilador",
+        "Puertos traseros con LEDs frontales discretos",
+        "Eficiencia energética IEEE 802.3az"
+      ],
+      "pros": [
+        "Acabado metálico muy cuidado con puertos en la parte trasera en algunas revisiones",
+        "Rendimiento sólido en transferencias continuas hacia NAS o PC",
+        "Garantía y control de calidad muy consistentes"
+      ],
+      "cons": [
+        "Carece de IGMP Snooping avanzado frente al TL-SG108",
+        "Algo más caro que la alternativa equivalente de TP-Link"
+      ],
+      "analysis": "El Netgear GS308 es el eterno rival de la serie TL-SG de TP-Link en Amazon. Destaca por una construcción metálica excelente y un comportamiento térmico impecable en jornadas largas de copias de seguridad o trabajo remoto. Es un switch puramente Plug & Play: conectas la corriente, enchufas los cables Cat 5e o Cat 6 y empieza a negociar enlaces Gigabit en menos de dos segundos sin ningún menú ni mantenimiento. Su punto flaco frente al TP-Link TL-SG108 es la ausencia de IGMP Snooping en la versión básica no gestionable, por lo que no es el más recomendable si vas a conectar un decodificador de televisión por IP junto a otros equipos sensibles a microcortes. Para un despacho con ordenadores, impresora de red y servidor NAS, en cambio, es un tanque silencioso.",
+      "queryES": "Netgear GS308 switch gigabit",
+      "queryUS": "Netgear GS308 gigabit switch"
+    },
+    {
+      "name": "TP-Link TL-SG108E",
+      "badge": "⚙️ Mejor Gestionable Económico",
+      "bestFor": "Usuarios avanzados con VLANs, IPTV separado o cámaras IP aisladas",
+      "wifiStandard": "IEEE 802.3ab Gigabit Ethernet (Easy Smart)",
+      "coverageArea": "Hasta 7 dispositivos + 1 uplink",
+      "portsSpec": "8× RJ45 10/100/1000 Mbps",
+      "priceRange": "28–35 € / $29–$36",
+      "keySpecs": [
+        "Soporte completo de VLAN 802.1Q, MTU VLAN y basadas en puertos",
+        "IGMP Snooping v1/v2/v3 configurable y Mirroring de puertos",
+        "Diagnóstico de cable integrado y límite de ancho de banda por puerto",
+        "Chasis de acero idéntico al TL-SG108 sin ventiladores"
+      ],
+      "pros": [
+        "Permite separar cámaras IP o dispositivos domóticos en otra VLAN por menos de 35 €",
+        "Herramienta de diagnóstico de cable útil para detectar hilos cortados en pared",
+        "Mantiene el tamaño compacto y cero ruido del modelo básico"
+      ],
+      "cons": [
+        "No soporta agregación de enlaces LACP dinámica (solo estática)",
+        "Interfaz web clásica algo sobria"
+      ],
+      "analysis": "Por apenas ocho o diez euros más que un switch tonto, el TP-Link TL-SG108E abre la puerta a funciones de red profesionales sin complicar la instalación. Si en tu casa quieres separar el tráfico de invitados, aislar cámaras de seguridad chinas para que no vean tu ordenador personal, o pasar la VLAN de IPTV de tu operadora por un solo cable junto a Internet hasta el salón, necesitas un switch con soporte 802.1Q como este. Además, si lo dejas tal cual sale de la caja funciona como un switch automático normal, y cuando quieras puedes entrar en su dirección IP local para activar el control de tormentas de broadcast, priorizar el puerto del PC de trabajo o comprobar si un cable empotrado en la pared tiene un par dañado.",
+      "queryES": "TP-Link TL-SG108E switch",
+      "queryUS": "TP-Link TL-SG108E switch"
+    },
+    {
+      "name": "Ubiquiti UniFi Flex Mini",
+      "badge": "🔌 Mejor si ya tienes UniFi (PoE In)",
+      "bestFor": "Escritorios dentro del ecosistema UniFi sin enchufe libre cerca",
+      "wifiStandard": "IEEE 802.3ab Gigabit Ethernet (Gestionable UniFi)",
+      "coverageArea": "4 dispositivos + 1 puerto uplink PoE In",
+      "portsSpec": "5× RJ45 Gigabit (Puerto 1 admite PoE 802.3af/at)",
+      "priceRange": "32–38 € / $29–$35",
+      "keySpecs": [
+        "Puede alimentarse por PoE a través del cable de red o por USB-C incluido",
+        "Integración visual completa en el controlador UniFi Network",
+        "Consumo ultra bajo de solo 2,5 W",
+        "Soporte de VLANs por puerto desde la interfaz UniFi"
+      ],
+      "pros": [
+        "Elimina un transformador eléctrico más bajo la mesa si tienes un switch PoE central",
+        "Tamaño minúsculo y estética limpia blanca de Ubiquiti",
+        "Configuración centralizada de VLANs con un par de clics en UniFi"
+      ],
+      "cons": [
+        "Carcasa de plástico y sin soporte para IGMP Snooping granular o RSTP completo",
+        "Sin adaptador USB-C en algunos packs múltiples (en el unitario sí lo incluye)"
+      ],
+      "analysis": "El Ubiquiti UniFi Flex Mini resuelve un problema cotidiano en escritorios modernos: la falta de enchufes libres. Como su puerto número 1 acepta alimentación PoE estándar (802.3af/at), puedes llevar un único cable Ethernet desde el switch principal del pasillo hasta tu mesa y olvidarte de buscar una toma de corriente para el switch (aunque también incluye adaptador USB-C de 5V por si prefieres usarlo de forma tradicional). Para quienes ya gestionan su WiFi con puntos de acceso UniFi, el Flex Mini aparece automáticamente en el mapa de topología de la red, permitiendo asignar VLANs a cada puerto en segundos. Eso sí, no es un switch pensado para entornos complejos con agregación de enlaces ni sustituye a un TL-SG108E si no utilizas controlador UniFi.",
+      "queryES": "Ubiquiti UniFi Flex Mini",
+      "queryUS": "Ubiquiti UniFi Flex Mini"
+    }
+  ],
+  "sections": [
+    {
+      "id": "5-puertos-vs-8-puertos",
+      "heading": "Switch de 5 puertos frente a 8 puertos: por qué casi siempre compensa el de 8",
+      "level": 2,
+      "paragraphs": [
+        "Al calcular cuántos puertos necesitas, recuerda descontar siempre uno para el cable de entrada (uplink) que viene desde el router o desde la roseta de la pared. Un switch de 5 puertos ofrece en realidad 4 puertos útiles; uno de 8 puertos ofrece 7 puertos útiles.",
+        "La diferencia de precio entre el TL-SG105 y el TL-SG108 ronda los cinco euros, mientras que añadir más adelante una regleta de puertos adicional o cambiar el switch sale mucho más caro. Salvo que el hueco físico detrás de una tele colgada sea milimétrico, el modelo de 8 puertos es la compra más práctica."
+      ]
+    },
+    {
+      "id": "plastico-vs-metal-y-consumo",
+      "heading": "Chasis metálico frente a plástico y consumo eléctrico real 24/7",
+      "level": 2,
+      "paragraphs": [
+        "Un switch Ethernet permanece encendido las 24 horas del día los 365 días del año. Los modelos de plástico baratos tienden a acumular calor en verano dentro de armarios cerrados, lo que acorta la vida de los condensadores de la fuente y provoca negociaciones de enlace que caen de 1000 Mbps a 100 Mbps sin aviso.",
+        "Los switches metálicos de esta selección operan con disipación pasiva (cero ventiladores, cero ruido) y cumplen con el estándar IEEE 802.3az (Energy-Efficient Ethernet), reduciendo la potencia en puertos apagados o con cables cortos. Su consumo habitual oscila entre 1,5 y 3 vatios, apenas unos pocos euros de electricidad al año."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si notas que un dispositivo conectado a tu switch Gigabit negocia a 100 Mbps (luz naranja o ámbar en lugar de verde en muchos modelos), revisa los conectores RJ45 del cable: Gigabit exige los 8 hilos (4 pares) intactos, mientras que Fast Ethernet 100 Mbps solo usa 4 hilos."
+      }
+    },
+    {
+      "id": "no-gestionable-vs-gestionable",
+      "heading": "¿Cuándo necesitas un switch gestionable como el TL-SG108E?",
+      "level": 2,
+      "paragraphs": [
+        "El 90 % de los hogares no necesita configurar nada en un switch: un modelo no gestionable (Plug & Play) con IGMP Snooping como el TL-SG108 basta para repartir Internet a consolas, ordenadores y televisores a máxima velocidad.",
+        "Da el salto a un modelo Easy Smart o gestionable como el TL-SG108E o el Flex Mini únicamente si vas a trabajar con redes separadas (VLANs) para domótica y teletrabajo, si necesitas limitar el ancho de banda de una habitación o si tu proveedor de fibra exige separar etiquetas VLAN entre Internet y televisión en un mismo cable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: detalles que marcan la diferencia al instalar un switch en casa",
+    "paragraphs": [
+      "Lo primero que debes comprobar antes de comprar un switch Gigabit es si tienes algún servicio de televisión IPTV por cable en casa, como Movistar Plus+ o Orange TV en España. Los decodificadores IPTV envían tráfico multicast constante que algunos switches básicos replican por todos los puertos, llegando a ralentizar el resto de ordenadores o puntos de acceso WiFi. Elegir modelos con IGMP Snooping integrado como el TP-Link TL-SG108 o TL-SG105 evita ese problema desde el primer minuto.",
+      "En segundo lugar, piensa en el lugar donde irá colocado. Si va dentro del cuadro de comunicaciones de la entrada (RITI), verifica la profundidad disponible y busca switches con muescas traseras para colgarlo verticalmente con dos tornillos o bridas, dejando las salidas de cables hacia abajo para que no entre polvo en los conectores RJ45 vacíos.",
+      "Por último, acompaña el switch con latiguillos cortos Cat 6 certificados de cobre puro de 0,5 o 1 metro para ordenarlo todo sin madejas de cable sobrante. Si estás montando un servidor NAS con discos rápidos o piensas instalar puntos de acceso WiFi 7 en el futuro cercano, valora si te conviene dar directamente el salto a un switch Multi-Gigabit de 2.5 Gbps en lugar de uno Gigabit clásico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un switch Gigabit reduce la velocidad de Internet o añade latencia al jugar online?",
+      "answer": "No. Un switch Ethernet Gigabit moderno conmuta paquetes por hardware (ASIC) en apenas microsegundos (menos de 0,01 ms) y opera en modo Full Duplex sin bloqueo. Tu consola o PC seguirá obteniendo exactamente el mismo ping y los mismos ~940 Mbps que conectado directamente al router principal."
+    },
+    {
+      "question": "¿Puedo conectar un switch a otro switch en otra habitación?",
+      "answer": "Sí, puedes encadenar switches sin problema usando un cable Ethernet estándar entre cualquier puerto del primer switch y cualquier puerto del segundo (hoy todos tienen Auto-MDI/MDIX y no requieren cable cruzado). Únicamente evita crear bucles conectando dos cables entre los mismos switches, salvo que sean modelos gestionables con Spanning Tree (STP)."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un switch Ethernet y un splitter RJ45 barato?",
+      "answer": "Mucha. Un splitter pasivo de 5 euros divide los 8 hilos del cable en dos grupos de 4 hilos, limitando la velocidad a 100 Mbps y obligando a usar otro splitter en el otro extremo. Un switch activo negocia 1000 Mbps completos en cada puerto usando un único cable de entrada hasta la habitación."
+    },
+    {
+      "question": "¿Sirve un switch Gigabit normal para alimentar cámaras IP o puntos de acceso WiFi?",
+      "answer": "Envía datos perfectamente, pero los switches estándar como el TL-SG108 o el GS308 no envían electricidad por el cable de red. Si quieres alimentar cámaras de vigilancia o puntos de acceso de techo sin enchufes cercanos, necesitas un switch PoE+ dedicado o intercalar un inyector PoE."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-switches-ethernet-25g-multigigabit",
+    "mejores-switches-poe-silenciosos-camaras-aps",
+    "mejores-switches-gestionables-igmp-snooping-iptv",
+    "mejores-adaptadores-wifi-usb-pc-portatil"
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": 224,
+  "slug": "como-detectar-expulsar-intrusos-red-wifi-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gaming-streaming-sai",
+  "title": "Cómo detectar intrusos en tu WiFi y expulsarlos definitivamente",
+  "metaDescription": "Por qué los móviles modernos usan direcciones MAC aleatorias (no siempre son ladrones), cómo auditar tus equipos y blindar tu red con WPA2/WPA3.",
+  "primaryKeyword": "detectar intrusos conectados mi wifi",
+  "secondaryKeywords": [
+    "detectar intrusos conectados mi wifi amazon",
+    "detectar intrusos conectados mi wifi espana latinoamerica",
+    "tp-link archer ax55",
+    "asus rt-ax58u v2"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver detectar intrusos conectados mi wifi paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer AX55",
+    "ASUS RT-AX58U V2"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WPA3-SAE / WPA2-AES",
+    "coverageArea": "Seguridad doméstica y router",
+    "portsSpec": "Auditoría de clientes y MAC",
+    "keyAlert": "Desactivar WPS y cambiar la contraseña elimina al 99% de intrusos sin necesidad de listas negras MAC."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1181,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de alarmarte al ver dispositivos desconocidos en la app de tu router, comprueba si pertenecen a tus propios teléfonos con «dirección MAC aleatoria» activada o a electrodomésticos inteligentes sin nombre claro. Para detectar intrusos reales en tu WiFi y expulsarlos para siempre, audita la lista de clientes conectados, cambia la clave WiFi a una frase larga con cifrado WPA2/WPA3-AES, desactiva el botón WPS y aísla tus dispositivos antiguos en una red de invitados.",
+  "sections": [
+    {
+      "id": "falsos-positivos-mac-aleatoria-iot-en-tu-red",
+      "heading": "Por qué aparecen equipos desconocidos que en realidad son tuyos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando alguien busca detectar intrusos conectados mi wifi tras notar lentitud, el primer paso suele ser abrir la aplicación del router y encontrarse con cuatro o cinco direcciones IP etiquetadas como «Unknown» o «Dispositivo genérico». En la mayoría de hogares actuales, esos supuestos ladrones de red no son vecinos aprovechándose de tu fibra.",
+        "Desde iOS 14 y Android 10, los teléfonos, relojes y tablets utilizan por defecto direcciones MAC privadas (aleatorias) en cada red WiFi. Además, los módulos inalámbricos de bombillas, enchufes, aspiradores o televisores aparecen con el nombre del fabricante del chip interno (como Espressif, Tuya, Realtek o Murata) en lugar de la marca comercial del aparato."
+      ],
+      "bullets": [
+        "Cómo reconocer una MAC aleatoria: si el segundo carácter de la dirección MAC es un 2, 6, A o E (por ejemplo `x2:xx:...` o `xA:xx:...`), se trata de una MAC privada generada por software, típica de un iPhone, iPad, Android o Windows 11.",
+        "Modo de comprobación rápida: desactiva temporalmente «Dirección Wi-Fi privada» en el ajuste de tu red en el móvil para ver cómo desaparece el equipo fantasma y aparece el nombre real de tu teléfono."
+      ]
+    },
+    {
+      "id": "como-auditar-dispositivos-conectados-router-o-app",
+      "heading": "Cómo auditar uno por uno los dispositivos conectados en tu router",
+      "level": 2,
+      "paragraphs": [
+        "La única fuente fiable al cien por cien para saber qué está consumiendo datos en casa es la tabla de clientes DHCP y conexiones inalámbricas activas dentro de la interfaz de administración de tu router principal (habitualmente en 192.168.1.1 o 192.168.0.1).",
+        "Routers modernos con aplicaciones claras como la app Tether del TP-Link Archer AX55 o ASUS Router del ASUS RT-AX58U V2 permiten renombrar cada equipo reconocido con etiquetas como «TV Salón» o «Móvil Ana» y recibir alertas instantáneas en el teléfono cada vez que un dispositivo nuevo se conecta por primera vez."
+      ],
+      "table": {
+        "caption": "Señales para distinguir un dispositivo doméstico legítimo de un intruso real",
+        "headers": [
+          "Indicio en la lista del router",
+          "Causa habitual (falso positivo)",
+          "Señal de intruso real",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Nombre «Unknown» + MAC 2/6/A/E",
+            "Móvil o portátil con MAC aleatoria",
+            "Aparece en horarios en que no hay nadie en casa",
+            "Comprobar móviles propios y etiquetar"
+          ],
+          [
+            "Fabricante Espressif / Tuya / AzureWave",
+            "Enchufe, bombilla, aire o robot aspirador",
+            "Consumo elevado sostenido de datos",
+            "Pausar acceso a Internet desde la app y ver qué falla"
+          ],
+          [
+            "Nombre «DESKTOP-XXX» o consola ajena",
+            "Ordenador de un familiar o visita antigua",
+            "Nadie en la vivienda tiene ese equipo ni visitas",
+            "Bloquear y cambiar la contraseña WiFi"
+          ],
+          [
+            "Tráfico constante de subida/bajada",
+            "Copia iCloud/Google Fotos o descarga de juego",
+            "Picos continuos con todos tus equipos apagados",
+            "Desconectar, cambiar clave a WPA2/WPA3 y revisar WPS"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-bloquear-por-mac-no-expulsa-al-intruso",
+      "heading": "Por qué bloquear por dirección MAC no sirve para expulsar a un atacante",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los mitos más extendidos es pulsar «Bloquear» en la lista de clientes del router y dar el problema por resuelto. Ese botón suele añadir la dirección MAC del sospechoso a una lista negra local.",
+        "El problema es que cambiar o clonar la dirección MAC en un ordenador o en un móvil moderno lleva menos de diez segundos, e incluso un teléfono configurado con rotación automática de MAC volverá a conectarse a la mañana siguiente si sigue conociendo la contraseña de tu WiFi. La única expulsión definitiva pasa por invalidar las credenciales de acceso."
+      ],
+      "callout": {
+        "label": "Prueba del bloqueo rápido",
+        "text": "Antes de cambiar contraseñas y tener que reconectar toda la casa, usa la función «Pausar Internet» sobre el dispositivo sospechoso durante 24 horas: si nadie en tu hogar se queja de que ha dejado de funcionar el timbre o la tele, era un equipo olvidado o un intruso."
+      }
+    },
+    {
+      "id": "pasos-para-blindar-tu-red-wifi-definitivamente",
+      "heading": "Cinco pasos para expulsar intrusos y blindar el router para siempre",
+      "level": 2,
+      "paragraphs": [
+        "Si confirmas la presencia de un extraño o simplemente quieres hacer limpieza tras compartir la clave con antiguos inquilinos o vecinos, aplica esta secuencia completa en orden. Al cambiar la contraseña inalámbrica, el router expulsa automáticamente todas las sesiones abiertas en cuestión de segundos.",
+        "Si utilizas todavía un router antiguo de operadora que solo ofrece WPA/TKIP o carece de controles de seguridad actualizados, dar el salto a un router actual como el TP-Link Archer AX55 o el ASUS RT-AX58U V2 añade cifrado WPA3, firewall AiProtection o HomeShield y red de invitados aislada."
+      ],
+      "bullets": [
+        "1. Desactiva WPS por completo: el PIN de 8 dígitos del protocolo WPS es el principal agujero por el que muchas aplicaciones de auditoría descifran routers domésticos.",
+        "2. Cambia el cifrado a «WPA2-PSK [AES] + WPA3-Personal» (modo mixto) o «WPA3» puro si todos tus equipos son recientes; evita siempre WEP o TKIP.",
+        "3. Crea una contraseña de al menos 14 a 16 caracteres combinando palabras aleatorias (por ejemplo, tres palabras no relacionadas con números y símbolos).",
+        "4. Cambia la contraseña de administración del propio router (192.168.1.1) y desactiva el acceso remoto desde Internet (WAN Management).",
+        "5. Activa la red de invitados con aislamiento de clientes para visitas puntuales, evitando volver a entregar tu clave principal."
+      ]
+    },
+    {
+      "id": "herramientas-apps-para-vigilar-tu-red-sin-riesgos",
+      "heading": "Herramientas útiles para escanear tu red desde el móvil o PC",
+      "level": 2,
+      "paragraphs": [
+        "Además de la propia consola web o aplicación oficial de tu router, aplicaciones de auditoría local como Fing o Angry IP Scanner permiten realizar un barrido rápido por la subred local para identificar puertos abiertos, latencias e historial de conexiones de cada IP.",
+        "Úsalas únicamente como complemento de diagnóstico visual: la gestión real (expulsión, límites de velocidad, activación de WPA3 y alertas push) debe hacerse siempre desde el firmware del router principal para evitar falsos bloqueos ARP."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si me aparece una IP desconocida en la app del router significa seguro que me roban el WiFi?",
+      "answer": "No necesariamente. En la gran mayoría de casos corresponde a un iPhone o móvil Android conectado con la función de «dirección MAC privada/aleatoria» activada, o bien a un dispositivo domótico (bombilla, televisor, impresora o reloj) cuyo chip aparece con un nombre técnico genérico. Conviene pausar ese dispositivo desde el router antes de alarmarse."
+    },
+    {
+      "question": "¿Es seguro usar WPA3 o mejor dejo WPA2/WPA3 mixto?",
+      "answer": "El modo mixto WPA2/WPA3-Personal con cifrado AES es la mejor opción para la mayoría de hogares porque protege los móviles y portátiles modernos con WPA3 sin desconectar impresoras, consolas antiguas o enchufes inteligentes que solo entienden WPA2. Solo conviene forzar WPA3 puro si has comprobado que el 100% de tus aparatos es compatible."
+    },
+    {
+      "question": "¿Ocultar el nombre de mi red WiFi (SSID) sirve para evitar intrusos?",
+      "answer": "No aporta seguridad real. Cualquier analizador WiFi básico detecta una red con el SSID oculto en cuanto un teléfono conectado intercambia paquetes con el router, y además provoca que tus propios móviles consuman más batería buscando constantemente esa red oculta cuando sales de casa."
+    }
+  ],
+  "relatedSlugs": [
+    "mantener-wifi-router-encendido-apagon-electrico",
+    "mejores-mini-ups-sai-router-fibra",
+    "mejores-routers-gaming-baja-latencia-ping",
+    "mejores-routers-wifi-calidad-precio-casa"
+  ]
+}

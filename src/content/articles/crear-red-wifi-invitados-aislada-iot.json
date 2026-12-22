@@ -1,0 +1,159 @@
+{
+  "id": 185,
+  "slug": "crear-red-wifi-invitados-aislada-iot",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "routers-wifi",
+  "title": "Cómo crear una red WiFi de invitados aislada para visitas e IoT",
+  "metaDescription": "Aprende a configurar el aislamiento AP (Guest Network) para dar internet a invitados o dispositivos Smart Home sin exponer tus ordenadores ni tu NAS.",
+  "primaryKeyword": "crear red wifi invitados aislada",
+  "secondaryKeywords": [
+    "crear red wifi invitados aislada amazon",
+    "crear red wifi invitados aislada espana latinoamerica",
+    "asus rt-ax58u v2",
+    "tp-link archer ax55"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver crear red wifi invitados aislada paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "ASUS RT-AX58U V2",
+    "TP-Link Archer AX55"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "Guest Network + AP Isolation",
+    "coverageArea": "Bandas 2.4 GHz y 5 GHz",
+    "portsSpec": "Subred / VLAN separada de LAN",
+    "keyAlert": "Desactiva siempre el acceso a la intranet local y al panel del router."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1256,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para crear una red WiFi de invitados aislada, entra en el panel de administración de tu router, activa la sección «Red de invitados» (Guest Network), asigna un nombre y contraseña distintos a tu red principal y marca como deshabilitada la opción «Permitir que los invitados accedan a mi red local». Así los móviles de visitas y tus enchufes o cámaras IoT salen a internet sin poder ver tu NAS, tus ordenadores ni el panel de configuración del router.",
+  "sections": [
+    {
+      "id": "por-que-separar-visitas-e-iot-de-tu-red-principal",
+      "heading": "Por qué separar visitas y domótica de tu red LAN principal",
+      "level": 2,
+      "paragraphs": [
+        "Compartir la contraseña principal de tu casa con familiares, técnicos o inquilinos temporales expone todos los equipos conectados por cable o WiFi en la misma subred. Cualquier portátil con un malware latente o un móvil comprometido podría escanear puertos abiertos en tu NAS, enviar trabajos a tu impresora o intentar acceder a carpetas compartidas por SMB.",
+        "El riesgo es todavía mayor con el equipamiento Smart Home económico. Muchas bombillas, básculas, robots aspiradores y cámaras IP baratas dejan de recibir parches de seguridad al cabo de un año. Si un atacante toma el control de un enchufe conectado a la red principal, tendrá acceso directo hacia tus dispositivos personales."
+      ],
+      "callout": {
+        "label": "Aislamiento real vs. solo otro nombre",
+        "text": "Crear un segundo SSID sin activar el bloqueo de intranet (AP Isolation o Client Isolation) no protege tu red: el router seguirá enrutando tráfico entre ambos grupos de dispositivos."
+      }
+    },
+    {
+      "id": "diferencias-entre-aislamiento-ap-invitados-y-vlan",
+      "heading": "Aislamiento AP, red de invitados estándar y VLAN dedicada",
+      "level": 2,
+      "paragraphs": [
+        "No todas las opciones llamadas «Guest Network» aplican el mismo nivel de bloqueo. Algunos routers básicos solo impiden que los invitados vean la red local cableada, mientras dejan que los dispositivos invitados se comuniquen entre sí. Para visitas puntuales esto suele bastar, pero para domótica o pisos compartidos conviene entender cada modo.",
+        "Routers domésticos avanzados como el ASUS RT-AX58U V2 con Asuswrt o el TP-Link Archer AX55 permiten ajustar políticas específicas por banda e incluso asignar un perfil dedicado exclusivamente para IoT en 2.4 GHz sin interferir con tu trabajo en 5 GHz."
+      ],
+      "table": {
+        "caption": "Comparativa de niveles de aislamiento disponibles en routers domésticos y prosumer",
+        "headers": [
+          "Modo de aislamiento",
+          "Ve tu PC / NAS (LAN)",
+          "Ve otros dispositivos invitados",
+          "Ideal para",
+          "Disponibilidad habitual"
+        ],
+        "rows": [
+          [
+            "Red de invitados con bloqueo Intranet",
+            "No (bloqueado)",
+            "Sí (en el mismo SSID)",
+            "Visitas, Chromecast o impresora compartida entre invitados",
+            "Routers estándar (TP-Link, ASUS, operadores)"
+          ],
+          [
+            "AP Isolation / Client Isolation activo",
+            "No (bloqueado)",
+            "No (aislamiento total L2)",
+            "Pisos turísticos, Airbnb, cafeterías y cámaras IoT",
+            "TP-Link Archer AX55, ASUS RT-AX58U V2, UniFi"
+          ],
+          [
+            "Red IoT en subred o VLAN dedicada",
+            "No (reglas de firewall)",
+            "Configurable según puerto",
+            "Domótica local (Home Assistant) con acceso controlado",
+            "ASUS Guest Network Pro, routers con OpenWrt o VLAN"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-para-crear-red-wifi-invitados-aislada",
+      "heading": "Cómo crear una red WiFi de invitados aislada paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El procedimiento exacto cambia ligeramente entre fabricantes, pero la lógica de seguridad es idéntica en España y Latinoamérica tanto en routers propios como en equipos neutros conectados tras el ONT o router del operador en modo bridge.",
+        "Antes de empezar, comprueba desde qué dispositivo vas a configurar el equipo: hazlo siempre conectado a tu red principal o por cable Ethernet para no quedarte bloqueado fuera de la interfaz web."
+      ],
+      "bullets": [
+        "Accede a la puerta de enlace del router desde el navegador (habitualmente 192.168.1.1, 192.168.0.1 o router.asus.com).",
+        "Abre el apartado «Red de invitados» / «Guest Network» y elige la banda necesaria: 2.4 GHz si vas a meter domótica e invitados universales, o ambas bandas (2.4 y 5 GHz) para visitas con móviles rápidos.",
+        "Define un SSID claro como «Casa-Visitas» o «Casa-IoT» y activa WPA2-PSK (AES) para Smart Home antiguo o WPA2/WPA3 para móviles modernos.",
+        "Desmarca «Permitir que los invitados accedan a mi red local» (o activa «Intranet Access: Disable»). Activa también «AP Isolation» si no necesitas que los invitados interactúen entre ellos.",
+        "Configura el límite de ancho de banda (QoS) en unos 25–50 Mbps si tienes visitas frecuentes o un alquiler vacacional, evitando que una descarga sature tus videollamadas."
+      ]
+    },
+    {
+      "id": "reglas-especificas-para-dispositivos-iot-y-domotica",
+      "heading": "Ajustes clave cuando usas la red aislada para IoT",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios intentan crear una red WiFi aislada específicamente para sus bombillas, altavoces o enchufes, y al minuto descubren que la app del móvil ya no puede controlarlos en local o que no pueden enviar vídeo a su televisor.",
+        "Esto ocurre porque el aislamiento de invitados bloquea el tráfico multicast y mDNS necesario para el descubrimiento local (Google Cast, AirPlay, Matter o HomeKit). La solución varía según uses dispositivos dependientes de la nube o ecosistemas locales."
+      ],
+      "bullets": [
+        "Enchufes, bombillas y robots con nube (Tuya, Smart Life, Xiaomi, Tapo): funcionan perfectamente dentro de una red de invitados aislada en 2.4 GHz, ya que el móvil habla con el servidor en internet y no directamente con la bombilla.",
+        "Chromecast, Apple TV o altavoces Sonos: si quieres enviarles contenido desde tu móvil principal, deben permanecer en tu red principal o en una VLAN con repetidor mDNS, nunca en una red de invitados con bloqueo total de clientes.",
+        "Si tu router es antiguo y solo soporta una red de invitados, reserva esa red aislada para los aparatos IoT con peor historial de actualizaciones y comparte a las visitas un código QR temporal."
+      ]
+    },
+    {
+      "id": "errores-comunes-en-routers-de-operador-y-modo-ap",
+      "heading": "Errores frecuentes con routers en modo punto de acceso o repetidores",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo muy habitual aparece cuando conectas un segundo router en modo Punto de Acceso (AP) o usas un router neutro detrás del equipo de la operadora sin poner este último en modo bridge. En modo AP estándar, muchos routers económicos desactivan las funciones de cortafuegos y pierden la capacidad de aislar la subred de invitados frente a los puertos LAN del router principal.",
+        "En modelos bien diseñados como el ASUS RT-AX58U V2 o el TP-Link Archer AX55, la red de invitados mantiene el etiquetado VLAN o el filtrado en puente incluso en modo AP, aunque conviene comprobarlo desde un móvil conectado a esa red intentando abrir la IP del NAS o de la impresora. Si responde, mueve el WiFi al router principal o usa VLANs."
+      ],
+      "callout": {
+        "label": "Prueba de verificación en 15 segundos",
+        "text": "Conecta tu móvil a la red de invitados y haz ping a la IP local de tu ordenador o intenta abrir 192.168.1.1. Un aislamiento bien configurado debe devolver tiempo de espera agotado en ambos casos."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una red WiFi de invitados reduce la velocidad de mi red principal?",
+      "answer": "Activar un segundo SSID apenas consume un pequeño porcentaje de tiempo aire por las tramas beacon de gestión, totalmente imperceptible en un hogar normal. Solo notarás pérdida de velocidad si decenas de invitados o cámaras transmiten vídeo a la vez compartiendo la misma radio. En routers como el TP-Link Archer AX55 puedes fijar un tope de Mbps para invitados."
+    },
+    {
+      "question": "¿Puedo crear una red para visitas y otra distinta para IoT?",
+      "answer": "Sí, muchos routers modernos permiten habilitar entre dos y seis redes de invitados independientes en 2.4 GHz y 5 GHz. Lo recomendable es dejar una red en 2.4 GHz fija con cifrado WPA2 para bombillas, enchufes y electrodomésticos, y otra red con WPA2/WPA3 y temporizador de caducidad o límite de velocidad para las visitas puntuales."
+    },
+    {
+      "question": "¿Funciona el aislamiento de invitados si uso un repetidor WiFi barato?",
+      "answer": "En la mayoría de repetidores económicos que simplemente clonan la señal del router principal, el aislamiento falla porque todo el tráfico vuelve encapsulado bajo la misma interfaz hacia el router. Si quieres aislar de verdad a invitados o dispositivos Smart Home en toda la casa, necesitas un sistema Mesh compatible o puntos de acceso con soporte de VLAN."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-calidad-precio-casa",
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

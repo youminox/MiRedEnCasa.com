@@ -1,0 +1,263 @@
+{
+  "id": 275,
+  "slug": "tp-link-tl-wpa4220-kit-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "repetidores-plc",
+  "title": "TP-Link TL-WPA4220 Kit: análisis honesto (y su tope 100M)",
+  "metaDescription": "Analizamos el clásico PLC económico TP-Link TL-WPA4220: cuándo sirve para conexiones básicas y por qué sus puertos 100 Mbps y WiFi 2.4 GHz se quedan cortos.",
+  "primaryKeyword": "tp-link tl-wpa4220 opiniones",
+  "secondaryKeywords": [
+    "tp-link tl-wpa4220 opiniones amazon",
+    "tp-link tl-wpa4220 opiniones espana latinoamerica",
+    "tp-link tl-wpa4220",
+    "tp-link tl-pa7017p"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para tp-link tl-wpa4220 opiniones con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link TL-WPA4220",
+    "TP-Link TL-PA7017P",
+    "TP-Link TL-WPA8631P",
+    "TP-Link TL-WPA7617"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "HomePlug AV600 + WiFi N300 (solo 2.4 GHz)",
+    "coverageArea": "Hasta 300 m por circuito eléctrico",
+    "portsSpec": "2× Fast Ethernet 100 Mbps (emisor 1× 100M)",
+    "keyAlert": "Sus puertos de 100 Mbps limitan cualquier fibra por debajo de 95 Mbps reales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1449,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TP-Link TL-WPA4220 Kit sirve únicamente para llevar Internet básico a una habitación sin señal para navegación, Smart TV en HD o teletrabajo ligero gastando lo mínimo. Aunque anuncia 600 Mbps eléctricos, sus puertos son Fast Ethernet (100 Mbps) y su WiFi opera solo en 2.4 GHz (N300). Con fibra de 300 Mbps a 1 Gbps crea un cuello de botella severo: conviene saltar a un PLC AV1000 Gigabit.",
+  "comparisonTable": {
+    "caption": "TP-Link TL-WPA4220 Kit frente a sus alternativas PLC más vendidas de TP-Link",
+    "headers": [
+      "Modelo",
+      "Estándar PLC",
+      "WiFi integrado",
+      "Puertos Ethernet",
+      "Enchufe passthrough",
+      "Velocidad real"
+    ],
+    "rows": [
+      [
+        "TP-Link TL-WPA4220 Kit",
+        "HomePlug AV600",
+        "WiFi 4 N300 (2.4 GHz)",
+        "2× 100M + 1× 100M",
+        "No",
+        "35–85 Mbps"
+      ],
+      [
+        "TP-Link TL-PA7017P Kit",
+        "HomePlug AV1000",
+        "Sin WiFi (solo cable)",
+        "1× Gigabit por unidad",
+        "Sí (hasta 16 A)",
+        "180–350 Mbps"
+      ],
+      [
+        "TP-Link TL-WPA7617 Kit",
+        "HomePlug AV1000",
+        "WiFi 5 AC1200",
+        "1× Gigabit en receptor",
+        "Sí",
+        "150–320 Mbps"
+      ],
+      [
+        "TP-Link TL-WPA8631P Kit",
+        "HomePlug AV1300 MIMO",
+        "WiFi 5 AC1200",
+        "3× Gigabit en receptor",
+        "Sí (hasta 16 A)",
+        "250–450 Mbps"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link TL-WPA4220",
+      "badge": "🔎 Modelo Analizado",
+      "bestFor": "Presupuestos ajustados con conexiones lentas o usos básicos de menos de 80 Mbps",
+      "wifiStandard": "HomePlug AV600 + WiFi 4 N300 (2.4 GHz)",
+      "coverageArea": "Hasta 300 m de cableado eléctrico",
+      "portsSpec": "2× 10/100 Mbps en receptor + 1× 10/100 Mbps en emisor",
+      "priceRange": "40–55 € / $45–$60",
+      "keySpecs": [
+        "Botón Pair y clonado rápido Wi-Fi Clone",
+        "Gestión en la app tpPLC para horarios y estado de línea",
+        "Compatible con adaptadores HomePlug AV/AV2",
+        "Ahorro energético automático hasta un 85 % en reposo"
+      ],
+      "pros": [
+        "Muy barato y listo en dos minutos",
+        "Suficiente para streaming 1080p y domótica básica",
+        "Más estable que un repetidor WiFi barato tras muros gruesos"
+      ],
+      "cons": [
+        "Puertos 100 Mbps: nunca superarás los ~94 Mbps reales",
+        "WiFi solo en 2.4 GHz, muy saturado en pisos",
+        "Sin enchufe passthrough: inutiliza la toma de pared"
+      ],
+      "analysis": "El TP-Link TL-WPA4220 es un superventas histórico por precio y sencillez, compuesto habitualmente por el emisor TL-PA4010 y el receptor WiFi TL-WPA4220. Su trampa técnica reside en confundir los 600 Mbps teóricos sobre la línea eléctrica con la velocidad útil: al montar puertos Fast Ethernet de 100 Mbps, jamás entrega más de 92–94 Mbps por cable ni suele pasar de 35–65 Mbps en su única banda WiFi 2.4 GHz. Además, carece de toma eléctrica frontal, obligando a sacrificar un enchufe directo de pared porque las regletas filtran la señal. Solo compensa para televisores secundarios, inversores o segundas residencias.",
+      "queryES": "TP-Link TL-WPA4220 KIT PLC WiFi",
+      "queryUS": "TP-Link TL-WPA4220 KIT Powerline WiFi"
+    },
+    {
+      "name": "TP-Link TL-PA7017P",
+      "badge": "⚡ Mejor Calidad-Precio Cableado",
+      "bestFor": "Conectar por cable PC, consola o TV aprovechando fibra rápida",
+      "wifiStandard": "HomePlug AV1000 (1000 Mbps teóricos)",
+      "coverageArea": "Hasta 300 m de circuito eléctrico",
+      "portsSpec": "1× Gigabit Ethernet por unidad",
+      "priceRange": "45–60 € / $50–$65",
+      "keySpecs": [
+        "Puertos Gigabit que rompen el tope de 100 Mbps",
+        "Enchufe passthrough integrado con filtro de ruido",
+        "Instalación Plug & Play sin configuración",
+        "Estándar HomePlug AV2 de mayor eficiencia"
+      ],
+      "pros": [
+        "Triplica el caudal real frente al TL-WPA4220",
+        "Conserva el enchufe de pared para regletas",
+        "Cuesta casi lo mismo que el kit WPA4220"
+      ],
+      "cons": [
+        "No emite señal WiFi: solo para cable",
+        "Un único puerto RJ45 por adaptador"
+      ],
+      "analysis": "Para conectar un ordenador, consola o Smart TV 4K por cable, el TP-Link TL-PA7017P supera ampliamente al TL-WPA4220 por pocos euros más. Gracias a HomePlug AV2 de 1000 Mbps y sus puertos Gigabit reales, entrega entre 180 y 350 Mbps netos en instalaciones limpias. Su enchufe passthrough con filtro anti-interferencias permite conectar encima una regleta sin perder la toma de pared ni degradar el enlace de datos.",
+      "queryES": "TP-Link TL-PA7017P KIT PLC Gigabit",
+      "queryUS": "TP-Link TL-PA7017P Powerline Gigabit"
+    },
+    {
+      "name": "TP-Link TL-WPA7617",
+      "badge": "📶 Mejor Salto con WiFi 5",
+      "bestFor": "Quienes necesitan PLC con WiFi doble banda y puerto Gigabit económico",
+      "wifiStandard": "HomePlug AV1000 + WiFi 5 AC1200",
+      "coverageArea": "Hasta 300 m de cableado eléctrico",
+      "portsSpec": "1× Gigabit en emisor y receptor",
+      "priceRange": "65–85 € / $70–$90",
+      "keySpecs": [
+        "WiFi AC1200 doble banda (5 GHz y 2.4 GHz)",
+        "Puerto Gigabit real en ambos extremos",
+        "Enchufe eléctrico passthrough integrado",
+        "Soporte OneMesh/EasyMesh para roaming básico"
+      ],
+      "pros": [
+        "Elimina el cuello 100M y la congestión de 2.4 GHz",
+        "Buen equilibrio entre precio y velocidad inalámbrica",
+        "Mantiene libre el enchufe de pared"
+      ],
+      "cons": [
+        "Solo incluye un puerto LAN en el receptor",
+        "Cuerpo más voluminoso que el WPA4220"
+      ],
+      "analysis": "El TP-Link TL-WPA7617 es el sustituto lógico del TL-WPA4220 para hogares con fibra de 300 Mbps en adelante. Combina enlace AV1000 con WiFi AC1200 doble banda y puertos Gigabit. En edificios con decenas de redes vecinas, su banda de 5 GHz evita microcortes en videollamadas y multiplica por tres la velocidad real respecto al antiguo WPA4220, aunque limita el receptor a una sola boca Ethernet.",
+      "queryES": "TP-Link TL-WPA7617 KIT PLC WiFi AC1200",
+      "queryUS": "TP-Link TL-WPA7617 Powerline WiFi AC1200"
+    },
+    {
+      "name": "TP-Link TL-WPA8631P",
+      "badge": "🏆 Mejor PLC Avanzado",
+      "bestFor": "Salones o despachos con varios equipos cableados y casa grande",
+      "wifiStandard": "HomePlug AV1300 MIMO 2×2 + WiFi 5 AC1200",
+      "coverageArea": "Hasta 300 m con menor caída entre fases",
+      "portsSpec": "3× Gigabit en receptor + 1× Gigabit en emisor",
+      "priceRange": "95–125 € / $105–$135",
+      "keySpecs": [
+        "MIMO 2×2 usando fase, neutro y tierra",
+        "Tres puertos Gigabit integrados en el receptor",
+        "Enchufe passthrough filtrado hasta 16 A",
+        "OneMesh con Wi-Fi Auto-Sync"
+      ],
+      "pros": [
+        "Mayor estabilidad y velocidad en circuitos largos",
+        "Tres bocas Gigabit evitan comprar un switch",
+        "Hasta 350–450 Mbps reales en líneas limpias"
+      ],
+      "cons": [
+        "Precio muy superior al WPA4220",
+        "Tamaño grande en marcos de enchufes dobles"
+      ],
+      "analysis": "El TP-Link TL-WPA8631P ofrece el máximo rendimiento práctico en PLC doméstico con WiFi. Su modulación AV1300 MIMO 2×2 aprovecha también la toma de tierra para estabilizar la señal en viviendas amplias, alcanzando 250–450 Mbps reales. Con tres puertos Gigabit integrados en el extensor permite cablear televisor, consola y ordenador sin switch adicional, aunque su coste dobla al del WPA4220.",
+      "queryES": "TP-Link TL-WPA8631P KIT PLC",
+      "queryUS": "TP-Link TL-WPA8631P Powerline Kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuello-botella-puertos-100m-wifi-24ghz",
+      "heading": "Por qué los 600 Mbps de la caja se quedan en menos de 90 Mbps reales",
+      "level": 2,
+      "paragraphs": [
+        "La cifra AV600 mezcla la modulación eléctrica bruta con la capacidad real de los conectores. Un puerto Fast Ethernet (10/100 Mbps) tiene un techo físico de ~94 Mbps netos por la cabecera de trama, independientemente de que tu fibra sea de 600 Mbps o 1 Gbps.",
+        "En WiFi ocurre lo mismo: al usar únicamente WiFi 4 (802.11n) en 2.4 GHz, la velocidad real junto al extensor oscila entre 30 y 65 Mbps y sufre interferencias en edificios con muchos vecinos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Compra el TL-WPA4220 solo si tu tarifa no supera 100 Mbps; con fibra de 300 Mbps en adelante, pasa directamente a un kit AV1000 Gigabit como el TL-PA7017P o el TL-WPA7617."
+      }
+    },
+    {
+      "id": "instalacion-electrica-regletas-fases",
+      "heading": "Comportamiento en enchufes, regletas y cuadros eléctricos",
+      "level": 2,
+      "paragraphs": [
+        "Al carecer de enchufe passthrough, el TL-WPA4220 debe ir conectado directo a una toma libre de pared. En una regleta con interruptor o protector contra picos, los filtros atenúan la señal PLC y la velocidad cae por debajo de 15 Mbps.",
+        "En pisos bajo un mismo diferencial general enlaza sin problemas entre estancias, mientras que en chalets con varias fases o cuadros antiguos pierde mucha más tasa que un modelo AV1300 MIMO."
+      ],
+      "bullets": [
+        "Conecta ambos PLC siempre directos a la pared, nunca tras regletas ni SAI.",
+        "Aléjalos de cargadores conmutados baratos que inyectan ruido eléctrico.",
+        "Usa la app tpPLC para comprobar la velocidad del enlace físico y apagar los LED de noche."
+      ]
+    },
+    {
+      "id": "cuando-si-merece-la-pena-tl-wpa4220",
+      "heading": "Cuándo sigue compensando el TL-WPA4220 y cuándo descartarlo",
+      "level": 2,
+      "paragraphs": [
+        "Tiene sentido para conectar dispositivos de bajo consumo como un inversor solar, caldera, impresora o Smart TV secundaria en Full HD donde 50–80 Mbps estables bastan.",
+        "Descártalo si descargas juegos pesados, haces copias hacia un NAS o teletrabajas con archivos grandes en la nube, ya que su límite de 100 Mbps desperdicia tu conexión."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre el TP-Link TL-WPA4220 y un PLC Gigabit actual",
+    "paragraphs": [
+      "Revisa primero tu velocidad contratada y los enchufes disponibles en pared. Si junto al router o en la habitación solo tienes una toma ocupada por una regleta, el TL-WPA4220 te bloqueará el enchufe entero; en ese caso elige obligatoriamente un modelo con passthrough (acabado en P) como el TL-PA7017P o el TL-WPA8631P.",
+      "Después decide si necesitas WiFi en el destino. Para conectar solo consola, PC o televisor por cable, el TL-PA7017P cuesta casi igual que el WPA4220 pero triplica la velocidad al incorporar puertos Gigabit. Si también quieres cobertura inalámbrica rápida para móviles en 5 GHz, sube al TL-WPA7617.",
+      "Ten presente que aunque HomePlug AV y AV2 se pueden combinar entre sí en una misma casa, cualquier dispositivo enchufado al TL-WPA4220 seguirá limitado a 100 Mbps por cable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El TP-Link TL-WPA4220 sirve para fibra de 600 Mbps o 1 Gbps?",
+      "answer": "Funciona de forma estable, pero no aprovecharás tu tarifa: sus puertos Ethernet de 100 Mbps limitan la velocidad máxima real a ~94 Mbps por cable y unos 35–65 Mbps en WiFi 2.4 GHz. Para fibras rápidas conviene un PLC Gigabit."
+    },
+    {
+      "question": "¿Se puede enchufar el TL-WPA4220 en una regleta?",
+      "answer": "No es aconsejable. Los filtros e interruptores de las regletas atenúan la señal eléctrica de datos y desploman la velocidad o causan cortes. Debe ir directo al enchufe de pared."
+    },
+    {
+      "question": "¿Puedo añadir más receptores TL-WPA4220 al mismo emisor?",
+      "answer": "Sí, puedes emparejar más adaptadores HomePlug AV/AV2 compatibles pulsando el botón Pair en cada unidad, compartiendo el ancho de banda total de la línea eléctrica entre los nodos activos."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

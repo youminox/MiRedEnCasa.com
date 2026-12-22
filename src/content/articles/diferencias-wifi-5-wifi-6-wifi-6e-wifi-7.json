@@ -1,0 +1,160 @@
+{
+  "id": 23,
+  "slug": "diferencias-wifi-5-wifi-6-wifi-6e-wifi-7",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "routers-wifi",
+  "title": "WiFi 5 vs WiFi 6 vs WiFi 6E vs WiFi 7: diferencias reales",
+  "metaDescription": "Tabla técnica comparando velocidades reales, latencia, banda de 6 GHz, canales de 320 MHz y MLO entre WiFi 5, 6, 6E y 7 para saber cuándo actualizar.",
+  "primaryKeyword": "diferencias wifi 5 wifi 6 wifi 6e wifi 7",
+  "secondaryKeywords": [
+    "diferencias wifi 5 wifi 6 wifi 6e wifi 7 amazon",
+    "diferencias wifi 5 wifi 6 wifi 6e wifi 7 espana latinoamerica",
+    "tp-link archer be550",
+    "tp-link archer ax55"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver diferencias wifi 5 wifi 6 wifi 6e wifi 7 paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link Archer BE550",
+    "TP-Link Archer AX55"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "IEEE 802.11ac / ax / be",
+    "coverageArea": "Pisos 60 m² a casas 250 m²",
+    "portsSpec": "1 Gbps (WiFi 5/6) vs 2.5G–10G (WiFi 7)",
+    "keyAlert": "La banda de 6 GHz pierde alcance tras dos tabiques de ladrillo."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1261,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "WiFi 5 (802.11ac) sigue sirviendo para navegación básica hasta 400 Mbps reales, pero se satura con más de 15 dispositivos. WiFi 6 (802.11ax) añade OFDMA y 1024-QAM para mantener latencias estables con decenas de equipos. WiFi 6E abre la banda limpia de 6 GHz a corta distancia, mientras que WiFi 7 (802.11be) introduce canales de 320 MHz, 4K-QAM y Multi-Link Operation (MLO) para superar 1,5 Gbps inalámbricos si tu fibra y tus puertos Ethernet acompañan.",
+  "sections": [
+    {
+      "id": "evolucion-tecnica-estandares",
+      "heading": "Qué cambia exactamente entre 802.11ac, ax y be",
+      "level": 2,
+      "paragraphs": [
+        "Cada salto generacional en redes inalámbricas busca resolver un cuello de botella distinto. Cuando WiFi 5 (IEEE 802.11ac) se popularizó, el objetivo era superar la barrera de los 100 Mbps en la banda de 5 GHz mediante modulación 256-QAM y canales de 80 MHz. Su problema aparece en hogares con domótica, televisores 4K y teletrabajo simultáneo: solo habla con un grupo limitado de clientes a la vez y sufre caídas de rendimiento cuando varios equipos piden datos en el mismo instante.",
+        "WiFi 6 (802.11ax) no nació solo para aumentar la velocidad máxima por dispositivo, sino para multiplicar la eficiencia en entornos saturados. Al incorporar OFDMA tanto en subida como en bajada, un router como el TP-Link Archer AX55 divide un canal en subportadoras pequeñas y entrega paquetes a varios móviles, bombillas y portátiles dentro de una misma transmisión. Además, Target Wake Time (TWT) programa cuándo despiertan los sensores IoT para ahorrar batería y reducir colisiones en el aire."
+      ],
+      "bullets": [
+        "WiFi 5 (2013): opera solo en 5 GHz (la banda de 2,4 GHz sigue bajo WiFi 4), modulación máxima 256-QAM y canales habituales de 80 MHz.",
+        "WiFi 6 (2019): actúa en 2,4 GHz y 5 GHz, sube a 1024-QAM, añade OFDMA bidireccional y soporta canales de 160 MHz en routers de gama media-alta.",
+        "WiFi 6E (2021): mantiene la base de WiFi 6 pero habilita el espectro de 6 GHz (en España y Europa 5945–6425 MHz, 480 MHz disponibles; en parte de Latinoamérica hasta 1200 MHz).",
+        "WiFi 7 (2024): estandarizado como 802.11be, duplica el ancho de canal a 320 MHz, escala la modulación a 4096-QAM (4K-QAM) e introduce MLO y Punctured Preamble."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-wifi-5-6-6e-7",
+      "heading": "Tabla técnica comparativa: velocidades reales, latencia y espectro",
+      "level": 2,
+      "paragraphs": [
+        "Las cifras comerciales que imprimen los fabricantes en las cajas (AX3000, BE9300) suman el ancho de banda teórico de todas las radios a la vez. En una vivienda real con paredes de ladrillo u hormigón, un cliente portátil o teléfono móvil 2×2 MIMO obtiene entre un 45 % y un 60 % de la tasa física de enlace a corta distancia, y bastante menos al cruzar dos tabiques."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de estándares WiFi en uso doméstico real (clientes 2×2 MIMO)",
+        "headers": [
+          "Parámetro",
+          "WiFi 5 (802.11ac)",
+          "WiFi 6 (802.11ax)",
+          "WiFi 6E (802.11ax 6 GHz)",
+          "WiFi 7 (802.11be)"
+        ],
+        "rows": [
+          [
+            "Bandas de frecuencia",
+            "5 GHz (2,4 GHz en N)",
+            "2,4 GHz + 5 GHz",
+            "2,4 GHz + 5 GHz + 6 GHz",
+            "2,4 GHz + 5 GHz + 6 GHz"
+          ],
+          [
+            "Ancho de canal máximo",
+            "80 MHz (160 MHz raro)",
+            "160 MHz",
+            "160 MHz",
+            "320 MHz"
+          ],
+          [
+            "Modulación máxima",
+            "256-QAM",
+            "1024-QAM",
+            "1024-QAM",
+            "4096-QAM (4K-QAM)"
+          ],
+          [
+            "Velocidad real típica (misma sala)",
+            "350–500 Mbps",
+            "650–950 Mbps",
+            "950–1.400 Mbps",
+            "1.500–2.800 Mbps"
+          ],
+          [
+            "Latencia bajo carga",
+            "Media-alta (15–40 ms extra)",
+            "Baja (4–12 ms extra)",
+            "Muy baja (2–6 ms)",
+            "Ultra baja (< 3 ms con MLO)"
+          ],
+          [
+            "Gestión multi-banda",
+            "Band Steering básico",
+            "Band Steering + OFDMA",
+            "6 GHz dedicada limpia",
+            "MLO (agregación/conmutación)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "impacto-de-la-banda-6-ghz-y-mlo",
+      "heading": "La banda de 6 GHz y el Multi-Link Operation (MLO) en casa",
+      "level": 2,
+      "paragraphs": [
+        "El gran argumento de WiFi 6E y WiFi 7 frente a WiFi 6 es el acceso al espectro de 6 GHz. En edificios de pisos en Madrid, Ciudad de México o Bogotá, la banda de 5 GHz suele estar congestionada por redes vecinas y radares meteorológicos (canales DFS) que obligan al router a saltar de frecuencia. La banda de 6 GHz no admite dispositivos antiguos de WiFi 4 o 5, por lo que ofrece canales limpios de 160 MHz o 320 MHz sin interferencias de routers viejos.",
+        "Sin embargo, la física juega en contra del alcance: a mayor frecuencia, mayor atenuación. Un enlace en 6 GHz atraviesa con soltura un tabique de pladur, pero cae drásticamente tras dos paredes de ladrillo macizo o un forjado de hormigón. Aquí es donde WiFi 7 marca una diferencia práctica gracias a Multi-Link Operation (MLO). Un router tribanda como el TP-Link Archer BE550 permite que un móvil compatible se conecte simultáneamente a 5 GHz y 6 GHz: si te alejas del salón y la señal de 6 GHz pierde fuerza, los paquetes fluyen por 5 GHz sin microcortes ni renegociaciones de sesión."
+      ],
+      "callout": {
+        "label": "Regla de cuello de botella Ethernet",
+        "text": "De nada sirve comprar un router WiFi 6E o WiFi 7 si sus puertos WAN y LAN son de 1 Gbps y tu fibra es de 1 Gbps: por cable nunca entrará más de 940 Mbps útiles. Para aprovechar WiFi 7 necesitas puertos de 2,5 GbE o 10 GbE y una tarifa de fibra multi-gigabit o transferencia local hacia un NAS."
+      }
+    },
+    {
+      "id": "cuando-merece-la-pena-actualizar",
+      "heading": "Cuándo te conviene quedarte como estás y cuándo actualizar",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar de estándar sin revisar tus dispositivos cliente suele generar decepción. Un iPhone 13, un portátil de 2021 o una Smart TV estándar solo llegan a WiFi 6 (o WiFi 5 en televisores). Aunque conectes un router WiFi 7 de última generación, esos equipos seguirán negociando enlaces WiFi 5 o WiFi 6. El único beneficio inmediato en esos casos vendrá de un mejor procesador del router, amplificadores de señal más limpios y un mejor reparto del tráfico.",
+        "Si tu router actual es el equipo básico WiFi 5 de la operadora y tienes fibra de 600 Mbps o 1 Gbps con más de 20 dispositivos conectados, el salto más rentable es ir directo a un router WiFi 6 bien construido como el TP-Link Archer AX55 o un sistema Mesh WiFi 6. En cambio, si acabas de contratar fibra de 2 Gbps o superior, usas gafas de realidad virtual inalámbricas (PCVR) o tienes móviles recientes con WiFi 7, apostar por un router tribanda como el TP-Link Archer BE550 te asegura puertos de 2,5 GbE, canales de 320 MHz y un margen de vigencia de al menos cinco años."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito cambiar mis móviles y portátiles para notar WiFi 6 o WiFi 7?",
+      "answer": "Para aprovechar las velocidades máximas, OFDMA completo, la banda de 6 GHz o el modo MLO, tanto el router como el dispositivo cliente deben soportar el mismo estándar. Aun así, al sustituir un router WiFi 5 básico de operadora por un buen router WiFi 6 o 7, tus equipos antiguos también mejoran en estabilidad gracias a una CPU más potente y mejor gestión de colas."
+    },
+    {
+      "question": "¿WiFi 7 tiene más alcance que WiFi 5 o WiFi 6?",
+      "answer": "No por arte de magia. Los límites legales de potencia de transmisión (EIRP) en 2,4 GHz y 5 GHz son los mismos para todos los estándares. WiFi 7 rinde mejor a media distancia gracias a MLO y Punctured Preamble, que esquiva interferencias parciales del canal, pero la banda de 6 GHz siempre tendrá menos penetración en muros gruesos que la de 5 GHz."
+    },
+    {
+      "question": "¿Merece la pena comprar un router WiFi 6E hoy frente a uno WiFi 7?",
+      "answer": "Solo si encuentras una oferta muy agresiva en WiFi 6E. Los precios de los routers WiFi 7 de gama media con puertos de 2,5 GbE ya han bajado bastante y ofrecen retrocompatibilidad total con WiFi 6E, además de incluir MLO y soporte futuro para canales de 320 MHz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-routers-wifi-7-amazon",
+    "tp-link-archer-ax55-analisis-opiniones",
+    "asus-rt-ax86u-pro-analisis-opiniones",
+    "mejores-sistemas-wifi-mesh-casa"
+  ]
+}

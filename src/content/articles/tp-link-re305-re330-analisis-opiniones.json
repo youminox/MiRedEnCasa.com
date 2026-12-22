@@ -1,0 +1,272 @@
+{
+  "id": 195,
+  "slug": "tp-link-re305-re330-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "repetidores-plc",
+  "title": "TP-Link RE305 / RE330 (AC1200): análisis económico real",
+  "metaDescription": "Revisamos los superventas económicos TP-Link RE305 y RE330: por qué su puerto Ethernet de 100 Mbps limita la fibra rápida y cuándo sí son buena compra.",
+  "primaryKeyword": "tp-link re305 re330 opiniones",
+  "secondaryKeywords": [
+    "tp-link re305 re330 opiniones amazon",
+    "tp-link re305 re330 opiniones espana latinoamerica",
+    "tp-link re305",
+    "tp-link re330"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español para tp-link re305 re330 opiniones con modelos reales en Amazon.es y Amazon.com.",
+  "amazonBrandsModels": [
+    "TP-Link RE305",
+    "TP-Link RE330",
+    "TP-Link RE505X",
+    "Xiaomi Range Extender AC1200"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "WiFi 5 AC1200 (867 + 300 Mbps)",
+    "coverageArea": "Zonas muertas de 40–75 m²",
+    "portsSpec": "1× Fast Ethernet 10/100 Mbps",
+    "keyAlert": "Puerto Ethernet limitado a 100 Mbps: cuello de botella en fibra de 300+ Mbps"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "9 min de lectura",
+  "wordCount": 1731,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los TP-Link RE305 y RE330 comparten exactamente la misma electrónica AC1200 (WiFi 5 doble banda) con soporte OneMesh y precio muy contenido, diferenciándose solo en antenas externas frente a diseño compacto interno. Cumplen de sobra para llevar señal estable a un dormitorio en conexiones de hasta 100–150 Mbps, pero su puerto Ethernet de 100 Mbps (Fast Ethernet) limita gravemente cualquier fibra moderna de 300 Mbps o 1 Gbps.",
+  "comparisonTable": {
+    "caption": "TP-Link RE305 y RE330 frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Estándar WiFi",
+      "Puerto Ethernet",
+      "Red Mesh",
+      "Antenas / Diseño",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "TP-Link RE305",
+        "WiFi 5 AC1200 (867+300)",
+        "1× 10/100 Mbps",
+        "OneMesh",
+        "2 externas orientables",
+        "22–29 € / $25–$33"
+      ],
+      [
+        "TP-Link RE330",
+        "WiFi 5 AC1200 (867+300)",
+        "1× 10/100 Mbps",
+        "OneMesh",
+        "Internas compactas",
+        "24–32 € / $27–$35"
+      ],
+      [
+        "TP-Link RE505X",
+        "WiFi 6 AX1500 (1201+300)",
+        "1× Gigabit 1000 Mbps",
+        "EasyMesh / OneMesh",
+        "2 externas orientables",
+        "45–59 € / $49–$65"
+      ],
+      [
+        "Xiaomi Range Extender AC1200",
+        "WiFi 5 AC1200 (867+300)",
+        "1× 10/100 Mbps",
+        "No",
+        "2 externas fijas",
+        "18–24 € / $22–$28"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link RE305",
+      "badge": "🏆 Superventas Económico",
+      "bestFor": "Pisos pequeños con fibra básica o cobertura ligera para móvil y Smart TV",
+      "wifiStandard": "WiFi 5 AC1200 (867 + 300 Mbps)",
+      "coverageArea": "45–75 m² adicionales",
+      "portsSpec": "1× RJ45 Fast Ethernet 10/100 Mbps",
+      "priceRange": "22–29 € / $25–$33",
+      "keySpecs": [
+        "Doble banda simultánea AC1200 con modo High Speed",
+        "Dos antenas externas abatibles e indicador LED de señal",
+        "Modo Punto de Acceso (AP) cableado y app TP-Link Tether",
+        "Compatible con redes TP-Link OneMesh"
+      ],
+      "pros": [
+        "Muy barato y configuración guiada en tres minutos",
+        "LED de intensidad útil para encontrar el enchufe intermedio exacto",
+        "Estable para streaming 4K (25 Mbps) o videollamadas en dormitorios"
+      ],
+      "cons": [
+        "Puerto RJ45 capado a 100 Mbps (unos 94 Mbps reales)",
+        "Sin WiFi 6 ni mejora OFDMA en entornos saturados"
+      ],
+      "analysis": "El TP-Link RE305 lidera las ventas de Amazon porque resuelve zonas muertas concretas sin complicaciones técnicas. Su radio WiFi 5 2×2 alcanza 867 Mbps teóricos en 5 GHz, que en modo repetidor semidúplex se traducen en 90 a 160 Mbps reales tras un par de tabiques de ladrillo. Su verdadero freno está en el puerto inferior RJ45, limitado a Fast Ethernet (10/100 Mbps). Si conectas por cable una consola o un PC, o si lo configuras como Punto de Acceso cableado desde un router de 600 Mbps, jamás superarás los 94 Mbps reales. Frente al RE330 rinde igual, pero sus antenas externas permiten orientar la señal en enchufes bajos.",
+      "queryES": "TP-Link RE305 AC1200",
+      "queryUS": "TP-Link RE305 AC1200"
+    },
+    {
+      "name": "TP-Link RE330",
+      "badge": "✨ Diseño Más Compacto",
+      "bestFor": "Pasillos estrechos o habitaciones donde las antenas externas estorban",
+      "wifiStandard": "WiFi 5 AC1200 (867 + 300 Mbps)",
+      "coverageArea": "45–75 m² adicionales",
+      "portsSpec": "1× RJ45 Fast Ethernet 10/100 Mbps",
+      "priceRange": "24–32 € / $27–$35",
+      "keySpecs": [
+        "Hardware AC1200 con antenas internas en chasis blanco liso",
+        "Compatible con TP-Link OneMesh para unificar nombre de red",
+        "Modo Punto de Acceso cableado y programación horaria de LEDs"
+      ],
+      "pros": [
+        "Estética limpia sin antenas sobresalientes ni riesgo de golpes",
+        "Misma estabilidad térmica y firmware sencillo desde Tether",
+        "Soporte OneMesh si ya tienes router TP-Link compatible"
+      ],
+      "cons": [
+        "Mantiene el cuello de botella del puerto de 100 Mbps",
+        "Suele costar unos euros más que el RE305 con idéntico hardware"
+      ],
+      "analysis": "El TP-Link RE330 es el hermano gemelo del RE305 en formato discreto. Comparte las mismas cifras AC1200 (300 Mbps en 2.4 GHz y 867 Mbps en 5 GHz), idéntico puerto Ethernet de 100 Mbps y la misma interfaz en TP-Link Tether. Al integrar las antenas dentro de la carcasa evita roturas en pasillos estrechos o detrás de muebles. En pruebas reales detrás de dos paredes de ladrillo hueco ofrece prácticamente la misma cobertura que el RE305. Solo merece el sobrecoste si priorizas la estética compacta; además, recuerda que OneMesh únicamente funciona con routers TP-Link compatibles, no con el router de tu operadora.",
+      "queryES": "TP-Link RE330 AC1200",
+      "queryUS": "TP-Link RE330 AC1200"
+    },
+    {
+      "name": "TP-Link RE505X",
+      "badge": "🚀 Salto Recomendado a Gigabit",
+      "bestFor": "Fibra de 300 Mbps a 1 Gbps que necesita WiFi 6 y puerto Ethernet real",
+      "wifiStandard": "WiFi 6 AX1500 (1201 + 300 Mbps)",
+      "coverageArea": "65–100 m² adicionales",
+      "portsSpec": "1× RJ45 Gigabit 10/100/1000 Mbps",
+      "priceRange": "45–59 € / $49–$65",
+      "keySpecs": [
+        "Radio de 5 GHz WiFi 6 con modulación 1024-QAM y OFDMA",
+        "Puerto Ethernet Gigabit completo para modo AP o PC cableado",
+        "Compatible con EasyMesh y OneMesh según revisión"
+      ],
+      "pros": [
+        "Puerto Gigabit real: permite exprimir fibra rápida en modo AP",
+        "Menor latencia y mejor gestión de múltiples móviles simultáneos",
+        "Diferencia de precio muy razonable frente al salto técnico"
+      ],
+      "cons": [
+        "La banda de 2.4 GHz permanece en estándar WiFi 4 (300 Mbps)",
+        "Cuerpo algo ancho en enchufes dobles verticales"
+      ],
+      "analysis": "Comparar el TP-Link RE505X con los RE305 y RE330 deja claro por qué merece la pena invertir veinte euros más si tienes fibra actual: incorpora puerto Gigabit real y WiFi 6 en 5 GHz hasta 1.201 Mbps. Si tiras un cable de red hasta una habitación y lo configuras en modo Punto de Acceso, entrega entre 450 y 750 Mbps inalámbricos reales en lugar de quedarse clavado en 94 Mbps. Incluso como repetidor puro sin cables, la eficiencia de WiFi 6 mantiene el ping mucho más estable en videollamadas o juego casual.",
+      "queryES": "TP-Link RE505X AX1500",
+      "queryUS": "TP-Link RE505X AX1500"
+    },
+    {
+      "name": "Xiaomi Range Extender AC1200",
+      "badge": "💸 Alternativa Mínima",
+      "bestFor": "Presupuestos muy ajustados para domótica o navegación ligera",
+      "wifiStandard": "WiFi 5 AC1200 (867 + 300 Mbps)",
+      "coverageArea": "40–65 m² adicionales",
+      "portsSpec": "1× RJ45 Fast Ethernet 10/100 Mbps",
+      "priceRange": "18–24 € / $22–$28",
+      "keySpecs": [
+        "Doble banda 2.4 GHz y 5 GHz con puerto Ethernet de 100 Mbps",
+        "Gestión desde la app Xiaomi Home / Mi Home",
+        "Chasis negro mate compacto con dos antenas fijas"
+      ],
+      "pros": [
+        "Suele ser el repetidor doble banda más barato en oferta",
+        "Integración cómoda si ya usas sensores o cámaras Xiaomi"
+      ],
+      "cons": [
+        "Puerto limitado también a 100 Mbps y sin soporte Mesh estándar",
+        "App Mi Home menos técnica y más lenta que TP-Link Tether"
+      ],
+      "analysis": "El Xiaomi Range Extender AC1200 compite euro a euro con el RE305 ofreciendo idéntico techo físico: doble banda WiFi 5 AC1200 y un puerto RJ45 de 100 Mbps. Su alcance real oscila entre 70 y 130 Mbps según muros y saturación vecinal. Pierde frente a TP-Link en software: la aplicación Xiaomi Home ofrece menos diagnósticos de red y carece de ecosistema OneMesh o EasyMesh. Solo compensa si cae por debajo de 20 euros y ya controlas otros dispositivos Xiaomi.",
+      "queryES": "Xiaomi Mi WiFi Range Extender AC1200",
+      "queryUS": "Xiaomi WiFi Range Extender AC1200"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuello-botella-puerto-100-mbps",
+      "heading": "El cuello de botella del puerto Ethernet 10/100 Mbps en fibra moderna",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores adquieren el RE305 o el RE330 confiando en el sello «AC1200» de la caja, pero al enchufar un cable Ethernet a su ordenador o televisor el test de velocidad se clava entre 92 y 95 Mbps. Ambos montan un puerto Fast Ethernet 10/100 Mbps para reducir costes.",
+        "Peor aún es usarlos en modo Punto de Acceso cableado desde un router de fibra de 600 Mbps o 1 Gbps: ese mismo puerto de 100 Mbps actúa de entrada y estrangula todo el tráfico WiFi por debajo de los 94 Mbps reales."
+      ],
+      "bullets": [
+        "Fibra de 100 Mbps o ADSL: el puerto Fast Ethernet no supone pérdida.",
+        "Fibra de 300 a 1.000 Mbps cableada: pierdes entre el 68 % y el 90 % de tu tarifa.",
+        "Modo AP cableado: un repetidor Gigabit como el RE505X multiplica por cinco la velocidad."
+      ],
+      "callout": {
+        "label": "Diagnóstico inmediato",
+        "text": "Si un test por cable marca 94 Mbps exactos, el puerto ha negociado a 100 Mbps. Ningún ajuste de firmware lo acelerará: requiere hardware Gigabit."
+      }
+    },
+    {
+      "id": "diferencias-re305-vs-re330-y-onemesh",
+      "heading": "RE305 vs RE330 en viviendas reales y límites de OneMesh",
+      "level": 2,
+      "paragraphs": [
+        "En pisos de ladrillo hueco o muros de carga de hormigón armado, el RE305 y el RE330 pierden señal al mismo ritmo. La clave práctica es enchufarlos a mitad de camino donde el LED frontal luzca azul fijo (buena entrada en 5 GHz), nunca dentro de la habitación ya sin cobertura.",
+        "Respecto a TP-Link OneMesh, solo unifica el nombre WiFi con itinerancia asistida si tu router principal también es un TP-Link compatible. Con routers de Movistar, Orange, Digi o Telmex funcionarán como repetidores universales convencionales."
+      ],
+      "bullets": [
+        "RE305: mejor relación precio-rendimiento si las dos antenas no estorban.",
+        "RE330: preferible en pasillos estrechos donde evitar golpes.",
+        "Modo High Speed: dedica 5 GHz al enlace con el router si atraviesas paredes gruesas."
+      ],
+      "callout": {
+        "label": "Ubicación óptima",
+        "text": "Evita enchufes tras muebles metálicos o a ras de suelo bajo mesas; subir el repetidor a media altura suma entre 20 y 40 Mbps."
+      }
+    },
+    {
+      "id": "cuando-comprar-y-cuando-subir-gama",
+      "heading": "Cuándo siguen siendo buena compra y cuándo subir de gama",
+      "level": 2,
+      "paragraphs": [
+        "Pese al recorte del puerto Ethernet, los TP-Link RE305 y RE330 resuelven con fiabilidad escenarios sencillos por menos de 30 euros: dar WiFi a cámaras domóticas, enchufes inteligentes en 2.4 GHz, un televisor en 4K o navegación móvil en una terraza.",
+        "En cambio, si teletrabajas con descargas pesadas, juegas en línea o tienes fibra de 600 Mbps a 1 Gbps buscando aprovecharla en toda la casa, conviene dar el salto a un repetidor WiFi 6 Gigabit como el RE505X o a un sistema Mesh."
+      ],
+      "bullets": [
+        "Cómpralo para cobertura ligera de móviles, Smart TV y domótica.",
+        "Descártalo si conectarás PC o consola por cable buscando más de 100 Mbps.",
+        "Con tres o más muros de hormigón, valora PLC passthrough o cableado Ethernet."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir entre RE305, RE330 o un modelo Gigabit",
+    "paragraphs": [
+      "Antes de decidirte, mide la velocidad útil que necesitas en la estancia alejada. Ver vídeo en 4K consume unos 25 Mbps y una videollamada apenas 6 Mbps; para ese uso doméstico ligero, los RE305 y RE330 cumplen sobradamente a bajo precio.",
+      "Entre ambos gemelos manda la ergonomía: elige el RE330 si irá en un pasillo o zona visible sin espacio para antenas desplegables, y quédate con el RE305 si va oculto y cuesta unos euros menos.",
+      "Si tu tarifa supera los 300 Mbps, conectas equipos por cable o planeas usarlo como Punto de Acceso cableado, descarta ambos modelos AC1200 y compra directamente el TP-Link RE505X con puerto Gigabit y WiFi 6."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia real entre el TP-Link RE305 y el RE330?",
+      "answer": "En velocidad WiFi y electrónica son prácticamente idénticos: ambos son AC1200 con soporte OneMesh y puerto Ethernet de 100 Mbps. La única diferencia es física: el RE305 lleva dos antenas externas orientables y el RE330 las oculta dentro de un cuerpo blanco más compacto."
+    },
+    {
+      "question": "¿Por qué mi TP-Link RE305 o RE330 no pasa de 95 Mbps por cable?",
+      "answer": "Porque su puerto RJ45 inferior es Fast Ethernet (10/100 Mbps), no Gigabit. Aunque tengas fibra de 600 Mbps o 1 Gbps, cualquier equipo cableado al repetidor —o el repetidor en modo Punto de Acceso cableado— queda limitado físicamente a unos 94 Mbps reales."
+    },
+    {
+      "question": "¿Funcionan el RE305 y RE330 con routers de Movistar, Orange, Digi o Telmex?",
+      "answer": "Sí, funcionan de forma universal con cualquier router mediante WPS o la app Tether. Lo único que no se activa con routers de operadoras es OneMesh, que exige un router principal TP-Link compatible; trabajarán como repetidores estándar."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}

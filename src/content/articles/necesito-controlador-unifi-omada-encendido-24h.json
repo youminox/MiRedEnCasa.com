@@ -1,0 +1,165 @@
+{
+  "id": 156,
+  "slug": "necesito-controlador-unifi-omada-encendido-24h",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "puntos-acceso-poe",
+  "title": "¿Hay que dejar encendido el controlador UniFi u Omada 24/7?",
+  "metaDescription": "Desmontamos el miedo más común: qué funciones siguen operando 100% solas si apagas el PC (WiFi, VLANs, roaming) y cuáles sí requieren controlador activo.",
+  "primaryKeyword": "controlador unifi omada encendido 24 horas",
+  "secondaryKeywords": [
+    "controlador unifi omada encendido 24 horas amazon",
+    "controlador unifi omada encendido 24 horas espana latinoamerica",
+    "ubiquiti unifi u6 pro",
+    "tp-link omada eap650"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver controlador unifi omada encendido 24 horas paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "Ubiquiti UniFi U6 Pro",
+    "TP-Link Omada EAP650"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "UniFi Network / Omada SDN",
+    "coverageArea": "Redes de 1 a 10+ puntos de acceso",
+    "portsSpec": "Plano de datos vs Plano de control",
+    "keyAlert": "El WiFi y las VLAN siguen operando sin PC, pero pierdes estadísticas y portal cautivo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1170,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No necesitas dejar el ordenador encendido 24/7 para que tus puntos de acceso UniFi u Omada emitan WiFi. Una vez aprovisionados, equipos como el Ubiquiti UniFi U6 Pro o el TP-Link Omada EAP650 guardan las redes, contraseñas y VLANs en su memoria interna y operan de forma autónoma. Sin embargo, apagar el controlador desactiva el historial de tráfico, el portal cautivo de invitados y, en el caso de Omada, el Fast Roaming asistido por software.",
+  "sections": [
+    {
+      "id": "plano-de-datos-vs-plano-de-control-en-sdn",
+      "heading": "Por qué el WiFi no se corta al apagar el controlador",
+      "level": 2,
+      "paragraphs": [
+        "La duda sobre tener el controlador unifi omada encendido 24 horas surge por confundir un controlador SDN (Software-Defined Networking) con un router tradicional. En un despliegue con puntos de acceso empresariales en casa, el tráfico de tus dispositivos nunca pasa por el software instalado en tu ordenador.",
+        "Cuando aplicas un cambio desde UniFi Network Server o Omada Software Controller, el programa envía el archivo de configuración a cada punto de acceso y switch compatible. A partir de ese instante, el hardware ejecuta el encaminamiento de capa 2, el cifrado WPA2/WPA3 y el etiquetado de VLANs localmente en su propio procesador, incluso si desconectas el PC de la corriente."
+      ],
+      "bullets": [
+        "Tus SSIDs (2.4, 5 y 6 GHz), claves, aislamiento de invitados básico y reglas de potencia siguen activos tras reiniciar un punto de acceso.",
+        "El servidor DHCP y la salida a internet dependen exclusivamente de tu router principal o firewall, nunca del controlador WiFi."
+      ]
+    },
+    {
+      "id": "que-funciones-requieren-controlador-activo-24-7",
+      "heading": "Qué sigue funcionando y qué se pierde si apagas el controlador",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la conectividad básica permanece intacta, no todas las prestaciones avanzadas viven dentro de los puntos de acceso. Las funciones que exigen coordinación centralizada en tiempo real o almacenamiento continuo quedan pausadas en cuanto cierras la aplicación.",
+        "Existe además una diferencia práctica importante entre ecosistemas: mientras UniFi almacena los parámetros de Fast Roaming (802.11r/k) dentro de cada punto de acceso tras el aprovisionamiento, la plataforma TP-Link Omada necesita que el controlador permanezca online para coordinar el salto rápido entre nodos y la optimización automática de canales."
+      ],
+      "table": {
+        "caption": "Comportamiento de funciones clave con el controlador apagado",
+        "headers": [
+          "Función de red",
+          "Ubiquiti UniFi (controlador apagado)",
+          "TP-Link Omada (controlador apagado)",
+          "¿Requiere 24/7?"
+        ],
+        "rows": [
+          [
+            "Emisión WiFi, SSIDs y VLANs",
+            "Funciona al 100 %",
+            "Funciona al 100 %",
+            "No"
+          ],
+          [
+            "Fast Roaming (802.11k/v/r)",
+            "Sigue activo en los APs",
+            "Se desactiva hasta encenderlo",
+            "Sí en Omada / No en UniFi"
+          ],
+          [
+            "Portal cautivo y vouchers",
+            "Deja de autenticar clientes",
+            "Deja de autenticar clientes",
+            "Sí"
+          ],
+          [
+            "Estadísticas, clientes y DPI",
+            "No registra datos ni alertas",
+            "No registra datos ni alertas",
+            "Sí"
+          ],
+          [
+            "Ajuste automático de canales (AI)",
+            "Congela la última selección",
+            "Congela la última selección",
+            "Sí"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "unifi-u6-pro-y-omada-eap650-en-entornos-domesticos",
+      "heading": "Cómo se comportan el UniFi U6 Pro y el Omada EAP650 en casa",
+      "level": 2,
+      "paragraphs": [
+        "Si solo instalas un único punto de acceso potente como el Ubiquiti UniFi U6 Pro en un piso de una planta, ni siquiera hace falta ejecutar el controlador de continuo. Puedes configurarlo desde la app móvil UniFi en modo autónomo (Standalone) o desde tu portátil en diez minutos, cerrar el software y olvidarte hasta que quieras actualizar el firmware o cambiar la contraseña.",
+        "El panorama cambia cuando montas dos o tres unidades —por ejemplo, varios TP-Link Omada EAP650 repartidos entre plantas— y buscas que las videollamadas por móvil no sufran microcortes al subir escaleras. En ese escenario multi-AP, mantener el controlador de Omada activo garantiza el intercambio rápido de claves entre puntos de acceso y evita que un cliente se quede enganchado al nodo lejano."
+      ],
+      "callout": {
+        "label": "Nota sobre Mesh inalámbrico",
+        "text": "Si conectas un punto de acceso de forma inalámbrica (Wireless Uplink / Mesh) sin cable Ethernet, mantén el controlador encendido o usa la configuración por defecto sin cambios frecuentes para evitar desincronizaciones tras cortes de luz."
+      }
+    },
+    {
+      "id": "alternativas-bajo-consumo-para-tener-controlador-24-7",
+      "heading": "Cómo tener el controlador 24/7 sin dejar tu PC de sobremesa encendido",
+      "level": 2,
+      "paragraphs": [
+        "Dejar un ordenador de escritorio consumiendo 80 W todo el año para gestionar dos puntos de acceso no tiene sentido económico. Por suerte, ambos fabricantes ofrecen alternativas de bajo consumo (entre 3 W y 8 W) o sin hardware adicional.",
+        "En TP-Link Omada puedes usar el controlador físico OC200 alimentado por PoE desde el mismo switch, o activar la versión Omada Cloud-Based Controller (plan gratuito Essentials para funciones básicas). En Ubiquiti, si ya quieres cambiar tu router por uno propio, un UniFi Cloud Gateway Ultra o Express integra el router y el controlador en una sola caja; también puedes alojar ambos controladores en un contenedor Docker dentro de una Raspberry Pi o un NAS Synology que ya esté encendido 24 horas."
+      ],
+      "bullets": [
+        "TP-Link Omada OC200 o Docker en NAS/Raspberry Pi: consumo inferior a 5 W y acceso remoto gratuito desde la app.",
+        "Ubiquiti Cloud Gateway Ultra / Cloud Key+: centraliza la gestión UniFi sin depender de un PC Windows o Mac.",
+        "Modo Standalone: válido en casas con 1 solo punto de acceso donde no necesitas roaming ni gráficas."
+      ]
+    },
+    {
+      "id": "buenas-practicas-si-usas-controlador-en-pc-puntual",
+      "heading": "Pasos imprescindibles si decides abrir el controlador solo de vez en cuando",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres instalar el software en tu portátil principal y abrirlo únicamente cada pocos meses para aplicar actualizaciones, debes tomar dos precauciones críticas. El controlador vincula los puntos de acceso mediante certificados criptográficos y credenciales SSH locales generadas durante la adopción inicial.",
+        "Si formateas tu ordenador sin haber exportado una copia de seguridad, cuando reinstales el controlador no podrás gestionar los equipos ya instalados y tendrás que subirte a una escalera a pulsar el botón físico de reset con un clip."
+      ],
+      "bullets": [
+        "Paso 1: Exporta siempre el archivo de backup (.unf en UniFi / .cfg en Omada) en la nube o en un pendrive tras cada cambio.",
+        "Paso 2: Anota las credenciales de 'Device SSH Authentication' que genera el sitio antes de cerrar el programa.",
+        "Paso 3: Asigna una IP estática o reserva DHCP al portátil si quieres abrirlo siempre desde la misma dirección sin re-adoptar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se corta el WiFi si cierro la aplicación de UniFi o Omada en mi ordenador?",
+      "answer": "No. Una vez que el punto de acceso recibe la configuración (estado 'Connected' o 'Online'), guarda las redes WiFi, contraseñas y VLANs en su memoria flash. Tus móviles, televisores y ordenadores seguirán navegando con total normalidad cuando apagues el PC donde instalaste el controlador."
+    },
+    {
+      "question": "¿Funciona el roaming entre dos TP-Link Omada EAP650 sin controlador encendido?",
+      "answer": "El cambio estándar de punto de acceso iniciado por el móvil (roaming pasivo 802.11 básico) sí sigue operando, pero el Fast Roaming asistido (802.11k/v/r) en Omada depende de que el controlador esté activo en la red. Para videollamadas fluidas caminando entre plantas con Omada, conviene usar un OC200, un contenedor Docker o Omada Cloud."
+    },
+    {
+      "question": "¿Puedo usar un Raspberry Pi o NAS para alojar el controlador UniFi u Omada?",
+      "answer": "Sí, es la solución más económica si ya tienes un servidor doméstico o NAS encendido todo el día. Existen imágenes Docker oficiales y comunitarias muy ligeras para UniFi Network Application y Omada Controller que consumen menos de 1 GB de RAM y mantienen estadísticas, roaming y alertas disponibles las 24 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntos-acceso-wifi-pared-in-wall",
+    "mejores-enlaces-wifi-punto-a-punto-edificios",
+    "diferencia-punto-acceso-router-repetidor",
+    "mejores-switches-ethernet-gigabit-casa"
+  ]
+}

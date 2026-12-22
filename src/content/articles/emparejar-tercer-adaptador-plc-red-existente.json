@@ -1,0 +1,161 @@
+{
+  "id": 187,
+  "slug": "emparejar-tercer-adaptador-plc-red-existente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repetidores-plc",
+  "title": "Cómo añadir un tercer o cuarto adaptador PLC a tu red actual",
+  "metaDescription": "Reglas de compatibilidad entre marcas HomePlug AV2 y G.hn y procedimiento exacto con el botón Pair para sumar habitaciones sin desconfigurar los anteriores.",
+  "primaryKeyword": "anadir tercer adaptador plc red existente",
+  "secondaryKeywords": [
+    "anadir tercer adaptador plc red existente amazon",
+    "anadir tercer adaptador plc red existente espana latinoamerica",
+    "tp-link tl-pa7017p",
+    "tp-link tl-wpa8631p"
+  ],
+  "searchIntentSummary": "Intención informativa/diagnóstica en español para resolver anadir tercer adaptador plc red existente paso a paso y enlazar al hardware adecuado.",
+  "amazonBrandsModels": [
+    "TP-Link TL-PA7017P",
+    "TP-Link TL-WPA8631P"
+  ],
+  "networkSpecsBadge": {
+    "wifiStandard": "HomePlug AV2 vs G.hn",
+    "coverageArea": "Hasta 8–16 nodos por red eléctrica",
+    "portsSpec": "Emparejamiento botón Pair (1–2 s)",
+    "keyAlert": "No mezcles estándares HomePlug AV2 y G.hn en el mismo circuito."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1249,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes añadir un tercer, cuarto o hasta ocho adaptadores PLC a una red eléctrica existente siempre que compartan el mismo estándar (HomePlug AV/AV2 entre sí, o G.hn Wave 2 entre sí). Para sumarlo sin desconfigurar los dos anteriores, enchufa el nuevo adaptador en la misma habitación que uno ya enlazado, pulsa el botón «Pair» durante 1 segundo en el adaptador antiguo primero y antes de dos minutos pulsa 1 segundo «Pair» en el nuevo; nunca mantengas pulsado más de 6 segundos o resetearás la clave de red.",
+  "sections": [
+    {
+      "id": "reglas-compatibilidad-homeplug-av2-y-ghn",
+      "heading": "Reglas de compatibilidad antes de comprar el tercer adaptador",
+      "level": 2,
+      "paragraphs": [
+        "El error más caro al ampliar una red por línea eléctrica es suponer que todos los adaptadores PLC hablan el mismo idioma por ir enchufados a la corriente. Conviven dos tecnologías incompatibles entre sí: HomePlug AV/AV2 (usada en kits como TP-Link TL-PA7017P, TP-Link TL-WPA8631P o Devolo dLAN) y G.hn (presente en Devolo Magic o Comtrend).",
+        "Dentro del estándar HomePlug AV2, un adaptador nuevo de distinta marca suele ser compatible con los antiguos, aunque siempre es más estable repetir fabricante para no perder funciones de clonado WiFi ni gestión desde la misma aplicación."
+      ],
+      "table": {
+        "caption": "Compatibilidad real al añadir un tercer o cuarto PLC a una pareja instalada",
+        "headers": [
+          "Red existente",
+          "Nuevo adaptador a añadir",
+          "¿Emparejan juntos?",
+          "Resultado en velocidad y funciones"
+        ],
+        "rows": [
+          [
+            "HomePlug AV2 (ej. TP-Link TL-PA7017P)",
+            "HomePlug AV2 igual o con WiFi (TL-WPA8631P)",
+            "Sí (100 % compatible)",
+            "Funciona toda la red y la app tpPLC muestra todos los nodos"
+          ],
+          [
+            "HomePlug AV2 (1000–2000 Mbps)",
+            "HomePlug AV antiguo (500–600 Mbps)",
+            "Sí (retrocompatible)",
+            "El nuevo va más lento, pero no limita el enlace directo entre los dos rápidos"
+          ],
+          [
+            "HomePlug AV2",
+            "G.hn Wave 2 (ej. Devolo Magic)",
+            "No (incompatibles)",
+            "No se ven ni con botón Pair; además interfieren en la misma banda eléctrica"
+          ],
+          [
+            "G.hn Wave 2 (ej. Devolo Magic 1/2)",
+            "G.hn Wave 2 de otro fabricante",
+            "Sí en estándar, con matices",
+            "Suelen enlazar por Pair, pero sin app unificada entre marcas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "procedimiento-exacto-con-boton-pair-sin-desconfigurar",
+      "heading": "Cómo pulsar el botón Pair sin romper la pareja actual",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios temen pulsar el botón Pair del adaptador principal conectado al router por miedo a desconectar el segundo adaptador del salón o del despacho. La clave está en distinguir una pulsación corta de emparejamiento frente a una pulsación larga de borrado de clave privada.",
+        "Realiza siempre el primer emparejamiento en la misma habitación (dos enchufes de pared contiguos, nunca en regletas con filtro) para descartar atenuaciones eléctricas mientras negocian la clave AES de 128 bits."
+      ],
+      "bullets": [
+        "Enchufa el tercer adaptador directamente en una toma de pared cercana al PLC emisor (el que está conectado por Ethernet al router).",
+        "Espera 30 segundos a que su LED de encendido quede fijo y el LED de línea eléctrica parpadee o permanezca apagado.",
+        "Pulsa durante exactamente 1 segundo el botón «Pair» del PLC emisor (el ya configurado). Su LED de encendido empezará a parpadear rápido: tienes 120 segundos para unir un nuevo miembro a su red privada.",
+        "Antes de dos minutos, pulsa durante 1 segundo el botón «Pair» del tercer adaptador nuevo. Ambos parpadearán unos segundos hasta quedar fijos.",
+        "Comprueba que el icono de «Casa / Powerline» luce estable en verde o blanco. Ya puedes desenchufar el tercer PLC y llevarlo a la habitación definitiva."
+      ],
+      "callout": {
+        "label": "Cuidado con mantener pulsado el botón",
+        "text": "Si mantienes pulsado «Pair» entre 6 y 15 segundos según el modelo, el adaptador abandona la red privada actual y genera una clave aleatoria nueva, obligándote a reemparejar los demás."
+      }
+    },
+    {
+      "id": "como-anadir-un-adaptador-plc-con-wifi-y-clonado",
+      "heading": "Añadir un PLC con punto de acceso WiFi como el TL-WPA8631P",
+      "level": 2,
+      "paragraphs": [
+        "Una ampliación muy habitual consiste en partir de una pareja sencilla solo-Ethernet (como el kit TP-Link TL-PA7017P entre el router y el PC) y sumar un tercer adaptador con WiFi AC/AX en un dormitorio alejado, por ejemplo el TP-Link TL-WPA8631P.",
+        "Primero debes completar el paso eléctrico con el botón Pair tal como se ha descrito arriba. Una vez que el tercer PLC ya recibe internet por los cables de cobre de la vivienda, puedes decidir si mantienes su WiFi propio o clonas el SSID de tu router principal."
+      ],
+      "bullets": [
+        "Si tu router soporta WPS: pulsa WPS en el router y a continuación el botón Wi-Fi Clone del PLC durante 1 segundo (con el PLC temporalmente en la misma habitación que el router).",
+        "Si prefieres evitar WPS o tienes sistemas Mesh/operadora: entra a la app tpPLC desde el móvil conectado al WiFi por defecto del nuevo adaptador y escribe manualmente el mismo nombre de red, contraseña y cifrado WPA2 que usa tu router."
+      ]
+    },
+    {
+      "id": "impacto-en-velocidad-y-limite-de-nodos-simultaneos",
+      "heading": "Qué ocurre con la velocidad real al sumar 3 o 4 adaptadores",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un switch Ethernet donde cada puerto dispone de su propio carril dedicado, la instalación eléctrica de una casa actúa como un medio compartido (half-duplex). Todos los adaptadores PLC conectados al mismo circuito comparten el ancho de banda total disponible en los cables de cobre.",
+        "Con tres adaptadores en reposo casi no pierdes rendimiento frente a dos, porque los equipos que no están descargando datos no consumen tiempo de transmisión. Sin embargo, si dos habitaciones descargan archivos pesados al mismo tiempo desde el PLC del router, la velocidad efectiva se reparte entre ambas y añade unos milisegundos extra de latencia."
+      ]
+    },
+    {
+      "id": "solucion-si-no-empareja-o-cambia-de-fase-electrica",
+      "heading": "Qué hacer si el tercer PLC no enlaza en la habitación destino",
+      "level": 2,
+      "paragraphs": [
+        "Si el nuevo adaptador enlazó sin problemas junto al router pero al llevarlo al dormitorio o al sótano el LED de línea se apaga o se pone rojo, el problema no es de emparejamiento sino físico de la instalación eléctrica.",
+        "En viviendas con cuadros eléctricos divididos en varios diferenciales o con acometida trifásica, las distintas fases atenúan la señal de alta frecuencia. Antes de devolver el adaptador, aplica estas comprobaciones."
+      ],
+      "bullets": [
+        "Conecta el PLC directo a la pared, nunca en regletas con filtro contra sobretensiones. Si necesitas enchufes libres, usa modelos passthrough como el TL-PA7017P.",
+        "Si sospechas que el dormitorio está en otra fase o en un cuadro secundario distinto, prueba otro enchufe de la misma planta: los circuitos de alumbrado y fuerza de habitaciones contiguas suelen ofrecer menor atenuación.",
+        "Si ni siquiera sincroniza en el enchufe más limpio de la estancia, utiliza la utilidad de escritorio del fabricante (tpPLC Utility o Devolo Cockpit) para medir la tasa de enlace PHY; por debajo de 40–50 Mbps PHY conviene pasar a WiFi Mesh o cable Ethernet."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos adaptadores PLC puedo conectar en la misma casa?",
+      "answer": "La mayoría de fabricantes HomePlug AV2 como TP-Link admiten hasta 8 o 16 adaptadores dentro de una misma red privada doméstica (los kits G.hn modernos llegan igualmente a 8 nodos en la práctica). No obstante, para mantener velocidades sólidas y poca congestión de medio compartido, lo ideal es no pasar de 4 o 5 unidades."
+    },
+    {
+      "question": "¿Puedo mezclar un PLC de 600 Mbps con otros de 1000 o 2000 Mbps?",
+      "answer": "Sí, dentro del estándar HomePlug AV/AV2 son retrocompatibles. Sin embargo, cuando el adaptador de 600 Mbps transmite datos, ocupa más tiempo aire en el cable eléctrico por su modulación más lenta, reduciendo momentáneamente el rendimiento disponible para los adaptadores rápidos si coinciden descargando a la vez."
+    },
+    {
+      "question": "¿Cómo sé cuál es el adaptador maestro al pulsar el botón Pair?",
+      "answer": "No existe un «maestro» rígido a nivel de hardware una vez creada la red: cualquier adaptador ya emparejado puede autorizar al nuevo con una pulsación corta de Pair. Aun así, es buena práctica pulsar primero sobre el adaptador conectado por cable al router para evitar confusiones y tener referencia visual inmediata."
+    }
+  ],
+  "relatedSlugs": [
+    "tp-link-re700x-analisis-opiniones",
+    "mejores-repetidores-wifi-6-puerto-ethernet",
+    "mejores-plc-con-enchufe-integrado-passthrough",
+    "mejores-puntos-acceso-wifi-poe-casa"
+  ]
+}
