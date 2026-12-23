@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/guias/`, lastModified: LAUNCH_DATE_ISO, changeFrequency: "daily", priority: 0.85 },
     { url: `${SITE_URL}/buscador/`, lastModified: LAUNCH_DATE_ISO, changeFrequency: "weekly", priority: 0.7 },
     { url: `${SITE_URL}/sobre-nosotros/`, lastModified: LAUNCH_DATE_ISO, changeFrequency: "monthly", priority: 0.5 },
+    { url: `${SITE_URL}/carlos-eden-lingan-borja/`, lastModified: LAUNCH_DATE_ISO, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/aviso-de-afiliados/`, lastModified: LAUNCH_DATE_ISO, changeFrequency: "monthly", priority: 0.4 },
     { url: `${SITE_URL}/politica-de-privacidad/`, lastModified: LAUNCH_DATE_ISO, changeFrequency: "monthly", priority: 0.4 },
     { url: `${SITE_URL}/terminos-y-condiciones/`, lastModified: LAUNCH_DATE_ISO, changeFrequency: "monthly", priority: 0.4 },

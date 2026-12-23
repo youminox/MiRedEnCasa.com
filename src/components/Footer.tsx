@@ -16,7 +16,7 @@ export default function Footer() {
               cableado Ethernet.
             </p>
             <p className="mt-4 font-mono text-[11px] text-slate-400">
-              Titular: {LEGAL_OWNER.name} ({LEGAL_OWNER.city}) · {LEGAL_OWNER.email}
+              {LEGAL_OWNER.city} · {LEGAL_OWNER.email}
             </p>
           </div>
 
@@ -96,8 +96,14 @@ export default function Footer() {
 
         <div className="mt-10 border-t border-white/10 pt-6 text-xs text-slate-400 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} — Propiedad de {LEGAL_OWNER.name}. Todos los
-            derechos reservados.
+            © {new Date().getFullYear()} {SITE_DOMAIN}. Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-sky-300 underline decoration-sky-400/50 underline-offset-4 transition-colors hover:text-white"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . Todos los derechos reservados.
           </p>
           <p>
             En calidad de Afiliado de Amazon, obtenemos ingresos por las compras adscritas que
